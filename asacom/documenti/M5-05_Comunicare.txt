@@ -1,0 +1,211 @@
+Blocco 1 — La scena dell’atrio: tre errori in dieci secondi
+graph TD
+    A["Chiara arriva alle spalle di Sara, le posa le mani sulle spalle e dice: «Indovina chi sono»"] -->|Sara sobbalza, resta rigida| B["Poi Chiara chiede alla compagna di accompagnarla in classe, davanti a lei"]
+    B -->|tre errori, fatti con il cuore| C["Un contatto non annunciato"]
+    C -->|secondo| D["Un indovinello al posto di un saluto: un esame, non un saluto"]
+    D -->|terzo| E["Una decisione presa parlando di Sara con un’altra persona, mentre Sara è lì"]
+    E -->|perché sbagliano| F["Sara non ha l’attimo per capire chi la tocca; riconoscere una voce costa attenzione; la risposta era sua"]
+    F -->|regola che li tiene insieme| G["Prima della mano viene la voce"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Usare le regole della voce: dire il tuo nome, chiamarla per nome prima di parlare, dire quando arrivi e quando vai via"]
+    A -->|secondo| C["Rifare frasi come «il quaderno è lì» con tre pezzi: nome della cosa, posizione rispetto a lei, distanza"]
+    A -->|terzo| D["Scegliere se toccare e come: chiedendo prima e annunciando ciò che stai per fare"]
+    A -->|quarto| E["Adattare le stesse regole a un’alunna ipovedente che non vuole farsi notare"]
+    A -->|quinto| F["Spiegare a un collega o a un compagno, con l’esempio e non con la predica, come parlare direttamente a lei senza passare da te"]
+
+Blocco 3 — Quattro gruppi di regole (la mappa)
+graph TD
+    A["Chi c’è e chi parla"] -->|il tuo nome, il suo nome, il nome di chi parla| B["Sara entra: sa chi è seduto? Sa chi le sta parlando?"]
+    C["Dove sono le cose"] -->|che cosa è, dove sta rispetto a lei, quanto è lontano| D["Il dito che indica non le dice niente"]
+    E["Che cosa succede"] -->|il racconto breve di ciò che gli altri colgono con un’occhiata| F["Una risata, un silenzio, un oggetto che cade"]
+    G["Quando e come si tocca"] -->|prima si chiede, poi si annuncia| H["Vale più delle altre"]
+    I["Le quattro domande da tenere a mente"] -->|chi c’è| J["Dove sta"]
+    J -->|che cosa succede| K["Posso toccare?"]
+    L["Dove cadono i tre errori di Chiara"] -->|l’indovinello e il parlare di lei con la compagna| M["Primo gruppo: chi c’è"]
+    M -->|le mani sulle spalle| N["Quarto gruppo: il contatto"]
+
+Blocco 4 — La voce: il nome, detto ogni volta
+graph TD
+    A["«Ciao Sara, sono Davide»"] -->|sembra una formalità, non lo è| B["Riconoscere una voce è un lavoro: si ascolta, si confronta, si decide"]
+    B -->|nel rumore le voci si mescolano| C["Anche chi ti conosce può non riconoscerti subito"]
+    C -->|l’indovinello è una prova| D["Un saluto non deve essere un esame"]
+    E["Che cosa succede se il nome non lo dici"] -->|Sara fa un lavoro che nessuno vede: chi è?| F["Intanto la tua frase le scivola via"]
+    F -->|il tuo nome le toglie quel lavoro| G["E le lascia l’attenzione per quello che hai da dirle"]
+    H["Effetto in più"] -->|i compagni ascoltano come ti presenti| I["Dopo qualche giorno una compagna dice il proprio nome prima di parlare: nessuno gliel’ha spiegato, l’ha imparato da te"]
+
+Blocco 5 — Chiamarla per nome prima di parlare
+graph TD
+    A["«La maestra ti aspetta in classe»"] -->|in mezzo a tante voci, Sara non sa se la frase è per lei| B["Aspetta, per prudenza: la comunicazione si ferma senza che nessuno abbia sbagliato"]
+    C["La regola"] -->|«Sara, la maestra ti aspetta in classe»| D["Il nome è il campanello di una porta: dice che ti rivolgi a lei"]
+    D -->|dopo il nome, una piccola attesa| E["Un secondo: aspetti un «dimmi», un «sì», un suono qualunque, e solo dopo continui"]
+    E -->|come al telefono: «pronto?» e aspetti| F["Il nome va prima, non dopo: «La maestra ti aspetta, Sara» arriva tardi"]
+    F -->|e vale il nome, non «ehi», non «tu»| G["Due secondi che cambiano come ti ascolta"]
+
+Blocco 6 — In un gruppo: dire a chi parli e chi sta parlando
+graph TD
+    A["La maestra guarda Sara e chiede: «Chi vuole leggere?»"] -->|lo sguardo è un invito, e tutti lo capiscono| B["Tutti tranne una persona: Sara non può saperlo"]
+    C["Primo: a chi parli"] -->|«Sara, adesso tocca a te»| D["Lo sguardo da solo no"]
+    E["Secondo: chi sta parlando"] -->|«Ha risposto il tuo compagno di banco»| F["Le voci dei compagni, per chi non vede, sono voci senza volto"]
+    G["Terzo: il cenno va detto a parole"] -->|il dito alzato, lo sguardo, il turno che passa| H["Davide: «La maestra ti sta guardando: chiede chi vuole leggere. Vuoi provare?»"]
+    H -->|non risponde al posto suo| I["Le dà l’informazione, la scelta resta di Sara"]
+    J["Come si insegna"] -->|facendolo, davanti a tutti| K["In corridoio, da collega: «Con Sara funziona mettere il nome prima della domanda»"]
+
+Blocco 7 — Arrivo e ritorno: dire quando ci si allontana
+graph TD
+    A["Dieci anni fa: Davide si alza per prendere i fogli senza dire niente"] -->|il ragazzo continua a raccontare la partita| B["Parla al vuoto; un compagno ride, poi un altro; lui sente la risata e non sa perché"]
+    C["L’errore"] -->|non è di una persona cattiva: è di chi è gentile, ha fretta e pensa «non voglio interromperlo»| D["Per chi vede, il movimento parla da solo; per chi non vede, quel movimento non esiste"]
+    E["Rifatta bene"] -->|prima di alzarsi| F["«Sara, vado alla cattedra a prendere i fogli, torno subito»: il nome, dove vai, quando torni"]
+    F -->|quando rientra| G["«Sono tornato, sono alla tua sinistra»: sono io, sono di nuovo qui, dove mi trovo rispetto a te"]
+    G -->|attenzione| H["È la sinistra di Sara, non la tua"]
+    I["Lo stesso per chi entra o esce"] -->|«È entrata la signora Rosa»; «La maestra è uscita un momento»| J["Chi vede controlla la stanza con un’occhiata; Sara quell’occhiata non può farla: gliela dà la tua voce"]
+    K["Due attenzioni, perché si sbaglia anche per eccesso"] -->|non diventare un radiocronista| L["Dici solo ciò che cambia chi c’è e dove sei tu"]
+    K -->|se dici «torno subito», torna subito| M["Se tardi, dillo: «Mi serve ancora un minuto»; una promessa breve mantenuta vale più di un’attesa lunga"]
+    N["Se esci un momento"] -->|il suo nome, che cosa fai, chi c’è al tuo posto, quando torni| O["L’alunno che ti è affidato non si lascia mai solo: tu non sparisci senza dirlo"]
+
+Blocco 8 — Parlare a lei, non di lei
+graph TD
+    A["Nadia chiede a Davide: «Lei può fare la parte in piedi o devo metterla seduta?»"] -->|Sara è a due passi| B["«Lei», «devo metterla»: si parla di Sara come se non fosse nella stanza"]
+    C["Che cosa fa Davide"] -->|non risponde al posto suo e non fa la predica| D["Gira la domanda alla persona giusta, e prima le dice chi c’è: «Sara, c’è Nadia, l’esperta di teatro: ti chiede come preferisci fare la tua parte»"]
+    E["La regola"] -->|parli a lei, non di lei| F["Anche davanti ad altri adulti, anche per le cose pratiche"]
+    F -->|se qualcuno ti chiede una cosa che riguarda Sara| G["La risposta è sua"]
+    H["Effetto"] -->|dal secondo incontro Nadia comincia con «Sara, sono Nadia»| I["Nessuno gliel’ha spiegato: l’ha visto fare"]
+
+Blocco 9 — Voce normale e parole della sua età
+graph TD
+    A["Il signor Gino chiede a voce altissima: «Sara, vuoi un po’ d’acqua?»"] -->|pensa: non vede, bisogna farsi sentire meglio| B["Alzare la voce non aiuta: Sara sente come tutti, non vede e basta"]
+    C["Voce normale"] -->|non più forte, non più lenta, non più dolce| D["La voce che usi con i colleghi"]
+    E["Parole della sua età"] -->|ha nove anni, non è una piccola| F["Niente diminutivi di troppo, niente «che brava bambina» come a una di tre anni"]
+    G["La domanda va a lei"] -->|se la risposta è sua, la domanda è per lei| H["Davide, a bassa voce: «Con Sara voce normale, sente benissimo»: un’informazione, non un rimprovero"]
+    I["Effetto"] -->|gli altri adulti guardano come parli tu e fanno lo stesso| J["È il modo più rapido di cambiare le abitudini di un’intera scuola"]
+
+Blocco 10 — Le parole che indicano: tre pezzi al posto di «lì»
+graph TD
+    A["«Qui», «là», «lì», «questo», «quello», «così» e il dito puntato"] -->|funzionano con gli occhi| B["Al telefono chiedi sempre «là dove?»; con Sara è così ogni mattina"]
+    C["I tre pezzi"] -->|primo| D["Il nome della cosa"]
+    C -->|secondo| E["Dove si trova rispetto al corpo di Sara: davanti a te, alla tua destra, dietro di te"]
+    C -->|terzo| F["La distanza in parole semplici: vicino alla tua mano, a due passi"]
+    F -->|perché il corpo| G["È l’unico punto di riferimento che Sara ha sempre con sé: l’aula cambia, i banchi si spostano, la sua mano destra no"]
+    H["Quattro frasi rifatte"] -->|«Il quaderno è lì»| I["«Il quaderno è sul banco, davanti a te, vicino alla tua mano sinistra»"]
+    H -->|«Vieni qua»| J["«Vieni verso la mia voce: sono a tre passi davanti a te»"]
+    H -->|«Mettilo là»| K["«Mettilo nella scatola, alla tua destra sul banco»"]
+    H -->|«Fai così»| L["Descrivi il gesto: «Piega il foglio a metà, portando il bordo corto verso di te»"]
+    M["Se ti accorgi a metà frase di aver detto «lì»"] -->|non è un disastro: ti correggi ad alta voce| N["«Scusa, intendevo: sul banco, davanti a te»; la correzione detta bene dà più sicurezza di un errore passato sotto silenzio"]
+
+Blocco 11 — Destra e sinistra sono sempre le sue
+graph TD
+    A["Sei in mensa di fronte a Sara: il bicchiere per te è alla tua destra"] -->|per Sara è alla sua sinistra| B["Se dici «il bicchiere è a destra», lei lo cerca dalla parte sbagliata"]
+    C["La regola"] -->|destra e sinistra sono sempre le sue| D["Quando dici «alla tua destra», intendi la destra di Sara"]
+    E["Due aiuti"] -->|prima di parlare, mettiti al suo posto con il pensiero e gira la frase| F["Se puoi, mettiti di fianco a lei, rivolto nella sua stessa direzione: la tua destra e la sua coincidono"]
+    G["Le convenzioni più precise (sul piatto, sul banco)"] -->|non si inventano| H["Si concordano con l’istruttrice di orientamento e mobilità e con la famiglia: devono essere le stesse a scuola e a casa"]
+    I["Se ti sbagli"] -->|«Scusa, la tua sinistra»| J["Prima di dire «a destra», una piccola pausa: di chi è, quella destra?"]
+
+Blocco 12 — Avvisare: tre parti, e prima che accada
+graph TD
+    A["«Attenta!»"] -->|dice che c’è un pericolo, non quale, non dove, non che cosa fare| B["Spaventa e basta: Sara può bloccarsi a metà passo, indietreggiare, scivolare"]
+    C["La frase utile, in tre parti"] -->|prima: «Ferma, Sara»| D["Il nome, e una parola che dice di fermarsi"]
+    C -->|seconda: che cosa e dove| E["«Davanti a te il pavimento è bagnato, per tre passi»"]
+    C -->|terza: che cosa fare| F["«Vai piano, lungo il muro alla tua destra»"]
+    F -->|ogni parte risponde a una domanda che Sara si farebbe da sola| G["Devo fermarmi? Perché? E adesso che cosa faccio?"]
+    H["Ancora meglio: dire le cose prima che accadano"] -->|«Oggi vicino alla porta c’è un banco in più»| I["Chi sa che cosa troverà si muove con calma; chi non lo sa, con il timore di sbattere"]
+    J["La parola per fermarsi"] -->|non la decidi tu| K["La scelgono i docenti, con l’istruttrice e la famiglia: una parola sola per tutti gli adulti, così diventa un riflesso"]
+    K -->|per te due cose| L["Usare la parola scelta sempre; e se non la conosci, chiederla ai docenti prima di trovarti in un corridoio bagnato"]
+
+Blocco 13 — Raccontare che cosa succede
+graph TD
+    A["La classe scoppia a ridere, Sara si ferma"] -->|per gli altri è ovvio: l’hanno visto| B["Per lei è una risata senza motivo: si resta seria e si è fuori, o si ride per educazione"]
+    C["Il caso svolto"] -->|Davide, a bassa voce: «Alla maestra è caduto il gesso nella tazza del caffè»| D["Una frase sola: Sara sorride e ride per il motivo giusto"]
+    E["Tre regole dietro quella frase"] -->|prima: il quadro generale, poi il particolare| F["«Ridono per quello che è successo alla cattedra», poi «alla maestra è caduto il gesso»"]
+    E -->|seconda: fatti, non commenti| G["«Alla maestra è caduto il gesso» è un fatto; «che sbadata» è un commento che mette in bocca a Sara un giudizio non chiesto"]
+    E -->|terza: poche parole, a bassa voce, sotto la voce di chi spiega| H["E ci sono momenti in cui non dici niente: quando Sara segue una spiegazione, la tua frase le farebbe perdere il filo"]
+    I["Fra i due errori c’è una frase giusta"] -->|la risata non spiegata lascia fuori| J["Il commento di troppo sposta l’attenzione"]
+
+Blocco 14 — Le parole del vedere e dei colori non si evitano
+graph TD
+    A["«Guarda, ti ho portato la scheda»"] -->|ha sbagliato? No| B["«Guarda», «hai visto?», «ci vediamo domani» sono parole di tutti, e le usa anche Sara"]
+    C["Se cominci a evitarle"] -->|la conversazione si riempie di giri di frase| D["E si crea un imbarazzo che prima non c’era: si fa pesare a lei una cosa che lei non pesava"]
+    E["Stessa cosa per i colori"] -->|«La tua maglietta è rossa»| F["Sara li conosce e li usa con le compagne: toglierli la lascia fuori da una parte della classe"]
+    G["La parola «cieca»"] -->|qualcuno la pronuncia a voce bassa, come un insulto| H["Non lo è: è la parola giusta, detta con la stessa normalità di «alta» o «bionda»"]
+    I["Le formule"] -->|«persona cieca», «persona che non vede»| J["Per chi vede poco: «ipovedente»"]
+    K["Il traguardo"] -->|parole normali, non parole prudenti| L["Chi sceglie parole prudenti sembra gentile e, di fatto, mette una distanza"]
+
+Blocco 15 — Le risposte che non arrivano
+graph TD
+    A["Quante volte oggi hai risposto senza dire una parola?"] -->|un cenno, un sorriso, una smorfia, un gesto per dire «dopo»| B["Sono risposte vere, ma con Sara viaggiano su un canale che non funziona"]
+    C["Il sì con la testa"] -->|Sara chiede «va bene così?» e tu annuisci| D["Lei non lo sa e aspetta: lo dici, «Sì, va bene così»"]
+    E["Il sorriso"] -->|passa solo se si sente nella voce| F["«Bel lavoro, Sara, hai trovato il punto giusto»"]
+    G["Il silenzio"] -->|se cerchi la pagina e non dici niente, per lei è un vuoto| H["«Sto cercando la pagina, un attimo»"]
+    I["L’alzata di spalle"] -->|per Sara non esiste| J["«Non lo so, controllo e ti dico»"]
+    K["Attenzione all’eccesso contrario"] -->|non diventare una radio che commenta ogni gesto| L["Il silenzio non va eliminato: va spiegato quando è lungo; due secondi mentre pensi sono normali, mezzo minuto mentre sfogli un libro no"]
+
+Blocco 16 — Toccare: prima la domanda, poi la mano
+graph TD
+    A["Tre errori da gentilezza"] -->|primo: arrivare alle spalle e posare le mani senza una parola| B["Secondo: spingere da dietro, o girare una persona prendendola per le spalle"]
+    B -->|terzo: prenderle le mani per metterle sugli oggetti, o sistemarle capelli e vestiti senza chiedere| C["Perché sbagliano: chi vede, il tocco lo vede arrivare; Sara non ha quell’attimo"]
+    C -->|il tocco le arriva dal nulla, da una persona che non sa chi sia| D["Sobbalza: non è maleducazione, è un corpo che si difende"]
+    E["Le mani sono uno dei modi con cui esplora"] -->|se gliele prendi tu, scegli tu che cosa toccare, come e quando| F["Le togli un pezzo di autonomia, anche se lo fai per aiutarla"]
+    G["Il corpo è suo"] -->|capelli, vestiti, braccia non si sistemano senza chiedere| H["Anche se un ciuffo le cade sul quaderno, anche se la maglia è girata"]
+    I["La scena rifatta"] -->|si avvicina da davanti e a due passi dice: «Ciao Sara, sono Chiara»| J["Poi una domanda a lei: «Vuoi una mano per arrivare in classe, o vai da sola?»"]
+    J -->|molto spesso la risposta sarà «vado io»| K["Ed è una buona risposta: è proprio quella che questo lavoro cerca di ottenere"]
+    K -->|se la risposta è sì, il contatto si annuncia prima| L["«Ti sfioro il braccio»: così Sara sa che cosa succede e dove, e può cambiare idea anche a metà"]
+    M["Tre parole in fila"] -->|voce| N["Chiedi"]
+    N -->|avvisa| O["E se la risposta è «vado io», hai fatto bene lo stesso: forse di più"]
+
+Blocco 17 — Giulia: stesse regole, applicazione diversa
+graph TD
+    A["Il professore dice: «Prendete la scheda là in fondo» e indica con il braccio"] -->|Giulia finge di cercare qualcosa nello zaino| B["Dal suo banco il braccio non lo vede; «là in fondo» non le dice dove sono le schede"]
+    B -->|per trovarle dovrebbe alzarsi e chiedere davanti a tutti| C["E non vuole sembrare diversa dalle compagne"]
+    D["L’errore facile"] -->|Davide si alza, la prende per mano e la porta alle schede davanti alla classe| E["Gentile, e una condanna: tutti la guarderebbero"]
+    F["Che cosa fa invece"] -->|aspetta; a fine ora, in disparte, dice al professore: «Giulia ha bisogno di sentire dove sono le cose»| G["«Le schede sono sulla cattedra, a sinistra, per chi guarda dai banchi»: un’informazione, senza testimoni"]
+    H["Le regole applicate"] -->|il nome lo dici da lontano, prima di avvicinarti: «Giulia, sono Davide»| I["Le parole che indicano: «a sinistra», non il dito"]
+    I -->|la tua espressione: un cenno, un sorriso, un’occhiata di avvertimento non arrivano| J["Li dici"]
+    K["I due «mai»"] -->|mai «ma come, non lo vedi?»| L["Fa male: le dice che è lei a sbagliare"]
+    K -->|mai prove di vista davanti agli altri| M["Nessuno deve metterla alla prova in pubblico"]
+    N["Il punto che conta più degli altri"] -->|non vuole sembrare diversa| O["Niente annunci alla classe, niente occhiate di compatimento, niente trattamenti speciali"]
+    O -->|e come vuole essere aiutata lo chiedi a lei, in disparte| P["La risposta può cambiare da un giorno all’altro"]
+
+Blocco 18 — Rumore, confusione, il luogo comune
+graph TD
+    A["La nebbia fitta di sera, le macchine che senti ma non vedi, qualcuno che chiama e non capisci da dove"] -->|per chi si orienta con l’udito, la mensa a pranzo e il cortile a ricreazione sono questa nebbia| B["Dove finisce l’analogia: la nebbia passa, il rumore della mensa torna ogni giorno"]
+    C["Che cosa cambia nel tuo comportamento"] -->|prima| D["Non si chiama da lontano gridando: ti avvicini, dici il nome, aspetti la risposta"]
+    C -->|seconda| E["Non si arriva alle spalle parlando all’improvviso"]
+    C -->|terza, la più importante| F["Quando il rumore è forte si dice di più, non di meno: chi è seduto accanto, che cosa c’è nel piatto, chi sta arrivando"]
+    G["Il luogo comune"] -->|«chi non vede ha un udito più fine»| H["Non è così: l’orecchio non diventa più fine"]
+    H -->|in chi è cieco dalla prima infanzia il cervello si riorganizza e in alcuni compiti uditivi rende di più| I["In alcuni, non in tutti; e l’ascolto si allena e va insegnato"]
+    I -->|conseguenza in mensa| J["Non dai per scontato che Sara senta: la aiuti a sentire"]
+
+Blocco 19 — Non diventare la voce di tutti
+graph TD
+    A["«Dille che lunedì le porto il quaderno»; «Chiedile se ha finito»"] -->|in pochi giorni ti ritrovi portavoce| B["E Sara, che ha tanto da dire, diventa una persona di cui si parla tramite te"]
+    C["Il lavoro giusto"] -->|primo: usi le regole davanti agli altri, in modo naturale| D["Gli altri vedono come si fa e lo imparano"]
+    C -->|secondo: se i docenti e Sara sono d’accordo, aiuti i compagni a usarle| E["«Dille chi sei»"]
+    C -->|terzo: quando la conversazione parte, ti scosti| F["Un passo indietro appena puoi"]
+    G["Il caso"] -->|una compagna porge un disegno con il braccio teso, e aspetta| H["Davide non lo prende lui: dice alla compagna «Sara ha le mani sul banco: dille che cosa le stai dando»"]
+    H -->|la compagna ci pensa e dice: «Sara, ti ho fatto un disegno, è una casa con il sole»| I["Sara lo prende e comincia a parlare con lei"]
+    I -->|a quel punto Davide si sposta di un passo e non si fa più sentire| J["Nessuna predica: una frase sola, e poi silenzio"]
+    K["Chi decide se e come spiegare le regole alla classe"] -->|i docenti, con Sara e con il papà| L["Tu applichi e dai l’esempio"]
+    M["Qualche settimana dopo, davanti alla macchinetta del caffè"] -->|«Una compagna le ha detto il suo nome prima di parlarle: come hai fatto?»| N["«Ogni giorno, davanti a loro, ho fatto le stesse tre cose: il nome, dove sono le cose, a bassa voce quello che succede»"]
+    N -->|«E quando i compagni sbagliavano?»| O["«Una frase sola, ogni tanto. Poi mi sono tolto di mezzo»"]
+    O -->|non è il contrario del nostro lavoro: è il lavoro| P["Più loro parlano a Sara senza di me, meglio ho lavorato"]
+
+Blocco 20 — Confini, diario e chiusura
+graph TD
+    A["Se e come spiegare le regole alla classe"] -->|lo decidono i docenti, con Sara e la famiglia| B["Tu porti quello che hai osservato"]
+    C["Le tecniche di accompagnamento"] -->|le insegna l’istruttrice di orientamento e mobilità| D["Non le inventi tu: le provi in presenza, con lei, in laboratorio e tirocinio"]
+    E["Che cosa fai tu"] -->|applichi: usi le regole della voce, correggi le tue frasi, dai l’esempio| F["Osservi come Sara reagisce: se si irrigidisce, se risponde volentieri, se preferisce essere di sostegno"]
+    G["Tre cose che non sono tue"] -->|non parli al posto di Sara| H["Non decidi per lei dove andare e con chi"]
+    H -->|non prometti ai compagni o ai genitori quello che spetta ad altri| I["Accanto, non al posto: la regola è tua da applicare, la decisione sul gruppo è di altri"]
+    J["Osservi, annoti, riferisci applicato qui"] -->|osservi come reagisce alle regole| K["Annoti nel diario di bordo, con data e fatti"]
+    K -->|riferisci al docente di sostegno, che porta le osservazioni al gruppo| L["Il gruppo decide, tu porti i fatti"]
+    M["Due appunti a confronto"] -->|«Giovedì Sara era nervosa e scontrosa»| N["Giudizio: e nemmeno sai se fosse nervosa"]
+    M -->|«Giovedì, in mensa, Sara ha chiesto due volte chi le sedeva accanto; quando le ho detto chi c’era, ha continuato a mangiare e a parlare»| O["Fatto: dice che cosa ha funzionato"]
+    P["La riservatezza"] -->|se ti chiede di Sara chi non ha un compito accanto a lei| Q["«Chiedi al maestro Paolo»: gentile e breve, non è freddezza, è rispetto"]
+    R["La scena dell’atrio rifatta"] -->|si ferma a due passi, da davanti: «Ciao Sara, sono Chiara»| S["«Vuoi una mano per arrivare in classe, o vai da sola?»; Sara dice che va da sola"]
+    S -->|«Buona giornata, Sara. Io vado di là»| T["Dieci secondi: tre errori in meno e un incontro in più"]
+    U["Quattro gesti per la prossima volta"] -->|primo| V["Il suo nome e il tuo, da davanti, prima di dire altro"]
+    U -->|secondo| W["Una domanda a lei prima di qualunque contatto: se dice no, è una risposta, non un rifiuto"]
+    U -->|terzo| X["Parole che dicono dove, al posto di «lì» e «qua»: il nome della cosa, la posizione rispetto a lei, la distanza"]
+    U -->|quarto| Y["Quando te ne vai, lo dici"]
+    Z["L’ultimo pensiero"] -->|tutte queste regole rimettono nelle mani della persona le scelte che la gentilezza frettolosa le toglie| AA["Sara decide chi ascoltare, dove andare, che cosa toccare: tu le dai le informazioni per farlo"]
+    AA -->|accanto, non al posto| AB["Le parole le porti con te; le mani le imparerai in presenza"]

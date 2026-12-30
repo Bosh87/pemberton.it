@@ -1,0 +1,224 @@
+Blocco 1 — Il metodo: una giornata come catena di momenti
+graph TD
+    A["Una giornata accanto a un alunno non è una lezione unica"] -->|è una catena di momenti, uno dopo l'altro| B["In ciascuno c'è una piccola decisione: che cosa controllo, che cosa lascio fare a lui, chi devo chiamare"]
+    B -->|nessuna sembra grande da sola| C["Messe in fila fanno la differenza fra una giornata in cui Luca partecipa e una in cui viene portato in giro"]
+    D["Il metodo"] -->|nove fasi con orari di fantasia| E["Alla fine di ogni scena la stessa domanda: che cosa fai? Poi silenzio: è il tuo turno"]
+    E -->|rispondi prima di ascoltare| F["Se la tua risposta è diversa, è il punto in cui impari di più"]
+    G["Attenzione"] -->|nella giornata sono nascosti due errori di Chiara| H["Sono raccontati come se andasse tutto bene: il tuo compito è riconoscerli prima che vengano rivelati"]
+    H -->|domanda da tenere a portata di mano| I["In questo momento, chi sta facendo che cosa?"]
+
+Blocco 2 — I cinque traguardi
+graph TD
+    A["Che cosa sai fare alla fine"] -->|primo| B["Applichi dal mattino alla sera i controlli su ausili, spazi e spostamenti, senza dimenticarli quando la giornata corre"]
+    A -->|secondo| C["A ogni momento scegli tre cose: che cosa fai tu, che cosa lasci fare a lui, chi chiami"]
+    A -->|terzo| D["Riconosci due errori tipici e li correggi: la promessa che non dipende da te; l'ausilio usato per andare avanti nonostante la fatica"]
+    A -->|quarto| E["Adatti lo stesso modo di lavorare a un'alunna più grande che decide da sé come farsi aiutare"]
+    A -->|quinto| F["Prepari la lista di controllo quotidiana e scrivi una nota di diario fatta di fatti, non di impressioni"]
+
+Blocco 3 — I tre gruppi di strumenti e il protagonista
+graph TD
+    A["Primo gruppo: gli ausili"] -->|carrozzina, tavolino, cintura, deambulatore| B["Li guardi ogni mattina; li regola chi ne ha il compito"]
+    C["Secondo gruppo: spazi e spostamenti"] -->|aula, corridoio, cortile| D["Percorsi liberi, soglie annunciate"]
+    E["Terzo gruppo: il corpo che si stanca"] -->|passaggi, gioco, igiene, pause| F["Con i confini che conosci"]
+    G["Luca, sette anni, seconda primaria, paralisi cerebrale infantile"] -->|non cammina da solo; parla lentamente ma capisce tutto| H["Carrozzina manuale spinta da un adulto, con tavolino e sistema di postura; un deambulatore per brevi tratti con Federica"]
+    H -->|da tenere a mente| I["Luca non è la sua carrozzina: è un bambino che a scuola ha un sacco di cose da fare"]
+
+Blocco 4 — Dieci minuti prima: il controllo dello spazio
+graph TD
+    A["La scena: banchi di traverso, deambulatore davanti alla porta sul cortile, una scatola a terra"] -->|per una carrozzina un banco di traverso è un muro| B["Uno spazio può essere barriera o facilitatore: stamattina è barriera, non per colpa di nessuno"]
+    C["Il controllo, sempre nello stesso ordine"] -->|primo| D["Il percorso dalla porta al posto di Luca: lo percorri con gli occhi come se spingessi"]
+    C -->|secondo| E["Il banco e il tavolino: spazio di fianco libero, materiale a portata di lui"]
+    C -->|terzo| F["Il pavimento: niente scatole, zaini, fogli; il deambulatore al suo posto"]
+    C -->|quarto| G["La via di uscita: la porta sul cortile resta libera"]
+    H["La divisione che conta"] -->|ciò che è un ostacolo| I["Agisci: la scatola la sposti tu"]
+    H -->|ciò che è una scelta di organizzazione| J["Chiedi: i banchi li rimetti insieme al maestro Paolo, perché la disposizione è dei docenti"]
+    J -->|il deambulatore| K["Lo riporti dove sta di solito, senza usarlo"]
+    L["Un controllo ben fatto non si vede"] -->|si vede soltanto quando manca| M["Dopo una settimana non le conterai più: le farai e basta"]
+
+Blocco 5 — Il cancello: la promessa che non dipende da te (primo errore)
+graph TD
+    A["La signora Anna: «Stanotte ha dormito poco. Oggi fatelo camminare un po' di più con il deambulatore»"] -->|Chiara risponde: «Certo, ci penso io, lo faccio camminare io»| B["Gentilezza e tono naturale"]
+    C["Perché non andava detta"] -->|il deambulatore lo usa Federica, o un adulto a cui lei lo ha mostrato| D["Quanto camminare e come lo decide lei, non Chiara"]
+    D -->|il danno"] --> E["La mamma crede e conta su di te; se poi Federica accorcia il tratto, la promessa non si mantiene e la delusione resta"]
+    F["Come si fa bene"] -->|stessa gentilezza, senza promettere| G["«Lo riferisco alla maestra e a Federica: il deambulatore lo usa con lei»"]
+    G -->|dice che la richiesta è stata ascoltata| H["E dice chi la porterà a chi decide: nessuna promessa, nessuna bugia"]
+    I["La notizia da non archiviare"] -->|Luca ha dormito poco| J["Non sai se vuol dire qualcosa; sai che è un fatto che viene da casa e può influire sulla giornata"]
+    J -->|modo giusto di usarla| K["Guardi con un occhio in più come sta seduto e come risponde; se vedi qualcosa annoti con l'ora, senza interpretare"]
+
+Blocco 6 — Il controllo dell'ausilio all'arrivo
+graph TD
+    A["Cinque cose, e le guardi, non le regoli"] -->|prima| B["I freni: con una piccola spinta della mano, la carrozzina resta ferma?"]
+    A -->|seconda| C["La cintura: è allacciata come ogni giorno?"]
+    A -->|terza| D["Il tavolino: è al suo posto e non balla?"]
+    A -->|quarta| E["Le pedane: i piedi sono appoggiati come al solito?"]
+    A -->|quinta, la più importante| F["Come sta seduto stamattina: come ogni giorno, oppure in modo diverso?"]
+    G["Confine"] -->|l'ausilio è stato scelto e messo a punto da medici, terapisti e Federica| H["Tu lo usi come ti hanno mostrato; se qualcosa non torna lo dici alla maestra e a Federica"]
+    H -->|cinque occhiate, pochissimo tempo| I["Ti permettono di accorgerti alle undici che stamattina qualcosa era diverso fin dall'inizio"]
+
+Blocco 7 — Corridoio e partenza
+graph TD
+    A["Corridoio affollato: passare adesso o aspettare due minuti?"] -->|si aspetta| B["Un bambino che corre non guarda in basso, e una carrozzina è più bassa di quanto si aspetti"]
+    B -->|un urto spaventa Luca, e un bambino spaventato si irrigidisce| C["Rumore e spinte rendono più faticoso tutto quello che viene dopo"]
+    D["I due minuti non sono vuoti"] -->|chiedi a Luca chi vuole salutare| E["Gli dai una scelta, e la scelta è sua: un tempo morto diventa relazione"]
+    F["La partenza fatta bene, in ordine"] -->|prima| G["Avvisi Luca che stai per muovere, con parole semplici; poi aspetti un sì vero, che può arrivare con la voce o con un cenno"]
+    F -->|secondo| H["Controlli che mani e piedi siano dentro il profilo della carrozzina"]
+    F -->|terzo| I["Andatura lenta; e lungo il tragitto annunci le soglie: «Attenzione Luca, qui c'è un gradino piccolo, qui il pavimento cambia»"]
+    J["Il signor Gino, collaboratore scolastico"] -->|il suo compito è l'aiuto materiale nell'accesso| K["Apre il battente, tiene libera la porta; tu non lo fai al posto suo"]
+    K -->|vi dividete le cose come concordato| L["Lui apre, tu resti accanto a Luca: è così che si lavora in due"]
+
+Blocco 8 — Il tempo di risposta e il materiale
+graph TD
+    A["Luca comincia a rispondere: una parola, una pausa, un'altra parola"] -->|tre secondi lunghissimi per chi è seduto accanto| B["Chiara ha la risposta sulla punta della lingua, e basterebbe una parola"]
+    B -->|che cosa fai| C["Niente: si aspetta"]
+    C -->|rispondere tu gli direbbe due cose| D["Che la sua risposta non era necessaria; e che il suo tempo non conta: la seconda è la più dannosa"]
+    E["Aspettare non è diventare un soprammobile"] -->|stai ferma, occhi su di lui, viso tranquillo| F["Non completi le frasi, non suggerisci l'inizio della parola; se cerca i tuoi occhi, ci sei"]
+    F -->|è l'aiuto più difficile perché non si vede| G["Chi lo dà bene lavora tutto il giorno senza che nessuno se ne accorga"]
+    H["Il materiale"] -->|non lo prepara al posto suo: lo prepara perché lui possa fare| I["Scheda fissata sul tappetino antiscivolo, matita con l'impugnatura che Luca ha scelto"]
+    I -->|e la scelta| J["Dove sedersi lo decide Luca: Chiara gli indica i due posti, uno alla volta, e aspetta"]
+    K["La domanda difficile a fine ora"] -->|chi ha lavorato, Luca o Chiara?| L["Criterio: guarda le mani: le più stanche devono essere quelle di Luca"]
+    L -->|se sono le tue, hai fatto troppo| M["Succede a tutti; riconoscerlo alla fine di ogni ora vale più di molte regole"]
+
+Blocco 9 — Passaggio in due, bagno e confini
+graph TD
+    A["Il maestro Paolo tornerà fra cinque minuti; Luca ha fretta di cominciare"] -->|Chiara sta quasi per farlo da sola| B["Lui rientra e chiede: che cosa stavi per fare?"]
+    B -->|i cinque minuti servono proprio a questo| C["A farlo in due, come ha indicato Federica"]
+    C -->|intanto| D["Si prepara lo spazio, si spiega a Luca che cosa succede, si aspetta il suo sì: l'attesa fa parte del passaggio"]
+    D -->|cinque minuti spesi bene| E["Con il passaggio fatto bene Luca arriva al gruppo riposato e con voglia di lavorare"]
+    F["Il segnale per il bagno"] -->|concordato e conosciuto solo da loro due e dalla maestra| G["Chiara non lo ripete a voce alta e non chiede a Luca di spiegare: lo raccoglie e lo trasmette con la stessa discrezione"]
+    H["La divisione dei compiti"] -->|assistenza igienica di base: aiuto materiale e cura della persona| I["Spetta ai collaboratori scolastici (signor Gino o signora Rosa): è il loro profilo"]
+    H -->|tu non sostituisci il collaboratore, nemmeno per fare più in fretta| J["Collabori: fai in modo che il segnale arrivi alla persona giusta e che il passaggio avvenga in due, come previsto"]
+    K["Sempre vero, qualunque sia il compito di ciascuno"] -->|la porta si chiude| L["Luca ha diritto alla sua riservatezza"]
+    L -->|e dentro fa da sé ciò che sa fare| M["Per esempio si asciuga le mani da solo: è una cosa sua, e nessuno gliela toglie perché si va di fretta"]
+
+Blocco 10 — L'imprevisto in corridoio: l'ordine dei gesti
+graph TD
+    A["La cintura è rimasta slacciata e Luca sta scivolando in avanti, mentre la carrozzina è in movimento"] -->|nessuna caduta, nessun grido: una piccola scivolata che continua| B["Che cosa fai, in ordine"]
+    B -->|primo| C["Ti fermi: smetti di spingere, con calma, senza strappi"]
+    B -->|secondo| D["Freni inseriti: la carrozzina deve restare ferma"]
+    B -->|terzo| E["Una mano a sostenerlo per i secondi che servono, senza trattenerlo e senza spostarlo da sola"]
+    B -->|quarto| F["Lo fai riposizionare come è previsto, con Luca che collabora; se serve sollevarlo, chiami il signor Gino o il maestro Paolo e lo fate in due"]
+    G["E dopo"] -->|lo dici al signor Gino e alla maestra| H["Non per scaricare la colpa: non c'è nessuna colpa"]
+    H -->|il fatto dice che fra il bagno e il corridoio c'è un passaggio in cui nessuno controlla la cintura| I["Allora quella voce si aggiunge alla lista: dopo il bagno, la cintura si controlla"]
+    I -->|un imprevisto non è un errore di qualcuno| J["È un'informazione che migliora il metodo: la lista si allunga di poco, ogni volta che qualcosa succede"]
+
+Blocco 11 — Il cortile: sorvegliare senza disturbare il gioco
+graph TD
+    A["Prima che il gioco parta: due minuti con la maestra, tre domande sempre uguali"] -->|prima| B["Che cosa si fa: il gioco, le regole, che cosa ci si aspetta da Luca"]
+    A -->|seconda| C["Dove sto io: lo dici alla maestra, e se ti lascia libera lo scegli tu"]
+    A -->|terza| D["Il segnale per fermare: una parola, un gesto, un fischio che vale per tutti"]
+    E["Principio"] -->|in un'attività motoria tu sostieni e sorvegli| F["Non conduci: conduce la maestra"]
+    F -->|quei due minuti fanno la differenza fra una sorveglianza che disturba e una che rende possibile il gioco| G["Prenderli è un segno di mestiere, non di timidezza"]
+    H["Quattro sguardi, uno dopo l'altro"] -->|primo: la persona| I["Come respira, come si muove, se mostra fatica"]
+    H -->|secondo: l'ausilio| J["Carrozzina ferma e frenata quando lancia? Piedi appoggiati?"]
+    H -->|terzo: lo spazio| K["Il terreno non è piano come l'aula: bordi, punti sconnessi, palle che rotolano"]
+    H -->|quarto: il gruppo| L["Dove corrono i compagni, chi lancia, se una palla arriva da una parte che Luca non guarda"]
+    M["A che distanza stai"] -->|dipende dal rischio, non da una regola fissa| N["A vista durante i lanci; a un braccio quando si avvicina al terreno irregolare; poi di nuovo a vista"]
+    N -->|i quattro sguardi non devono diventare il gioco di Luca| O["Se lo fai bene, i compagni se ne accorgono a stento: e per Luca è un complimento"]
+
+Blocco 12 — La mensa: il segnale di fatica
+graph TD
+    A["Dopo le tredici Luca scivola in avanti e tocca la fibbia, una volta, due"] -->|non è un capriccio e non è una cosa da correggere| B["È un segnale: ti sta dicendo come sta"]
+    C["Che cosa fa Chiara, passo per passo"] -->|primo| D["Si avvicina alla sua altezza, senza fare scena; controlla che i freni siano inseriti"]
+    C -->|secondo| E["Gli chiede se è scomodo, e aspetta: la risposta può essere un cenno, una parola, uno sguardo"]
+    C -->|terzo| F["Propone la pausa prevista: nelle indicazioni di Luca c'è scritto che cosa fare quando si fa sentire la fatica del pomeriggio; propone quella, e solo quella"]
+    C -->|quarto| G["Annota l'ora: un fatto con l'ora accanto; e lo porta a chi decide"]
+    H["Che cosa non fa"] -->|non stringe la cintura, non la allenta, non lo rialza spingendo sulla seduta, non cambia la postura perché le sembra più comoda| I["Cintura e postura sono di Federica: sono scelte con un motivo preciso"]
+    I -->|a te tocca vedere e riferire con precisione| J["Ed è molto: quello che hai visto tu, Federica non lo vedrebbe mai"]
+
+Blocco 13 — Il secondo errore: la cintura stretta e la mano guidata
+graph TD
+    A["Quindici e trenta: Luca è stanco, il ritmo è calato, il lavoro non è a metà"] -->|Chiara vuole che finisca come i compagni| B["Gli stringe la cintura: «Così sta su»"]
+    B -->|poi gli prende la mano, la guida sulla colla e sul cartoncino, e porta il lavoro fino in fondo| C["Luca la lascia fare"]
+    D["Primo gesto: la cintura"] -->|usata come appoggio per tirare avanti| E["Un ausilio non serve a coprire la fatica: quando la fatica supera ciò che è previsto, l'ausilio non va stretto, si ferma tutto e si dice"]
+    E -->|e la cintura è di Federica| F["Chiara non aveva il compito di regolarla, e non sapeva che effetto avrebbe avuto"]
+    G["Secondo gesto: la mano guidata"] -->|il lavoro non era di Chiara: era di Luca| H["Guidargli la mano vuol dire fare al posto suo, e dirgli senza parole che la sua stanchezza non conta"]
+    H -->|il traguardo di quel pomeriggio non era finire il cartoncino| I["Era restare dentro l'attività con le forze che aveva"]
+    J["Come si rifà"] -->|ti fermi, anche se i compagni hanno finito| K["Lo dici alla maestra Lucia, perché le attività sono sue; fai scegliere a Luca se finire domani; annoti l'ora e che cosa hai visto"]
+    L["La radice comune ai due errori"] -->|voler bene e avere fretta| M["Non sembrano errori, sembrano cura: per questo sono i più difficili da vedere"]
+
+Blocco 14 — Federica entra in aula
+graph TD
+    A["Federica entra nel pomeriggio e vede quello che in classe nessuno ha visto: la postura cambiata, la cintura stretta più del solito"] -->|non fa rimproveri e non dice niente a Luca| B["Chiede a Chiara, con calma, che cosa è successo nell'ultima mezz'ora"]
+    C["Chiara può dire «niente di particolare, sarà il pomeriggio» oppure raccontare"] -->|racconta| D["Dice ciò che ha fatto, ora per ora, anche i passaggi che non le fanno onore"]
+    D -->|non come scuse e non come colpe| E["Come fatti"]
+    E -->|Federica ascolta, riposiziona Luca, accorcia il tratto con il deambulatore| F["E mostra a Chiara che cosa osservare nel pomeriggio: come cambia il respiro, dove cade la testa, quando smette di rispondere"]
+    G["Principio"] -->|riferire un proprio errore non è una confessione| H["È lavoro professionale: il fatto detto subito permette a chi decide di decidere bene"]
+
+Blocco 15 — L'uscita e il diario: fatti, non giudizi
+graph TD
+    A["All'uscita: la giacca appoggiata sulle gambe, le maniche aperte"] -->|Luca infila da solo il primo braccio; lei non tocca la manica| B["In un momento banale c'è tutto il lavoro di un anno"]
+    C["Al cancello: «Com'è andata oggi?»"] -->|due fatti sì, semplici e veri| D["«Ha lanciato nel gioco a squadre, e ha scelto lui il posto nel gruppo»"]
+    C -->|che cosa non dice| E["Le valutazioni («è andato bene», «è stato bravo»), i problemi, gli accordi"]
+    E -->|quelle cose non sono sue| F["Le comunica la maestra Lucia, che ha il rapporto con la famiglia e vede il quadro intero"]
+    F -->|se chiede del deambulatore| G["«Ne parlo con la maestra e con Federica, e glielo faranno sapere»"]
+    H["Il diario: quattro righe"] -->|prima| I["Dopo le tredici è scivolato in avanti sulla seduta e ha toccato la fibbia della cintura"]
+    H -->|seconda| J["Alle quindici e trenta era stanco, e verso le quindici e quaranta ci siamo fermati"]
+    H -->|terza| K["Ha lanciato da fermo nel gioco a squadre"]
+    H -->|quarta| L["Riferito alla maestra Lucia e a Federica"]
+    M["Ogni riga"] -->|dice quando e che cosa è successo| N["Non dice che cosa significa: niente «era nervoso», niente «non aveva voglia», niente «ha fatto il bravo»"]
+    N -->|un fatto si può verificare, confrontare, portare a una riunione| O["Un'interpretazione no"]
+    P["E l'ultima riga dice a chi è stato riferito"] -->|senza quel dato il diario resta un quaderno| Q["Con quel dato diventa un anello della catena: osservi, annoti, riferisci"]
+    Q -->|regola"] --> R["Se non è un fatto, non lo scrivi; se non lo hai riferito, non è finito"]
+
+Blocco 16 — Rileggere a fine turno
+graph TD
+    A["Davide propone a Chiara di rileggere la giornata e trovare da sola i due momenti da rifare"] -->|primo: il cancello| B["«Ho detto alla signora Anna che avrei fatto camminare Luca io: ma il deambulatore lo usa Federica»"]
+    A -->|secondo: le quindici e trenta| C["«Ho stretto la cintura e gli ho guidato la mano: volevo che fosse come gli altri»"]
+    D["E nel diario ci sono?"] -->|«Non per intero: c'è scritto che era stanco e che ci siamo fermati, ma ci siamo fermati solo quando è arrivata Federica»| E["Allora manca un pezzo: i fatti, tutti, con l'ora"]
+    E -->|Chiara aggiunge le due righe che non le fanno onore| F["Sono le più utili del diario"]
+    G["Principio"] -->|rileggere a fine turno con qualcuno di fiducia è la pratica più semplice per non fare due volte lo stesso errore| H["Un errore trovato da te dura più di uno che ti hanno indicato"]
+
+Blocco 17 — Irene: stessi occhi, tre differenze
+graph TD
+    A["Cinque momenti accanto a Luca e accanto a Irene"] -->|l'arrivo: Luca con la mamma e Chiara accanto| B["Irene entra da sola; Marta le chiede una cosa sola: «Ti serve qualcosa?»; se la risposta è no, non fa nulla"]
+    A -->|l'aula| C["Irene sceglie il posto; Marta guarda solo che il cavo di ricarica non attraversi il passaggio"]
+    A -->|scienze motorie| D["Con Luca Chiara stava a un braccio dal terreno irregolare; con Irene Marta sta a bordo campo, e interviene se Irene lo chiede o se vede ciò che Irene non può vedere"]
+    A -->|il bagno| E["Qui decide Irene da chi farsi aiutare e quando: Marta non propone niente"]
+    A -->|l'uscita| F["Marta non parla con la famiglia al posto di Irene, che a diciassette anni parla da sé"]
+    G["Marta guarda le stesse cose: spazio, ausilio, percorso, fatica"] -->|cambia che cosa fa con quello che vede| H["Con Luca Chiara spesso agisce, perché è piccolo; con Irene Marta spesso chiede, e se la risposta è no, rispetta il no"]
+    I["Le tre differenze"] -->|prima: non cambiano i controlli| J["Il lavoro è uno solo, e vale a sette anni come a diciassette"]
+    I -->|seconda: cambia la distanza| K["Con Luca a portata di mano anche quando aspetta; con Irene più indietro, e solo se serve"]
+    I -->|terza: decide Irene| L["Come farsi aiutare, da chi e quando lo dice lei"]
+    M["Attenzione"] -->|non c'è un alunna più grave e uno meno grave| N["Ci sono due persone di età diverse: Irene è più grande, quindi si chiede di più e si fa di meno"]
+    O["Una nota sui passaggi"] -->|anche con Irene si fanno in due, con l'ausilio indicato da Federica| P["L'autonomia di Irene non cancella la prudenza: la guida"]
+    Q["La parte più bella del mestiere"] -->|se lavori bene con un bambino di sette anni, gli lasci aperta la strada per diventare uno che decide da sé| R["Un passo indietro appena puoi: ecco dove porta"]
+
+Blocco 18 — La lista di controllo quotidiana
+graph TD
+    A["Quattro momenti, poche voci in ognuno: una lista lunga non si legge"] -->|la mattina| B["Lo spazio; l'ausilio guardato e non regolato; come sta oggi; le notizie da casa, che ti arrivano attraverso i docenti"]
+    A -->|gli spostamenti| C["L'avviso e il sì; i freni a ogni fermata; il percorso libero con le soglie annunciate; i tempi, senza corse"]
+    A -->|le attività| D["Il materiale pronto ma con le scelte sue; chi lavora (le mani stanche sono le sue?); la distanza secondo il rischio; la fatica con i segni, e se compaiono ti fermi, lo dici, annoti l'ora"]
+    A -->|la fine della giornata| E["Gli ausili a posto; che cosa ha fatto da solo oggi; il diario con i fatti; a chi riferisco"]
+    F["La lista non contiene azioni che richiedono decisioni difficili"] -->|contiene occhiate, domande, avvisi| G["Sono cose piccole, che impediscono a molti problemi di nascere"]
+    H["La voce più piccola e più importante: che cosa ha fatto da solo"] -->|se la sera la risposta è «niente»| I["Hai fatto troppo"]
+    I -->|se la risposta è una cosa, anche minuscola| J["Hai lavorato bene: il passo indietro di domani comincia da qui"]
+    K["Le due voci decisive"] -->|la fatica, perché è dove Chiara ha sbagliato| L["Il diario, perché è dove si rimedia"]
+
+Blocco 19 — Esercizio: dalla riga al fatto
+graph TD
+    A["«Oggi Luca era giù di morale»"] -->|come la trasformi in un fatto?| B["«Alle quindici e trenta ha smesso di rispondere alle domande e ha tenuto la testa abbassata sul tavolo»"]
+    B -->|la prima riga dice che cosa pensi tu| C["La seconda dice che cosa è successo, e permette di capire se è stanchezza, noia, un dolore"]
+    C -->|tu non lo sai, e non devi saperlo| D["Il tuo lavoro è mettere sul tavolo ciò che hai visto"]
+    E["La consegna"] -->|scrivi la tua lista, per Luca o per un alunno che conosci davvero| F["Quattro momenti, poche voci, parole tue; e la nota di diario di oggi, quattro righe di fatti"]
+    F -->|portala nelle ore di laboratorio| G["Lì c'è un formatore e il tempo di provare i gesti: i passaggi, l'uso degli ausili, la sorveglianza"]
+    G -->|le liste buone sono quelle che cambiano| H["Dopo qualche settimana di lavoro vero: se manca una voce, la aggiungi; se non serve, la togli"]
+
+Blocco 20 — Chi decide, e il posto di Chiara
+graph TD
+    A["La scuola (maestra Lucia, maestro Paolo)"] -->|disposizione dell'aula, attività, accordi con la famiglia| B["I banchi di traverso, il gioco nel cortile, la risposta alla signora Anna"]
+    C["Federica"] -->|gli ausili: cintura, postura, deambulatore, passaggi| D["La mensa e le quindici e quaranta"]
+    E["Il signor Gino, collaboratore scolastico"] -->|l'aiuto materiale e l'igiene di base| F["L'ingresso, il bagno"]
+    G["La dottoressa Valeri, coordinatrice"] -->|organizza il servizio: orari, assenze, difficoltà| H["A lei si riferisce quando un problema riguarda il tuo lavoro più che l'alunno"]
+    I["Eppure senza Chiara la giornata di Luca sarebbe stata un'altra"] -->|i banchi di traverso sarebbero rimasti lì| J["Nessuno avrebbe notato la cintura slacciata dopo il bagno; nessuno avrebbe aspettato i tre secondi; la fatica del pomeriggio sarebbe arrivata solo come sospetto"]
+    K["Chi sta accanto fa questo"] -->|rende possibile, senza decidere| L["Accanto, non al posto; e la sua conseguenza: un passo indietro appena puoi"]
+
+Blocco 21 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|arriva prima di lui| B["Guarda lo spazio, l'ausilio, il percorso, quando ancora non c'è nessuno che aspetta"]
+    C["Secondo gesto"] -->|a ogni fase chiediti che cosa può fare da solo| D["Non ti serve una risposta lunga: ti serve la domanda, ripetuta al cancello, in corridoio, al banco, in mensa; e se la risposta è «tanto», fai un passo indietro"]
+    E["Terzo gesto"] -->|scrivi i fatti prima di andare via| F["Quattro righe, con l'ora e con il nome di chi le deve sapere; anche quelle che non ti fanno onore, perché sono le più utili"]
+    G["Le due frasi che hanno retto la giornata"] -->|prima| H["Accanto, non al posto"]
+    G -->|seconda| I["Un passo indietro appena puoi"]
+    I -->|non sono slogan| J["Sono il modo in cui si capisce, a sera, se la giornata è stata di Luca oppure tua"]
+    K["Ora fai la tua parte"] -->|scrivi la lista e le quattro righe, portale in laboratorio| L["Domani mattina entra in aula dieci minuti prima, e guarda il pavimento"]
+    L -->|il resto verrà dopo| M["A un passo alla volta"]

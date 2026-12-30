@@ -1,0 +1,198 @@
+Blocco 1 — La scena: venti mani alzate e una ferma
+graph TD
+    A["La maestra accende il proiettore: sullo schermo una fotografia; chiede che cosa nota la classe e si alzano venti mani"] -->|quella di Sara resta sul banco: intorno a lei venti voci parlano di qualcosa che non ha davanti| B["Davide ha una decina di secondi prima che la maestra riprenda a spiegare"]
+    B -->|tre domande| C["Che cosa le dici? Con quante frasi? E soprattutto: che cosa non le dici?"]
+    C -->|la prima idea di quasi tutti: dire tutto quello che si vede| D["Nasce da un buon sentimento, ma in dieci secondi tutto non entra: sarebbe un diluvio di parole"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Descrivere a un’alunna che non vede un’immagine proiettata o stampata, con quattro mosse sempre uguali"]
+    A -->|secondo| C["Scegliere che cosa dire e che cosa lasciare partendo da ciò che la lezione vuole ottenere, senza dare la risposta già fatta"]
+    A -->|terzo| D["Descrivere ciò che la maestra scrive alla lavagna e ciò che accade in classe, senza coprire la sua voce"]
+    A -->|quarto| E["Preparare la descrizione di un video, perché ne hai chiesto notizia alla maestra il giorno prima"]
+    A -->|quinto| F["Correggere una descrizione venuta male (troppo lunga, disordinata, piena di giudizi) e adattare quantità e modo a un’alunna che vede poco"]
+
+Blocco 3 — La domanda prima di ogni descrizione
+graph TD
+    A["La domanda sbagliata: che cosa c’è nell’immagine?"] -->|rispondendo a questa comincia l’elenco, e l’elenco non finisce più| B["La domanda giusta: a che cosa serve a Sara questa immagine, adesso?"]
+    B -->|descrivere vuol dire mettere in parole ciò che serve per partecipare| C["Non ciò che si vede: ciò che serve"]
+    D["Tre situazioni di classe"] -->|prima: la maestra chiede «che cosa notate?»| E["Le servono pochi fatti ben scelti, quelli con cui costruire una risposta sua"]
+    D -->|seconda: metà classe ride a una battuta| F["Se non sa che cosa fa ridere, sta dentro l’aula con il corpo e fuori con la testa"]
+    D -->|terza: qualcuno entra in classe| G["Se nessuno lo dice, per Sara non entra nessuno"]
+    H["Con Sara descrivere le cose non è un favore"] -->|è la prima voce del suo modo di imparare| I["Quindi prima di parlare, scegli: il resto può aspettare"]
+    J["La stessa immagine, scopi diversi"] -->|fotografia di una classe: contare i bambini, capire il lavoro di gruppo, descrivere la disposizione dei banchi| K["Sono tre descrizioni"]
+
+Blocco 4 — Le quattro mosse
+graph TD
+    A["Prima mossa: la cornice"] -->|che cos’è l’immagine e di che cosa parla, in una frase| B["«È un disegno a colori di una cucina»: una fotografia non è un grafico, un disegno non è una cartina"]
+    C["Seconda: l’insieme"] -->|la scena generale, ancora in una frase| D["«Una tavola apparecchiata per la colazione»: il quadro d’unione dentro cui sistemare i dettagli"]
+    E["Terza: i dettagli che servono, in un ordine detto a voce"] -->|da sinistra a destra, dall’alto in basso, dal primo piano allo sfondo| F["«A sinistra una finestra aperta, al centro un tavolo con due tazze, a destra una sedia spostata»: l’ordine detto a voce è una piccola mappa"]
+    G["Quarta: lo stop"] -->|ti fermi e lasci a lei la domanda: «Vuoi sapere altro?»| H["Due scopi: non coprire la voce della maestra; ricordare che la descrizione è sua e può chiedere di più o di meno"]
+
+Blocco 5 — Fatti prima delle impressioni
+graph TD
+    A["Fatto"] -->|quello che registrerebbe una telecamera: ha la bocca aperta e le sopracciglia alzate| B["Impressione: quello che ne ricavi tu, «sembra sorpreso»"]
+    B -->|non tutti l’avrebbero fatta uguale: un compagno potrebbe leggere spavento| C["Per questo i fatti vengono per primi: Sara può costruire da sé la sua idea"]
+    D["Poi, se serve, l’impressione detta come impressione"] -->|perché i compagni quell’impressione l’hanno avuta subito e ci ridono sopra| E["Sara può usarla, discuterla, dire «secondo me no»; col solo giudizio non può controllare"]
+    F["Trappola: dire «sembra» non trasforma un giudizio in un fatto"] -->|«sembra bellissimo» è solo una cautela davanti a un giudizio| G["I fatti sono altro: colori, forme, posizioni, gesti"]
+    H["L’ordine si annuncia prima di cominciare"] -->|«parto da sinistra e vado verso destra»| I["Se a metà strada cambi ordine, la smarrisci, come chi gira la cartina senza dirlo"]
+
+Blocco 6 — Che cosa si dice e che cosa si lascia
+graph TD
+    A["Si dice"] -->|chi o che cosa c’è, dove sta, che cosa fa, quanti sono| B["Le scritte dentro l’immagine: titolo, insegna, didascalia, lette tali e quali"]
+    B -->|ciò che fa ridere o stupire i compagni: spesso è la porta alla classe| C["I colori: sono parole che si usano per parlare con gli altri"]
+    C -->|se un compagno dice «il cielo grigio», Sara deve poter usare le stesse parole| D["Dirle i colori vuol dire darle il linguaggio comune"]
+    E["Si lascia"] -->|i dettagli di contorno che non servono allo scopo| F["I tuoi giudizi: bello, brutto, triste, simpatico"]
+    F -->|e soprattutto la risposta: se la maestra fa una domanda, la risposta è dei bambini| G["Tu dai i fatti, lei fa il resto"]
+    H["Lasciare non vuol dire nascondere"] -->|se Sara chiede di più, glielo dai| I["Lasciare è una scelta di partenza, la decide lo scopo della lezione, non la tua fretta"]
+
+Blocco 7 — Due esempi di risposta lasciata
+graph TD
+    A["Paesaggio: «che stagione è?»"] -->|dire «è inverno» è la risposta già pronta| B["Fatti: alberi senza foglie, neve sui tetti; Sara arriva da sola a dire inverno, e il merito è suo"]
+    C["Grafico a colonne degli animali preferiti"] -->|quattro colonne da sinistra a destra: cane nove, gatto sette, pesce quattro, criceto due| D["Poi ti fermi: non dici che vince il cane"]
+    D -->|la domanda della maestra sarà quasi certamente quale animale hanno scelto di più, e rispondere è compito di Sara| E["Se glielo hai già detto, la lezione per lei finisce prima di cominciare"]
+    F["Regola semplice"] -->|tu porti i fatti, lei porta la conclusione| G["Dare i dati, in ordine, e poi tacere: per te è una parte del lavoro, e costa fatica"]
+
+Blocco 8 — La fotografia del mercato: fatto male
+graph TD
+    A["Primo sbaglio: troppo poco"] -->|«È un mercato», punto| B["A Sara non resta niente fra le mani: non sa che cosa c’è, dove, chi c’è, che cosa fa"]
+    C["Secondo sbaglio: troppo e in disordine"] -->|una signora, delle cassette, un cane, le case, «è proprio una bella foto, un po’ malinconica»| D["Salta da un punto all’altro, si torna indietro, si dice «aspetta, prima c’era un’altra cosa»"]
+    D -->|intanto la maestra ha ripreso a parlare: due voci insieme, e Sara le perde tutte e due| E["Quattro difetti: lunga, in disordine, piena di giudizi, copre la voce della maestra"]
+    E -->|nessuno è una cattiveria: sono effetti di un’unica causa, la mancanza di un metodo| F["Il metodo ce l’hai; ti serve allenamento: provalo ad alta voce prima di trovarti davanti a una classe"]
+
+Blocco 9 — La fotografia del mercato: fatto bene
+graph TD
+    A["«È una fotografia a colori di un mercato all’aperto»"] -->|cornice e insieme in una frase, perché la scena è semplice| B["«In primo piano, a sinistra, un banco di frutta con cassette di arance e limoni»"]
+    C["«Dietro il banco una donna anziana pesa qualcosa su una bilancia»"] -->|«A destra tre persone aspettano in fila con le borse»| D["«Sullo sfondo, un campanile»: e si ferma"]
+    E["L’ordine si sente nelle parole"] -->|in primo piano, dietro, a destra, e infine sullo sfondo: dal vicino al lontano| F["Lo stop è il silenzio che segue l’ultima frase"]
+    G["Che cosa manca"] -->|il cane, le case, la parola bella: lasciati fuori perché lo scopo era far partecipare Sara alla domanda| H["Se la maestra riprende a parlare a metà, ti fermi lì: cinque frasi corte si possono interrompere senza guasti"]
+
+Blocco 10 — Il risultato: la mano alzata
+graph TD
+    A["Sara alza la mano e dice che la signora anziana sta pesando le arance o i limoni, perché la bilancia è accanto alle cassette"] -->|aggiunge che le tre persone in fila stanno aspettando di comprarli| B["Nessuno le ha detto che era un mercato di frutta, nessuno le ha detto che stavano comprando"]
+    C["Il risultato della descrizione non è un grazie né un bravo"] -->|è una mano alzata| D["Se Davide avesse detto che la gente era lì per comprare la frutta, la maestra avrebbe sentito Sara ripetere una frase di un altro"]
+    E["I numeri della scena"] -->|cinque frasi dette| F["quattro mosse nel metodo"]
+    F -->|zero risposte date a Sara| G["L’ultimo numero è quello di cui andare più fieri"]
+    H["La bravura non si misura da quanto è bello quello che dici tu"] -->|si misura da quanto l’alunna prende la parola| I["Segnale: alza la mano? Fa una domanda? Ride con i compagni?"]
+
+Blocco 11 — La lezione di Chiara: un minuto senza metodo
+graph TD
+    A["Chiara descrive una fotografia a Marta, di spalle, con un minuto di tempo"] -->|«c’è un parco, bello, c’è uno scivolo, ah no, prima ci sono le altalene, là, un bambino, mi sembra contento, una panchina, un albero, molto serena»| B["Marta apre la bocca e non sa da dove cominciare: un parco, forse uno scivolo, o erano le altalene?"]
+    C["Che cosa manca"] -->|non ha scelto; non ha detto in quale ordine; ha usato «qui» e «là» con chi non poteva guardare| D["Ha riempito il minuto di bello, sereno, contento"]
+    E["L’errore non è di cuore"] -->|«volevo che vedesse la fotografia come la vedevo io»| F["Marta non doveva vedere la tua fotografia: doveva poterla ricostruire"]
+    G["La versione di Davide"] -->|«fotografia a colori di un parco giochi; in primo piano a sinistra due altalene vuote; a destra uno scivolo rosso, un bambino in cima; sullo sfondo una panchina sotto un albero; vuoi sapere altro?»| H["Quattro frasi, un giro annunciato, nessun «qui», nessun giudizio, e uno stop"]
+    I["Confronto"] -->|il minuto di Chiara aveva più parole e meno informazioni| J["Le quattro frasi di Davide avevano meno parole e più informazioni"]
+
+Blocco 12 — La lavagna: quattro cose oltre la voce
+graph TD
+    A["Metà del problema si risolve se la maestra legge ad alta voce quello che scrive"] -->|lo si chiede con garbo, attraverso il docente di sostegno: non stai tu a dare istruzioni su come insegna| B["Ma la voce non dice come è fatta la lavagna: ed è lì che entri tu"]
+    C["Prima: la disposizione"] -->|«due colonne: a sinistra i nomi, a destra i verbi»| D["Senza questa frase Sara sente una lista di parole e non sa che sono in due gruppi"]
+    E["Seconda: le frecce"] -->|da quale parola partono, a quale arrivano: una freccia è un’affermazione, questo porta a quello| F["Terza: le sottolineature: quale parola, tale e quale, senza spiegare perché"]
+    G["Quarta: le cancellature"] -->|«ha cancellato la seconda riga»: se nessuno lo dice, Sara continua a ricordare una riga che non c’è più| H["Esempio: la maestra sottolinea due volte una parola; tu dici «ha sottolineato due volte», non «è importante»"]
+    I["Il contenuto lo porta la voce della maestra"] -->|e tu non la copri| J["Quattro frasi corte per dire come è fatta la lavagna"]
+
+Blocco 13 — Matematica: un solo senso
+graph TD
+    A["Alla lavagna: tre più quattro fra parentesi, e tutto per due"] -->|letto «tre più quattro per due» dà un altro risultato: con le parentesi quattordici, senza undici| B["Prima regola: un solo senso"]
+    C["Seconda: le parentesi si dicono"] -->|«aperta parentesi, tre più quattro, chiusa parentesi, per due»| D["Sembra pesante, ma è l’unica lettura che non lascia dubbi: non si saltano mai"]
+    E["Terza: la disposizione si descrive"] -->|un’operazione in colonna non è una frase: è una forma, con i numeri uno sotto l’altro e una riga prima del risultato| F["Dici come sono disposti i numeri, riga per riga, e dove comincia il risultato"]
+    G["La parte che non si può inventare"] -->|come si leggono i simboli si concorda con la docente di matematica| H["Sara deve sentire le stesse parole che sente da lei: la lettura non la scegli per conto tuo"]
+    I["Prova"] -->|«due più cinque, fra parentesi, per tre»: aperta parentesi, due più cinque, chiusa parentesi, per tre| J["Il risultato è ventuno, e Sara lo scopre da sé"]
+
+Blocco 14 — Il disegno alla lavagna: lo schema del ciclo dell’acqua
+graph TD
+    A["Fatto male: «un disegno con delle frecce: qui c’è il mare e là le nuvole»"] -->|manca la cornice: è uno schema, fatto di parole e frecce| B["Manca l’insieme: quattro parole in cerchio, le frecce che girano"]
+    B -->|manca l’ordine: da dove cominciare| C["«Qui» e «là» non indicano niente; e le altre due parole, evaporazione e pioggia, Sara non le ha mai sentite"]
+    D["Che cosa può fare Sara con quella descrizione: niente"] -->|presente in classe, fuori dalla lezione| E["L’errore non è di cuore: nella fretta ha tradotto lo schema in due luoghi, come una cartina"]
+    F["Fatto bene"] -->|«È uno schema a cerchio: quattro parole unite da frecce che girano come le lancette dell’orologio»| G["«In basso: mare. Una freccia sale a sinistra: evaporazione. In alto: nuvole. Una freccia scende a destra: pioggia. E dalla pioggia si torna al mare»"]
+    H["Dentro ci sono tutte le mosse"] -->|cornice, insieme, ordine dichiarato, nessun «qui» o «là», tutte le parole| I["Meglio ancora: lo stesso schema a rilievo sul banco, preparato prima; la descrizione a voce è l’aiuto sul momento"]
+    J["Se dopo tutto questo Sara non capisce il ciclo dell’acqua"] -->|lo dici alla maestra: la lezione resta di chi la fa| K["Tu hai reso lo schema accessibile, e il resto tocca a lei"]
+
+Blocco 15 — Quando si parla: le pause
+graph TD
+    A["Ci sono più pause di quanto sembri"] -->|mentre la maestra scrive e non parla; mentre distribuisce i fogli; mentre aspetta le risposte| B["In quei momenti lo spazio sonoro è libero: lì metti la tua descrizione"]
+    C["Come"] -->|a voce bassa, vicino a Sara, da un lato, con frasi corte| D["Corta vuol dire che, se la maestra riprende, ti fermi senza lasciare una frase a metà"]
+    E["La regola senza eccezioni"] -->|mai sopra una spiegazione| F["Con due voci insieme Sara le perde tutte e due: la spiegazione è un flusso continuo, la tua voce è un rumore"]
+    G["Se la pausa non c’è"] -->|dici una parola chiave, subito, e il resto dopo| H["«Grafico a torta, tre fette»: Sara si orienta e ascolta la maestra con quel quadro in mente"]
+    I["Una parola chiave detta ora vale più di una descrizione completa fuori tempo"] -->|Fine"]
+
+Blocco 16 — La soluzione vera: prepararsi
+graph TD
+    A["La sera prima chiedi alla maestra che cosa mostrerà il giorno dopo"] -->|immagini, schede, un video| B["Per ciascuna cosa scrivi due righe: la cornice e l’insieme, più due o tre dettagli in ordine"]
+    C["Così, quando la fotografia compare, tu non stai inventando: stai leggendo a voce bassa quello che hai già pensato con la testa fresca"] -->|la differenza fra chi arriva impreparato e chi ha un piccolo foglio in tasca| D["Quanta descrizione vuoi? La domanda la fai a Sara, non alla maestra"]
+    E["Non tutti i giorni e non tutte le immagini valgono lo stesso"] -->|un giorno vuole sapere tutto, un altro una parola e basta| F["Si concorda un segnale: un tocco leggero sul banco per dire dopo, un altro per dire basta così"]
+    G["Sceglierlo insieme, in un momento tranquillo"] -->|il diritto di dire basta è identico a quello di chi sta a una conferenza| H["Sara non è obbligata ad ascoltare tutto, e tu devi poter smettere senza sentirti rifiutato"]
+
+Blocco 17 — I video: prima, durante, dopo
+graph TD
+    A["Prima: due frasi su che cos’è, di che cosa parla e chi c’è"] -->|«È un filmato di scienze sui vulcani, con una voce che racconta e immagini di montagne»| B["Sara sa che cosa aspettarsi e ascolta il resto con un’idea in testa"]
+    C["Durante: parli solo nei silenzi del sonoro, e solo di ciò che si vede e non si sente"] -->|un personaggio che entra, un cambio di luogo, una scritta che compare, letta tale e quale| D["Mai sopra i dialoghi e mai sopra la voce che racconta"]
+    E["Perché non si descrive ciò che si sente"] -->|Sara lo sente già: ripeterlo spreca una pausa, e una pausa è una risorsa rara| F["Dopo: a video finito ridai ciò che è rimasto fuori perché non c’era un silenzio abbastanza lungo, e ascolti le domande"]
+    G["Chi sceglie il video: la maestra o il docente della materia, non tu"] -->|il tuo contributo è sapere per tempo e dirlo| H["Due domande: quanto dura? Ci sono dialoghi o solo musica?"]
+    I["Due casi da conoscere"] -->|video tutto di immagini e musica: dire alla maestra che per Sara serve prepararsi, non chiedere di cambiarlo| J["Video con traccia di descrizione a voce già pronta: si usa quella, non si rifà un lavoro fatto bene"]
+
+Blocco 18 — Il video senza parole: fatto male e fatto bene
+graph TD
+    A["Un seme di fagiolo che germoglia, ripreso accelerato, con musica; la maestra dice solo «guardate bene che cosa succede»"] -->|tacere: per Sara sono due minuti di musica, e quando i compagni dicono «si è aperto!» lei non sa che cosa| B["L’opposto: la telecronaca continua: parla per due minuti e copre la musica, Sara non capisce più dove finisce il video"]
+    C["In un video senza parole il silenzio del sonoro è lo spazio dove vanno le frasi"] -->|una alla volta, e solo se dicono ciò che si vede e non si sente| D["Ma per descrivere bene in diretta bisogna sapere prima che cosa succede"]
+    E["La sera prima, guardato a casa e scritte cinque frasi"] -->|prima: «video di due minuti, senza parole, con musica; un seme di fagiolo che germoglia, accelerato»| F["durante: il seme è nella terra, gonfio; la buccia si spacca; esce una radice bianca verso il basso; un gambo verde si piega e spinge verso l’alto; si aprono due foglie"]
+    G["Ogni frase dice una cosa sola, è un fatto, segue l’ordine del tempo"] -->|fra una frase e l’altra c’è spazio, perché Sara ascolti anche la musica| H["dopo: «vuoi che ti ridica qualcosa?»: la scelta è sua"]
+
+Blocco 19 — Ciò che accade in classe
+graph TD
+    A["È entrata la signora Rosa con un avviso"] -->|senza una frase, per Sara non è entrato nessuno| B["A un compagno è caduto l’astuccio e le penne sono rotolate fino alla cattedra: tutti ridono, e Sara non sa perché"]
+    C["La maestra alza la mano e chiede silenzio"] -->|Sara sente il silenzio che arriva, ma non sa chi lo ha chiesto né se è rivolto a lei| D["Un compagno sorride a un altro; un’alunna ha la mano alzata da un po’; qualcuno ha appeso una cosa nuova"]
+    E["In ognuno di questi casi basta una frase breve, a bassa voce"] -->|«È entrata la signora Rosa con un avviso»; «La maestra ha alzato la mano: chiede silenzio»| F["È così che una bambina passa dal sentirsi un ospite al sentirsi di casa"]
+    G["Se per un mese Sara resta fuori dalle risate, dai gesti e dagli sguardi, ha seguito la lezione ma ha perso i compagni"] -->|domande da tenere in tasca tutto il giorno: chi ride? Chi ha alzato la mano? Che cosa c’è di nuovo?"| H["Fine"]
+
+Blocco 20 — I due limiti e il passo indietro
+graph TD
+    A["Primo limite: non la telecronaca di tutto"] -->|descrivere ogni gesto, ogni passo, ogni sguardo riporta all’elenco senza fine| B["Scegli i momenti in cui, senza una tua frase, lei resterebbe fuori: una risata, un ingresso, un gesto della maestra"]
+    C["Secondo limite: non le faccende private dei compagni"] -->|che cosa scrive sul quaderno, un biglietto passato sotto il banco, una confidenza sussurrata| D["La domanda è semplice: lo direi anche a un’alunna che vede? Se no, non lo dici nemmeno a Sara"]
+    E["Un passo indietro appena puoi: si applica anche qui"] -->|si insegna ai compagni a descrivere: «sono io, mi siedo vicino a te»; «hai il quaderno sul banco, a destra»| F["I bambini imparano in fretta, se glielo spieghi in modo naturale"]
+    G["La descrizione migliore in classe è quella che viene dalla compagna di banco"] -->|spontanea, fra pari, e dura tutto il giorno anche quando tu non ci sei| H["Un assistente che ha insegnato a due compagni a dire «sono io» ha fatto più di quanto potrebbe fare descrivendo da solo ogni mattina"]
+
+Blocco 21 — Giulia: quantità, modo, chi decide
+graph TD
+    A["Da lontano le sfuggono tre cose: la scritta alla lavagna, l’espressione del professore, il video sullo schermo grande"] -->|e pesa più delle altre una cosa: non vuole sembrare diversa dalle compagne| B["La tentazione di chi ha appena imparato il metodo: usarlo con tutti"]
+    C["Perché è un errore"] -->|primo: un adulto che bisbiglia all’orecchio di una dodicenne la mette in imbarazzo| D["secondo: le toglie ciò che sa fare: da vicino legge, guarda, capisce da sola"]
+    E["Come si fa bene"] -->|si concorda con lei e con la docente di sostegno| F["Che cosa le serve da lontano e come le arriva: la lavagna fotografata, lo schema prima sul tablet, il video sul suo tablet"]
+    G["Due parole a bassa voce, ma solo se è lei a chiederle"] -->|«descrivere ciò che serve, a chi serve, quanto serve»| H["Per Sara molto e a voce; per Giulia poco e per lo più non a voce; e chi decide è lei"]
+
+Blocco 22 — Il caso del video di De Luca
+graph TD
+    A["Davide: «Mi verrebbe da starle accanto e descriverle le immagini»"] -->|«E lei che cosa dice?» «Gliel’ho chiesto ieri: non vuole che qualcuno le parli all’orecchio davanti alle compagne»| B["Allora niente descrizione continua: il video sul suo tablet, da vicino, e due parole solo se le chiede"]
+    C["Il professore deve solo sapere dove mandare il video"] -->|glielo propone la docente di sostegno prima della lezione| D["E se Giulia ha un’idea diversa, vale la sua"]
+    E["Che cosa è successo in questo scambio"] -->|Davide ha cominciato dalla sua idea e ha finito con quella di Giulia| F["Ha chiesto a lei, ha concordato con la docente, non ha deciso da solo"]
+    G["Dettaglio che non va perso"] -->|il video sul tablet non la distingue dalle compagne: è uno strumento che ha già| H["Per un’alunna che vuole essere come le altre, è la forma di aiuto più rispettosa"]
+
+Blocco 23 — Quiz: il disegno della bambina con l’ombrello
+graph TD
+    A["Al centro una bambina con un ombrello rosso aperto salta in una pozzanghera, braccia larghe e bocca aperta"] -->|dietro una casa gialla con la porta aperta e un gatto sul davanzale; in alto nuvole grigie; in basso il titolo «Finalmente piove»| B["La maestra chiede: secondo voi la bambina è contenta?"]
+    C["La tua descrizione, con le quattro mosse"] -->|«È un disegno a colori, con un titolo in basso: Finalmente piove»| D["«Una bambina salta in una pozzanghera, con un ombrello rosso aperto; ha le braccia larghe e la bocca aperta»"]
+    E["«Dietro, una casa gialla con la porta aperta e un gatto sul davanzale; in alto, nuvole grigie»"] -->|e poi lo stop| F["Il titolo letto tale e quale, perché è una scritta dentro l’immagine; l’ordine: prima la bambina, poi dietro, infine in alto"]
+    G["Che cosa non dire"] -->|«è contenta»: è la domanda della maestra, e la risposta è dei compagni e di Sara| H["Le braccia larghe, la bocca aperta, il salto, il titolo: con questi fatti Sara può decidere da sé"]
+    I["L’impressione è ammessa, ma solo quando non coincide con la risposta che la maestra aspetta"] -->|in questo caso coincide: la lasci fuori| J["Dal disegno puoi prendere quasi tutto, ma la conclusione resta a lei"]
+
+Blocco 24 — I confini del ruolo
+graph TD
+    A["Chi descrive, descrive"] -->|la spiegazione è della maestra| B["La risposta è dell’alunna; la valutazione è dei docenti; il video da mostrare lo sceglie la maestra"]
+    C["Primo esempio: Sara non ha capito il ciclo dell’acqua"] -->|spiegarlo di nuovo è compito della maestra| D["A te spetta riferire un fatto preciso: ha chiesto che cosa fa salire l’acqua, e la domanda è rimasta senza risposta"]
+    E["Secondo: la maestra chiede che stagione è e Sara tace"] -->|la risposta resta a Sara, anche quando il silenzio dura| F["Un’alunna che tace sta anche pensando"]
+    G["Terzo: Sara risponde in modo sbagliato"] -->|correggerla spetta alla maestra; a te annotare che cosa è successo, senza giudizi, e dirlo| H["Il lavoro prima della lezione è lo strumento vero: si concordano materiali in anticipo, lettura ad alta voce di ciò che si scrive, modo di leggere i simboli"]
+
+Blocco 25 — Le tre persone con cui lavori
+graph TD
+    A["I docenti, prima della lezione"] -->|concordi i materiali in anticipo, la lettura ad alta voce di ciò che si scrive e il modo di leggere i simboli| B["Una conversazione di due minuti che fa guadagnare ore"]
+    C["Il docente di sostegno, dopo"] -->|gli riferisci quali descrizioni hanno funzionato e quali no| D["E quali immagini converrebbe trasformare in un materiale da toccare, perché ci sono immagini che restano troppo complicate"]
+    E["La segnalazione parte da te, la decisione spetta al gruppo"] -->|osservi, annoti, riferisci| F["La terza persona è Sara"]
+    G["Chiederle «ti ho detto troppo? troppo poco?»"] -->|sembra una domanda timida, è la più professionale| H["Il giudice di una descrizione è chi la riceve: non il docente, non la collega, non tu"]
+    I["Se non glielo chiedi mai"] -->|continui a descrivere come sei abituato, e lei sopporta| J["Chiederlo a voce bassa, a fine giornata, è l’unico modo per aggiustare il tiro"]
+
+Blocco 26 — Chiusura: cinque gesti
+graph TD
+    A["Primo gesto"] -->|la sera prima: chiedi che cosa verrà mostrato domani e scrivi due righe per ogni immagine o video| B["Secondo: davanti all’immagine, prima di aprire bocca, chiediti che cosa l’alunna deve poterci fare"]
+    C["Terzo gesto"] -->|cornice, insieme, dettagli in ordine, stop| D["Quarto: mentre descrivi, fatti e non giudizi, e la risposta resta a lei"]
+    E["Quinto gesto"] -->|parla nelle pause, a voce bassa, mai sopra la voce del docente| F["La scena rifatta: Davide si china verso Sara e dice cinque frasi; poi si ferma; Sara alza la mano e dice qualcosa che nessuno le aveva detto"]
+    G["Non ci sono trucchi e non ci sono doti speciali"] -->|c’è un metodo, un po’ di preparazione e il coraggio di tacere al momento giusto| H["La descrizione serve a far partecipare l’alunna e, col tempo, a permetterle di fare sempre più da sola: un passo indietro appena puoi"]
+    I["Con la compagna di banco che dice «sono io», con il materiale a rilievo, con la parola chiave"] -->|la prossima volta che in classe compare un’immagine, pensa a quella mano| J["E fai in modo che si alzi"]

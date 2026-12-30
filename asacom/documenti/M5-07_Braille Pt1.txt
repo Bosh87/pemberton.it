@@ -1,0 +1,135 @@
+Blocco 1 — Scrittura, non lingua
+graph TD
+    A["Braille: scrittura, non lingua"] -->|è un modo di scrivere l’italiano con punti in rilievo| B["Sara legge e scrive in italiano: stesse parole, stessa ortografia, stessi suoni"]
+    B -->|il segno cambia, non la lingua| C["Come dire: «Sara legge e scrive in Braille»"]
+    C -->|da evitare| D["«Parla il Braille», «linguaggio dei ciechi», «la lingua delle persone cieche»"]
+    D -->|confronto| E["La lingua dei segni (LIS) è una lingua con grammatica propria: il Braille no"]
+    E -->|frase da tenere| F["Il Braille è il mezzo; l’italiano è la lingua"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere la cella di sei punti e chiamare ogni punto con il suo numero"]
+    A -->|secondo| C["Ricavare una lettera da un’altra con la regola dei tre gruppi, usando la tabella"]
+    A -->|terzo| D["Scrivere per punti una parola breve e un numero, riconoscendoli"]
+    A -->|quarto| E["Spiegare perché il Braille non è una lingua"]
+    A -->|quinto| F["Riferire al docente di sostegno quali lettere un’alunna scambia, usando i numeri dei punti"]
+
+Blocco 3 — Il sistema è semplice, l’abilità è lunga
+graph TD
+    A["Il sistema"] -->|come sono fatti i segni e con quale regola| B["Si capisce con la testa, in poco tempo"]
+    C["L’abilità"] -->|riconoscere i segni con i polpastrelli| D["Si costruisce con le dita, in molto tempo, con un maestro"]
+    D -->|conseguenza per te| E["Oggi lavori sul sistema: capisci che cosa fa Sara e parli con precisione con chi glielo insegna"]
+    E -->|da non confondere| F["Conosci la regola, non possiedi l’abilità: leggere con le dita si prova in presenza"]
+
+Blocco 4 — La cella: sei punti, numerati sempre uguali
+graph TD
+    A["La cella"] -->|spazio in cui sta un segno: due colonne da tre| B["Ogni posto è un punto, e ha sempre lo stesso numero"]
+    B -->|colonna di sinistra, dall’alto| C["1, 2, 3"]
+    B -->|colonna di destra, dall’alto| D["4, 5, 6"]
+    D -->|errore tipico| E["Contare per righe: 1 e 2 in alto, 3 e 4 in mezzo"]
+    E -->|regola| F["Si scende lungo la colonna di sinistra, poi lungo quella di destra"]
+    G["Ogni segno"] -->|alcuni punti in rilievo, gli altri lisci| H["64 combinazioni, compresa la cella vuota"]
+    H -->|cella vuota| I["È lo spazio fra due parole"]
+
+Blocco 5 — Il portauova e il limite del paragone
+graph TD
+    A["Portauova da sei"] -->|stessa forma: due file da tre| B["Stessa logica: in ogni posto l’uovo c’è o non c’è"]
+    B -->|dove finisce il paragone| C["Sulla misura: la cella vera sta sotto un polpastrello"]
+    C -->|portauova, bottoni, oggetti grandi| D["Servono a te per ricordare; non si portano a Sara per spiegare"]
+    D -->|regola| E["Che cosa serve a Sara e con quali materiali lo decidono i suoi docenti"]
+
+Blocco 6 — La regola dei tre gruppi
+graph TD
+    A["Primo gruppo: a–j"] -->|solo i quattro punti in alto: 1, 2, 4, 5| B["3 e 6 restano lisci"]
+    C["Secondo gruppo: k–t"] -->|si aggiunge il punto 3| D["Stesse dieci lettere del primo gruppo, nello stesso ordine"]
+    E["Terzo gruppo: u, v, x, y, z"] -->|si aggiungono i punti 3 e 6| F["Nascono dalle prime cinque lettere"]
+    G["Eccezione"] -->|la w ha un segno suo: punti 2, 4, 5, 6| H["L’unica lettera che non si ricostruisce ragionando"]
+    I["Regola in una riga"] -->|a–j: solo in alto| J["k–t: si aggiunge il 3"]
+    J -->|u–z: si aggiungono 3 e 6| K["La w va imparata a parte"]
+    L["Come si nomina una lettera"] -->|sempre con i punti in ordine crescente| M["«Punto uno e punto cinque è la e, e basta»"]
+    M -->|perché i numeri| N["Evitano equivoci e sono il modo di intendersi di tutti quelli che lavorano intorno a Sara"]
+
+Blocco 7 — Usare la regola al contrario
+graph TD
+    A["C’è il 3? C’è il 6?"] -->|nessuno dei due| B["Primo gruppo"]
+    B -->|c’è il 3, non il 6| C["Secondo gruppo"]
+    C -->|ci sono 3 e 6| D["Terzo gruppo"]
+    D -->|togli i punti in basso e risali alla compagna| E["Esempio: punti 1, 3, 4 → tolgo il 3 → 1, 4 = c → terza del secondo gruppo = m"]
+    F["Perché serve"] -->|in corridoio, senza tabella, ti orienti con la testa| G["Ti fa capire il sistema, non ti fa leggere una pagina"]
+
+Blocco 8 — Scrivere e leggere una parola
+graph TD
+    A["Scrivere «sara»"] -->|una cella per lettera| B["s = 2, 3, 4; a = 1; r = 1, 2, 3, 5; a = 1"]
+    C["Leggere per punti"] -->|stesso metodo: gruppo, poi lettera| D["1,3,4 → m; 1 → a; 1,3,4,5 → n; 1,3,5 → o = «mano»"]
+    D -->|insegnamento| E["Quando una cella sembra sconosciuta, chiediti se c’è il 3 e il 6 e risali alla lettera da cui viene"]
+
+Blocco 9 — I numeri
+graph TD
+    A["I numeri non hanno segni propri"] -->|si usano le lettere del primo gruppo dopo un segnanumero| B["Segnanumero: punti 3, 4, 5, 6"]
+    B -->|a = 1, b = 2, c = 3 … i = 9| C["La j vale zero"]
+    C -->|esempi| D["4 = segnanumero + d; 9 = segnanumero + i; 12 = segnanumero + a + b"]
+    D -->|dieci| E["Segnanumero + a + j: lo zero sta in fondo, non all’inizio"]
+    F["Regola"] -->|quando trovi il segnanumero, cambia registro: da lì leggi cifre, non lettere| G["Senza segnanumero sarebbero lettere senza senso"]
+
+Blocco 10 — Che cosa manca e che cosa non ti serve
+graph TD
+    A["Segni che esistono e non descriviamo"] -->|lettere accentate, punteggiatura, maiuscola| B["Si incontrano in presenza, con tabella completa e formatore"]
+    C["Braille informatico"] -->|cella di otto punti, 256 combinazioni| D["Si usa con il computer: strumenti informatici in altro incontro"]
+    E["Quello che ti serve davvero"] -->|capire il sistema e parlare con precisione| F["Non diventare lettore"]
+
+Blocco 11 — Coppie a specchio: dove Sara può sbagliare
+graph TD
+    A["Coppie ribaltate fra colonna sinistra e destra"] -->|e e i: 1,5 contro 2,4| B["d e f: 1,4,5 contro 1,2,4"]
+    B -->|h e j: 1,2,5 contro 2,4,5| C["Per chi impara, una forma e il suo specchio si confondono facilmente"]
+    C -->|come i bambini con b/d, p/q| D["Che peso dare allo scambio lo stabiliscono i docenti"]
+    D -->|a te tocca| E["Accorgertene e saperlo dire bene"]
+
+Blocco 12 — Riferire un errore di lettura: fatto male e fatto bene
+graph TD
+    A["Fatto male: «confonde quelle due con i puntini storti»"] -->|il docente non sa quali due, né quale al posto di quale| B["Osservazione giusta, parole sbagliate: un giorno perso"]
+    C["Fatto bene"] -->|«Stamattina Sara ha letto tre volte la e al posto della i: punto 1 e 5 al posto di 2 e 4»| D["Quando, quante volte, lettera detta, lettera sulla pagina, punti di tutte e due"]
+    D -->|il docente può preparare subito un esercizio| E["L’esercizio lo decide il docente, non tu"]
+    F["Formula a tre pezzi"] -->|che cosa ha letto| G["Al posto di che cosa"]
+    G -->|con i punti di tutte e due| H["E quante volte"]
+
+Blocco 13 — Il pennarello e il ruolo: fatto male e fatto bene
+graph TD
+    A["Chiara disegna una cella grande a pennarello"] -->|Sara passa le dita: «non c’è niente»| B["Un segno per gli occhi non esiste per chi legge con le dita"]
+    C["Poi aggiunge: «La w te la insegno io»"] -->|secondo errore: il ruolo| D["Presentare una lettera nuova a Sara spetta ai docenti"]
+    E["Fatto bene: prima si chiede"] -->|Chiara chiede a Davide; Davide chiede al maestro Paolo| F["Materiale a rilievo scelto da chi ne ha il compito; lettere nuove presentate dai docenti"]
+    F -->|idea migliore| G["È Sara a far sentire una lettera a Chiara: lei che sa, lei che mostra"]
+    H["Prima di muoversi, due domande"] -->|questa cosa, per lei, esiste?| I["E tocca a me?"]
+
+Blocco 14 — Perché il Braille conta: autonomia e diritto
+graph TD
+    A["Il nome in Braille sulle scatole di medicinali"] -->|permette a una persona cieca di riconoscere da sola che cosa ha in mano| B["Non è una materia di scuola: è uno strumento per vivere"]
+    C["21 febbraio: Giornata nazionale del Braille (legge 126/2007)"] -->|occasione che i docenti possono usare con la classe| D["Ogni bambino scrive il proprio nome per punti: Sara è l’esperta"]
+    E["Convenzione ONU sui diritti delle persone con disabilità, art. 24"] -->|chiede agli Stati di agevolare l’apprendimento del Braille| F["Non è un favore: è un diritto"]
+    F -->|conseguenza| G["Preparare il banco, lasciare il libro al suo posto, riferire con precisione: sostieni un diritto"]
+    H["Perché si chiama così"] -->|dal nome dell’inventore, Louis Braille| I["Si scrive con l’iniziale maiuscola"]
+
+Blocco 15 — Chi fa che cosa
+graph TD
+    A["I docenti"] -->|insegnano il Braille a Sara, scelgono esercizi, valutano| B["Il docente di sostegno con la maestra di classe"]
+    C["Lo specialista del centro di consulenza"] -->|indica la strada ai docenti| D["I docenti lavorano secondo le sue indicazioni"]
+    E["Tu"] -->|conosci il sistema e capisci che cosa fa Sara| F["Prepara ciò che i docenti ti chiedono: banco, libro, materiale"]
+    F -->|riferisci con precisione, usando i numeri dei punti| G["Non spieghi le lettere, non correggi gli errori di lettura, non valuti"]
+    G -->|tentazione da resistere| H["Senti Sara sbagliare e vorresti dirle «quella è una i»: annota e porta al docente"]
+    H -->|dove sei seduto| I["Accanto a Sara, non al posto dei suoi docenti"]
+
+Blocco 16 — Osservi, annoti, riferisci
+graph TD
+    A["Osservi"] -->|ascolti la voce, guardi dove sono le mani sulla riga| B["Quando si inceppa, ti accorgi su quale parola"]
+    C["Annoti"] -->|subito, sul diario di bordo| D["Lettera detta, lettera sulla pagina, punti di tutte e due, quante volte"]
+    D -->|fatti, non giudizi| E["Non «oggi era distratta», ma che cosa hai sentito"]
+    F["Riferisci"] -->|al docente di sostegno, non alla famiglia al cancello| G["Con la formula a tre pezzi"]
+    H["Manca un quarto verbo, e manca apposta"] -->|non c’è nessun verbo da maestro| I["Conoscere di più non allarga il ruolo: rende più utile quello che hai"]
+
+Blocco 17 — Chiusura: tre gesti e un compito
+graph TD
+    A["Primo gesto"] -->|cerchi la cella e conti con i numeri: 1, 2, 3 a sinistra; 4, 5, 6 a destra| B["Prima di chiederti che lettera è, chiediti quali punti sono"]
+    C["Secondo gesto"] -->|usi la regola dei tre gruppi per ricavare la lettera| D["Solo in alto: primo gruppo; c’è il 3: secondo; ci sono 3 e 6: terzo; e ricordi la w"]
+    E["Terzo gesto"] -->|se devi riferire un errore, lo dici con i punti| F["Lettera detta, lettera sulla pagina, punti, quante volte; al docente di sostegno"]
+    G["Nessuno dei tre gesti è insegnare"] -->|il Braille di Sara è di Sara| H["Glielo insegnano i suoi maestri: noi siamo quelli che ne sanno abbastanza da non essere d’intralcio e da essere utili quando serve"]
+    I["Compito per stasera"] -->|prendi una scatola di medicinali, chiudi gli occhi e passaci sopra un dito| J["Non cercare di leggere: cerca dove comincia e finisce una cella"]
+    J -->|poi guarda i puntini di sbieco, controluce, con la tabella| K["Ti fa provare quanto è fine il lavoro di Sara e ti toglie l’idea che basti sapere la regola"]

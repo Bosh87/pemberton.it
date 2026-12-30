@@ -1,0 +1,329 @@
+Blocco 1 — Lo sguardo di sicurezza: prevedere prima
+graph TD
+    A["Sicurezza in laboratorio"] -->|non è solo quando qualcuno si fa male| B["È prevedere: vedere prima quello che potrebbe succedere, e togliergli l’occasione"]
+    C["Sguardo di casa"] -->|esempio| D["Prima che arrivi una bambina di due anni: sposti il barattolo dei bottoni, togli le forbici, giri il manico della pentola, chiudi i detersivi, raccogli il filo del caricatore"]
+    D -->|caratteristica| E["Nessuno ti ha dato un manuale: hai guardato la casa con gli occhi di una bambina di due anni"]
+    F["A scuola"] -->|differenza 1| G["I bambini sono tanti, e ciascuno è diverso: chi mette le cose in bocca, chi si muove in carrozzina, chi non sente un richiamo a voce"]
+    F -->|differenza 2, la più importante| H["L’aula non è casa tua: l’attività la conduce il docente, i materiali li ha scelti lui, ci sono regole e persone incaricate"]
+    H -->|conseguenza| I["Tu porti lo sguardo; le decisioni, molte volte, non sono tue"]
+    J["Regola del modulo M1"] -->|l’alunno che ti è affidato non si lascia mai solo| K["In laboratorio vale doppio, perché ti verrà voglia di correre a sistemare qualcosa dall’altra parte dell’aula"]
+    L["Due cose da tenere insieme"] -->|prima| M["Lo sguardo di casa"]
+    L -->|seconda| N["Il posto che hai a scuola"]
+
+Blocco 2 — Tre tipi di cose fuori posto: sistemare, segnalare, chiedere
+graph TD
+    A["Cose fuori posto in aula"] -->|primo tipo| B["Ordine e passaggi: si sistemano"]
+    B -->|esempio| C["Sacchetti spostati contro il muro, sedie rimesse sotto i banchi, strada libera fra la porta e il posto dell’alunno"]
+    C -->|caratteristica| D["Non serve chiedere niente a nessuno: è ordine, e l’ordine si sistema"]
+    A -->|secondo tipo| E["Attrezzo pericoloso fuori posto: si mette da parte e si segnala"]
+    E -->|esempio| F["Un taglierino in mezzo alle forbici dei bambini: si toglie, si appoggia in alto chiuso, e appena arriva il docente glielo si dice"]
+    F -->|caratteristica| G["Non si butta e non si nasconde: si segnala subito"]
+    A -->|terzo tipo| H["Materiale dubbio: si mette da parte e si chiede"]
+    H -->|esempio| I["Gusci di noce arrivati da casa: non si distribuiscono, si lasciano dov’è e si aspetta il docente"]
+    I -->|perchè| J["Non si sa se il docente li ha visti, e la frutta a guscio accende una domanda sulle allergie a cui l’assistente non sa rispondere"]
+    K["Divisione da tenere a mente"] -->|prima| L["Cose che sistemi da solo: l’ordine, i passaggi, un attrezzo fuori posto"]
+    K -->|seconda| M["Cose che non decidi tu: i materiali dubbi. Quelli si mettono da parte, e si chiede"]
+
+Blocco 3 — I tre tempi della sicurezza
+graph TD
+    A["Primo tempo: prima dell’attività"] -->|cosa si controlla| B["I materiali, gli attrezzi, le allergie, i passaggi"]
+    B -->|quando| C["Nell’aula vuota, in pochi minuti"]
+    C -->|perchè| D["Molto di ciò che può andare storto in un laboratorio si vede già sul tavolo prima di cominciare"]
+    E["Secondo tempo: durante"] -->|cosa fai| F["Non controlli più gli oggetti: scegli dove stare"]
+    F -->|dove| G["In un punto da cui vedi insieme il tuo alunno e gli attrezzi, e non dai le spalle al gruppo"]
+    G -->|conseguenza| H["Se il prima è stato fatto bene, durante l’attività guardi; se è stato saltato, rincorri: una forbice che gira, una bottiglia rovesciata, un sacchetto fra i piedi"]
+    I["Terzo tempo: dopo"] -->|cosa si fa| J["Si riordina, si ricontano gli attrezzi, e si dice al docente quello che non andava: una presa rotta, un flacone senza tappo, una forbice che non taglia"]
+    J -->|principio| K["Quel dopo è il prima del prossimo laboratorio"]
+    L["Paragone con il viaggio in automobile"] -->|prima| M["Le gomme e la benzina si controllano in cortile, la sera prima, non a metà strada"]
+    L -->|durante| N["Si guarda la strada"]
+    L -->|dopo| O["All’arrivo ci si accorge di un rumore strano e lo si dice al meccanico"]
+    O -->|dove finisce il paragone| P["L’automobile è tua, e decidi tu; il laboratorio non è tuo, quindi le domande diventano due: che cosa controllo? E prima ancora: chi decide?"]
+
+Blocco 4 — Chi decide: docente, scuola, assistente (D.Lgs. 81/2008)
+graph TD
+    A["Prima figura: il docente"] -->|cosa fa| B["Conduce l’attività: ha scelto che cosa si fa, con quali materiali e attrezzi; ha la vigilanza sulla classe"]
+    C["Seconda figura: la scuola"] -->|cosa ha| D["Regole sulla sicurezza e addetti designati e formati per primo soccorso, antincendio, evacuazione"]
+    D -->|cosa serve all’assistente| E["Non devi saper fare il loro lavoro: devi sapere chi sono"]
+    F["Terza figura: l’assistente"] -->|norma| G["D.Lgs. 81/2008: il datore di lavoro designa gli addetti e organizza i rapporti con i soccorsi pubblici; ogni lavoratore segue le istruzioni, segnala subito i pericoli e non fa di propria iniziativa operazioni che non gli competono"]
+    G -->|tre cose| H["Segui le istruzioni che ricevi"]
+    H -->|seconda| I["Segnali subito i pericoli che vedi"]
+    I -->|terza| J["Non fai di tua iniziativa operazioni che non ti competono"]
+    K["In più, rispetto agli altri lavoratori"] -->|l’assistente ha| L["La cura dell’alunno che gli è affidato: non lo lascia mai solo, nemmeno per andare a segnalare"]
+    M["Applicazione alla scena"] -->|sposta i sacchetti| N["Tiene libero un passaggio, come le è stato detto di fare il primo giorno"]
+    N -->|avvisa del taglierino| O["Segnala subito"]
+    O -->|non distribuisce i gusci di noce| P["Non fa di sua iniziativa una scelta che è del docente"]
+
+Blocco 5 — Le quattro domande per vedere un pericolo prima che succeda
+graph TD
+    A["Prima domanda"] -->|che cosa, qui, si può ingoiare o respirare?| B["Cose piccole: perline, bottoni, semi, pezzetti staccati da un oggetto più grande; e polveri: gesso, farina, colori in polvere che si sollevano e si respirano"]
+    C["Seconda domanda"] -->|che cosa taglia, punge o scotta?| D["Forbici a punta, taglierino, punteruolo; colla a caldo, che scotta dove esce e quando gocciola; e i bordi: lattina aperta, bottiglia di plastica appena tagliata"]
+    E["Terza domanda"] -->|che cosa può irritare la pelle, o dare allergia?| F["Quattro gruppi: alimenti usati come materiale (farina, frutta a guscio), guanti e palloncini, colori per il viso, colle e vernici"]
+    G["Quarta domanda"] -->|che cosa fa inciampare o scivolare?| H["Non guardi il tavolo, guardi per terra: sacchetti nel passaggio, un cavo di traverso, una sedia fuori posto, dell’acqua versata vicino al lavandino"]
+    I["Nota"] -->|le prime tre riguardano ciò che sta sul tavolo| J["La quarta ciò che sta attorno: chi guarda solo i materiali dimentica il pavimento, ed è lì che passano i piedi di tutti"]
+    K["Come usarle"] -->|prima che entrino i bambini| L["Fai un giro lento con gli occhi: tavolo, scatole, pavimento; ti basta un minuto"]
+    M["Perché quattro domande e non un elenco di materiali vietati"] -->|prima ragione| N["Un elenco non finisce mai: ogni laboratorio porta materiali nuovi"]
+    M -->|seconda ragione| O["Lo stesso oggetto cambia secondo chi c’è nella stanza: una perlina in prima media è una perlina, accanto a un bambino che porta tutto alla bocca è un’altra cosa"]
+    M -->|terza ragione, la più pratica| P["Un elenco resta a casa nel quaderno; una domanda viene con te"]
+    Q["Applicazione ai sacchetti"] -->|che cosa si può ingoiare| R["Nei sacchetti, per ora, non lo sai: bisogna svuotarli"]
+    Q -->|che cosa taglia| S["Il taglierino in mezzo alle forbici dei bambini"]
+    Q -->|che cosa può dare allergia| T["I gusci di noce sulla cattedra: sono frutta a guscio"]
+    Q -->|che cosa fa inciampare| U["I sacchetti nel passaggio, che in più fermano la carrozzina"]
+    V["Cosa hai fatto"] -->|hai trovato i pericoli| W["Non li hai ancora risolti: per i sacchetti basta spostarli, per il taglierino si mette da parte e si avvisa, per i gusci bisogna chiedere"]
+
+Blocco 6 — Materiali: controllo in tre gesti
+graph TD
+    A["Chi sceglie i materiali"] -->|il docente| B["L’assistente li prepara e li controlla"]
+    C["Primo gesto: leggi l’etichetta"] -->|cosa cercare| D["Per quale età è pensato il prodotto; quali avvertenze porta; come si usa (se va diluito, se chiede la finestra aperta, se si toglie con l’acqua)"]
+    D -->|cosa non fare| E["Non devi interpretare simboli o sigle: leggi le frasi scritte, e se una frase lascia un dubbio la porti al docente"]
+    F["Secondo gesto: fra due materiali che fanno lo stesso lavoro, preferisci quello pensato per la scuola"] -->|in pratica| G["Colori e colle a base d’acqua, che si lavano dalle mani e dai banchi"]
+    G -->|se nell’armadio trovi una vernice che vuole il solvente| H["Non è un materiale da tavolo dei bambini: lo fai presente al docente"]
+    I["Terzo gesto, con due metà"] -->|prima metà| J["Niente che arrivi da casa senza che il docente lo abbia visto"]
+    I -->|seconda metà| K["Niente che stia in un contenitore senza etichetta: il vasetto di colla travasata, la bottiglia senza nome, il barattolo “che c’è sempre stato”"]
+    K -->|perchè| L["Se non sai che cosa c’è dentro, non lo sai nemmeno dopo averlo annusato"]
+    M["Abitudine"] -->|ogni barattolo che apri| N["Prima lo giri e lo leggi"]
+
+Blocco 7 — Materiale di riciclo: tre parole e un divieto
+graph TD
+    A["Materiale di riciclo"] -->|arriva a scuola a sacchi| B["Portato da tutti, e nessuno lo ha scelto pezzo per pezzo"]
+    C["Tre parole"] -->|prima| D["Pulito: lavato, senza resti di cibo; una vaschetta unta, dopo due giorni in un sacchetto, non è più un materiale"]
+    C -->|seconda| E["Asciutto: il cartone bagnato si sfalda e prende cattivo odore"]
+    C -->|terza| F["Senza bordi taglienti: guardi il bordo dove un bambino passerebbe la mano; la lattina aperta con l’apriscatole ha un bordo vivo, la bottiglia di plastica tagliata a metà ha un bordo vivo"]
+    G["Il divieto"] -->|non ha eccezioni| H["Mai contenitori che hanno tenuto detersivi, medicinali o vernici: anche lavati, anche se sono di un bel colore"]
+    I["Regola del dubbio"] -->|primo tempo| J["Nel dubbio non si usa: l’oggetto dubbio si mette da parte, fuori dalla portata dei bambini"]
+    I -->|secondo tempo| K["Si chiede: lo mostri al docente, e decide lui"]
+    K -->|principio| L["Non c’è niente di male nel chiedere due volte; c’è molto di male nell’indovinare una volta"]
+
+Blocco 8 — Il mucchio «chiedo»: tre esempi
+graph TD
+    A["Perline e bottoni piccoli"] -->|prima domanda| B["Si possono ingoiare"]
+    B -->|ma non sono vietati in sé| C["Dipende da chi c’è in classe, e questo lo sa il docente"]
+    C -->|mucchio| D["Chiedo"]
+    E["Gusci di noce"] -->|caratteristiche| F["Puliti, asciutti, senza punte"]
+    F -->|terza domanda| G["Frutta a guscio, allergie"]
+    G -->|mucchio| H["Chiedo"]
+    I["Terriccio aperto, senza etichetta, portato da un nonno"] -->|nessuno sa che cosa contiene| J["Mucchio: chiedo"]
+    K["Cosa fa l’assistente con il mucchio «chiedo»"] -->|mostra al docente, una alla volta| L["Dice che cosa ha visto, non “secondo me non vanno bene”"]
+    L -->|esempi di fatti| M["Le perline: sono piccole, più piccole di un bottone di camicia; i gusci: sono arrivati da casa stamattina, e sono frutta a guscio; il terriccio: il sacco è aperto e non ha etichetta"]
+    N["Cosa fa il docente"] -->|per le perline| O["Conosce i suoi alunni: decide che si usano solo a due tavoli, dentro un piattino, e a fine lavoro il piattino torna sulla cattedra"]
+    N -->|per i gusci| P["Li prende e li chiude nel suo armadio: “Di questi ti dico dopo”"]
+    N -->|per il terriccio| Q["Lo richiude e lo porta fuori dalla classe: oggi non serve, e prima di usarlo vuole sapere che cos’è"]
+    R["Il mucchio «chiedo»"] -->|non è il mucchio di chi non sa lavorare| S["È il mucchio di chi sa dove finisce il proprio compito"]
+    S -->|conseguenza| T["Più lo riempi con precisione, più il docente si fida del tuo sguardo"]
+
+Blocco 9 — Attrezzi: due scatole e cinque abitudini
+graph TD
+    A["Prima scatola: attrezzi degli alunni"] -->|cosa contiene| B["Le forbici a punta arrotondata: tagliano carta e cartoncino, e la punta non buca"]
+    C["Seconda scatola: attrezzi dell’adulto"] -->|cosa contiene| D["Forbici a punta, taglierino, punteruolo (per fare i fori nel cartone), colla a caldo (la pistola che scioglie una stecca di colla e la fa uscire bollente)"]
+    D -->|due serrature| E["Prima: quegli attrezzi li usa soltanto l’adulto"]
+    D -->|seconda, che si dimentica| F["Li usa solo per quello che il docente ha indicato: se il docente chiede di tagliare venti strisce, tu tagli quelle; non decidi tu, a metà laboratorio, di prendere il punteruolo perché un bambino vuole un buco nella sua scatola"]
+    G["A che età un ragazzo può usare le forbici a punta o la colla a caldo"] -->|non c’è un numero che valga per tutti| H["Lo decide il docente, guardando la classe, l’attività e il singolo alunno"]
+    I["Conseguenza"] -->|le scatole restano due anche nei fatti| J["Due contenitori diversi, in due posti diversi"]
+    K["Perché il taglierino tra le forbici era pericoloso"] -->|per un solo motivo| L["Stava nella scatola sbagliata: chi infila la mano per prendere le forbici non guarda"]
+    M["Cinque abitudini"] -->|prima| N["Un tavolo dell’adulto, separato: un banco in un angolo, lontano dal passaggio; lì si taglia con il taglierino e lì si usa la colla a caldo; i bambini sanno che a quel tavolo non si va"]
+    M -->|seconda| O["La conta: quando apri la scatola delle forbici le conti; quante ne escono, tante ne devono rientrare; se ne escono ventidue e ne rientrano ventuno, lo sai subito, mentre i bambini sono ancora in aula; la conta vale ancora di più per gli attrezzi dell’adulto"]
+    M -->|terza| P["Le forbici si passano dalla parte del manico: chi le porge tiene le lame chiuse nella mano, e chi le riceve trova il manico; lo fai tu per primo, e i bambini ti copiano"]
+    M -->|quarta| Q["Con le forbici in mano non si cammina: si taglia seduti, al proprio posto; chi deve alzarsi le appoggia sul tavolo, chiuse"]
+    M -->|quinta| R["Appena finito, l’attrezzo torna nella sua scatola, e la scatola si chiude: appena finito vuol dire appena finito, non a fine laboratorio"]
+    S["Quale si salta più facilmente"] -->|l’ultima| T["In mezzo a un laboratorio c’è sempre qualcuno che ti chiama, e l’attrezzo che hai in mano finisce “un attimo” sul primo ripiano libero"]
+    T -->|conseguenza| U["Se devi sceglierne una da allenare per prima, allena la quinta"]
+
+Blocco 10 — L’attrezzo pericoloso è quello che hai appoggiato
+graph TD
+    A["Errore tipico"] -->|l’assistente vuole aiutare e fa prima| B["Prende la colla a caldo e la attacca alla presa più vicina, sedendosi al tavolo dei bambini"]
+    B -->|conseguenza| C["I bambini le si stringono attorno con le mani a un palmo dalla punta che scotta; il filo attraversa il passaggio; poi prende il taglierino e lo appoggia “un attimo” sul tavolino dell’alunno, aperto, vicino alla sua mano"]
+    D["Versione corretta"] -->|prima| E["Il tavolo dell’adulto è pronto dall’inizio: un banco nell’angolo vicino alla finestra, con la colla a caldo sul suo appoggio, il taglierino chiuso e la presa lì accanto, così il filo non attraversa niente"]
+    D -->|seconda| F["Il docente chiede all’assistente di tagliare dieci strisce e incollare le basi, e intanto lui sta con l’alunno: l’assistente va all’angolo sapendo che accanto all’alunno c’è un adulto"]
+    D -->|terza| G["Taglia le strisce, incolla le basi, aspetta che la colla si raffreddi, poi porta ai tavoli i pezzi già pronti: sul tavolo dei bambini arrivano cartoni freddi e nessuna lama"]
+    D -->|quarta| H["Quando qualcuno lo chiama, fa due gesti prima di voltarsi: chiude il taglierino e lo mette nella scatola; posa la colla a caldo sul suo appoggio; tre secondi, poi va"]
+    I["Confronto"] -->|cosa ha perso la versione corretta| J["Forse un paio di minuti di attesa"]
+    J -->|cosa ha guadagnato| K["Nessuna mano è arrivata vicino alla punta che scotta, e nessuna lama è rimasta in giro"]
+    L["Frase da tenere"] -->|l’attrezzo pericoloso non è quello che stai usando| M["È quello che hai appoggiato: finché lo hai in mano lo guardi tu, quando lo appoggi non lo guarda più nessuno"]
+    M -->|conseguenza| N["Il gesto da allenare non è tagliare bene: è chiudere e riporre prima di girare la testa"]
+
+Blocco 11 — Allergie: chiedere prima, e tre cose da non fare
+graph TD
+    A["Terza domanda: che cosa può irritare o dare allergia"] -->|su questo argomento| B["Non si danno indicazioni di salute: quali sostanze sono rischiose, per chi, e in quale quantità lo sanno i medici e le famiglie, alunno per alunno"]
+    C["Regola di lavoro"] -->|tre parole| D["Si chiede prima"]
+    D -->|prima di che cosa| E["Prima di preparare i materiali: non mentre li distribuisci, e non quando un bambino ha già le mani nella farina"]
+    D -->|a chi| F["Al docente: le informazioni sulla salute degli alunni arrivano a scuola dalle famiglie, e le riceve il docente"]
+    G["Tre cose che non si fanno"] -->|prima| H["Non si interrogano i genitori dei compagni: raccogliere un’informazione sulla salute in corridoio, a voce, senza che nessuno te l’abbia affidata, e prendere il posto del docente nel rapporto con le famiglie"]
+    G -->|seconda| I["Non si decide che “un po’ non fa niente”, e nemmeno il contrario: non sta all’assistente stabilire se una traccia di farina sul banco è un problema"]
+    I -->|se la risposta del docente lascia un dubbio| J["Lo dici: “Non ho capito se posso usarla agli altri tavoli”, e aspetti"]
+    G -->|terza| K["Non si fa girare l’informazione: un’allergia è un dato sulla salute, cioè un’informazione che la legge protegge"]
+    K -->|conseguenza| L["Niente nomi detti ad alta voce in classe, niente messaggi nella chat dei genitori, niente “oggi le noci no, perché una compagna è allergica”"]
+    L -->|ai bambini che cosa dici, se cambia il materiale| M["Niente di speciale: oggi si lavora con i tappi"]
+    N["Sintesi"] -->|tre freni| O["Non interrogare i genitori, non decidere da solo, non far girare l’informazione"]
+    N -->|un solo acceleratore| P["Chiedere prima al docente"]
+
+Blocco 12 — Il caso dei gusci di noce: la regola al lavoro
+graph TD
+    A["Primo passo"] -->|l’assistente ha chiesto prima| B["Non ha distribuito i gusci nei piattini; ha detto due fatti: sono arrivati da casa, sono frutta a guscio"]
+    C["Secondo passo"] -->|il docente sa una cosa che l’assistente non sa| D["Dalla famiglia ha saputo che una compagna dell’alunno è allergica alla frutta a guscio"]
+    E["Terzo passo"] -->|il docente decide| F["Non pesa i gusci, non calcola le distanze fra i tavoli, non fa prove: cambia materiale, le barchette si fanno con i tappi di sughero che ha nell’armadio"]
+    F -->|a bassa voce all’assistente| G["“I gusci in questa classe non li usiamo. Prendi i tappi”"]
+    H["Quarto passo, quello che riguarda l’assistente"] -->|che cosa si dice in classe| I["Niente sul perché: il docente annuncia che oggi si fanno barchette di sughero, che galleggiano benissimo"]
+    I -->|i gusci tornano alla mamma che li ha portati, con un grazie| J["E ci pensa il docente"]
+    J -->|l’assistente non spiega, non allude, non guarda la compagna| K["E di quella compagna non sa nemmeno il nome: non serve per capire il caso, e non serviva per preparare il laboratorio"]
+
+Blocco 13 — Spazi: passaggi, uscite, carrozzina, materiale a portata
+graph TD
+    A["Quarta domanda: che cosa fa inciampare o scivolare"] -->|per rispondere| B["Smetti di guardare il tavolo e guardi l’aula intera"]
+    C["I passaggi: tre gesti"] -->|primo| D["I sacchetti via da terra: contro il muro, o su un banco"]
+    C -->|secondo| E["Le sedie sotto i banchi, quando non c’è seduto nessuno"]
+    C -->|terzo| F["Niente cavi di traverso: un attrezzo con il filo si usa vicino alla sua presa"]
+    G["Le uscite"] -->|regola scritta, valida per ogni scuola| H["D.M. 26 agosto 1992: le vie di uscita restano sempre sgombre"]
+    H -->|sempre significa| I["Anche durante un laboratorio, anche per dieci minuti, anche se lo scatolone “lo sposto dopo”"]
+    I -->|principio| J["Davanti alla porta non si appoggia niente"]
+    K["Alunno in carrozzina"] -->|il passaggio libero non è una precauzione| L["È la condizione per esserci"]
+    L -->|due cose da controllare| M["La carrozzina deve poter arrivare al suo posto, e deve poterne uscire senza che tre compagni si alzino per farle strada"]
+    M -->|come| N["Fai la prova prima, a classe vuota: percorri tu la strada dalla porta al banco, e guarda dove toccheresti"]
+    O["Materiale a portata"] -->|quello che serve all’alunno per lavorare sta sul suo tavolino| P["La colla, le forbici a punta arrotondata, i pezzi di cartone"]
+    P -->|perchè| Q["Se il materiale è al centro del tavolo dei compagni, l’alunno deve sporgersi in avanti, e sporgendosi perde la postura, cioè la posizione che lo tiene stabile e comodo"]
+    Q -->|cosa fare| R["Il suo materiale glielo avvicini tu: non lavori al posto suo, glielo metti dove arriva da solo"]
+
+Blocco 14 — Acqua, aria, luce
+graph TD
+    A["L’acqua"] -->|in un laboratorio di pittura viaggia| B["Bicchieri, brocche, pennelli che gocciolano"]
+    B -->|regola| C["Le si dà un punto solo, di solito vicino al lavandino, con la brocca e i bicchieri; accanto, dei panni già pronti"]
+    C -->|quello che si versa sul banco| D["Si asciuga subito, e lo può fare il bambino stesso: fa parte del laboratorio"]
+    E["Quando l’acqua finisce per terra"] -->|su un pavimento bagnato si scivola| F["Non si va a cercare straccio e secchio lasciando l’alunno"]
+    F -->|due cose| G["Avvisi subito il docente, e si chiama il collaboratore scolastico; intanto tieni lontani i bambini da quel punto"]
+    G -->|esempio di comunicazione efficace| H["Dire che cosa, dove, e chi lo chiede: il collaboratore sa già che cosa portare"]
+    I["L’aria"] -->|quando si usano colle e colori| J["La finestra sta aperta: anche d’inverno, anche solo uno spiraglio"]
+    J -->|cosa basta all’assistente| K["Non devi sapere che cosa c’è dentro ogni barattolo: ti basta l’abitudine"]
+    L["La luce"] -->|si taglia e si incolla dove si vede bene| M["Su un tavolo in penombra le dita finiscono vicino alle lame"]
+    N["Prima di cominciare, tre cose in fila"] -->|prima| O["Dov’è l’acqua"]
+    N -->|seconda| P["Da dove entra l’aria"]
+    N -->|terza| Q["Dove cade la luce"]
+
+Blocco 15 — Cassetta di primo soccorso, addetti, via di uscita
+graph TD
+    A["Tre domande sulla scuola dove lavori"] -->|prima| B["Dov’è la cassetta di primo soccorso più vicina all’aula?"]
+    A -->|seconda| C["Chi sono gli addetti al primo soccorso?"]
+    A -->|terza| D["Da quale porta esci, se il laboratorio si fa in un’altra stanza?"]
+    E["Se una delle tre ti ha lasciato in silenzio"] -->|hai trovato| F["Il tuo compito per domani"]
+    G["Cassetta di primo soccorso"] -->|non è una gentilezza della scuola| H["La prevede il D.M. 388/2003, insieme a un mezzo per chiamare i soccorsi; lo stesso decreto vuole addetti formati"]
+    H -->|cosa si chiede all’assistente| I["Non aprire la cassetta e scegliere che cosa usare: sapere dov’è, e sapere chi chiamare"]
+    J["Terza domanda: il laboratorio in un’altra stanza"] -->|per quasi tutti cambia poco| K["Per un alunno in carrozzina può cambiare molto"]
+    K -->|il piano di evacuazione personalizzato è stato provato sui luoghi di tutti i giorni| L["Se l’aula del laboratorio è un’altra, la strada non è più la stessa"]
+    L -->|cosa fare| M["Non la inventi sul momento, e non la scegli tu: la chiedi prima al docente: “Se oggi suona l’allarme mentre siamo in aula di pittura, per lui che cosa cambia?”"]
+    N["Tre cose da sapere prima"] -->|prima| O["La cassetta"]
+    N -->|seconda| P["I nomi"]
+    N -->|terza| Q["La strada"]
+
+Blocco 16 — Alunno sordo: segnale visibile e campo visivo
+graph TD
+    A["Avviso di sicurezza più usato"] -->|“attento!” detto a voce| B["A un alunno sordo, con gli occhi sul cartone, quell’avviso non arriva"]
+    C["Proposte per il laboratorio"] -->|prima| D["Le regole sulle forbici si danno prima di distribuirle: con il lavoro in mano, l’alunno non può guardare chi spiega"]
+    C -->|seconda| E["Un segnale di stop che si vede, deciso con tutti: per esempio luce spenta e riaccesa vuol dire mani ferme e occhi in alto"]
+    E -->|come| F["Lo prova il docente con la classe, a inizio ora"]
+    C -->|terza| G["L’assistente si mette di lato, dove l’alunno lo vede: per richiamarlo entra nel suo campo visivo, non lo tocca da dietro mentre ha le forbici in mano"]
+    C -->|quarta| H["Quando c’è l’interprete, si aspetta che abbia finito di interpretare, poi si comincia"]
+    I["Nota"] -->|nessuna è una tecnica speciale| J["Sono scelte di ordine: che cosa viene prima, dove si sta, quale segnale si usa"]
+    K["Scena: un compagno sta per passare a un passo dalle spalle dell’alunno sordo, con le forbici aperte"] -->|se il docente grida “fermo!”| L["Il compagno si blocca, l’alunno sordo no: non ha sentito"]
+    K -->|se l’assistente gli tocca una spalla da dietro| M["L’alunno sobbalza, con le forbici in mano"]
+    K -->|cosa fa il docente| N["Allunga la mano e spegne la luce dell’aula, poi la riaccende: tutta la classe alza gli occhi e ferma le mani, come si era provato a inizio ora"]
+    N -->|conseguenza| O["Anche l’alunno sordo vede la luce: il compagno guarda le forbici, le chiude, torna al posto"]
+    P["Cosa lascia questa scena"] -->|un segnale che si vede non è un aiuto speciale per un solo alunno| Q["Ha fermato il compagno distratto, ha fermato l’alunno sordo, ha fermato tutti gli altri: protegge l’intera classe"]
+    Q -->|domanda da farsi quando proponi un adattamento| R["Chiediti se non renda più sicuro il laboratorio di tutti: spesso la risposta è sì"]
+
+Blocco 17 — Alunno con epilessia: domande prima, non davanti al taglierino
+graph TD
+    A["Situazione"] -->|in classe c’è un alunno con epilessia e disabilità intellettiva lieve| B["Ha un piano individuale per le crisi, concordato con la famiglia e con i medici"]
+    C["Due strade facili, e sbagliate"] -->|prima| D["Stabilire che l’alunno non tocca niente, e metterlo in un angolo a guardare"]
+    C -->|seconda| E["Stabilire che non c’è problema, perché è un ragazzo attento"]
+    E -->|in tutti e due i casi| F["Avrebbe scelto da sola che cosa l’alunno può o non può fare: e non tocca a lei"]
+    G["Terza strada, quella giusta"] -->|chiedere prima| H["L’assistente va dal docente di sostegno con quattro domande scritte su un foglio"]
+    H -->|prima| I["L’alunno può usare gli attrezzi da taglio?"]
+    H -->|seconda| J["Dove è meglio che lavori?"]
+    H -->|terza| K["Che cosa deve restare libero attorno a lui?"]
+    H -->|quarta| L["Chi chiamo, se serve?"]
+    M["Le risposte"] -->|non le inventa nessuno| N["Stanno nel piano; dove il piano non basta vengono dalla famiglia e dai medici"]
+    O["Cosa fa il docente quando non sa"] -->|non tira a indovinare| P["Dice da chi viene la risposta, e nel frattempo sceglie per l’alunno un compito vero, non una sedia in un angolo"]
+    Q["Gesto da imparare"] -->|le domande si fanno il giorno prima| R["Non davanti al taglierino"]
+
+Blocco 18 — Lista di controllo: prima (8 voci), durante (3), dopo (4)
+graph TD
+    A["Lista di controllo"] -->|cos’è| B["Un cartoncino grande come una mano, con poche righe, da tenere in tasca: non è un modulo da firmare e non si consegna a nessuno"]
+    B -->|tre parti| C["Come i tre tempi della sicurezza"]
+    D["Prima parte: prima dell’attività (8 voci)"] -->|prime quattro: materiali e attrezzi| E["1. Materiali letti e controllati (etichette lette, riciclo passato dai tre mucchi)"]
+    E -->|2| F["Allergie chieste al docente"]
+    F -->|3| G["Attrezzi contati"]
+    G -->|4| H["Tavolo dell’adulto separato"]
+    D -->|ultime quattro: spazio e persone| I["5. Passaggi e uscita liberi"]
+    I -->|6| J["Acqua e panni pronti"]
+    J -->|7| K["Il posto dell’alunno e il suo ausilio sistemati"]
+    K -->|8| L["So dov’è la cassetta di primo soccorso, e so chi chiamare"]
+    M["Note sulla prima parte"] -->|in un’aula che conosci| N["Chiedono un paio di minuti: molte le spunti con un’occhiata"]
+    N -->|solo due chiedono di parlare con qualcuno| O["Le allergie, e i materiali del mucchio «chiedo»"]
+    P["Seconda parte: durante l’attività (3 voci)"] -->|1| Q["Sto dove vedo insieme il mio alunno e gli attrezzi: se per vedere le forbici devi voltarti, sei nel posto sbagliato: fai un passo di lato"]
+    P -->|2| R["Non do le spalle al gruppo: sei lì per il tuo alunno, ma sei un adulto in una stanza piena di forbici, e due occhi in più servono a tutti"]
+    P -->|3| S["Non mi allontano dall’alunno che mi è affidato: se serve qualcosa dall’altra parte dell’aula, lo dici al docente; se devi proprio muoverti tu, lui resta con un altro adulto"]
+    T["Terza parte: dopo (4 voci)"] -->|1| U["Attrezzi ricontati e chiusi: è la conta dell’inizio, rifatta; si fa prima che i bambini escano dall’aula"]
+    T -->|2| V["Materiali richiusi, con la loro etichetta: il barattolo torna nell’armadio con il suo tappo e il suo nome"]
+    T -->|3| W["Mani lavate: quelle dei bambini e le tue"]
+    T -->|4| X["Ciò che non andava è stato detto al docente: detto oggi, non lasciato in un angolo della memoria"]
+    Y["Perché il dopo si salta così spesso"] -->|suona la campanella, e la testa è già all’ora successiva| Z["Eppure è nel dopo che ti accorgi di una forbice che manca"]
+    AA["Totale"] -->|quindici righe in tutto| AB["Otto voci prima, tre durante, quattro dopo"]
+
+Blocco 19 — Guasti: segnalare subito, non riparare
+graph TD
+    A["Due problemi nello stesso minuto"] -->|prima| B["Manca una forbice: ventidue uscite, ventuno rientrate"]
+    A -->|seconda| C["Vicino al lavandino una presa di corrente ha la placca rotta: manca un pezzo di plastica, in un angolo"]
+    D["Risposta sbagliata 1: “lo dico domani”"] -->|dove è adesso quella forbice| E["Forse sotto un armadio, forse in uno zaino: stasera arriva a casa di un bambino senza che nessuno lo sappia; domani non lo saprai più"]
+    F["Risposta sbagliata 2: “questa la sistemo io”"] -->|esempio| G["Coprire il buco della presa con nastro adesivo"]
+    G -->|tre cose sbagliate| H["Ha messo le mani su un impianto elettrico, che non è il suo mestiere"]
+    H -->|seconda| I["Ha nascosto il guasto: chi passa vede il nastro e pensa che qualcuno ci abbia già pensato"]
+    I -->|terza| J["Ha fatto da sola una riparazione, cioè proprio l’operazione che la regola dell’inizio le dice di non fare"]
+    K["Versione corretta"] -->|prima| L["Finisce la conta, va dal docente e glielo dice subito, a bassa voce: manca una forbice, la presa è rotta"]
+    L -->|seconda| M["Il docente decide come muoversi: per la forbice ferma la classe e fa guardare sotto i banchi e negli astucci; per la presa sposta i bambini da quel lato dell’aula e avvisa chi deve intervenire"]
+    M -->|nota| N["C’è una procedura, c’è una persona incaricata, e non è né il docente né l’assistente"]
+    O["Cosa chiede il docente all’assistente"] -->|mi scrivi due righe, così le allego alla segnalazione| P["Tre righe di soli fatti: che cosa (placca della presa rotta, manca un angolo), dove (aula della seconda, parete del lavandino), quando (notata oggi, a fine laboratorio)"]
+    P -->|niente aggettivi e niente colpe| Q["Chi deve intervenire ha bisogno di trovare la presa, non di leggere un’opinione"]
+    R["Un’ultima persona da informare"] -->|dipende| S["Se la cosa riguarda il lavoro dell’assistente, per esempio perché l’alunno usa spesso quel lavandino, lo riferisce anche alla coordinatrice"]
+    T["Regola dell’inizio, vista all’opera"] -->|segnalare subito| U["Fatto"]
+    T -->|non riparare di propria iniziativa| V["Fatto"]
+    V -->|conseguenza| W["Davanti a un guasto il tuo compito finisce quando la persona giusta lo sa: non quando il guasto è sparito"]
+
+Blocco 20 — Esercizio: la festa di primavera
+graph TD
+    A["Situazione"] -->|cosa si fa| B["Si piantano semi in vasetti di recupero; i vasetti si decorano con conchiglie e perline, incollate a caldo"]
+    A -->|cosa c’è di dubbio| C["Un sacco di terriccio portato da casa, senza etichetta; l’acqua per annaffiare in una brocca sul banco accanto all’alunno; i sacchi nel passaggio"]
+    D["Quattro domande"] -->|che cosa si può ingoiare| E["I semi e le perline: non li togli tu e non li distribuisci tu, lo chiedi al docente, che decide se usarli e a quali tavoli"]
+    D -->|che cosa scotta| F["La colla a caldo: va al tavolo dell’adulto, nell’angolo, vicino alla sua presa; conchiglie e perline si incollano lì, e ai bambini i vasetti arrivano freddi"]
+    D -->|che cosa può irritare o dare allergia| G["Il terriccio senza etichetta, che arriva da casa; e le allergie: si lavora con terra, semi e piante, quindi la domanda al docente va fatta prima"]
+    D -->|che cosa fa inciampare o scivolare| H["I sacchi nel passaggio, che sposti subito; e la brocca: via dal banco accanto all’alunno, nel punto dell’acqua, con i panni pronti"]
+    I["Il conto"] -->|due cose le hai sistemate da solo| J["I sacchi e la brocca"]
+    I -->|una l’hai separata| K["La colla a caldo"]
+    I -->|tre le hai chieste| L["Semi e perline, terriccio, allergie"]
+
+Blocco 21 — Incidenti: ordine e tre mosse
+graph TD
+    A["Capita anche nei laboratori preparati bene"] -->|esempi| B["Un taglietto su un dito con il bordo di un cartoncino; un bambino che si è messo in bocca una perlina; una chiazza rossa sul polso dopo i colori"]
+    B -->|non vuol dire che hai sbagliato| C["Non vuol dire che hai sbagliato"]
+    D["Ordine del modulo M2"] -->|prima| E["Prima al sicuro"]
+    D -->|seconda| F["Poi la chiamata"]
+    D -->|terza| G["Poi i gesti"]
+    H["In un laboratorio quell’ordine diventa tre mosse"] -->|prima mossa| I["Ci si ferma, e si mette al sicuro: l’attività si interrompe, l’attrezzo si chiude, l’oggetto si allontana"]
+    H -->|seconda mossa| J["Avvisi subito il docente, a voce, dicendo che cosa vedi: “Si è tagliato un dito”; fatti, non ipotesi"]
+    J -->|conseguenza| K["È il docente che attiva gli addetti al primo soccorso della scuola"]
+    K -->|cosa non fare| L["Non prendere dalla cassetta pomate, disinfettanti o altro di tua iniziativa"]
+    H -->|terza mossa| M["Resti accanto al tuo alunno: se è lui che si è fatto male, non lo lasci; se è un compagno, il tuo alunno ha comunque bisogno di te, perché ha visto e forse si è spaventato"]
+    N["Dopo"] -->|cosa si fa| O["Si scrivono i fatti: che cosa è successo, dove, quando, chi è intervenuto"]
+    O -->|dove| P["Poche righe sul diario di bordo, e ciò che il docente ti chiede per la scuola"]
+    P -->|perchè| Q["Servono a capire che cosa cambiare nel prossimo laboratorio"]
+    R["Il tuo posto resta lo stesso"] -->|accanto, con gli occhi aperti e la voce pronta| S["Accanto, con gli occhi aperti e la voce pronta"]
+
+Blocco 22 — Confine del ruolo e quattro gesti finali
+graph TD
+    A["Confine del ruolo in laboratorio"] -->|prima| B["Non scegli i materiali: li controlli"]
+    A -->|seconda| C["Non decidi sulle allergie: chiedi"]
+    A -->|terza| D["Non usi attrezzi che non ti sono stati affidati"]
+    A -->|quarta| E["Non ripari: segnali"]
+    E -->|non è un elenco di cose che ti vengono tolte| F["È ciò che permette al docente di fidarsi del tuo sguardo, e a te di tenere gli occhi dove servono: sul tuo alunno"]
+    G["Quattro gesti per la prossima volta che entri in un laboratorio"] -->|primo| H["Arriva qualche minuto prima: tutto quello che hai imparato funziona solo ad aula vuota"]
+    G -->|secondo| I["Passa le quattro domande: che cosa si può ingoiare, che cosa taglia o scotta, che cosa può irritare, che cosa fa inciampare; tavolo, scatole, pavimento"]
+    G -->|terzo| J["Conta gli attrezzi: quanti escono, tanti rientrano; e quelli dell’adulto stanno a parte"]
+    G -->|quarto| K["Chiedi delle allergie: al docente, prima di preparare, con una frase sola"]
+    L["E stasera"] -->|scrivi la tua lista| M["Quindici righe su un cartoncino, nella tasca della giacca che porti a scuola"]
+    N["Il giorno in cui un laboratorio ti sembrerà noioso, perché non è successo proprio niente"] -->|tirala fuori e guardala| O["Quel niente l’hai preparato tu"]

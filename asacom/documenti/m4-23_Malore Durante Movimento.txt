@@ -1,0 +1,120 @@
+Blocco 1 — L’istinto e il suo contrario
+graph TD
+    A["Riflesso: tirare su subito chi cade"] -->|è un riflesso buono, quasi sempre funziona| B["A scuola non funziona per tre ragioni: non si rialza da solo; il corpo è in una posizione non scelta; toccandolo perdi il confronto con com’era prima"]
+    B -->|conseguenza| C["Tieni fermo il riflesso per un respiro: mani ferme, guardi, decidi"]
+    C -->|tre parole al posto della fretta| D["Non spostare, chiamare, restare"]
+    D -->|non spostare| E["Resta dove si trova e nella posizione che tiene da solo; eccezione: pericolo proprio lì"]
+    D -->|chiamare| F["Docente, addetti al primo soccorso, 118/112; non decidi da solo"]
+    D -->|restare| G["Non lo lasci solo per cercare aiuto; ti metti alla sua altezza e gli parli"]
+    H["Perché la fretta è il pericolo"] -->|sposta un corpo prima di averlo guardato| I["Fa fare da soli quello che si fa in due; decide «non è niente» al posto di chi valuta"]
+
+Blocco 2 — Le tre domande, in ordine
+graph TD
+    A["Prima: è al sicuro dove si trova?"] -->|si guarda il posto, non l’alunno| B["Carrozzina non frenata, compagni che si alzano, oggetti a terra"]
+    B -->|regola| C["Sposta il pericolo, non la persona"]
+    C -->|eccezione| D["Solo se il pericolo è proprio lì e non si può allontanare: allora si chiede aiuto a voce"]
+    E["Seconda: risponde?"] -->|alla sua altezza, per nome| F["Se apre gli occhi, piange, parla, guarda: si va avanti"]
+    F -->|se non risponde| G["Niente terza domanda: si chiama subito e si segue la sequenza del modulo M2"]
+    H["Terza: che caduta è stata, e che cosa vedo?"] -->|chiede tempo, si fa senza toccare| I["Quattro segni di caduta importante: colpo a testa o schiena, dolore forte, arto che non muove come prima, sangue"]
+    I -->|ne basta uno| J["Nel dubbio la tratti come importante: non c’è un’altezza di riferimento"]
+    J -->|attenzione| K["Per un alunno che si muove a modo suo la domanda è: si muove come prima? E chi lo sa è chi lo vede ogni giorno"]
+
+Blocco 3 — Caduta importante e caduta lieve
+graph TD
+    A["Caduta importante"] -->|non spostare, chiamare soccorso, restare| B["Docente e addetti avvisati, evento riferito e annotato"]
+    C["Caduta lieve"] -->|stesse mani ferme| D["Non si rialza da solo; docente e addetti avvisati; evento riferito e annotato"]
+    D -->|unica riga che cambia| E["Non si chiama il soccorso, a meno che dopo compaia un segno"]
+    E -->|conseguenza pratica| F["Un solo comportamento, con una chiamata in più quando serve"]
+    G["«Non mi fa male»"] -->|si ascolta sempre| H["Ma accanto alla sua parola ci vanno i tuoi occhi"]
+    H -->|attenzione| I["Con poca sensibilità alle gambe il dolore può non arrivare: guardi posizione, movimento, segni sulla pelle, e riferisci anche se dice che sta bene"]
+
+Blocco 4 — Colpo alla testa
+graph TD
+    A["Regola in due parti"] -->|prima| B["Si interrompe ogni attività fisica"]
+    A -->|seconda| C["La persona va fatta valutare da un medico"]
+    C -->|tre «non fare» mentre aspetti| D["Non riprendere; non far girare il collo (ti metti tu dove ti vede); non forzare la posizione"]
+    D -->|e in caso di trauma| E["Non si usa la posizione laterale di sicurezza"]
+    F["Sette segni, in tre gruppi"] -->|ciò che dice o mostra| G["Vomito ripetuto; mal di testa che peggiora"]
+    F -->|com’è sveglio| H["Sonnolenza insolita; confusione; perdita di coscienza"]
+    F -->|ciò che vedi| I["Convulsioni; sangue da naso o orecchie"]
+    I -->|basta un segno| J["Non aspetti il secondo; e i segni possono comparire dopo, per questo la valutazione medica serve comunque"]
+    J -->|sonnolenza e confusione| K["Si riconoscono per confronto: tu dici «di solito mi risponde così, adesso no», non «è confuso»"]
+
+Blocco 5 — La telefonata e il tuo contributo unico
+graph TD
+    A["Quattro mosse"] -->|dove| B["Nome della scuola, plesso, via, punto preciso"]
+    A -->|che cosa| C["Una frase con il fatto"]
+    A -->|come sta| D["Se risponde e come respira"]
+    A -->|resto in linea| E["Non riagganci; segui le istruzioni; vivavoce e mani libere"]
+    E -->|errore tipico| F["Parlare troppo: rispondi alla domanda che ti fa, una frase, e aspetti la successiva"]
+    G["Il pezzo che solo tu puoi portare"] -->|come sta di solito| H["Al soccorritore serve il confronto: com’è adesso rispetto a stamattina"]
+    H -->|perché| I["Senza quel confronto un modo di parlare lento o un corpo che non si alza sembrano segni della caduta"]
+    I -->|come si dice| J["Tre frasi di vita quotidiana, senza diagnosi: «di solito parla lentamente ma capisce tutto», «non cammina da solo», «usa una carrozzina»"]
+    J -->|preparale prima| K["Tre frasi per ogni alunno che segui, pronte prima che servano"]
+
+Blocco 6 — Il tuo posto e i tuoi limiti
+graph TD
+    A["Cinque righe del tuo posto"] -->|prima| B["Metti al sicuro te e l’alunno: freni, carrozzina scostata, compagni lontani"]
+    A -->|seconda| C["Chiami o fai chiamare il soccorso: «fai chiamare» è la parola che conta"]
+    A -->|terza| D["Avvisi docente e addetti al primo soccorso: non resti solo a decidere"]
+    A -->|quarta| E["Non fai diagnosi: riferisci ciò che vedi"]
+    A -->|quinta| F["Nessun farmaco fuori dal piano scritto; e non rialzi da solo"]
+    G["Chi decide"] -->|sul piano sanitario| H["Il soccorso: operatore al telefono, poi soccorritori"]
+    G -->|a scuola| I["Docente e addetti coordinano; tu chiami, resti, riferisci"]
+    J["Riferimenti"] -->|d.lgs 81/2008| K["Gli addetti sono designati prima: chiedi chi sono il primo giorno, non mentre un alunno è a terra"]
+    J -->|art. 593 c.p.| L["Come minimo: si chiama e si resta"]
+    M["Il confine nell’altro senso"] -->|non fare meno| N["Non allontanarti perché «ci pensano gli altri», non tacere perché «non sono un medico»: ciò che hai visto lo hai visto solo tu"]
+
+Blocco 7 — Il tempo che sembra perso
+graph TD
+    A["Restare accanto: come"] -->|ti siedi alla sua altezza| B["Lo copri senza muoverlo; parli basso e lento"]
+    B -->|di’ le tre cose che sai| C["«Sono qui, non ti muovo, sta arrivando qualcuno»; mai «non è niente»"]
+    D["Che cosa stai facendo davvero"] -->|tieni fermo un corpo che non sai come sta| E["Tieni tranquillo un bambino: un bambino tranquillo si muove di meno"]
+    E -->|e osservi| F["Se cambia, se smette di rispondere, se vomita: sei lì e lo vedi per prima"]
+    G["La classe"] -->|il docente dice la verità con parole da bambini| H["Un adulto calmo seduto per terra spaventa meno di un adulto che tira su in fretta dicendo che non è successo niente"]
+
+Blocco 8 — Autonomia e sicurezza: il caso di Irene
+graph TD
+    A["Irene decide come farsi aiutare"] -->|non decide| B["Se un infortunio a scuola viene riferito: quello si riferisce sempre"]
+    B -->|quattro passi| C["Si ferma; le chiede dove fa male e aspetta"]
+    C -->|secondo| D["Non tocca, non muove, non verifica il polso: guarda e basta"]
+    D -->|terzo| E["Le dice la verità sulle regole: nessuno la tocca senza chiederlo, ma l’infortunio va riferito; avvisa, non chiede il permesso"]
+    E -->|quarto| F["Chiama docente e addetti; se c’è una ferita che sanguina, pressione diretta"]
+    G["Rispettare non vuol dire tacere"] -->|vuol dire| H["Dirle in faccia che cosa stai per fare, e perché"]
+    I["Limiti di sforzo"] -->|sono scritti nel PEI| J["Non indovini la misura: propone una pausa, dice alla docente ciò che vede, annota e riferisce"]
+    J -->|la frase giusta| K["Non «è troppo stanca per la palestra» ma «oggi, a metà attività, ho visto questo»"]
+
+Blocco 9 — Malore durante il movimento
+graph TD
+    A["Quattro gruppi di segni"] -->|capogiri, nausea, sudore| B["Metti al sicuro, evita la caduta, chiami il docente"]
+    A -->|respiro| C["Fatica a respirare, non parla, labbra bluastre: chiami subito"]
+    A -->|caldo| D["Luogo fresco, acqua a piccoli sorsi se è sveglio"]
+    A -->|non risponde| E["Chiami subito e segui la sequenza del modulo M2"]
+    E -->|parola chiave| F["Fermati: l’errore è voler finire"]
+    F -->|come accorgersene| G["Un occhio dove metti le mani, un occhio sulla sua faccia: colore, sudore, respiro, se smette di parlarti"]
+
+Blocco 10 — L’errore della troppa confidenza
+graph TD
+    A["Chiamare la famiglia prima del soccorso"] -->|errore| B["Nessuno ha chiamato docente e addetti; a un genitore lontano si chiede di decidere su ciò che non vede"]
+    A["Dare un farmaco fuori dal piano"] -->|errore| C["A scuola si dà solo dentro il piano scritto, e lo dà chi è indicato"]
+    C -->|conseguenza| D["L’esperienza non protegge: più conosci una famiglia, più ti viene naturale saltare la fila"]
+    E["Ordine giusto"] -->|prima| F["Chi è lì e può agire: docente, addetti, soccorso"]
+    F -->|poi| G["La famiglia, avvisata dalla scuola, che sa già che cosa è stato deciso"]
+
+Blocco 11 — Dopo: ausilio, spazio, persone, carta
+graph TD
+    A["L’ausilio"] -->|quattro controlli| B["Freni tutti e due; ruote dritte; cintura che chiude; pedane al loro posto"]
+    B -->|se qualcosa non va| C["Non si usa, si segnala; non lo raddrizzi tu e non decidi che «per oggi va bene»"]
+    D["Lo spazio"] -->|cerca la causa nelle cose, prima che nelle persone| E["Tappetino, pavimento bagnato, zaino nel passaggio; e le due cause invisibili: fretta e passaggio fatto da soli"]
+    E -->|la caduta è chiusa quando| F["Sai perché è successa e lo hai detto a chi può toglierne la causa"]
+    G["Le persone"] -->|da informare| H["Docente, dirigente, coordinatrice; famiglia attraverso la scuola"]
+    I["Il diario di bordo, sei voci lo stesso giorno"] -->|ora, luogo, attività| J["Che cosa ho visto; che cosa ho fatto; chi ho chiamato"]
+    J -->|regola| K["Fatti, non giudizi: niente «brutta caduta», niente «per fortuna niente di grave», niente scuse né difese"]
+
+Blocco 12 — Chiusura: tre gesti e tre parole
+graph TD
+    A["Primo gesto"] -->|mani ferme per un respiro prima di toccarlo| B["È il tempo per passare dall’istinto alla testa"]
+    C["Secondo gesto"] -->|le tre domande in ordine| D["Sicuro? Risponde? Che caduta è stata? Importante: non spostare, chiamare, restare. Lieve: non lo rialzi da solo, e lo riferisci comunque"]
+    E["Terzo gesto"] -->|una voce accanto a lui, bassa e calma, alla sua altezza| F["«Sono qui, non ti muovo, sta arrivando la maestra»"]
+    G["Perché la fretta è il pericolo"] -->|sposta prima di guardare| H["Fa da sola ciò che si fa in due; decide «non è niente» al posto di chi valuta"]
+    I["Le mani sul corpo"] -->|si provano in presenza| J["La scelta di fermarti puoi allenarla da stasera"]

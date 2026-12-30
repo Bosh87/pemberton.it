@@ -1,0 +1,79 @@
+Sezione M2-09 — Crisi epilettiche: cosa fare e quando chiamare
+
+Blocco 1 — Cosa fare durante una crisi con caduta e scosse
+graph TD
+    A[Primo gesto] -->|guarda l'orologio e di' l'ora ad alta voce| B[L'ora di inizio è il dato che tutti ti chiederanno]
+    B -->|senza ora di inizio non si può applicare la regola dei 5 minuti| B1[La paura deforma il tempo: un minuto sembra cinque]
+    A -->|secondo gesto| C[Fai spazio]
+    C -->|allontana oggetti pericolosi: banchi, sedie, zaini, palloni, carrelli| C1[Metti qualcosa di morbido sotto la testa: felpa, asciugamano piegato]
+    C1 -->|slaccia il colletto, togli gli occhiali| C2[Non toccare braccia e gambe]
+    A -->|terzo gesto| D[Gira la persona su un fianco appena le scosse si fermano]
+    D -->|come si fa lo impari in laboratorio| D1[Non bloccare le scosse]
+    D1 -->|non aprire la bocca| D2[Non mettere nulla in bocca]
+    D2 -->|non dare acqua, cibo o farmaci| D3[Non dare nulla per bocca finché non risponde bene]
+    A -->|quarto gesto| E[Fai avvisare il docente e l'addetto al primo soccorso]
+    E -->|chiama per nome una persona precisa| E1[Non gridare “qualcuno chiami”]
+    A -->|quinto gesto| F[Chiama il 118 o il 112 se si verifica uno dei cinque casi]
+    A -->|sesto gesto| G[Resta con la persona]
+    G -->|controlla il respiro appena le scosse si fermano| G1[Parla piano]
+    G1 -->|non dare nulla per bocca finché non risponde bene| G2[Non dare nulla per bocca finché non risponde bene]
+
+Blocco 2 — I cinque casi in cui si chiama il 118/112
+graph TD
+    A[Primo caso] -->|crisi oltre i 5 minuti| B[La regola dei 5 minuti è il riferimento principale]
+    A -->|secondo caso| C[Crisi che si ripetono]
+    C -->|ne finisce una e ne comincia un'altra| C1[Ne finisce una e ne comincia un'altra]
+    A -->|terzo caso| D[Prima crisi in chi non soffre di epilessia]
+    A -->|quarto caso| E[Recupero lento o respiro difficile]
+    E -->|le scosse sono passate, ma la persona non torna a rispondere| E1[Oppure respira male]
+    A -->|quinto caso| F[Ferite]
+    F -->|cadendo o durante le scosse si è fatta male| F1[Cadendo o durante le scosse si è fatta male]
+    A -->|regola generale| G[Non ogni crisi richiede l'ambulanza]
+    G -->|crisi breve, isolata, buon recupero, epilessia nota: la chiamata non è indispensabile| G1[Crisi breve, isolata, buon recupero, epilessia nota: la chiamata non è indispensabile]
+    G1 -->|ma a scuola non decidi a occhio: segui il piano scritto| G2[Ma a scuola non decidi a occhio: segui il piano scritto]
+    G2 -->|se hai un dubbio, chiami| G3[Se hai un dubbio, chiami]
+
+Blocco 3 — Il piano individuale per le crisi
+graph TD
+    A[Il piano individuale per le crisi] -->|cos'è| B[Documento scritto, firmato da famiglia, medici e scuola]
+    B -->|dice tre cose| C[Che cosa fare]
+    C -->|chi lo fa| C1[Chi lo fa]
+    C1 -->|quando chiamare il soccorso| C2[Quando chiamare il soccorso]
+    A -->|tre risposte da cercare nel piano| D[Che cosa faccio io?]
+    D -->|chi avviso e chi avvisa la famiglia?| D1[Chi avviso e chi avvisa la famiglia?]
+    D1 -->|quando si chiama il 118 o il 112?| D2[Quando si chiama il 118 o il 112?]
+    A -->|dove si conserva il farmaco di emergenza e chi vi accede| E[Stanza, armadietto, chiave]
+    A -->|se il piano e i cinque casi non coincidono| F[Vale il piano]
+    F -->|il piano è scritto per quell'alunno| F1[Il piano è scritto per quell'alunno]
+    A -->|alunno senza piano| G[Valgono i cinque casi]
+    G -->|in entrambi i casi, nel dubbio si chiama| G1[In entrambi i casi, nel dubbio si chiama]
+    A -->|il piano si legge prima, a settembre, con il docente| H[Non si scopre durante l'emergenza]
+
+Blocco 4 — Dopo la crisi: cosa fare
+graph TD
+    A[Dopo che le scosse si sono fermate] -->|primo controllo| B[La persona risponde?]
+    B -->|seconda domanda| C[Respira normalmente?]
+    C -->|se no a una delle due| D[Non è più una crisi da proteggere]
+    D -->|chiami il 118 o il 112 e inizi le compressioni| D1[Come studiato nel modulo M2]
+    C -->|se sì a entrambe| E[La persona è confusa e ha sonno]
+    E -->|primo gesto| F[Resta con lei, alla sua altezza]
+    A -->|secondo| G[Dille chi sei, dove si trova, che cosa è successo, con frasi brevi]
+    G -->|ripeti più volte, uguale| G1[Ripeti più volte, uguale]
+    A -->|terzo| H[Non farle domande a raffica]
+    A -->|quarto| I[Se vuole alzarsi, non trattenerla con la forza]
+    I -->|accompagnala, standole di fianco| I1[Accompagnala, standole di fianco]
+    A -->|quinto| J[Non darle nulla per bocca finché non risponde bene]
+    A -->|sesto| K[Lasciala riposare nel posto indicato dal piano]
+    A -->|riservatezza| L[Chiedi al docente di allontanare i compagni e di far mettere via i telefoni]
+    L -->|un video girato da un compagno può seguire la persona per anni| L1[Un video girato da un compagno può seguire la persona per anni]
+
+Blocco 5 — Errori da evitare durante e dopo la crisi
+graph TD
+    A[Errori durante la crisi] -->|primo| B[Bloccare braccia e gambe]
+    B -->|secondo| C[Aprire la bocca e metterci qualcosa]
+    C -->|terzo| D[Dare acqua, cibo o farmaci per bocca]
+    D -->|perché| E[Possono provocare lesioni a chi ha la crisi e a chi soccorre]
+    A -->|errori dopo la crisi| F[Mettere in piedi la persona mentre è ancora confusa]
+    F -->|secondo| G[Fare richieste a cui non può rispondere]
+    G -->|terzo| H[Mandarla da sola in bagno]
+    H -->|nessuno la vede pochi minuti dopo una crisi| H1[Nessuno la vede pochi minuti dopo una crisi]

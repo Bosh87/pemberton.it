@@ -1,0 +1,473 @@
+Blocco 1 — La scena dei lavandini e le tre domande
+graph TD
+    A["Luca, sette anni, seconda primaria, via dei Tigli"] -->|dopo la mensa ha il sugo sulle guance e sulle dita, e una macchia rossa sulla maglia| B["La maestra Lucia, che deve riportare la classe in aula, dice a Chiara di lavarlo e cambiarlo lei, perché è lì per lui"]
+    B -->|Chiara prende una salvietta e comincia a pulirgli il viso davanti ai lavandini del corridoio| C["I compagni passano in fila a un passo; Luca aspetta fermo, con le mani sul tavolino della carrozzina"]
+    C -->|sono mani che sanno tenere il cucchiaio, aprire l’astuccio, scegliere i colori| D["Adesso non fanno niente"]
+    D -->|nessuno, in questa situazione, sta facendo qualcosa di cattivo| E["La maestra ha una classe da portare al banco e Chiara vuole fare presto"]
+    E -->|eppure in pochi secondi sono successe tre cose che non vanno| F["Tre domande da tenere strette"]
+    F -->|prima| G["Che cosa tocca a Chiara?"]
+    F -->|seconda| H["Che cosa tocca al collaboratore scolastico?"]
+    F -->|terza| I["E che cosa tocca a Luca?"]
+    I -->|ce n’è una quarta, la più scomoda| J["Se oggi fa tutto Chiara, che cosa succede domani, e il giorno in cui Chiara non c’è?"]
+    J -->|non rispondere ancora| K["Prima ti do le parole e le regole, poi torniamo davanti a quei lavandini e rifacciamo la scena un gesto alla volta"]
+
+Blocco 2 — Che cosa sai fare quando chiudi l’incontro
+graph TD
+    A["Davanti a un bambino con la maglia sporca non vai più a istinto"] -->|sai fare cinque cose| B["Prima: guardi una situazione di igiene o di cura e separi due aiuti diversi"]
+    B -->|l’assistenza di base, che è aiuto materiale| C["E l’educazione all’autonomia, che è lavoro educativo"]
+    A -->|seconda| D["A una collega che ti dice «tanto ci sei tu» sai rispondere con le parole delle norme"]
+    D -->|e spiegare perché l’assistente collabora con il collaboratore scolastico e non lo sostituisce| E["Terza: quando accompagni un alunno ai servizi, o lo aiuti a sistemarsi, applichi le regole della dignità e del pudore senza doverci pensare"]
+    A -->|quarta| F["Sai preparare con i docenti l’elenco delle cose da concordare prima"]
+    F -->|chi accompagna, chi fa lo spostamento, con quale segnale ci si chiama, che cosa fa l’alunno da solo| G["Quinta: un fatto che riguarda l’igiene o il corpo dell’alunno lo riferisci alla persona giusta, e solo a lei"]
+    G -->|ci arriviamo in sette passaggi| H["Tre domande davanti a un lavandino; due espressioni da non confondere; le norme; sei gesti in due colonne; ciò che va scritto prima che serva; il pudore; la parte tua, con Luca e con Irene; la riservatezza"]
+    H -->|avvertenza| I["Qui non impari tecniche di pulizia o di cambio: non sono compiti tuoi"]
+    I -->|impari a stare al posto giusto| J["Che è più difficile"]
+
+Blocco 3 — Casa e scuola: da gesto d’affetto a servizio
+graph TD
+    A["A casa, quando un bambino si sporca, chi lo pulisce?"] -->|chi c’è: la mamma, il papà, la nonna, la sorella grande| B["Nessuno si chiede di chi è il compito: lo fa chi è più vicino, e va bene così"]
+    B -->|forse lo hai fatto mille volte anche tu, con un figlio, un nipote, un genitore anziano| C["È un gesto d’affetto, e viene naturale portarlo con sé al lavoro"]
+    D["A scuola però cambia una cosa sola, ed è grossa"] -->|quel gesto non è più un fatto di famiglia| E["È un servizio"]
+    E -->|e un servizio ha tre caratteristiche| F["Ha qualcuno che ne è incaricato"]
+    F -->|seconda| G["Ha qualcuno che lo organizza"]
+    G -->|terza| H["Deve funzionare tutti i giorni, anche quando la persona più affezionata è a casa con la febbre"]
+    I["Questo è il punto di partenza, e lo hai già incontrato"] -->|nel modulo M1 hai visto il confine del tuo ruolo| J["Accanto, non al posto: non fai al posto dell’alunno e non decidi al posto dell’équipe"]
+    J -->|in questo modulo hai visto che i passaggi di Luca dalla carrozzina si fanno in due| K["Come ha mostrato Federica, la fisioterapista"]
+    K -->|oggi quelle due regole entrano nel luogo più delicato della scuola| L["Il bagno, il lavandino, il cambio di una maglia"]
+    M["L’errore che fa quasi chiunque comincia"] -->|pensa: se mi tiro indietro, sembro una persona fredda| N["E allora fa tutto"]
+    N -->|ma sapere a chi tocca un gesto non è freddezza| O["È il contrario: è l’unico modo perché quel gesto ci sia sempre, fatto bene, da chi è preparato a farlo"]
+    O -->|quindi tieni il tuo affetto, e aggiungi una domanda| P["Questo, qui a scuola, di chi è?"]
+
+Blocco 4 — Le tre domande in pochi secondi
+graph TD
+    A["Con un bambino sporco davanti e una maestra che ha fretta"] -->|ti servono tre domande, sempre le stesse, sempre in quest’ordine| B["Prima: di chi è il compito?"]
+    B -->|non chi è più vicino, non chi è più gentile| C["Chi è incaricato di questo gesto"]
+    C -->|pulire un bambino, cambiarlo, aiutarlo ai servizi sono gesti che a scuola hanno un incaricato| D["Se non sai chi è, hai già trovato il primo problema da riferire"]
+    A -->|seconda| E["Come si fa con dignità?"]
+    E -->|dove siamo, chi ci sta guardando, che cosa ho detto all’alunno prima di toccarlo| F["Un gesto giusto fatto nel posto sbagliato diventa un’umiliazione"]
+    A -->|terza| G["Qual è la parte che spetta a te?"]
+    G -->|perché una parte tua c’è sempre, e non è quella che pensi| H["Non è la salvietta: è capire quale pezzo di quel gesto l’alunno può fare da solo, oggi, e metterlo in condizione di farlo"]
+    I["Proviamole sulla scena del dopo mensa"] -->|di chi è il compito di cambiare la maglia a Luca?| J["Non lo sappiamo ancora, ma la maestra Lucia lo ha assegnato a Chiara con una frase detta camminando"]
+    I -->|come si sta facendo, quanto a dignità?| K["Davanti ai lavandini del corridoio, con i compagni che passano"]
+    I -->|e la parte di Chiara?| L["Luca ha due mani che funzionano, e sono ferme sul tavolino"]
+    L -->|tre domande bastano a mostrare che cosa non torna| M["Non servono per giudicare qualcuno: servono per accorgersi"]
+    M -->|imparale a memoria, come un piccolo ritornello| N["Di chi è, come si fa, qual è la mia parte"]
+
+Blocco 5 — La frase chiave e che cosa protegge
+graph TD
+    A["Se dovessi tenere una frase sola di tutto questo incontro"] -->|quale sarebbe| B["L’assistente collabora, non sostituisce"]
+    B -->|collabora vuol dire che c’è, che porta qualcosa, che lavora insieme a un altro| C["Non sostituisce vuol dire che non prende il posto di chi ha quel compito"]
+    C -->|in questo caso, il collaboratore scolastico| D["Ripetila, perché ti servirà in corridoio, quando qualcuno ti dirà «tanto ci sei tu»"]
+    E["Questa frase si presta a essere capita male"] -->|non è un modo per tirarsi indietro| F["Non è la frase di chi incrocia le braccia e dice «non mi compete»"]
+    F -->|chi la usa così l’ha capita al contrario| G["Ragiona su che cosa protegge, questo confine"]
+    H["Protegge Luca"] -->|se il cambio lo fa la persona incaricata, formata per quel gesto| I["Luca ha qualcuno ogni giorno, il lunedì e il venerdì"]
+    I -->|quando tu sei in classe con lui e quando sei in un altro plesso| J["Quando sei in ferie, quando hai l’influenza, quando l’anno prossimo ti assegnano un altro alunno"]
+    J -->|se invece il cambio lo fai tu, per gentilezza| K["Luca ha qualcuno solo nelle ore in cui ci sei tu"]
+    K -->|e Luca ha dodici ore di assistenza la settimana| L["Nelle altre?"]
+    M["C’è poi una seconda cosa che il confine protegge"] -->|il tuo lavoro vero| N["Se passi il tempo a dare l’aiuto materiale, non fai quello per cui sei lì: l’autonomia e la comunicazione"]
+    N -->|nessuno si accorge della differenza, tranne Luca, fra qualche anno| O["Quindi la frase non serve a fare di meno"]
+    O -->|serve a far sì che ognuno faccia la sua parte| P["E che l’alunno le abbia tutte e due"]
+
+Blocco 6 — Assistenza di base e assistenza specialistica
+graph TD
+    A["Due espressioni che senti usare come se fossero la stessa cosa, e non lo sono"] -->|assistenza di base e assistenza specialistica| B["Sono le parole del modello nazionale del PEI, che hai conosciuto nel modulo M1"]
+    C["Assistenza di base"] -->|è aiuto materiale, non educativo| D["Materiale vuol dire che riguarda il fare concreto: l’igiene, gli spostamenti, la mensa"]
+    D -->|non educativo vuol dire che il suo scopo è che la cosa venga fatta, bene e con rispetto| E["Non che l’alunno impari a farla"]
+    E -->|la sentirai chiamare anche assistenza igienica| F["Spetta ai collaboratori scolastici"]
+    G["Assistenza specialistica"] -->|è quella per l’autonomia e la comunicazione, e si fa con azioni educative| H["È la tua"]
+    H -->|dentro ci sta una cosa che oggi ci interessa molto| I["L’educazione all’autonomia, cioè la cura di sé e la mensa"]
+    J["Hai notato? La mensa compare in tutte e due le colonne"] -->|e anche la cura della persona| K["Non è un errore: è il cuore della questione"]
+    K -->|lo stesso momento della giornata contiene due lavori diversi| L["Prendi il lavarsi le mani"]
+    L -->|che le mani di Luca alla fine siano pulite| M["È aiuto materiale"]
+    L -->|che Luca impari ad aprire il rubinetto e a lavarsele| N["È educazione all’autonomia"]
+    N -->|stesso lavandino, due compiti, due persone| O["Ecco perché non puoi usare le due espressioni come sinonimi"]
+    O -->|se dici a un genitore che fai l’assistenza di base, gli stai dicendo una cosa non vera sul tuo incarico| P["E se in una riunione qualcuno dice che l’assistente fa l’assistenza igienica, sta mescolando due colonne"]
+    P -->|impara a dire la tua con le parole giuste| Q["Io faccio l’assistenza specialistica, per l’autonomia e la comunicazione"]
+
+Blocco 7 — La terza voce: esigenze sanitarie
+graph TD
+    A["C’è una terza voce, e conviene conoscerla per non fare confusione"] -->|nel PEI le esigenze sanitarie sono scritte a parte| B["L’esempio più chiaro sono i farmaci a scuola, che seguono soltanto il piano autorizzato da famiglia, medici e scuola"]
+    B -->|non è assistenza di base e non è assistenza specialistica| C["È un’altra riga, con le sue regole, che hai visto nel modulo M2"]
+    C -->|quindi le voci sono tre| D["L’aiuto materiale"]
+    D -->|seconda| E["Il lavoro educativo sull’autonomia e sulla comunicazione"]
+    E -->|terza| F["Le esigenze sanitarie"]
+
+Blocco 8 — Chiara scopre il PEI
+graph TD
+    A["Il giorno dopo la scena della mensa Chiara chiede al maestro Paolo di rileggere con lei la parte del PEI di Luca che parla di assistenza"] -->|cerca il suo nome| B["Lo trova accanto alle sue ore, e accanto a parole come autonomia negli spostamenti, autonomia nella cura di sé, comunicazione con i compagni"]
+    B -->|poi cerca la parola «cambio»| C["Dove pensi che sia? Non è sotto il suo nome"]
+    C -->|è nella riga dell’assistenza igienica e di base, dove sono indicati i collaboratori scolastici| D["Da settembre era convinta che fare tutto fosse il suo incarico"]
+    D -->|nessuno glielo aveva mai detto: lo aveva dedotto dal fatto che era sempre lì| E["Questo ti insegna un gesto molto pratico"]
+    E -->|quando cominci a lavorare con un alunno, non chiedere in corridoio «che cosa devo fare»| F["Chiedi al docente di sostegno di mostrarti che cosa è scritto: quali ore, quale tipo di assistenza, a chi è affidata quella igienica"]
+    F -->|lo fai una volta, a inizio anno, e ti risparmi mesi di malintesi| G["Se poi una riga manca, o non è chiara, non la riempi tu: lo fai presente, e il gruppo di lavoro la sistema"]
+
+Blocco 9 — Il decreto 66/2017, articolo 3
+graph TD
+    A["Da dove viene questa divisione?"] -->|da una legge| B["Il decreto legislativo 66 del 2017, quello sull’inclusione scolastica, che hai incontrato nel modulo M1"]
+    B -->|all’articolo 3 mette in fila chi fa che cosa| C["Primo pezzo: lo Stato assegna alle scuole i collaboratori scolastici anche per i compiti di assistenza previsti dal loro profilo"]
+    C -->|fermati sulla parola «anche»| D["Vuol dire che l’assistenza agli alunni con disabilità non è un favore che il collaboratore fa quando ha tempo: è una delle ragioni per cui quella persona è assegnata alla scuola"]
+    B -->|secondo pezzo| E["Lo Stato li assegna tenendo conto del genere degli alunni"]
+    E -->|ci torniamo quando parliamo di pudore| F["La legge stessa sa che ad aiutare ai servizi una bambina o un ragazzo non può essere una persona qualunque"]
+    B -->|terzo pezzo, quello che riguarda te| G["Gli enti locali assicurano l’assistenza di loro competenza, che è la tua, quella per l’autonomia e la comunicazione"]
+    G -->|e la legge aggiunge una formula precisa| H["«Ferme restando le diverse competenze dei collaboratori scolastici»"]
+    H -->|che cosa vuol dire «ferme restando»| I["Che il tuo arrivo non sposta niente"]
+    I -->|quando in una scuola entra un assistente, i compiti del collaboratore scolastico restano dove erano| J["Non passano a te, nemmeno in parte, nemmeno per comodità"]
+    J -->|la legge usa proprio la parola «diverse»| K["Sono competenze diverse, non la stessa cosa fatta da due persone"]
+    K -->|quando senti dire «da quando c’è l’assistente al bagno pensa lei»| L["Sai che quella frase dice il contrario di ciò che dice la norma"]
+    L -->|e sai anche dove andarla a leggere| M["Fine"]
+
+Blocco 10 — Il contratto nazionale della scuola
+graph TD
+    A["E il collaboratore scolastico, lo sa che questo compito è suo?"] -->|lo sa, perché sta scritto nel suo contratto| B["Il contratto nazionale della scuola descrive il profilo del collaboratore scolastico"]
+    B -->|c’è una frase da conoscere quasi a memoria| C["Il collaboratore presta ausilio materiale non specialistico agli alunni con disabilità"]
+    C -->|e dice dove| D["Nell’accesso alla scuola, cioè all’ingresso; negli spostamenti dentro la scuola; nell’uscita"]
+    D -->|e poi le parole che contano per noi oggi| E["Nell’uso dei servizi igienici e nella cura dell’igiene personale"]
+    F["Rileggiamola insieme, lentamente"] -->|ausilio materiale| G["È l’aiuto concreto, quello delle mani"]
+    F -->|non specialistico| H["È la parola che lo distingue dal tuo, che invece specialistico lo è"]
+    F -->|e l’elenco finale non lascia dubbi| I["I servizi igienici e l’igiene personale ci sono, nero su bianco"]
+    J["Fai attenzione a una cosa, perché qui si sbaglia in un altro modo"] -->|non specialistico non vuol dire di poco valore| K["Vuol dire un’altra competenza"]
+    K -->|il signor Gino, a via dei Tigli, questo lavoro lo conosce bene| L["Sa in quale bagno c’è più spazio; sa a che ora i corridoi sono vuoti; sa come muoversi con un bambino senza metterlo in imbarazzo"]
+    L -->|è un lavoro di cura, e si impara facendolo con attenzione| M["Chi lo tratta come una cosa da niente sbaglia due volte: verso il collega e verso l’alunno"]
+    N["Le due norme, messe una accanto all’altra, dicono la stessa cosa da due lati"] -->|il decreto dice che le competenze sono diverse| O["Il contratto dice quali sono quelle del collaboratore"]
+    O -->|in mezzo, come sintesi, sta la nostra frase| P["L’assistente collabora, non sostituisce"]
+
+Blocco 11 — Come rispondere a una collega: le tre frasi
+graph TD
+    A["Una docente supplente, arrivata da pochi giorni, ti dice: «Scusa, ma all’igiene di Luca non pensi tu?»"] -->|hai tre strade| B["La prima: dici sì, per non discutere"]
+    B -->|la seconda| C["Dici «non è compito mio», e te ne vai"]
+    C -->|la terza è quella giusta, e ha tre frasi| D["Prima frase, il fatto: l’igiene personale e l’uso dei servizi sono assistenza di base, e il contratto della scuola li affida al collaboratore scolastico"]
+    D -->|seconda frase, la ragione| E["Le competenze sono diverse per legge, e restano tali anche quando in classe c’è un assistente"]
+    E -->|terza frase, la tua parte| F["Io lavoro sull’autonomia di Luca, quindi sulle cose che al lavandino e ai servizi può imparare a fare da solo; e per quello ci sono"]
+    G["Senti la differenza con «non è compito mio»"] -->|quella frase chiude una porta| H["Queste tre ne aprono una: dicono chi chiamare, e dicono che cosa fai tu"]
+    H -->|la collega non resta con un problema in mano| I["Resta con un nome e con un’offerta"]
+    J["Conta anche il modo"] -->|non davanti all’alunno| K["Non a voce alta in corridoio"]
+    K -->|e mai con il tono di chi recita un regolamento| L["Lo dici come si dà un’informazione utile, perché lo è: quella docente, fra una settimana, potrebbe avere bisogno di sapere chi chiamare"]
+    M["Allenati adesso"] -->|di’ le tre frasi a voce alta, con parole tue| N["Di chi è il compito, perché, qual è la tua parte"]
+    N -->|se le hai pronte, in corridoio non dovrai scegliere fra il sì e il no| O["Fine"]
+
+Blocco 12 — Sei gesti in due colonne
+graph TD
+    A["Immagina un foglio diviso in due colonne"] -->|a sinistra il collaboratore scolastico, a destra l’assistente| B["Sei gesti, uno alla volta, da mettere nella colonna giusta"]
+    B -->|primo: accompagnare l’alunno ai servizi e aiutarlo materialmente| C["A sinistra: è ausilio materiale nell’uso dei servizi igienici"]
+    B -->|secondo: insegnare all’alunno a chiedere di andare in bagno, con una parola, un gesto, un’immagine| D["A destra: è comunicazione ed è autonomia, il tuo campo"]
+    B -->|terzo: pulire e cambiare quando serve| E["A sinistra: è igiene personale"]
+    B -->|quarto: far fare all’alunno i passaggi che sa fare, come aprire il rubinetto, asciugarsi, sistemarsi la maglia| F["A destra: è educazione all’autonomia"]
+    B -->|quinto: aiutare a svestirsi e a rivestirsi| G["A sinistra"]
+    B -->|sesto: curare lo spostamento con gli ausili e con le tecniche previste per quell’alunno| H["A destra: l’uso corretto degli ausili per la mobilità sta nel tuo profilo"]
+    I["Guarda il foglio adesso"] -->|a sinistra ci sono tre gesti che finiscono quando la cosa è fatta| J["Accompagnato, pulito, rivestito"]
+    I -->|a destra ce ne sono tre che finiscono quando l’alunno ha fatto o imparato qualcosa| K["Ha chiesto, ha fatto da sé, si è spostato in sicurezza"]
+    K -->|è la stessa differenza di prima, fra materiale ed educativo| L["Solo che ora ha le facce di due persone"]
+    M["Nota che nessuna delle due colonne è vuota"] -->|ai servizi un compito ce l’hai anche tu, eccome| N["Solo che non è quello che ti chiedono in corridoio"]
+    N -->|la prossima volta che senti la parola «bagno», non pensare «ci vado o non ci vado»| O["Pensa: quale dei sei gesti serve adesso, e in quale colonna sta"]
+
+Blocco 13 — Il passaggio carrozzina-water: in due
+graph TD
+    A["Fra le due colonne c’è una riga che non sta né di qua né di là"] -->|è il passaggio dalla carrozzina al water| B["A chi tocca? A tutti e due, insieme"]
+    B -->|e non per cortesia: perché quel passaggio, da soli, non si fa| C["Lo hai visto parlando dei trasferimenti: i passaggi di Luca si fanno in due, come ha mostrato Federica"]
+    C -->|a via dei Tigli non c’è un sollevatore| D["Quindi le persone devono essere due, e devono sapere tutte e due che cosa fanno"]
+    E["Guarda che cosa porta ciascuno in quel momento"] -->|Chiara porta ciò che ha imparato sulla mobilità di Luca| F["Come si accosta la carrozzina, quando si mettono i freni, che cosa Luca riesce a fare con le braccia, quanto tempo gli serve"]
+    E -->|il signor Gino porta l’aiuto materiale e la conoscenza del posto| G["Quale bagno ha lo spazio per girare, che cosa serve avere a portata di mano, a che ora non passa nessuno"]
+    G -->|ecco che cosa vuol dire collaborare| H["Mettere insieme due competenze: non vuol dire scambiarsele"]
+    H -->|Chiara non diventa il collaboratore quando lui è occupato| I["E il signor Gino non decide la tecnica dello spostamento, che è quella indicata da Federica"]
+    J["E dopo il passaggio?"] -->|ognuno torna nella sua colonna| K["Il signor Gino resta per l’aiuto materiale"]
+    K -->|Chiara fa quello che è stato concordato per Luca| L["Esce, aspetta fuori dalla porta, e rientra per il passaggio di ritorno"]
+    L -->|questo è il punto in cui ti serve più preparazione, non meno| M["Il gesto lo proverai in laboratorio e in tirocinio, con il formatore"]
+    M -->|qui porta via l’idea| N["In due, come previsto, mai improvvisando"]
+
+Blocco 14 — La scena del lavandino rifatta, passo per passo
+graph TD
+    A["La maestra Lucia è appena passata e ha detto: «Lavalo e cambialo tu»"] -->|primo passo| B["Chiara non lascia Luca dov’è, sporco, ad aspettare"]
+    B -->|e non dice davanti a lui «non è compito mio»| C["Perché Luca capisce tutto, e sentirsi discutere come un problema da assegnare è peggio della macchia"]
+    C -->|alla maestra fa solo un cenno: «Ci vediamo in classe»| D["Secondo passo: una frase neutra a Luca"]
+    D -->|«Andiamo a darci una sistemata»| E["Niente «sei tutto sporco», niente «guarda come ti sei ridotto»"]
+    E -->|e ci si sposta dal passaggio, verso il lavandino più riparato| F["Terzo passo, ed è il centro: mani e viso di chi sono?"]
+    F -->|sono la parte di Luca| G["Chiara accosta la carrozzina al lavandino, di fianco, alla distanza a cui lui arriva"]
+    G -->|il rubinetto è a leva, e Luca la leva la sa spingere| H["Apre l’acqua; si bagna le mani, se le passa sul viso"]
+    H -->|ci mette il suo tempo, perché si muove lentamente, e un po’ d’acqua finisce sul tavolino| I["Chiara porge l’asciugamano e aspetta: non strofina lei, non dice «faccio prima io»"]
+    I -->|se resta un po’ di sugo vicino all’orecchio, glielo indica, e lui ripassa| J["Quarto passo: dare il nome giusto a ciò che è successo"]
+    J -->|questo non è aiuto materiale| K["È educazione all’autonomia nella cura di sé"]
+    K -->|è il lavoro di Chiara, e lo ha fatto lei, senza chiamare nessuno| L["La prima metà della richiesta della maestra, «lavalo», aveva una risposta dentro il ruolo"]
+    L -->|bastava cambiare il soggetto| M["Non lo lavo io, si lava lui, con me accanto"]
+    N["Resta la maglia, con la sua macchia rossa"] -->|qui la domanda cambia risposta| O["Di chi è il compito di cambiare un bambino? È aiuto materiale, igiene personale: è del collaboratore scolastico"]
+    O -->|quindi Chiara non apre lo zaino di Luca in corridoio| P["Avvisa il signor Gino, e lo fa nel modo concordato"]
+    P -->|il signor Gino arriva; il cambio avviene in un posto riparato, con la porta chiusa, non davanti ai lavandini| Q["E anche lì c’è un pezzo per Luca: sceglie fra le maglie di ricambio, infila da solo ciò che riesce, spinge un braccio nella manica"]
+    Q -->|il signor Gino aiuta dove serve| R["La scena però non finisce quando la maglia è pulita"]
+    S["C’è un dopo, ed è la parte che chi comincia salta sempre"] -->|Chiara riferisce alla maestra Lucia| T["Non per lamentarsi: per chiudere il cerchio"]
+    T -->|le dice che cosa è successo e come è andata| U["Perché la maestra, in buona fede, aveva dato un’indicazione che non spettava a lei dare"]
+    V["E se il collaboratore non c’è?"] -->|se quel giorno il signor Gino è nell’altro plesso e la signora Rosa è occupata all’ingresso| W["Chiara non lascia solo Luca: resta con lui, lo mette al riparo dagli sguardi e fa avvisare la maestra, che chiama chi deve esserci"]
+    W -->|se poi succede spesso, non è più un imprevisto: è un problema di organizzazione| X["Chiara lo dice alla dottoressa Valeri, la coordinatrice, e attraverso di lei la questione arriva alla dirigente, la dottoressa Ferrara"]
+    X -->|tre mosse, in quest’ordine| Y["Chiami chi deve esserci, lasci a Luca il suo pezzo, e dopo riferisci"]
+
+Blocco 15 — Il sì di troppo: fatto male
+graph TD
+    A["La maestra dice «lavalo e cambialo tu», e Chiara risponde: «Sì, ci penso io»"] -->|in una settimana è diventata un’abitudine| B["La pulizia, il cambio, l’accompagnamento ai servizi: tutto lei, sempre da sola"]
+    B -->|per tutti, nel plesso, diventa il compito di Chiara| C["Nessuno chiama più il collaboratore"]
+    C -->|Luca smette di fare anche i gesti che sa fare| D["Perché aprire il rubinetto, se arriva lei con la salvietta?"]
+    D -->|e la maestra Lucia, in buona fede, comincia a contare su di lei per tutto| E["Poi arriva un martedì in cui Chiara è assente"]
+    E -->|che cosa succede a Luca quel giorno?| F["Nessuno sa come muoversi: nessuno sa dov’è il ricambio, quale bagno usa, come si fa"]
+    F -->|e c’è un punto ancora più serio| G["Con quel sì Chiara ha promesso una cosa che non dipendeva da lei"]
+    G -->|l’organizzazione della scuola non era sua da cambiare| H["Fatto bene"]
+
+Blocco 16 — Il sì di troppo: fatto bene
+graph TD
+    A["La scena risolta, con una frase vera detta alla maestra, in classe, a voce bassa"] -->|«Per mani e viso ci lavoro io con Luca; per il cambio chiamo il signor Gino, come da accordo»| B["È una frase che non rifiuta niente"]
+    B -->|dice chi fa che cosa| C["E la maestra sa che Luca è coperto"]
+    C -->|un solo richiamo: se servono i servizi, il passaggio dalla carrozzina avviene in due| D["Come hai visto parlando dei trasferimenti"]
+    D -->|fra le due versioni non cambia l’affetto| E["Cambia chi resta accanto a Luca il giorno in cui tu non ci sei"]
+
+Blocco 17 — Le due domande di Davide
+graph TD
+    A["Sono passate due settimane: aula vuota, fine giornata, Chiara sistema lo zaino di Luca"] -->|c’è Davide, il collega con dieci anni di servizio| B["«Sai che con Luca ormai faccio tutto io? Cambio, bagno, tutto. Tanto ci sono io»"]
+    B -->|«La maestra è contenta. E tu sei contenta?»| C["«Sì. Cioè, sono stanca, ma almeno Luca non aspetta»"]
+    C -->|«Ti faccio due domande, e non devi rispondermi subito»| D["Prima: il giorno in cui sei in malattia, chi lo fa?"]
+    D -->|«Non lo so. Il signor Gino, credo»| E["«E il signor Gino sa dov’è il ricambio, che bagno usate, come fate il passaggio?»"]
+    E -->|«No. Non lo chiamo più da due settimane»| F["Seconda: che cosa fa ancora Luca da solo, al lavandino?"]
+    F -->|«Niente. Faccio prima io»| G["Chiara si ferma con lo zaino in mano"]
+    G -->|non sa rispondere a nessuna delle due domande, e capisce da sola perché| H["In due settimane ha tolto a Luca due cose insieme"]
+    H -->|gli ha tolto la persona incaricata, che ora non conosce più le sue abitudini| I["E gli ha tolto i gesti che sapeva fare"]
+    I -->|lo ha fatto per affetto, e la maestra l’ha ringraziata| J["Davide non la rimprovera: le dice che c’è un solo modo per uscirne"]
+    J -->|non aggiustarla da soli| K["Il giorno dopo ne parlano con la dottoressa Valeri, la coordinatrice, che porta la questione alla dirigente"]
+    K -->|tieni in tasca le due domande di Davide| L["Chi lo fa quando non ci sono? Che cosa fa ancora lui da solo?"]
+    L -->|se una delle due risposte è «nessuno», oppure «niente»| M["Hai detto un sì di troppo"]
+
+Blocco 18 — L’accordo: le otto voci
+graph TD
+    A["Che cosa c’è dentro «nel modo concordato», «come da accordo»"] -->|otto voci| B["Prima voce: chi accompagna"]
+    B -->|non il collaboratore in generale: un nome| C["Per Luca, il signor Gino"]
+    C -->|e subito dopo un secondo nome, il sostituto| D["La signora Rosa, quando lui è nell’altro plesso"]
+    D -->|senza il sostituto l’accordo vale solo nei giorni fortunati| E["Seconda voce: chi fa il passaggio dalla carrozzina, e con quali ausili"]
+    E -->|per Luca sono due persone, il collaboratore e Chiara, con la tecnica che Federica ha mostrato a tutti e due| F["La tecnica non la decidete voi, e non si cambia perché oggi c’è fretta"]
+    F -->|terza voce: quale bagno| G["Sembra ovvio, e non lo è: deve essere quello accessibile, dove la carrozzina entra e gira"]
+    G -->|e deve essere sempre lo stesso| H["Perché in un posto che conosce un bambino collabora meglio e si vergogna meno"]
+    H -->|quarta voce, la più delicata: chi resta dentro e chi resta fuori dalla porta| I["Perché va deciso prima? Perché se lo decidi sul momento lo decidi con il bambino lì, che ascolta due adulti discutere su chi deve restare a guardarlo"]
+    I -->|deciso prima, nessuno ne parla più: finito il passaggio, chi non serve esce, senza una parola| J["Per Luca l’accordo dice che dopo il passaggio Chiara aspetta fuori, e rientra per il ritorno in carrozzina"]
+    J -->|per un altro alunno potrebbe essere diverso, e andrebbe bene lo stesso, purché sia scritto| K["Le prime quattro voci rispondono a una domanda sola: chi c’è, e dove"]
+    K -->|sono le più semplici da scrivere, e sono quelle che mancano più spesso| L["Le altre quattro voci rispondono a una domanda diversa: come si fa perché tutto succeda senza rumore"]
+    L -->|quinta voce: come l’alunno fa capire il bisogno senza dirlo davanti a tutti| M["Luca parla, ma lentamente, e dire «devo andare in bagno» in mezzo a una lezione gli costa due volte"]
+    M -->|serve un segnale suo: un cartoncino che gira sul tavolino, oppure una parola qualunque decisa insieme a lui| N["Insegnargli a usarlo è compito tuo: è comunicazione ed è autonomia"]
+    N -->|sesta voce: che cosa fa da solo| O["Va scritto, gesto per gesto: Luca apre il rubinetto a leva; Luca si asciuga le mani; Luca si tira giù la maglia"]
+    O -->|se non è scritto, il primo adulto che ha fretta lo farà al posto suo| P["Settima voce: dove sta il ricambio"]
+    P -->|un posto fisso, che conoscono il signor Gino, la signora Rosa e la maestra| Q["Non in fondo allo zaino, dove per trovarlo bisogna svuotare tutto davanti alla classe"]
+    Q -->|ottava voce: chi avvisa la famiglia| R["Se Luca torna a casa con una maglia diversa, la signora Anna deve saperlo da qualcuno"]
+    R -->|da chi? Dalla scuola: dalla maestra Lucia, con le parole che sceglie lei| S["Non da te al cancello, anche se la mamma di Luca ti saluta ogni giorno e ti chiederebbe volentieri com’è andata"]
+    S -->|tu riferisci alla maestra, e la maestra parla con la famiglia| T["Rimettile in fila, tutte e otto"]
+    T -->|chi accompagna| U["Chi fa il passaggio"]
+    U -->|quale bagno| V["Chi resta dentro"]
+    V -->|quale segnale| W["Che cosa fa da solo"]
+    W -->|dove sta il ricambio| X["Chi avvisa la famiglia"]
+    X -->|se arrivi in una scuola e nessuno sa rispondere a queste otto domande| Y["Non improvvisare le risposte: segnala che mancano"]
+
+Blocco 19 — Dove si mette l’accordo
+graph TD
+    A["Dove si mettono le otto voci? Su un foglio attaccato alla porta del bagno?"] -->|no| B["Hanno un posto preciso, e conoscerlo ti evita di costruire accordi privati che non valgono niente"]
+    B -->|primo: stanno nel PEI| C["Il piano educativo individualizzato indica l’assistenza igienica e di base, e indica le risorse per l’assistenza specialistica"]
+    C -->|nel modello nazionale è la sezione 9| D["Lì trovi l’orario della settimana, le ore in cui sei presente tu e il tipo di assistenza"]
+    D -->|e chi decide il PEI?| E["Il gruppo di lavoro operativo per l’inclusione, il GLO: i docenti, la famiglia, i professionisti dell’azienda sanitaria, e anche tu, come figura che lavora con l’alunno"]
+    E -->|quindi l’accordo non lo scrivi tu| F["Tu porti ciò che hai osservato: Luca apre il rubinetto da solo, a Luca serve un segnale"]
+    F -->|il gruppo decide| G["Secondo: l’organizzazione è della dirigente"]
+    G -->|quale collaboratore accompagna Luca, chi lo sostituisce, in quali turni| H["Lo dispone la dottoressa Ferrara, non la maestra e non tu"]
+    H -->|ecco perché la frase «lavalo e cambialo tu», detta in corridoio, non poteva funzionare| I["La maestra Lucia stava assegnando un compito che non era suo da assegnare"]
+    I -->|non per cattiva volontà: perché nessuno aveva ancora scritto niente| J["Terzo: con la famiglia parla la scuola"]
+    J -->|tu non prendi accordi con la signora Anna su come organizzare il bagno di suo figlio| K["Vedi che cosa cambia? Un accordo detto in corridoio dura finché qualcuno se lo ricorda"]
+    K -->|uno scritto vale anche per la supplente, per il sostituto, per chi arriva a gennaio| L["Il tuo contributo qui non è decidere"]
+    L -->|è far sì che la domanda arrivi nel posto giusto, prima che serva| M["Fine"]
+
+Blocco 20 — Come nasce un accordo
+graph TD
+    A["Via dei Tigli, un pomeriggio dopo le lezioni"] -->|Chiara e il signor Gino preparano una proposta per Luca, da portare alla maestra Lucia| B["«Gino, la prima cosa: come ti chiamo senza che la classe capisca?»"]
+    B -->|«Non dalla porta, per carità. Io a quell’ora sono al tavolo in fondo al corridoio. Tu appendi il cartellino verde alla maniglia dell’aula. Io lo vedo e vengo»| C["«Il ricambio dove lo teniamo?»"]
+    C -->|«Nello zaino si vede. Nell’armadietto del bagno grande, in una sacca qualunque. La chiave ce l’ho io, e ne do una copia a Rosa»| D["«Per il passaggio dalla carrozzina resta quello che Federica ha mostrato a tutti e due. Dopo io esco, aspetto fuori e rientro per il ritorno»"]
+    D -->|«Ti va?» «Mi va. Dimmi però che cosa lascio fare a lui, perché io per abitudine faccio tutto»| E["«Il rubinetto lo apre da solo, è a leva. Si asciuga da solo. La maglia se la tira giù lui, ci mette un po’»"]
+    E -->|«Allora aspetto. Basta saperlo»| F["Hai sentito che cosa è successo?"]
+    F -->|nessuno dei due ha insegnato all’altro il suo mestiere| G["Il signor Gino sapeva dov’è lo spazio, a che ora il corridoio è libero, chi tiene le chiavi"]
+    G -->|Chiara sapeva che cosa Luca riesce a fare e quanto tempo gli serve| H["E sulla tecnica del passaggio nessuno dei due ha inventato niente: vale ciò che ha indicato la fisioterapista"]
+    H -->|poi il foglio va alla maestra Lucia, e da lei al gruppo di lavoro| I["Quindi collaborare non vuol dire dividersi a metà lo stesso compito"]
+    I -->|vuol dire mettere insieme due competenze, senza scambiarsele| J["Fine"]
+
+Blocco 21 — Dignità e pudore: le regole
+graph TD
+    A["Prova a ricordare l’ultima volta che hai provato imbarazzo per il tuo corpo davanti a qualcuno"] -->|una visita medica, uno spogliatoio| B["Un bambino con disabilità quell’imbarazzo lo incontra più volte al giorno"]
+    B -->|e spesso gli adulti intorno si comportano come se non lo provasse| C["Lo prova"]
+    C -->|le regole del pudore sono semplici, e te le do come regole, non come consigli| D["Prima regola: porta chiusa"]
+    D -->|sempre: anche per un minuto, anche se il corridoio sembra vuoto, anche se è più comodo tenerla accostata per sentire se chiamano| E["Seconda regola: dentro solo chi serve"]
+    E -->|due adulti per il passaggio, se il passaggio è in due| F["Poi chi ha finito la sua parte esce"]
+    F -->|terza regola: mai davanti ai compagni| G["Non il cambio, non la pulizia, e nemmeno il discorso"]
+    G -->|dire ad alta voce in classe «dobbiamo andare a cambiarci» è già averlo fatto davanti a tutti| H["Quarta regola: si chiede il permesso, e si dice prima ogni gesto"]
+    H -->|«Adesso ti aiuto con la maglia»; «Adesso metto i freni»; «Posso?»| I["Su quest’ultima fermati, perché sembra una formalità"]
+    I -->|Luca ha sette anni e capisce tutto| J["Se un adulto gli mette le mani addosso senza una parola, impara che il suo corpo è una cosa di cui dispongono gli altri"]
+    J -->|se ogni gesto viene annunciato, impara il contrario| K["Che il corpo è suo, e che chi lo tocca deve dirglielo"]
+    K -->|è una lezione che gli servirà ben oltre il bagno della scuola| L["Anche quando entri solo per il passaggio, la voce la porti tu: una frase prima di ogni gesto"]
+    M["Le altre regole riguardano te: la voce, la faccia, le mani"] -->|si parla a lui, non di lui sopra la sua testa| N["Due adulti che si dicono «passami quello», «tienilo lì» parlano come davanti a un oggetto"]
+    N -->|si dice: «Luca, adesso ci giriamo»| O["Poi: nessun commento"]
+    O -->|né sugli odori, né sul corpo, né sui tempi| P["Nemmeno quelli affettuosi, nemmeno la battuta per sdrammatizzare: un bambino non dimentica la smorfia di un adulto"]
+    P -->|poi: nessuna fretta mostrata| Q["La fretta puoi averla, la campanella suona per tutti; ma non la fai vedere: niente sospiri, niente occhiate all’orologio"]
+    Q -->|e niente telefono in mano, finché sei lì| R["Ancora: si copre ciò che si può coprire"]
+    R -->|sono attenzioni che non costano tempo, e dicono all’alunno che qualcuno ha pensato a lui| S["E poi c’è il genere"]
+    S -->|ricordi le parole del decreto? «Tenendo conto del genere»| T["La traduzione pratica è questa: quando è possibile, aiuta una persona dello stesso genere dell’alunno"]
+    T -->|per una ragazza delle superiori è una questione seria, e chi organizza deve saperlo| U["Tu non lo decidi, ma se vedi che non è stato considerato lo fai presente"]
+    U -->|l’ultima regola non ha eccezioni| V["Mai fotografie"]
+    V -->|per nessun motivo: non per mostrare alla mamma che è tutto a posto, non per documentare un arrossamento, non per ricordarti come era sistemato un ausilio| W["In quel luogo il telefono non esce dalla tasca"]
+    W -->|se c’è qualcosa da far sapere, lo descrivi a parole a chi di dovere| X["Rileggi queste regole mettendoti al posto suo: scoprirai che non ce n’è una che non vorresti per te"]
+
+Blocco 22 — Il momento difficile in classe
+graph TD
+    A["È metà mattina, la maestra Lucia sta spiegando; Chiara si accorge che Luca si è bagnato"] -->|le sale il cuore in gola: vuole risolvere subito, per lui| B["Va alla porta, la apre e chiama verso il corridoio, ad alta voce: «Gino, vieni, Luca si è bagnato!»"]
+    B -->|tutta la classe si gira; chi non aveva visto niente adesso sa| C["Luca diventa rosso e fissa il tavolino"]
+    C -->|nella sostanza Chiara ha fatto la cosa giusta, cioè chiamare la persona incaricata| D["Ma l’ha fatta nel modo che Luca ricorderà per anni"]
+    E["Fatto bene: stessa mattina, stessa scoperta"] -->|Chiara respira| F["Si china e dice a Luca, a voce normale, una frase neutra: «Andiamo un attimo fuori»"]
+    F -->|uscendo appende il cartellino alla maniglia, il segnale concordato con il signor Gino| G["La maestra Lucia, che conosce l’accordo, continua a spiegare senza voltarsi"]
+    G -->|il signor Gino arriva, e il ricambio è in una sacca qualunque, non in un sacchetto che dice a tutti che cosa contiene| H["Il resto avviene dietro una porta chiusa"]
+    H -->|poi Luca rientra e riprende il suo posto| I["Nessuno commenta, perché non c’è niente da commentare"]
+    J["Confronta: quanto tempo in più ha richiesto la seconda versione?"] -->|nessuno: stessa situazione, stesse persone, stesso tempo impiegato| K["È cambiata una cosa sola: che cosa Luca ricorderà di quel giorno"]
+    K -->|nella prima versione, la classe che si gira| L["Nella seconda, niente"]
+    L -->|quindi l’agitazione è normale, e si batte in un solo modo| M["Avendo già deciso, in un giorno tranquillo, che cosa fare in quello difficile"]
+
+Blocco 23 — La tua parte: educazione all’autonomia
+graph TD
+    A["La tua parte si chiama educazione all’autonomia nella cura di sé"] -->|e comincia sempre dalla stessa domanda| B["Che cosa può fare Luca da solo, oggi?"]
+    B -->|non in generale: oggi, in questo bagno, con queste mani, con questa stanchezza| C["C’è sempre un pezzo"]
+    C -->|anche quando la gran parte del gesto la fa un adulto, un pezzo per lui c’è| D["Te ne dico quattro, per Luca"]
+    D -->|primo| E["Dirlo lui, quando deve andare, con il suo segnale"]
+    D -->|secondo| F["Aprire il rubinetto a leva"]
+    D -->|terzo| G["Asciugarsi le mani"]
+    D -->|quarto| H["Tirarsi giù la maglia quando ha finito"]
+    H -->|ti sembrano gesti piccoli? Guardali dal suo lato| I["Un bambino a cui tutto viene fatto impara che il suo corpo è affare degli adulti"]
+    I -->|un bambino che ogni giorno fa quattro gesti da solo impara che una parte è sua| J["E che può crescere"]
+    K["Dove trovi quali gesti proporre? Non li inventi"] -->|gli obiettivi di autonomia stanno nel PEI, decisi dal gruppo di lavoro| L["Tu porti le osservazioni: ho visto che riesce a spingere la leva, ho visto che la manica sinistra gli costa fatica"]
+    L -->|e poi lavori sugli obiettivi scritti| M["Quanto al come, cioè come si scompone un compito in passi e come si toglie l’aiuto a poco a poco, lo vedrai nel modulo M7"]
+    M -->|qui ti basta il principio| N["Ogni volta che ti viene da allungare la mano, fermala a metà e chiediti: questo pezzo, oggi, può farlo lui?"]
+    N -->|se la risposta è «forse»| O["La risposta è «prova»"]
+
+Blocco 24 — Asciugarsi le mani: passo per passo
+graph TD
+    A["Fino a poco tempo fa andava così"] -->|Luca finiva di lavarsi, e Chiara prendeva l’asciugamano, gli asciugava le mani una per una, gli tirava giù la maglia che si era arrotolata, gli sistemava il colletto| B["Pochi secondi, fatto; Luca intanto guardava il muro"]
+    B -->|a Chiara sembrava solo gentilezza| C["Poi una mattina si è fatta la domanda: di questi gesti, quale può fare lui?"]
+    C -->|tutti, ha scoperto: più lentamente, adesso| D["Chiara prende l’asciugamano e lo porge"]
+    D -->|non lo appoggia sulle mani di Luca: lo tiene davanti, dove lui lo può afferrare| E["Luca lo prende, si asciuga una mano, poi l’altra"]
+    E -->|qualche dito resta umido, e Chiara non ripassa| F["Poi dice: «La maglia». Solo quello"]
+    F -->|Luca cerca il bordo con le dita, lo trova, tira| G["Viene giù storta; tira di nuovo"]
+    G -->|Chiara aspetta, con le mani ferme| H["Il costo: ci vuole circa un minuto in più"]
+    H -->|e quel minuto va trovato: Chiara ne ha parlato con la maestra Lucia, e adesso escono dalla mensa un po’ prima degli altri| I["Il minuto non è rubato alla lezione: è messo in orario"]
+    I -->|che cosa ci ha guadagnato Luca?| J["Dei gesti che sono suoi"]
+    J -->|e una cosa che non si vede| K["Quando rientra in classe con la maglia a posto, è a posto perché l’ha sistemata lui"]
+    K -->|Chiara lo annota nel diario di bordo, come un fatto| L["Si asciuga e si sistema da solo, con un minuto in più"]
+    L -->|il tuo strumento, qui, non è la mano| M["È l’asciugamano che porgi e il tempo che lasci"]
+    M -->|un passo indietro appena puoi| N["Fine"]
+
+Blocco 25 — Irene: decide lei
+graph TD
+    A["Istituto superiore di Montelauro: Irene ha diciassette anni, quarto anno dell’indirizzo tecnico, distrofia muscolare, carrozzina elettronica"] -->|studia in autonomia e scrive al computer| B["Con lei lavora Marta"]
+    B -->|chi decide come si organizza l’aiuto di Irene ai servizi?| C["Irene"]
+    C -->|è un esempio da svolgere con calma, perché rovescia l’ordine a cui ti sei abituato con Luca| D["Primo: Irene sceglie da chi farsi aiutare"]
+    D -->|la aiuta una collaboratrice scolastica: ricordi il genere di cui parla il decreto?| E["Qui si vede che cosa significa"]
+    E -->|secondo: sceglie quando| F["Non al cambio dell’ora, con i corridoi pieni e tutti che guardano dove va; esce in un altro momento, concordato con i docenti"]
+    F -->|terzo: sceglie che cosa vuole fare da sola| G["Non te lo descrivo, e non serve: sono fatti suoi; ti basta sapere che il confine lo traccia lei"]
+    H["E Marta?"] -->|Marta cura lo spostamento e i tempi: il percorso, l’ascensore, la porta, l’orario| I["Il passaggio dalla carrozzina elettronica avviene con gli ausili previsti, in due, e con persone formate a usarli"]
+    I -->|poi Marta si ferma dove Irene le dice di fermarsi| J["Non chiede perché, e non racconta nulla in giro"]
+    K["L’idea da portare via, detta netta"] -->|a diciassette anni organizzare il proprio aiuto è già autonomia| L["Alcuni gesti Irene non può farli da sola"]
+    L -->|può decidere chi li fa, quando e come| M["Quella decisione è sua quanto per Luca è suo il rubinetto"]
+    M -->|con un adolescente la domanda cambia| N["Non più «che cosa può fare da solo», ma «che cosa vuole decidere lui»"]
+    N -->|e tu non decidi al posto suo| O["La riservatezza di Irene non va difesa solo dai curiosi: a volte va difesa dai colleghi migliori"]
+
+Blocco 26 — Riservatezza: la domanda in corridoio
+graph TD
+    A["Istituto superiore, cambio dell’ora, corridoio pieno di ragazzi"] -->|il professor Esposito, il docente di sostegno, vede Marta e la raggiunge| B["«Marta, scusa, allora? Com’è andata poi la questione del bagno con Irene? Avete risolto?»"]
+    B -->|«Guarda, qui no. Ne parliamo in aula sostegno, hai cinque minuti dopo?»| C["«Sì, ma dimmi solo se è a posto, così chiudo la cosa»"]
+    C -->|«Prima voglio sentire Irene. È lei che decide che cosa far sapere, e a chi. Appena mi dice, ti riferisco quello che serve»| D["«Hai ragione. Non ci ho pensato, eravamo in mezzo a tutti»"]
+    E["Guarda bene che cosa è successo"] -->|il professor Esposito non è un pettegolo: è un docente attento, che vuole chiudere una questione aperta| F["Ha fatto la domanda nel posto sbagliato, a voce alta, con tanti ragazzi intorno"]
+    F -->|e ha usato una formula, «la questione del bagno», che chiunque passasse poteva collegare a Irene| G["Marta ha fatto tre cose"]
+    G -->|prima| H["Non ha risposto lì, nemmeno con un «va tutto bene»"]
+    G -->|seconda| I["Ha proposto un luogo, l’aula sostegno"]
+    G -->|terza| J["E ha messo Irene prima di tutti"]
+    J -->|più tardi Marta parla con Irene, da sola| K["Irene le dice che vuole far sapere una cosa sola: le serve un cambio di orario. Il resto no"]
+    K -->|e Marta riferisce al professor Esposito esattamente quello, e niente di più| L["Quindi impara la frase di Marta: «Qui no, ne parliamo dopo, e prima sento lei»"]
+    L -->|non offende nessuno, e rimette la persona al centro| M["Fine"]
+
+Blocco 27 — A chi lo dici e dove non lo dici
+graph TD
+    A["A chi puoi dire che Luca oggi si è bagnato?"] -->|punto di partenza dal modulo M1| B["Ciò che riguarda il corpo e la salute di una persona è un dato protetto, e lo conosce solo chi deve farci qualcosa"]
+    B -->|a chi lo dici| C["Al docente, perché risponde della classe e parla con la famiglia"]
+    C -->|seconda| D["Al collaboratore scolastico coinvolto, perché deve sapere che cosa è successo e che cosa serve"]
+    D -->|terza| E["Alla coordinatrice, la dottoressa Valeri, quando c’è un problema che si ripete o che riguarda l’organizzazione"]
+    E -->|tre persone, e ognuna ha un motivo| F["Dove non lo dici"]
+    F -->|in corridoio, dove passa chiunque| G["In sala docenti ad alta voce: lì sono tutti colleghi, ma non tutti hanno un motivo per saperlo"]
+    G -->|nelle chat, di nessun tipo: un messaggio resta, gira, e non lo riprendi più| H["E mai ad altri genitori, nemmeno a quella mamma gentile che ti chiede se Luca sta bene"]
+    I["E il diario di bordo?"] -->|lì scrivi, perché è il tuo strumento di lavoro| J["Ma scrivi il fatto essenziale, senza dettagli inutili"]
+    J -->|versione giusta| K["Metà mattina, cambio con il signor Gino, rientro in classe tranquillo; riferito alla maestra Lucia"]
+    J -->|versione sbagliata| L["Mezza pagina di particolari sul corpo di Luca, che non servono a nessuno"]
+    L -->|per decidere ti basta una domanda| M["Questa persona, con questa informazione, deve fare qualcosa?"]
+    M -->|se sì, gliela dai, completa| N["Se no, non gliela dai, nemmeno a pezzi"]
+    N -->|quindi non è segretezza| O["È misura: dici tutto a chi serve, e niente a chi non serve"]
+
+Blocco 28 — Quando noti qualcosa: tre situazioni, due confini
+graph TD
+    A["Tu sei fra le persone che vedono l’alunno più da vicino"] -->|che cosa fai quando noti qualcosa?| B["Tre situazioni"]
+    B -->|prima: durante un passaggio vedi un arrossamento sulla pelle di Luca, in un punto dove il corpo appoggia| C["Seconda: Luca fa una smorfia di dolore quando lo si sposta, e ieri non la faceva"]
+    C -->|terza: ti accorgi che da qualche giorno non chiede mai di uscire, forse si trattiene per vergogna| D["La frase del corso qui è la tua bussola"]
+    D -->|osservi, annoti, riferisci| E["Osservi: guardi bene, senza allarmarti e senza allarmare lui; niente «che cos’hai» qui, davanti a tutti"]
+    E -->|annoti: sul diario di bordo, il fatto| F["Che cosa hai visto, dove, quando; non scrivi che cosa pensi che sia"]
+    F -->|riferisci: il giorno stesso, alla maestra Lucia e alla dottoressa Valeri| G["Se c’entrano la postura o un ausilio, sarà la scuola a farlo sapere a Federica"]
+    H["E qui arrivano due confini"] -->|primo: non fai diagnosi| I["Non dai un nome a ciò che hai visto e non ne cerchi la causa: tu dici che cosa hai visto, che cos’è lo dice chi cura"]
+    H -->|secondo: non dai consigli alla famiglia| J["Non fermi la signora Anna al cancello per suggerirle che cosa fare: alla famiglia parla la scuola, con le parole e nei tempi giusti"]
+    J -->|non pensare che sia poco| K["Un arrossamento visto oggi e riferito oggi è un problema piccolo"]
+    K -->|lo stesso arrossamento taciuto per due settimane non lo è più| L["Il tuo contributo alla salute di Luca non è curare: è accorgerti per primo, e dirlo subito alla persona giusta"]
+
+Blocco 29 — Quiz: rientro dal cortile
+graph TD
+    A["Via dei Tigli, rientro dal cortile dopo l’ora di educazione motoria"] -->|Luca è sudato, ha la maglia bagnata e le mani sporche di terra| B["Mentre la fila entra, un compagno fa una battuta sull’odore, a voce alta; due ridono; fra dieci minuti c’è la mensa"]
+    B -->|hai cinque cose da mettere in ordine| C["Che cosa dici a Luca: una frase neutra, e ci si sposta dalla fila"]
+    C -->|«Andiamo a darci una rinfrescata prima di mangiare»| D["Non rispondi alla battuta davanti a lui"]
+    D -->|che cosa fa lui da solo| E["Le mani: le lava Luca, al lavandino con il rubinetto a leva, e se le asciuga lui"]
+    E -->|che cosa fai tu| F["Stai accanto: accosti la carrozzina, porgi l’asciugamano, aspetti"]
+    F -->|per che cosa chiami il collaboratore scolastico| G["Per il cambio della maglia: il segnale, il signor Gino, il posto riparato, secondo l’accordo"]
+    G -->|e anche lì c’è un pezzo per Luca| H["Sceglie lui quale maglia mettere"]
+    H -->|resta la battuta: a chi la riferisci?| I["Alla maestra Lucia, il giorno stesso, con le parole che hai sentito"]
+    I -->|e ti fermi lì| J["Il discorso alla classe non lo fai tu, e non prendi da parte il compagno: come parlarne alla classe lo decide la maestra"]
+    J -->|il cambio e la battuta sono i due punti dove chi comincia fa più del dovuto| K["Quindi riprova fra qualche giorno, con una scena pensata da te"]
+
+Blocco 30 — Chi decide: quattro domande
+graph TD
+    A["Chi decide l’organizzazione"] -->|cioè quale collaboratore accompagna, in quali turni, con quale sostituto| B["La dirigente: a via dei Tigli, la dottoressa Ferrara"]
+    C["Chi decide che cosa è scritto nel PEI"] -->|cioè l’assistenza di base, le tue ore, gli obiettivi di autonomia| D["Il GLO, dove tu porti le osservazioni"]
+    E["Chi decide la tecnica dello spostamento"] -->|Federica, la fisioterapista| F["Tu applichi ciò che ha mostrato"]
+    G["E per Irene, chi decide come farsi aiutare"] -->|Irene, per sé| H["In questo elenco il tuo nome non c’è, e non è una mancanza"]
+    H -->|tu fai funzionare ciò che è deciso| I["E ti accorgi quando non funziona"]
+
+Blocco 31 — Quando ti chiedono di fare una cosa stabile
+graph TD
+    A["Qualcuno, una docente, un collaboratore, a volte un genitore, ti chiede di fare stabilmente una cosa che non è nel tuo incarico"] -->|«Da domani ai servizi lo accompagni tu, va bene?»| B["Che cosa rispondi? Né sì né no"]
+    B -->|non in corridoio| C["Se dici sì, hai cambiato l’organizzazione della scuola senza averne il potere, e lo abbiamo visto con Chiara"]
+    C -->|se dici no, hai chiuso la porta su un problema che forse è reale| D["La risposta giusta è una terza"]
+    D -->|«Capisco il problema, lo porto alla mia coordinatrice»| E["E lo fai davvero, il giorno stesso"]
+    E -->|lo riferisci alla dottoressa Valeri, con i fatti| F["Chi te lo ha chiesto, per quale alunno, da quando"]
+    F -->|sarà lei a parlarne con la scuola| G["La frase da tenere pronta non è un rifiuto e non è una promessa"]
+    G -->|è un passaggio| H["«Lo riferisco a chi può decidere»"]
+
+Blocco 32 — La linea: naso, giacca, mani prima della mensa
+graph TD
+    A["Luca starnutisce e ha il naso che cola: che cosa fai, chiami il collaboratore scolastico?"] -->|no, certo che no| B["La linea non passa dove sembra"]
+    B -->|i piccoli gesti di ogni giorno stanno dentro il tuo lavoro educativo| C["Il naso, la giacca, le mani prima della mensa"]
+    C -->|non devi chiamare nessuno| D["Devi solo ricordarti la tua domanda: qual è il pezzo che può fare lui?"]
+    D -->|il fazzoletto glielo porgi, e il naso se lo soffia Luca| E["La giacca la tieni aperta, e il braccio lo infila lui"]
+    E -->|sono tante occasioni al giorno di educazione all’autonomia, e sono tutte tue| F["L’uso dei servizi igienici, la pulizia e il cambio sono un’altra cosa"]
+    F -->|sono assistenza di base, e si organizzano con il collaboratore scolastico, nel modo che hai visto| G["In quei momenti tu ci sei per la tua parte: lo spostamento, il segnale, i gesti che l’alunno fa da sé"]
+    G -->|quindi non è vero che ai servizi tu non entri| H["Ci entri per ciò che è concordato"]
+
+Blocco 33 — L’imprevisto e la chiusura
+graph TD
+    A["Resta l’imprevisto: il collaboratore non arriva, e l’alunno ha bisogno adesso"] -->|la regola non si sospende| B["Non lo lasci solo"]
+    B -->|lo togli dagli sguardi| C["Fai chiamare chi deve esserci, attraverso la docente"]
+    C -->|e dopo riferisci, perché non si ripeta| D["Se un imprevisto capita spesso, non è più un imprevisto: è un vuoto nell’organizzazione, e lo dici alla coordinatrice"]
+    D -->|quindi il confine non ti rende rigido| E["Ti rende preciso: sai quali gesti sono tuoi, quali no, e che cosa fare quando la giornata non segue il piano"]
+    F["Torniamo nel corridoio di via dei Tigli, dopo la mensa"] -->|Luca ha il sugo sulle guance e la macchia sulla maglia; la maestra Lucia passa e dice: «Lavalo e cambialo tu, tanto sei qui per lui»| G["All’inizio ti avevo fatto tre domande; adesso sai rispondere"]
+    G -->|che cosa tocca a Chiara?| H["Stare accanto a Luca, portarlo via dagli sguardi, accostarlo al rubinetto e aspettare"]
+    G -->|che cosa tocca al collaboratore scolastico?| I["Il cambio della maglia, in un posto riparato"]
+    G -->|che cosa tocca a Luca?| J["Le mani, il viso, l’asciugamano, la scelta della maglia"]
+    J -->|e domani, se Chiara non c’è?| K["Domani funziona lo stesso, perché è scritto"]
+    L["Ti lascio tre gesti, per la prossima volta che un alunno ha bisogno di essere pulito, cambiato o accompagnato ai servizi"] -->|primo gesto| M["Non lo lasci solo e non lo esponi agli sguardi: una frase neutra, e vi spostate"]
+    L -->|secondo gesto| N["Chiami chi deve esserci: non fai da te per fare prima, e non ti allontani dicendo che non ti riguarda; chiami, nel modo concordato"]
+    N -->|e se un modo concordato non c’è| O["Lo segnali perché ci sia"]
+    L -->|terzo gesto| P["Ti chiedi qual è il pezzo che oggi può fare lui: uno solo, anche piccolo; lo trovi, glielo lasci, e aspetti"]
+    P -->|tre gesti, e dietro una frase| Q["L’assistente collabora, non sostituisce: non sostituisce il collaboratore scolastico, e non sostituisce l’alunno"]
+    Q -->|la prossima volta che qualcuno ti dirà «tanto sei qui per lui», saprai che è vero in un senso preciso| R["Sei lì perché abbia la persona giusta per ogni gesto, e perché un gesto in più, col tempo, diventi suo"]
+    R -->|comincia dal prossimo lavandino| S["Fine"]

@@ -1,0 +1,231 @@
+Blocco 1 — La terza riga e la tentazione di suggerire
+graph TD
+    A["Sara legge il suo volume a turno; alla terza riga le dita tornano indietro e si fermano"] -->|passano tre secondi, cinque; qualcuno sbuffa| B["Davide ha la parola sotto gli occhi: gli basterebbe suggerirla"]
+    B -->|suggerire è la tentazione di chi vuole bene e ha fretta| C["Ma chi ha letto quella parola? L’adulto, con gli occhi: Sara l’ha solo ripetuta"]
+    C -->|conseguenza che arriva dopo| D["Sara impara ad aspettare l’aiuto: alla parola difficile non riprova, si ferma e guarda l’adulto"]
+    D -->|idea dell’incontro| E["Accanto, non al posto: ci sei, lavori, ma non leggi tu, non trovi tu la riga, non rispondi tu alla classe"]
+    E -->|regola pratica| F["Mani sulle ginocchia: quando ti viene voglia di suggerire, ridillo a te stesso"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere tavoletta con punteruolo e macchina per scrivere in Braille, e dire che cosa ciascuna dà e chiede"]
+    A -->|secondo| C["Preparare il banco insieme all’alunna, lasciando ogni oggetto al suo posto"]
+    A -->|terzo| D["Mentre legge con le dita, sapere che cosa guardare e come scriverlo"]
+    A -->|quarto| E["Quando si blocca, cambiare l’aiuto: tempo e informazione, al posto della soluzione"]
+    A -->|quinto| F["Dire che cosa fai tu e che cosa spetta a docenti e specialista, e a chi riferire"]
+
+Blocco 3 — Il forellino: come lavora il polpastrello
+graph TD
+    A["Forellino in un foglio, riga di giornale sotto: leggi guardando solo dal buco"] -->|vedi una lettera, poi un’altra; la prima devi ricordarla perché non la vedi più| B["Lentissimo, e dopo due righe sei stanco: perdi l’inizio della parola e la riga al cambio"]
+    C["Perché"] -->|l’occhio prende la parola intera; il polpastrello sente una cella per volta| D["Chi legge con le dita riceve un segno dopo l’altro e ricompone la parola in testa"]
+    D -->|con l’allenamento diventa fluido| E["Ma all’inizio costa molta attenzione: Sara è ancora all’inizio"]
+    F["Dove finisce l’esempio"] -->|tu sei un lettore esperto messo in difficoltà per gioco| G["Sara non sta perdendo niente: sta costruendo"]
+    G -->|quando le dita si fermano non è distrazione né svogliatezza| H["È lavoro: ricordati quanto ti avrebbe dato fastidio qualcuno che ti metteva fretta"]
+
+Blocco 4 — Come si riconosce la lettura con le dita
+graph TD
+    A["Primo: due mani, soprattutto gli indici"] -->|non un dito solo puntato| B["Secondo: i polpastrelli scorrono leggeri da sinistra a destra"]
+    B -->|un lettore sicuro sembra accarezzare; uno stanco si ferma, preme, torna indietro| C["Lo vedi dal movimento, prima ancora che dalla voce"]
+    C -->|terzo: le mani si dividono il lavoro| D["Una finisce la riga, l’altra cerca l’inizio della successiva: non perdersi al cambio"]
+    E["Il gesto non si impara ascoltando"] -->|si prova in presenza, con le dita sulla carta| F["Qui impari due cose che sono già il tuo lavoro: riconoscere il gesto, e non disturbarlo"]
+    F -->|conseguenza| G["Niente dita tue sulla sua pagina, niente mano tua sul suo polso: le mani stanno ferme, gli occhi lavorano"]
+
+Blocco 5 — Il banco prima della lettura: quattro condizioni
+graph TD
+    A["Pagina"] -->|il foglio fermo e piatto: se scivola o fa gobba, i punti si spostano| B["Mani asciutte e non fredde: con dita gelate o umide il tatto sente peggio"]
+    C["Posizione"] -->|seduta bene, braccia libere di scorrere| D["Banco: nessuno che lo urti: uno scossone e la riga è persa"]
+    E["Esempio di Davide"] -->|Sara si sfrega le mani: sono fredde| F["Non tocca il libro e non cambia l’ordine dei lettori: dice alla maestra, e la maestra chiama Sara per terza"]
+    F -->|e toglie un ostacolo: chiede a un compagno di spingere lo zaino sotto la sedia; dice a Sara di tirare il volume verso di sé| G["Prima di ogni lettura, quattro domande: pagina, mani, posizione, banco"]
+
+Blocco 6 — Sei domande più una
+graph TD
+    A["Usa due mani o una sola?"] -->|se oggi una e ieri due, è già una notizia| B["Le dita scorrono, o premono e strofinano sullo stesso punto?"]
+    C["Quando va a capo, trova la riga nuova o la perde? Quante volte?"] -->|quarta: torna spesso indietro sulla riga già letta?| D["Quinta: su quali lettere si ferma? Qui servono i numeri dei punti"]
+    D -->|«ha scambiato due volte la e (1,5) con la i (2,4)»| E["Sesta: dopo quanto si stanca, e da che cosa lo vedi? Scuote le mani, si appoggia, sbaglia parole che prima leggeva"]
+    F["La settima"] -->|che cosa fa quando si blocca| G["Riprova, aspetta l’adulto, oppure tira a indovinare"]
+    G -->|chi riprova sta lavorando; chi aspetta ha imparato che l’aiuto arriva; chi indovina vuole uscire dal silenzio| H["Tu scrivi quale delle tre hai visto, e quante volte"]
+    I["Perché nessun giudizio"] -->|il giudizio su come procede la lettura e il voto sono dei docenti| J["A te tocca guardare una bambina sola per dieci minuti di fila: sei i loro occhi in più"]
+    J -->|regola per il quaderno| K["Scrivi ciò che una telecamera avrebbe ripreso: mani, riga, lettere, tempo"]
+
+Blocco 7 — La nota: fatto male e fatto bene
+graph TD
+    A["«Oggi Sara in lettura ha avuto difficoltà, era un po’ giù»"] -->|niente: non quante righe, non dove, non perché| B["Il docente non sa su che cosa lavorare"]
+    C["«Lettura a turno: cinque righe, due mani. Andando a capo ha perso la riga due volte. Ferma sulle parole lunghe. Dopo ha chiesto di riposare le dita»"] -->|mani, riga, tipo di parola, stanchezza; nessun aggettivo| D["Il docente sa che il problema di oggi era l’andata a capo, non le lettere"]
+    E["Prova prima di scrivere"] -->|togli gli aggettivi: se la frase resta in piedi, è una buona nota| F["E portala lo stesso giorno a chi può cambiare l’attività"]
+
+Blocco 8 — Tre modi sbagliati di aiutare
+graph TD
+    A["Suggerire la parola a bassa voce"] -->|Sara la ripete e va avanti| B["Chi ha letto quella parola? L’adulto"]
+    C["Prenderle il dito e riportarlo sulla riga"] -->|le mani sono i suoi occhi: è come afferrarle la testa e girargliela| D["E la riga l’ha trovata l’adulto"]
+    E["«Dai, che gli altri aspettano»"] -->|sembra il più innocuo| F["Le mette addosso la fretta che fa tirare a indovinare"]
+    F -->|un errore solo: a leggere è l’adulto, oppure è la fretta| G["Non è Sara: e la conseguenza è che impara ad aspettare l’aiuto"]
+    G -->|nessuno di questi adulti è cattivo o pigro| H["È l’errore di chi vuole bene e ha fretta: adesso lo sai, e le mani le tieni sulle ginocchia"]
+
+Blocco 9 — La scena rifatta: silenzio, posto, maestra
+graph TD
+    A["Primo gesto: tace e conta fino a cinque"] -->|in un’aula che aspetta, cinque secondi pesano come un minuto| B["Sono il tempo che serve per tornare all’inizio della parola: molte volte al quarto secondo la parola esce"]
+    C["Secondo gesto, solo se serve: guarda le mani e capisce che non è ferma, è persa"] -->|le dita sono scese di una riga| D["«Sei alla terza riga, la parola comincia dopo lo spazio»"]
+    D -->|c’è un posto, non c’è la parola| E["È lo stesso aiuto che dai descrivendo una stanza: da che parte è la porta, non la mano fino alla maniglia"]
+    F["Terzo gesto, fuori dall’ora"] -->|la lettura a turno, così com’è, la mette in difficoltà: non sa quando le tocca né quale pezzo| G["Non lo sistema lui: lo porta alla maestra, perché l’attività è sua"]
+    G -->|ordine da ricordare| H["Prima il silenzio, poi il posto, poi la maestra: e mai, in nessuno dei tre passaggi, la parola"]
+
+Blocco 10 — Il dialogo con la maestra
+graph TD
+    A["Davide porta fatti: cinque righe, due mani, riga persa due volte, ferma più di cinque secondi"] -->|aggiunge ciò che dalla cattedra non si vede: fino a un attimo prima non sapeva che toccava a lei, né da quale riga| B["«Quando hanno detto il suo nome ha dovuto cercare il punto: è partita già in affanno»"]
+    C["La maestra aveva in testa una spiegazione: «non ha voglia»"] -->|senza i fatti sarebbe rimasta quella| D["La soluzione la trova lei: «Da domani le dico il giorno prima quale pezzo le tocca»"]
+    D -->|è una soluzione di didattica, cioè il suo mestiere| E["Davide non ha detto «dovresti avvisarla prima»: ha portato fatti e si è fermato lì"]
+
+Blocco 11 — Accanto, non al posto: le tre cose da non fare
+graph TD
+    A["Accanto"] -->|ci sei e lavori: hai la pagina stampata e segui la riga che lei legge| B["Sai sempre dov’è: ti accorgi se è ferma o persa, sei pronto a dirle un posto"]
+    C["Non al posto: tre cose precise"] -->|non leggi tu la parola| D["Non trovi tu la riga con le sue dita"]
+    D -->|non rispondi tu alla classe che aspetta| E["Ognuna di queste, fatta da te, è una cosa tolta a lei"]
+    F["Previsione: un mese di suggerimenti a ogni parola difficile"] -->|una bambina che legge bene solo con un adulto di fianco| G["A casa si ferma alla prima parola lunga e chiude il libro: l’aiuto ha funzionato per chi guardava, non per lei"]
+    H["Il paragone della bicicletta"] -->|tieni la mano sotto la sella e pedala lui; se pedali tu, non impara| I["Ma sulla bici sei tu a scegliere quando togliere la mano: qui no"]
+    I -->|quanto aiuto e quando toglierlo lo stabiliscono i docenti con lo specialista| J["Tu lo metti in pratica, riga dopo riga"]
+
+Blocco 12 — La tavoletta con il punteruolo
+graph TD
+    A["Com’è fatta"] -->|tavoletta che si apre come una copertina; sopra una guida piena di finestrelle, una per cella; il foglio in mezzo| B["Il punteruolo: impugnatura e punta; si cerca la finestrella e si preme"]
+    B -->|la carta è spessa: dall’altra parte esce un piccolo rilievo| C["Conseguenza che sorprende: il punto esce sull’altra faccia, quindi per leggere si gira il foglio"]
+    C -->|girando un foglio, la destra diventa la sinistra| D["Per questo con la tavoletta si scrive da destra verso sinistra: a foglio girato la riga si legge da sinistra a destra"]
+    E["Come si formano le lettere dentro la finestrella"] -->|non si descrive a voce: si prova in laboratorio| F["Qui ti basta riconoscerla su un banco e capire una cosa: finché non gira il foglio non può controllare che cosa ha scritto"]
+    G["Che cosa dà"] -->|leggera, poco rumore, sta nello zaino: libertà di movimento, in biblioteca, in gita| H["Che cosa chiede: più lenta, e per rileggere bisogna girare il foglio. Tradotto in classe: tempo"]
+    I["Dettato a ritmo dei compagni"] -->|due strade: ridettare tu all’orecchio, oppure guardare dove è arrivata e dirlo a fine dettato alla maestra| J["Scegli la seconda: due dettati insieme non si ascoltano, e il ritmo lo tiene chi detta"]
+    J -->|il tuo lavoro sta prima e dopo| K["Prima: fogli e punteruolo al loro posto; dopo: quante parole ha scritto nel tempo del dettato (un numero)"]
+
+Blocco 13 — La macchina per scrivere in Braille
+graph TD
+    A["Com’è fatta"] -->|pochi tasti, uno per ciascun punto della cella, più la barra per lo spazio| B["Una lettera si fa premendo insieme i tasti dei suoi punti: un colpo, una lettera"]
+    C["Due differenze con la tavoletta"] -->|si scrive nello stesso verso in cui si legge: niente foglio da girare| D["I punti escono subito in rilievo: può rileggere con le dita quello che ha appena scritto"]
+    D -->|conseguenza per Sara| E["Controlla da sola se manca una lettera, senza chiedere a nessuno: e sai quanto ci tiene a fare da sola"]
+    F["Tre limiti e tre cose da preparare"] -->|pesa e occupa il banco: un banco stabile e sgombro| G["Stabile perché una macchina pesante su un banco che dondola si sposta; sgombro perché astuccio, borraccia e quaderni devono avere un altro posto"]
+    G -->|il posto lo scegli con Sara, non per lei; se il banco balla lo segnali| H["Secondo limite: fa rumore. Serve una scorta di fogli sempre nello stesso punto"]
+    I["Terzo: il rumore copre la voce"] -->|non dici tu a Sara di smettere: lo porti alla maestra prima che diventi un problema| J["È lei che stabilisce la regola; a te tocca ricordare l’accordo e avvisare se non regge"]
+    J -->|lista corta| K["Banco, fogli, accordo: tre cose pronte prima, poi un passo indietro"]
+
+Blocco 14 — Gli strumenti non si classificano
+graph TD
+    A["Tavoletta e macchina"] -->|lavorano sulla carta, con i punti in rilievo| B["Carta e punti restano la base per imparare a leggere e scrivere"]
+    C["Accanto, gli strumenti elettronici"] -->|il computer con la sintesi vocale, che legge a voce ciò che è sullo schermo| D["Sara lo usa già: sta accanto alla carta, non contro"]
+    E["Frasi che sentirai in sala docenti"] -->|«ormai con il computer il Braille non serve più», oppure «il computer la impigrisce»| F["Sono opinioni, e non tocca a te sposarne una"]
+    F -->|ogni strumento dà e chiede| G["Devi saperti muovere con tutti e tre: in una stessa mattina puoi trovare tavoletta, macchina e computer sul suo banco"]
+    G -->|non affezionarti a uno strumento| H["Affezionati al banco in ordine, qualunque cosa ci sia sopra"]
+
+Blocco 15 — Chi sceglie lo strumento
+graph TD
+    A["Lo decidono in tre, insieme"] -->|i docenti: conoscono l’attività e che cosa vogliono che Sara impari| B["Lo specialista del centro di consulenza: conosce gli strumenti e a che punto è Sara con ciascuno"]
+    B -->|la famiglia: vede che cosa succede a casa| C["Tu sei il quarto, con un compito diverso: porti i fatti"]
+    D["Il diario di Davide dopo due settimane"] -->|martedì, tavoletta: ha finito dopo i compagni e ha chiesto di riposare la mano| E["Giovedì, macchina: ha finito insieme agli altri, ma la maestra ha dovuto alzare la voce due volte"]
+    E -->|non c’è scritto qual è lo strumento giusto: ci sono due mattine raccontate| F["Con quelle righe i docenti e lo specialista hanno di che ragionare; senza, ragionano a memoria"]
+    G["L’errore sottile: Sara dice che la tavoletta non la vuole e tu rispondi «oggi usa la macchina»"] -->|hai cambiato tu una scelta che non è tua| H["Ascolti, lo riferisci alla maestra lì per lì, e lo annoti: lo strumento lo scelgono loro, i fatti li porti tu"]
+
+Blocco 16 — I prerequisiti
+graph TD
+    A["Cinque principi"] -->|primo| B["Dita che distinguono differenze piccole al tatto: a volte cambia un punto solo"]
+    A -->|secondo| C["Due mani che lavorano insieme: una tiene e una cerca, una finisce e una comincia"]
+    A -->|terzo| D["Le parole dello spazio riferite al foglio e alla cella: in alto, in basso, a sinistra, in mezzo, prima riga, a capo"]
+    D -->|«Sei alla terza riga, la parola comincia dopo lo spazio» funziona solo se Sara possiede quelle parole| E["Quarto: attenzione e memoria: tenere l’inizio della parola mentre cerca la fine"]
+    E -->|quinto| F["La voglia: non nasce dagli esercizi, nasce quando leggere serve a qualcosa"]
+    G["Attenzione all’uso dell’elenco"] -->|non è una lista da spuntare tu; se un prerequisito c’è e come si allena lo valutano docenti e specialista| H["Non ti do età né tempi: ogni bambino ha i suoi"]
+    H -->|a te serve per sapere dove guardare| I["In mensa, in cortile, in palestra: trova la forchetta a destra del piatto, lo zaino sotto a sinistra: prerequisiti all’opera"]
+    I -->|notali, scrivili, portali al docente di sostegno| J["Fine"]
+
+Blocco 17 — La voglia: il cartellino sull’attaccapanni
+graph TD
+    A["Da questa settimana i cartellini hanno i nomi anche in Braille; a Sara nessuno l’ha detto"] -->|cerca il suo gancio contando dalla porta| B["Le dita passano sul cartellino, si fermano, tornano indietro"]
+    B -->|si gira e dice che lì c’è il suo nome: quattro lettere lette da sola, dove non c’era nessun esercizio| C["Nei giorni dopo cerca i nomi dei compagni: ecco la voglia, arrivata quando una parola le ha detto una cosa utile"]
+    D["Che cosa ha fatto Davide in quei trenta secondi"] -->|niente: era a due passi e ha visto le dita fermarsi| E["Avrebbe potuto dirlo, o prenderle la mano e appoggiarla: la scoperta sarebbe stata sua, non di Sara"]
+    E -->|è rimasto zitto, e dopo ha fatto la sua parte| F["Ha scritto nel diario: ha trovato il suo nome, l’ha letto senza aiuto, poi ha cercato quelli dei compagni; e l’ha detto al docente la mattina stessa"]
+    G["Quando senti dire che una bambina non ha voglia di leggere"] -->|chiediti prima che cosa, intorno a lei, vale la pena di essere letto| H["Fine"]
+
+Blocco 18 — I compiti dettati: prima, durante, dopo
+graph TD
+    A["Prima"] -->|controlla con Sara che il banco sia pronto: foglio inserito, scorta nel suo punto, strumento fermo| B["Controlla con Sara, non per poi sistemare lui: lascia che sia lei a passare le mani e a mettere a posto"]
+    B -->|versione sbagliata: infila il foglio, raddrizza, avvicina la scorta, «sei pronta»| C["Versione giusta: «Fra poco la maestra detta i compiti, controlla il banco»; e poi dice che cosa manca"]
+    C -->|perché| D["Fra qualche anno Sara sarà in un’aula dove nessuno le prepara il banco: il gesto deve diventare suo"]
+    E["Durante"] -->|di lato, un po’ indietro: vede le mani di Sara senza starle addosso| F["Le sue mani non scrivono, non ridettano: c’è una sola eccezione, che la maestra abbia detto di ridettare"]
+    F -->|se è indietro e la campanella sta per suonare| G["Segnala con il gesto concordato: alza appena la mano aperta; la maestra rallenta, ripete, o dice che finiranno dopo: sceglie lei"]
+    H["Dopo"] -->|Sara rilegge con le dita ciò che ha scritto, e ripone lei ogni cosa| I["Davide annota due cose: quanto tempo le è servito e dove si è fermata"]
+    I -->|quello che non fa| J["Vede che manca una doppia e non lo dice: gli errori di ortografia sono lavoro della maestra"]
+    J -->|tre tempi| K["Prima prepari con lei, durante segnali, dopo annoti"]
+
+Blocco 19 — Il banco riordinato dalla persona sbagliata
+graph TD
+    A["Chiara resta sola davanti al banco e le sembra in disordine: mette il punteruolo nell’astuccio, unisce i fogli, sposta il volume sul davanzale"] -->|«Adesso sì che è un bel banco»| B["Sara torna: la mano va in alto a destra e il punteruolo non c’è; sotto le dita trova un foglio pieno di punti; cerca il volume e trova il vuoto"]
+    B -->|in due minuti una bambina che scriveva da sola diventa una che ha bisogno di un adulto per tutto| C["E nessuno le ha fatto un dispetto: Chiara ha fatto quello che a casa sua si chiama ordine"]
+    C -->|l’ordine di quel banco non era fatto per gli occhi: era fatto per le mani di Sara| D["Davide non dice niente davanti alla classe: le dice dove sono finite le sue cose, una per una"]
+    E["Le tre regole"] -->|ogni oggetto ha un posto fisso, e quel posto si decide con Sara| F["A riporre è lei: ci mette di più, ma poi sa dov’è tutto"]
+    F -->|se un adulto sposta qualcosa, lo dice subito, con le parole dello spazio| G["«Ho messo il volume a sinistra, sul bordo del banco»: una frase, e lei lo ritrova da sola"]
+    H["Nota di sicurezza"] -->|il punteruolo ha una punta: si ripone sempre nello stesso posto e non resta in giro; se cade, lo dici subito| I["Davanti a un banco che ti sembra in disordine, domanda prima: in disordine per chi?"]
+
+Blocco 20 — Come nasce l’ordine del banco
+graph TD
+    A["Primo passo: ha chiesto a Sara"] -->|le ha messo gli oggetti sul banco e le ha chiesto dove li voleva| B["Il punteruolo a sinistra le dava fastidio al gomito: l’ha spostato in alto a destra"]
+    B -->|i fogli bianchi dalla parte della mano con cui li prende| C["Davide ha aggiunto una cosa sola: quando un posto era a rischio, l’ha detto («lì sul bordo la borraccia cade»)"]
+    D["Secondo passo: lo stesso posto, ogni giorno"] -->|anche nell’aula di musica, anche quando arriva uno strumento nuovo| E["In quel caso si ridecide con lei, e il cambiamento si annuncia prima, non a cose fatte"]
+    F["Terzo passo, quello che quasi tutti dimenticano"] -->|ha scritto la disposizione nel diario in due righe| G["Punteruolo in alto a destra; fogli bianchi a destra, scritti a sinistra; volume al centro"]
+    G -->|perché scriverlo, se lo sanno a memoria tutti e due| H["Per il giorno in cui non c’è: una collega apre il diario e sa come trovare il banco e che cosa non toccare"]
+    H -->|tre passi| I["I posti li sceglie lei; restano uguali ogni giorno; e stanno scritti per chi viene dopo di te"]
+
+Blocco 21 — Il papà al cancello
+graph TD
+    A["«A casa con la tavoletta si arrabbia e butta tutto per terra. Devo farla esercitare di più? Devo imparare il Braille anch’io?»"] -->|due frasi di buon senso che ti verrebbero: «dieci minuti al giorno», «sì, lo impari»| B["Non le dici: quanto esercizio serve è una scelta di didattica, e un consiglio alla famiglia lo dà chi ha il quadro intero"]
+    B -->|rischio pratico| C["Domani il docente dice una cosa diversa dalla tua: a chi crede? E Sara, in mezzo, che cosa fa?"]
+    D["Che cosa resta: due cose, e Davide le dice tutte e due"] -->|un fatto di scuola| E["«Sara ha scritto quattro righe e ha voluto rileggerle da sola»"]
+    E -->|a un padre che vede solo la rabbia, dice che a scuola la stessa bambina arriva in fondo| F["Un’informazione vera, che Davide può dare perché l’ha vista: dentro non c’è giudizio né previsione"]
+    D -->|a chi rivolgersi| G["«Ne parli con il maestro Paolo. Gli dico io oggi stesso che me l’ha chiesto»"]
+    G -->|il terzo pezzo, che dal cancello non si vede| H["Lo riferisce davvero, con le parole del papà, e lo annota: sarà il docente a sentire lo specialista e a richiamare la famiglia"]
+    H -->|formula| I["Un fatto, un nome, un impegno mantenuto: se salti il terzo, la prossima volta quel papà non ti ferma più"]
+
+Blocco 22 — Quiz: «scrivi tu, che io detto»
+graph TD
+    A["Sara si ferma alla terza frase, scuote le mani, chiede di dettare"] -->|prima strada: scrivi tu| B["La riconosci: è scrivere al posto suo"]
+    C["Seconda strada: «No, devi farlo tu»"] -->|sembra il contrario dell’errore| D["È lo stesso errore rovesciato: stabilisci tu, da solo, che cosa Sara deve fare in quell’attività"]
+    E["Terza strada: capisci che cosa sta succedendo e lo riferisci"] -->|primo passo: che cosa vedi| F["Scrive da venti minuti, ha fatto tre righe lunghe, ha scosso le mani e si massaggia le dita"]
+    F -->|secondo passo: una domanda che le lascia due risposte| G["«Sono le dita, o è difficile la frase?»; Sara risponde che sono le dita"]
+    H["Che cosa fa Davide"] -->|propone una pausa breve: posare lo strumento e riposare le mani un minuto| I["Questo lo può fare: non cambia l’attività, la sospende"]
+    I -->|intanto avvisa la maestra con il gesto concordato e le dice tre fatti: venti minuti, terza frase, sono le dita| J["Più tardi nel diario: dopo quanto si è stancata"]
+    K["Che cosa non decide lui"] -->|se oggi può dettare le ultime due frasi| L["Se può dirle a voce alla maestra, se le finisce domani, se la prossima volta conviene un altro strumento o un lavoro più corto"]
+    L -->|sono scelte sull’attività e su che cosa Sara deve imparare: sono della maestra| M["Quando ti chiede di scrivere al posto suo, non rispondere né sì né no: «Aspetta, sentiamo la maestra»"]
+
+Blocco 23 — Il Braille devo impararlo?
+graph TD
+    A["Prima metà: sì, una base ti serve, e te la chiede la qualifica"] -->|sapere come è fatto: la cella, i sei punti, le lettere dette con i numeri| B["Seguire con gli occhi la riga che l’alunna legge con le dita, per sapere sempre dov’è"]
+    B -->|riconoscere gli strumenti, con quello che danno e quello che chiedono| C["Seconda metà: leggere con le dita e scrivere con tavoletta e macchina sono un’altra cosa"]
+    C -->|si provano in presenza, con la carta sotto i polpastrelli e un formatore accanto| D["Non aspettarti di uscirne lettore esperto: ti aspetta la stessa esperienza del forellino, ma vera: sentire quanto costa"]
+    E["A che cosa ti serve, se a Sara il Braille non lo insegni tu"] -->|pensa a Davide durante la lettura a turno| F["Segue con gli occhi la riga, e per questo può dirle «sei alla terza riga»; si accorge che la lettera è la erre, e la sua nota è precisa"]
+    F -->|senza quella base sarebbe un adulto gentile e poco utile| G["Con quella base è un osservatore competente"]
+    G -->|risposta in una riga| H["Quanto basta per seguire, per preparare e per riferire bene: non per insegnare"]
+
+Blocco 24 — I nomi sul confine
+graph TD
+    A["Chi insegna il Braille a Sara"] -->|il docente di sostegno e la maestra di classe| B["Con le indicazioni dello specialista del centro di consulenza"]
+    B -->|sono loro che insegnano, valutano, scelgono strumenti e tempi| C["Oggi tavoletta o macchina, questa lettera prima di quell’altra: lo dicono loro"]
+    D["I quattro verbi di Davide"] -->|prepara: il banco, con Sara| E["Dà tempo: i cinque secondi di silenzio"]
+    E -->|osserva: le mani, la riga, le lettere, la stanchezza| F["Riferisce: lo stesso giorno, alla persona giusta"]
+    G["I quattro verbi che non sono suoi"] -->|insegnare: una lettera nuova la spiegano i docenti, anche quando lui la conosce| H["Correggere: lettura e ortografia le correggono loro"]
+    H -->|scegliere gli esercizi: con lo specialista| I["Assegnarli per casa: anche quando è un genitore a chiederli a lui"]
+    J["Può sembrarti un ruolo piccolo"] -->|chi ha visto che perdeva la riga andando a capo? Chi ha capito che partiva già in affanno? Chi ha portato la domanda del papà?| K["Un docente con una classe intera davanti fatica a vedere queste cose"]
+    K -->|se ti chiedono chi insegna il Braille, fai i nomi dei docenti| L["Se ti chiedono a che cosa servi tu, adesso la risposta la sai dare"]
+
+Blocco 25 — La terza riga, una settimana dopo
+graph TD
+    A["La maestra il giorno prima ha detto a Sara quale pezzo le tocca: le cinque righe dopo il dialogo"] -->|Sara le ha preparate| B["Davide, d’accordo con la maestra, ha cambiato posto: un passo più indietro, vicino alla finestra"]
+    B -->|da lì le mani le vede lo stesso| C["Le dita partono: prima, seconda, terza riga passa liscia"]
+    C -->|alla quarta una parola lunga, e le dita si fermano| D["Davide conta: uno, due, tre; Sara torna all’inizio e ripassa; quattro: la parola esce"]
+    D -->|nessuno ha sbuffato, perché quasi nessuno si è accorto della pausa| E["Sara finisce le cinque righe e dice il nome della compagna: in tutta la scena Davide non ha detto una parola"]
+    F["Eppure dentro quelle cinque righe c’è il suo lavoro"] -->|la nota della settimana scorsa, i fatti portati alla maestra, la scelta della maestra, il silenzio di oggi| G["E c’è quel passo più indietro, che conta più di tutto"]
+    G -->|un passo indietro appena puoi: ogni aiuto che dai, lo dai per poterlo togliere| H["La settimana scorsa serviva qualcuno che le dicesse a che riga era: oggi no"]
+    H -->|ogni volta che una cosa va bene, portala ai docenti con una domanda| I["«Adesso quale aiuto possiamo togliere?»"]
+
+Blocco 26 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|taci e le lasci il tempo: conti fino a cinque, con le mani sulle ginocchia| B["È il gesto più difficile, perché non si vede e non sembra un aiuto: lo è"]
+    C["Secondo gesto"] -->|se è persa, le dici dove si trova: la riga, lo spazio, l’inizio della parola| D["Un posto, non la parola: da lì riparte da sola"]
+    E["Terzo gesto"] -->|mentre legge, guardi come legge: mani, riga, lettere su cui si ferma, stanchezza| F["E a fine attività lo scrivi nel diario, con i fatti e senza aggettivi"]
+    G["Quarto gesto"] -->|a fine ora lo porti al docente, lo stesso giorno| H["E ti fermi lì, perché che cosa cambiare lo stabilisce il docente"]
+    I["Dentro questi quattro gesti ci sono le tre frasi del corso"] -->|accanto, non al posto: per questo taci e dici un posto invece della parola| J["Un passo indietro appena puoi: per questo, quando va bene, ti allontani di un passo"]
+    J -->|osservi, annoti, riferisci| K["Fine"]
+    L["Stasera"] -->|fai la prova del forellino: un foglio, una matita, una riga di giornale| M["E quando in laboratorio avrai sotto le dita la tua prima riga in Braille, ricordati di come ti sei sentito"]
+    M -->|poi pensa alla terza riga di Sara, a quei cinque secondi, alla classe che aspetta| N["Adesso sai che cosa succede sotto quelle dita: e sai che la cosa migliore è fidarti di lei e restare in silenzio"]

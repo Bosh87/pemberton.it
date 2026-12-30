@@ -1,0 +1,229 @@
+Blocco 1 — La scena: l’anta del corridoio
+graph TD
+    A["Qualcuno apre una finestra per cambiare aria: l’anta si apre verso l’interno e sporge nel corridoio, ferma a mezz’aria"] -->|Sara cammina da sola lungo la parete con la mano sul muro, come le ha insegnato l’istruttrice| B["La mano passa sotto l’anta; la fronte no: colpo secco, spavento, due lacrime, un bernoccolo"]
+    B -->|fatto da tenere fermo| C["Sara non ha sbagliato niente: ha fatto il suo percorso come glielo hanno insegnato. È cambiato il corridoio"]
+    C -->|due domande che reggono l’incontro| D["Che cosa fai nei prossimi due minuti? E che cosa fai da domani, perché non succeda più?"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere gli ostacoli: a terra, a mezza altezza, che cambiano da un giorno all’altro; distinguere ciò che sistemi tu da ciò che segnali"]
+    A -->|secondo| C["Fare ogni mattina il giro di controllo dei percorsi fuori dall’aula e dire il pericolo alla persona giusta, con fatti precisi: dove, che cosa, da quando"]
+    A -->|terzo| D["Davanti a un comportamento rischioso scegliere come interromperlo: prima la voce e la parola per fermarsi; il contatto fisico solo davanti a un pericolo grave e immediato"]
+    A -->|quarto| E["Quando un’alunna ripete un movimento, osservare e annotare quando compare e che cosa succedeva intorno; non interpretare, riferire"]
+    A -->|quinto| F["Distinguere il rischio accettabile, che fa crescere, dal pericolo da togliere: così non cadi nella protezione che isola"]
+
+Blocco 3 — Il ricordo del pensile aperto
+graph TD
+    A["Di notte, in cucina, sbatti la fronte contro lo sportello di un pensile lasciato aperto"] -->|tu la tua cucina la conosci a memoria: la mappa era giusta, è la cucina che è cambiata e nessuno te l’ha detto| B["Per un’alunna che non vede la scuola funziona così dalla prima all’ultima ora"]
+    C["Dove finisce il paragone"] -->|tu dopo il colpo accendi la luce e guardi che cosa c’era; Sara no: se nessuno glielo dice non sa contro che cosa ha sbattuto, né se domani lo ritroverà| D["Per questo i rischi di un’alunna cieca stanno più nell’ambiente e nelle abitudini degli adulti che in lei"]
+    D -->|esempi| E["Un’anta lasciata aperta, un cambiamento non detto, un aiuto che per paura la tiene ferma"]
+    F["Regola già vista nel modulo"] -->|ogni cosa al suo posto, e ciò che cambia si dice| G["Qui la regola resta la stessa, ma si esce dalla porta dell’aula: corridoio, scale, bagno, cortile"]
+
+Blocco 4 — Le tre mosse, sempre nello stesso ordine
+graph TD
+    A["Prevenire"] -->|togliere la causa prima che Sara arrivi: l’anta si chiude prima che entrino i bambini, non dopo il colpo| B["Due attrezzi: un controllo che fai ogni giorno e accordi chiari presi per tempo con l’alunna e con gli adulti"]
+    B -->|è la mossa che costa più tempo, e nessuno ti dirà grazie per un bernoccolo che non c’è stato| C["Interrompere, ma solo se serve"]
+    C -->|una corsa in cortile nella zona che conosce non si interrompe; un dondolio sulla sedia non si interrompe: si osserva| D["Riferire: quello che hai visto e quello che hai fatto, alla persona giusta, con fatti precisi"]
+    E["Come le tre mosse si adattano"] -->|urti e cadute: pesa il controllo degli spazi| F["«Faccio da sola» che va oltre: contano gli accordi e una parola per fermarsi"]
+    F -->|movimenti ripetitivi: osservare e riferire| G["Isolamento: contare i fatti e portarli ai docenti"]
+    H["Davanti a qualunque episodio, tre domande in fila"] -->|che cosa potevo togliere prima?| I["C’è un pericolo vero, adesso? A chi lo devo dire?"]
+
+Blocco 5 — Le tre famiglie di ostacoli
+graph TD
+    A["A terra"] -->|zaini fra i banchi, cavi di una prolunga, secchio delle pulizie, sedia fuori posto| B["Fanno inciampare: basta abbassare lo sguardo; spesso Sara li incontra prima con il piede o con il bastone"]
+    C["A mezza altezza"] -->|ante di finestre e armadi, sportelli aperti, mensole, estintori, spazio sotto una rampa| D["Non toccano il pavimento e spesso non seguono il filo del muro: sporgono"]
+    E["Che cambiano"] -->|una porta che ieri era aperta e oggi è socchiusa, un mobile nuovo, il pavimento lavato, un cantiere| F["Ieri non c’erano, oggi sì, domani forse altrove"]
+    G["Perché tre nomi"] -->|ogni famiglia chiede uno sguardo diverso: per la prima guardi in basso; per la seconda porti gli occhi all’altezza del viso di una bambina; per la terza confronti con ieri| H["«A terra, a mezza altezza, che cosa è cambiato»: tre occhiate, pochi secondi per tratto"]
+    I["Domanda nuova"] -->|non solo «il corridoio è libero?»| J["Libero dove, e libero rispetto a ieri?"]
+
+Blocco 6 — Perché “sporgono” conta
+graph TD
+    A["La mano segue la parete: le dice dove finisce il muro e dove comincia una porta"] -->|il bastone esplora il pavimento davanti ai piedi| B["Sopra la mano e lontano da terra non c’è niente che la avvisi"]
+    B -->|un’anta aperta sta proprio lì: più in alto della mano, staccata dal muro, sospesa| C["La mano non la incontra; il bastone non la incontra; il viso sì"]
+    C -->|delle tre famiglie, la più insidiosa per Sara è quella a mezza altezza| D["Fine"]
+
+Blocco 7 — Mostrare il problema con le mani
+graph TD
+    A["Davide va a cercare il collaboratore scolastico e lo porta davanti alla finestra"] -->|non gli chiede chi l’ha aperta: gli chiede una mano a capire una cosa| B["Appoggia le dita al muro dove le tiene Sara e cammina: la mano passa sotto l’anta senza toccarla"]
+    B -->|a lui l’anta arriva alla spalla; a Sara, dice, arriva alla fronte| C["Il collaboratore guarda e ci pensa: «Io le apro per cambiare aria dopo le pulizie: non ci avevo mai pensato»"]
+    D["Regola nata in due minuti, e proposta da lui"] -->|arieggiare prima che arrivino i bambini e richiudere tutte le ante prima della campanella| E["Che cosa ha funzionato: Davide ha mostrato un fatto e non ha cercato un colpevole"]
+    E -->|quando ti serve una regola dai colleghi, fai vedere il problema con le mani| F["La soluzione, molto spesso, la trovano loro"]
+
+Blocco 8 — Chi vede poco: il contrasto
+graph TD
+    A["Giulia vede il corridoio; le sfugge ciò che non si stacca dallo sfondo"] -->|un gradino grigio su pavimento grigio è pavimento che continua| B["Una porta a vetri pulita è un passaggio libero; un palo sottile contro un muro dello stesso colore non c’è"]
+    C["Fra Sara e Giulia, chi rischia di più su una scala che non conosce?"] -->|nessuna risposta sicura, ed è il punto| D["Con Sara gli adulti stanno attenti, perché sanno che non vede; con Giulia se ne dimenticano, perché da lontano sembra vedere tutto"]
+    E["DM 236/1989, edifici accessibili"] -->|una barriera non è solo il gradino: è anche la mancanza di segnalazioni per chi non vede| F["Un bordo che non si distingue è una barriera, anche se nessuno ci ha mai fatto caso"]
+    G["Cosa cambia per te"] -->|negli spazi di Giulia cerchi ciò che non si distingue: bordi, vetri, pali, riflessi sul pavimento| H["Lo annoti e lo riferisci alla docente di sostegno; come segnalarlo lo stabilisce la scuola"]
+
+Blocco 9 — Il giro del mattino: quattro tratti, sempre nello stesso ordine
+graph TD
+    A["Corridoio"] -->|cammini lungo la parete che segue Sara, non al centro: un corridoio libero nel mezzo a lei non serve| B["A terra: niente zaini, niente scatoloni. Alzi gli occhi: ante chiuse"]
+    C["Le porte: o tutte aperte fino in fondo, o tutte chiuse"] -->|una porta socchiusa è uno spigolo in mezzo al passaggio, all’altezza del viso| D["Scale: il corrimano libero dall’inizio alla fine; una giacca appesa interrompe la guida della mano proprio dove serve"]
+    E["Bagno: ogni cosa al suo posto come Sara la conosce — sapone, carta, cestino"] -->|non sposti niente per fare ordine a modo tuo: rimetti dove stava| F["Cortile: giochi spostati, rami caduti, pozzanghere dopo la pioggia"]
+    G["Quanto dura: pochi minuti, se lo fai ogni volta nello stesso ordine"] -->|corridoio, scale, bagno, cortile: se ogni giorno cambi strada, prima o poi salti un tratto| H["Non è una passeggiata con gli occhi aperti: stesso percorso, stesse tre occhiate a ogni tratto"]
+
+Blocco 10 — Sistemi o segnali?
+graph TD
+    A["Sistemi ciò che chiunque rimetterebbe a posto senza attrezzi e senza rischi"] -->|una sedia in mezzo al passaggio la accosti; uno zaino a terra lo appendi: dieci secondi, nessun permesso| B["Tutto il resto lo segnali: un corrimano che balla, un estintore che sporge lungo il percorso, un cantiere comparso durante la notte"]
+    C["D.lgs 81/2008, art. 20"] -->|ogni lavoratore segnala subito i pericoli e non fa di propria iniziativa operazioni che non gli competono| D["Un estintore sta dove lo ha messo chi risponde della sicurezza: se lo sposti, sistemi un problema e ne apri un altro"]
+    E["A chi segnali: al docente presente, che informa la dirigente"] -->|con tre fatti: dove, che cosa, da quando| F["«Il corrimano della scala si muove, nel tratto in basso, l’ho visto stamattina; Sara ci appoggia la mano per salire»"]
+    G["Risposta: «Lo scrivo adesso alla dirigente; finché non lo sistemano, su quella scala Sara sale accanto a te»"] -->|nessun «bisognerebbe», nessun «qualcuno dovrebbe»| H["Bivio: se basta una mano, sistemi; se serve un attrezzo, un tecnico o una decisione, segnali. E intanto avvisi Sara di che cosa c’è"]
+
+Blocco 11 — Il controllo deve funzionare anche senza di te
+graph TD
+    A["Davide è nel plesso due mattine: se il giro è una cosa che fa solo lui, negli altri giorni non lo fa nessuno"] -->|l’anta può restare aperta proprio in una mattina in cui lui non c’è| B["Traguardo: far diventare il controllo un’abitudine della scuola"]
+    C["Primo gruppo: i collaboratori scolastici"] -->|aprono il plesso, conoscono ogni porta, sanno dove finiscono secchi e scale a pioli| D["Non dai loro ordini: racconti che cosa serve a Sara e chiedi un parere; la proposta del secchio sempre dallo stesso lato è nata da loro"]
+    E["Secondo gruppo: la classe"] -->|la regola la dà la maestra e vale per tutti: zaini sotto il banco, sedie accostate quando ci si alza| F["Non è una regola «per Sara»: è una regola della quarta, e fa comodo a chiunque attraversi l’aula di fretta"]
+    G["I bambini sono i controllori più severi che esistano"] -->|terzo gruppo: Sara stessa; quando trova qualcosa fuori posto lo dice, e la maestra la ringrazia davanti a tutti| H["Non è soltanto la bambina da proteggere: è una che segnala"]
+    I["Quando arrivi in una scuola nuova"] -->|non tenerti il giro per te: mostralo, spiegalo, chiedi a ciascuno un pezzetto| J["Il controllo funziona davvero quando va avanti anche senza di te"]
+
+Blocco 12 — I primi due minuti dopo il colpo
+graph TD
+    A["Resti con Sara"] -->|ti avvicini, ti abbassi alla sua altezza e le parli prima di toccarla: «Sara, sono Davide, sono qui»| B["Non corri a cercare chi ha aperto la finestra e non vai a prendere niente: lei ha male, ha paura e non sa che cosa l’ha colpita"]
+    C["Avvisi"] -->|chiami la maestra e fai chiamare l’addetto al primo soccorso: tu non stabilisci se è una cosa da niente| D["Dici quello che hai visto: ha battuto la fronte contro l’anta, camminava a passo normale, ha pianto subito e mi risponde"]
+    E["Dopo un colpo alla testa ci si ferma e si segue ciò che dicono gli addetti"] -->|terza cosa, quella che si dimentica più spesso: dici a Sara che cosa è successo| F["«Hai urtato l’anta di una finestra, che qualcuno aveva lasciato aperta. Ieri non c’era. Tu hai camminato bene»"]
+    G["Perché l’ultima frase"] -->|senza una spiegazione Sara ne trova una da sola, e di solito è la peggiore: «ho sbagliato io, il corridoio non è sicuro»| H["Nei primi due minuti, tre gesti: resti, avvisi, spieghi. La finestra, intanto, la chiude il primo adulto che passa"]
+
+Blocco 13 — Da domani: fatto male e fatto bene
+graph TD
+    A["Fatto male: si è spaventato, e stabilisce che da domani Sara cammina soltanto al suo braccio"] -->|ha tolto la cosa sbagliata: l’ostacolo era l’anta, e l’anta è ancora lì, pronta a riaprirsi| B["Quello che è sparito è il percorso di Sara: mesi di lavoro con l’istruttrice, tratto dopo tratto, cancellati in una mattina"]
+    C["E ha deciso da solo una cosa che non spetta a lui"] -->|come si muove Sara a scuola lo stabiliscono i docenti, con l’istruttrice e con la famiglia| D["Fatto bene, quattro passi: si toglie la causa; si informa l’istruttrice, attraverso i docenti; la famiglia la avvisa la maestra, con i fatti"]
+    E["Quarto, il più importante: il giorno dopo Sara rifà il suo corridoio"] -->|Davide non è nel plesso: è la maestra a dirle che l’anta adesso è chiusa; lei, passando, allunga la mano e tocca il vetro per sapere dov’era| F["Poi prosegue, e la maestra la segue con gli occhi"]
+    G["Dopo un incidente, chiediti sempre che cosa stai togliendo"] -->|se togli l’ostacolo, hai prevenuto; se togli l’autonomia, hai soltanto spostato il danno| H["Fine"]
+
+Blocco 14 — Rischio accettabile e pericolo
+graph TD
+    A["Rischio accettabile"] -->|ciò che può finire con un piccolo danno, di quelli che capitano a tutti: il ginocchio sbucciato, lo scontro in un gioco| B["Fa male per cinque minuti e insegna qualcosa: dove mettere i piedi, a che velocità andare, come cadere"]
+    C["Pericolo"] -->|ciò che può finire con un danno grave e che un adulto attento è in grado di prevedere: una scala senza corrimano, una finestra aperta, la strada davanti al cancello| D["Dal pericolo non si impara niente: si toglie"]
+    E["Due domande sempre le stesse"] -->|quanto è grave il danno che può succedere?| F["E potevo prevederlo? Danno piccolo: rischio che fa crescere. Danno grave e prevedibile: pericolo, e tocca agli adulti toglierlo"]
+    G["Due errori opposti"] -->|lasciar correre tutto in nome dell’autonomia: anche l’anta, anche la scala| H["Proteggere da tutto: toglierle il cortile, il corridoio, le amiche; resta al sicuro, seduta, ferma e da sola"]
+    I["Avvertenza"] -->|la linea non passa nello stesso punto per ogni bambina: dove passa lo stabiliscono i docenti, con l’istruttrice e con la famiglia| J["Tu porti i fatti: davanti a ogni «no, è pericoloso», chiediti se è un pericolo vero o un rischio che fa paura a te"]
+
+Blocco 15 — Il dialogo con Chiara
+graph TD
+    A["«Per sicurezza la terrei per mano a ricreazione e in corridoio sempre al braccio»"] -->|domanda diversa: dopo un anno così, che cosa ha imparato Sara?| B["«Che a scuola è al sicuro» oppure «che da sola non ce la fa»"]
+    C["«E in cortile, per mano a un adulto, con chi gioca?»"] -->|«Con nessuno, in effetti: le altre corrono»| D["«Se si sbuccia un ginocchio nella zona che conosce è un rischio accettabile: succede a tutta la quarta. Se c’è una finestra aperta sul suo percorso è un pericolo, e lo togliamo noi adulti»"]
+    E["«L’altro giorno è stata tolta l’anta, non il corridoio»"] -->|restano i rischi che la fanno crescere, spariscono i pericoli| F["«Una scelta come tenerla sempre per mano, a chi tocca? Ai docenti, con l’istruttrice e con suo padre; noi portiamo quello che vediamo»"]
+    G["Chiara non voleva sbagliare: voleva bene a una bambina che conosce appena"] -->|proteggere troppo è l’errore di chi vuole bene| H["Quando ti viene da stringere la presa, due domande: che cosa impara, in un anno così? E a chi spetta deciderlo?"]
+
+Blocco 16 — Il papà al cancello
+graph TD
+    A["Il papà: «Quel cortile non l’ho mai visto di buon occhio; Sara può restare in classe durante la ricreazione?»"] -->|due risposte sbagliate a portata di mano: dire sì per tranquillizzarlo (non spetta a te, e Sara perde la ricreazione)| B["Dire no e spiegargli che si sbaglia: ma la sua paura è legittima e non si liquida al cancello"]
+    C["La terza: «Signor Marco, la capisco, oggi mi sono spaventato anch’io. Su come Sara sta in cortile la scelta non è mia»"] -->|«Ne parli con la maestra: oggi stesso le riferisco che me l’ha chiesto, e le dico anche che cosa ho visto stamattina»| D["Niente promesse, niente lezioni: la richiesta arriva a chi deve arrivare"]
+    E["La settimana dopo i docenti si siedono con l’istruttrice e il papà"] -->|lui racconta di che cosa ha paura, l’istruttrice spiega quali tratti Sara conosce, la maestra dice com’è organizzata la ricreazione| F["Da quell’incontro esce una soglia fatta su misura per Sara"]
+    G["Regola"] -->|dove finisce il rischio accettabile e comincia il pericolo non lo fissa lo spavento del momento, e non lo fissi tu da solo| H["Fine"]
+
+Blocco 17 — «Faccio da sola»: tre accordi presi prima
+graph TD
+    A["Sente le voci delle amiche e corre verso di loro, anche dove il terreno non lo conosce"] -->|come si previene, senza toglierle la corsa? Con tre accordi presi prima e non durante| B["Primo: dove si può correre. La zona libera al centro del cortile, percorsa con l’istruttrice: lì corre come le altre; se cade si sbuccia un ginocchio"]
+    C["Secondo: dove si cammina. Vicino allo scivolo, alle altalene, e in ogni punto non ancora esplorato: non è un divieto, è un cambio di passo"] -->|terzo: la parola per fermarsi| D["Perché prima e non durante: mentre una bambina corre non c’è tempo di spiegare"]
+    E["Perché con parole sue"] -->|una regola calata dall’alto la sopporta; una regola che ha detto lei, ad alta voce, la difende| F["La maestra gliel’ha chiesto: «Sara, spiegami tu dove si corre e dove si cammina»"]
+    G["Il tuo compito"] -->|non inseguirla per il cortile: conoscere i tre accordi, ricordarglieli prima di uscire con poche parole, restare a una distanza da cui la tua voce le arriva| H["Fine"]
+
+Blocco 18 — La parola per fermarsi
+graph TD
+    A["«Ferma, Sara»"] -->|fermati subito, dove sei, senza discutere; dopo ti dico che cosa c’è e che cosa fare| B["È un patto in due metà: Sara si ferma senza chiedere perché; l’adulto, appena il pericolo è passato, il perché glielo deve"]
+    C["Se salti la seconda metà"] -->|la prossima volta lei ci penserà un istante prima di fermarsi, ed è l’istante che non hai| D["Quattro regole: la indica l’istruttrice, che sa come Sara reagisce mentre si muove"]
+    E["La concordano i docenti con il papà, così a casa e a scuola è la stessa"] -->|è uguale per tutti gli adulti: nessuno la cambia con un «attenta» o con un «aspetta un attimo»| F["In un cortile pieno di grida, Sara deve riconoscerla al volo"]
+    G["La quarta regola, la più difficile: si usa solo per un pericolo"] -->|come l’allarme di un’auto che suona ogni notte: dopo una settimana chi si affaccia più alla finestra?| H["Se la usi perché chiacchiera, perché è in ritardo, perché deve mettersi in fila, la consumi: il giorno in cui serve davvero è diventata una delle tante cose che gli adulti dicono"]
+    I["Quando la usi"] -->|con voce ferma e con il suo nome: non gridata dallo spavento, detta| J["Fine"]
+
+Blocco 19 — I tre gradini dell’interruzione
+graph TD
+    A["Primo: la voce"] -->|la parola per fermarsi, con il nome: attraversa un cortile in un attimo e le tue gambe no| B["Nella maggior parte dei casi finisce qui: Sara si ferma, tu la raggiungi e le spieghi"]
+    C["Secondo: ti avvicini, e intanto continui a parlare"] -->|«Sara, resta lì, sto arrivando, sono a pochi passi»| D["Perché parlare ancora: lei non ti vede arrivare; la voce le dice dove sei, quanto manca, che qualcuno se ne sta occupando"]
+    E["Terzo: il contatto"] -->|solo davanti a un pericolo grave e immediato puoi fermare o allontanare la persona| F["Con la minima forza. Per il minimo tempo. E subito dopo avvisi i docenti e la dirigente"]
+    G["Ogni parola è un limite"] -->|grave: non un ginocchio sbucciato| H["Immediato: adesso, non fra un po’"]
+    H -->|minima forza: quanto basta, non di più| I["Minimo tempo: finito il pericolo, la mano si toglie"]
+    J["Codice penale, art. 54: stato di necessità"] -->|non è punibile chi agisce per salvare qualcuno da un pericolo attuale di danno grave alla persona, se la risposta è proporzionata| K["Fuori da questo caso la mano non si usa: non per farti obbedire, non per punire"]
+    L["Dei limiti dell’intervento fisico sentirai parlare per esteso nel modulo M7"] -->|per ora tieni la scala: voce, passi, mano| M["Quasi sempre ci si ferma sul primo gradino"]
+
+Blocco 20 — Il terzo gradino in scena
+graph TD
+    A["Sara torna da un’attività con la classe, parla con una compagna e si è staccata dalla parete; davanti a lei comincia la rampa che scende"] -->|«Ferma, Sara», ma un’altra classe esce in corridoio e il rumore copre la voce: il piede si alza per il passo successivo| B["Davide le mette una mano sul braccio e la ferma; appena è ferma, la mano si allenta"]
+    C["C’erano tutte le condizioni"] -->|pericolo grave (sotto c’era una rampa), immediato (mancava un passo), voce già provata, forza minima: una mano, un istante| D["Poi la parte che distingue chi sa il mestiere: le parla subito"]
+    E["«Sara, ti ho presa per il braccio senza avvisarti. Di solito te lo chiedo prima, lo sai. Stavolta avevi la scala davanti e non mi sentivi»"] -->|«Il primo gradino è a un passo da te: se allunghi la mano a destra trovi il corrimano»| F["Perché tante parole: per chi non vede una mano che arriva all’improvviso è uno spavento; di regola il contatto si chiede prima, quando non puoi lo spieghi dopo"]
+    G["Poi riferisce alla maestra nello stesso cambio dell’ora: dove, che cosa, come l’ha fermata"] -->|e lo scrive sul diario di bordo| H["Il terzo gradino ha sempre una coda: fermi, spieghi, riferisci. Senza la coda quel gesto resta soltanto una mano che afferra"]
+
+Blocco 21 — Giulia: fare finta di vedere
+graph TD
+    A["Tre fatti: scende le scale di corsa in mezzo al gruppo senza corrimano; avvicina il viso alle forbici fin quasi a toccarle; non dice mai «non ho visto»"] -->|quando le sfugge qualcosa ride, o cambia discorso| B["Fra colleghi la chiamano «fare finta di vedere»: tu nel diario scrivi i fatti, non il nome"]
+    C["Fatto male: «Giulia, attenta al gradino!» gridato dal pianerottolo"] -->|si volta mezza classe; Giulia il gradino lo supera, ma abbassa la testa e non si gira| D["Il giorno dopo lo evita: in corridoio cambia lato"]
+    E["L’informazione era giusta: il modo l’ha esposta davanti a tutti, proprio sulla cosa che per lei conta di più"] -->|un’alunna che ti evita è un’alunna che non riesci più ad aiutare| F["Con una ragazza di dodici anni la sicurezza passa dalla fiducia: se perdi quella, perdi anche l’altra"]
+    G["Fatto bene: si comincia dalla docente di sostegno, e si parla con Giulia in privato per chiedere come vuole essere avvisata"] -->|le regole sulle scale le dà la docente a tutta la classe, così non sono regole «per Giulia»: si scende sulla destra, una mano al corrimano, nessuno corre| H["Accordo in tre parti: nei punti delicati due gradini più indietro, non al suo fianco; un segnale discreto scelto da lei; le regole di sicurezza fissate dai docenti per tutti"]
+    I["Quarta cosa, che riguarda solo te: che cosa scrivi"] -->|scrivi che lunedì è scesa senza corrimano e che martedì ha usato il segnale| J["Non scrivi che si vergogna o che non accetta di vedere poco: sono interpretazioni"]
+    K["Con un’alunna che non vuole farsi notare non alzi la voce"] -->|rendi il tuo aiuto meno visibile, e lo costruisci insieme a lei| L["Fine"]
+
+Blocco 22 — I movimenti ripetitivi
+graph TD
+    A["Alcuni bambini ciechi dalla nascita ripetono certi movimenti: si dondolano, muovono la testa, agitano le mani, si premono le dita sugli occhi"] -->|in questo corso li chiamiamo movimenti ripetitivi: un nome che descrive e non giudica| B["Due cose che puoi dire, tutte e due dall’osservazione: non sono capricci né maleducazione, e spesso non se ne accorge"]
+    C["La seconda: aumentano nei momenti vuoti — attesa, noia, stanchezza di fine mattina — e diminuiscono quando mani e testa sono impegnate"] -->|paragone della sala d’attesa: senza telefono e senza giornale, il tuo piede batte; quando ti chiamano, smetti| D["Il paragone finisce qui: non ti spiega perché Sara si dondola, e non tocca a te spiegarlo"]
+    E["Il primo gesto, davanti a un movimento ripetitivo, non è fermarlo"] -->|è guardare l’orologio e guardarti intorno: che ora è, e che cosa sta succedendo in classe?| F["Che cosa puoi dire: l’ora e l’attività; che cosa succedeva in classe; con che cosa diminuisce"]
+    G["Che cosa non ti spetta"] -->|dire da che cosa dipende; quanto è frequente fra i bambini che non vedono; collegarlo ad altre condizioni; dargli un nome clinico| H["Valutare è compito degli specialisti: l’esperto di disabilità visiva e il neuropsichiatra infantile"]
+    I["La frase da tenere pronta"] -->|comincia con «ti posso dire quando succede» e finisce con «il resto lo valutano gli specialisti»| J["Fine"]
+
+Blocco 23 — Caso svolto: il video senza voce
+graph TD
+    A["Video accelerato sulla crescita di una pianta, senza voce né musica: per Sara l’aula è una stanza muta"] -->|dopo poco comincia a dondolarsi; un compagno la guarda e ridacchia| B["Davide non le dice di stare ferma e non le mette una mano sulla spalla: apre il diario e scrive"]
+    C["Segna l’ora, l’attività (video senza parole, classe in silenzio), che cosa stava arrivando a Sara (niente), quando il movimento finisce"] -->|del compagno che ridacchia si occuperà la maestra: Davide glielo riferisce a fine ora| D["Perché non interviene: non c’è nessun pericolo; e se la ferma perde l’informazione — un movimento fermato non ti dice quando sarebbe finito da solo"]
+    E["Una settimana di note: tre episodi, due durante un video in silenzio, uno in fila"] -->|in tutti e tre, in quei minuti, a Sara non arrivava niente: nessuna voce, nessun compito, niente da toccare| F["«Il movimento compare quando c’è un vuoto»: non stiamo spiegando perché, stiamo dicendo quando — una frase che un assistente può firmare"]
+    G["Risposta su tre piani, decisa da maestra e docente di sostegno"] -->|far arrivare ciò che manca: la maestra racconta ad alta voce quello che si vede| H["Dare un compito alle mani: breve testo in Braille sullo stesso argomento, o un vasetto con una piantina vera da esplorare"]
+    I["Terzo piano: una breve pausa di movimento per tutta la classe"] -->|e poi il risultato: la settimana dopo, durante il video descritto con il vasetto fra le mani, Sara non si è dondolata; in fila ancora una volta"]
+    J["Non è una magia, è un dato"] -->|nel modulo M7 troverai la frase: il comportamento è un messaggio| K["Fine"]
+
+Blocco 24 — Quattro errori e la terza strada
+graph TD
+    A["«Stai ferma!» davanti alla classe"] -->|Sara si ferma per un momento; poi il vuoto è ancora lì e il movimento ritorna| B["E i compagni hanno appena imparato che quel dondolio è una cosa da rimproverare"]
+    C["Prendere in giro, anche con affetto, e lasciare che lo facciano i compagni"] -->|di chi ridacchia si occupa la maestra: tu glielo riferisci| D["Tenere le mani o i polsi: la regola è netta — l’assistente non usa la forza per farsi obbedire; il contatto che ferma vale solo davanti a un pericolo grave e immediato"]
+    E["Fare finta di niente, guardare altrove per delicatezza"] -->|che cosa c’è di sbagliato: la lasci nel vuoto e perdi i fatti| F["Non reprimere non vuol dire non occuparsene: fra il rimprovero e l’indifferenza c’è una terza strada"]
+    G["La terza strada"] -->|offri qualcosa da ascoltare o da fare; proponi altro alle mani; annoti; riferisci ai docenti| H["Esempio: in fila davanti alla mensa, «mi aiuti a contare quanti siamo? Ti dico i nomi»; lei alza la testa e conta sulle dita: il dondolio si ferma da sé"]
+    I["Ordine delle domande"] -->|non «come la faccio stare ferma?»| J["Ma «che cosa le manca, in questo momento?»"]
+
+Blocco 25 — Premersi le dita sugli occhi
+graph TD
+    A["Fra i movimenti ripetitivi ce n’è uno su cui serve un’attenzione in più: premersi le dita sugli occhi"] -->|qui la regola cambia in un punto solo, ed è il tempo: gli altri li osservi per una settimana, questo lo riferisci il giorno stesso| B["Perché proprio questo: non lo spieghi tu ai colleghi, la valutazione è dello specialista"]
+    C["Che cosa fare"] -->|non lo fermi con la forza| D["Non lo lasci passare come se nulla fosse: offri altro alle mani — un oggetto da esplorare, un compito, il foglio da tenere"]
+    E["Annoti quando è successo e lo dici ai docenti"] -->|sono loro a parlarne con la famiglia e con lo specialista| F["Che cosa fare da quel momento lo indica lui: tu applichi ciò che ti viene indicato e continui ad annotare"]
+    G["Sara lo sa, che si dondola? E sa che gli altri non lo fanno?"] -->|un bambino che vede impara guardando come stanno seduti i compagni; Sara questa informazione non la riceve| H["Dirglielo con rispetto non è un rimprovero: è darle un’informazione che agli altri arriva dagli occhi"]
+    I["Ma non è un’iniziativa tua presa un mattino in corridoio"] -->|lo scelgono la famiglia e gli specialisti, insieme a lei; spesso ne nasce un segnale discreto concordato con Sara| J["Usi il segnale che è stato concordato, nel modo concordato, senza aggiungere altro di tuo"]
+
+Blocco 26 — L’isolamento: contare, non sentire
+graph TD
+    A["Non fa rumore, non lascia bernoccoli e nessuno viene a segnalartelo"] -->|lo vedi se lo conti: cerca segnali che si possono osservare, non stati d’animo| B["Primo segnale, Sara: a ricreazione sta sulla panchina o soltanto con l’adulto; chiacchiera volentieri con i grandi, e intanto le compagne giocano dall’altra parte"]
+    C["Secondo, Giulia: nei giorni di palestra o quando c’è un’uscita dice di stare male"] -->|una volta può capitare a chiunque: tu annoti se capita proprio in quei giorni| D["Terzo, Giulia: a ricreazione resta in classe, con una ragione ogni volta diversa"]
+    E["«Sara è triste e isolata»"] -->|è un’impressione: si può discutere, e non dice che cosa fare| F["«Questa settimana tre ricreazioni su cinque sulla panchina, da sola; nessun compagno l’ha invitata a giocare»"]
+    G["Tre su cinque è un fatto: fra un mese lo confronti con un altro numero"] -->|chi in quel plesso c’è due mattine chiede alla maestra di segnare gli altri giorni; poi riferisce ai docenti, che con la famiglia stabiliscono che cosa fare| H["Senza un numero l’isolamento resta una sensazione, e sulle sensazioni nessuno si muove"]
+
+Blocco 27 — Sono io il muro gentile?
+graph TD
+    A["Una compagna vuole invitare Sara a giocare, ma accanto a Sara c’è sempre un adulto che le parla, le descrive il cortile, le tiene la merenda"] -->|per avvicinarsi bisogna passare da lui: a nove anni quasi nessuno lo fa| B["Così l’adulto più premuroso della scuola diventa, senza volerlo, un muro gentile"]
+    C["ICF: anche l’assistente è un fattore ambientale"] -->|può essere un facilitatore, oppure una barriera| D["Davide, nelle prime settimane, sedeva con Sara sulla panchina; poi ne ha parlato con la maestra e ha cambiato posto"]
+    E["Adesso la accompagna fin dove giocano le compagne e dice soltanto chi c’è: «Sara, qui ci sono tre bambine della tua classe»"] -->|poi fa quattro passi indietro: resta dove la vede e dove la sua voce le arriva| F["L’alunna che ti è affidato non si lascia mai sola, ma non è più in mezzo"]
+    G["Un passo indietro appena puoi vale anche per il tuo corpo nello spazio"] -->|ogni tanto, durante la ricreazione, guardati da fuori| H["Se fra la tua alunna e gli altri bambini ci sei tu, spostati di lato"]
+
+Blocco 28 — Quiz: la transenna nel cortile
+graph TD
+    A["Giro del mattino fermo alla porta del cortile: il cortile non l’hai guardato; alla ricreazione esce il sole e la classe esce"] -->|vicino allo scivolo, di notte, qualcuno ha montato una transenna: grigia come l’asfalto bagnato, ieri non c’era| B["Sara sente le voci delle amiche e parte di corsa nella zona dove può correre: la transenna è proprio sul suo tragitto, a dieci metri"]
+    C["Adesso"] -->|un solo gradino a disposizione da quella distanza: la voce. «Ferma, Sara»| D["Si ferma di colpo a metà corsa, perché il patto funziona; lui la raggiunge parlando: «Brava, resta lì, arrivo»"]
+    E["Fra cinque minuti"] -->|le deve il perché: «Stanotte hanno messo una transenna vicino allo scivolo, era davanti a te»| F["La accompagna a toccarla: quanto è lunga, fin dove arriva, i piedi che sporgono a terra; e insieme concordano la regola di oggi: si corre solo lontano dallo scivolo"]
+    G["Che cosa non ha fatto: non ha spostato la transenna (non gli compete) e non ha riportato Sara in classe"] -->|Entro domani, in realtà prima che finisca la ricreazione: riferisce alla maestra con i tre fatti per la dirigente"]
+    H["Dove: vicino allo scivolo. Che cosa: una transenna che nessuno aveva annunciato. Da quando: da stanotte"] -->|chiede che lo sappia l’istruttrice, attraverso i docenti, perché il cortile di Sara è cambiato| I["E aggiunge una riga al giro del mattino: il cortile si guarda sempre, anche quando piove"]
+
+Blocco 29 — A chi riferire che cosa
+graph TD
+    A["Nel diario di bordo: l’ora, il luogo, che cosa è successo, che cosa hai fatto tu"] -->|niente aggettivi, niente ipotesi| B["Il primo a saperlo è sempre il docente presente, che ha la vigilanza della classe: glielo dici a voce, subito"]
+    C["Se c’è un infortunio, fai chiamare gli addetti al primo soccorso"] -->|se riguarda l’edificio — un corrimano, una transenna — arriva alla dirigente attraverso il docente| D["Se riguarda il servizio — orari, turni, una difficoltà tua — ne parli alla coordinatrice della cooperativa"]
+    E["Se riguarda i percorsi di Sara, deve saperlo l’istruttrice, e glielo fanno sapere i docenti"] -->|E la famiglia? Qui c’è la tentazione più forte: hai il numero del papà, lui è in pensiero, basterebbe un messaggio| F["Perché no: la famiglia la informa la scuola; e «tutto bene» è un giudizio che non spetta a te"]
+    G["Tre confini in fila"] -->|non dai nomi clinici ai movimenti ripetitivi| H["Non riduci da solo l’autonomia di Sara, nemmeno per un giorno, nemmeno a fin di bene"]
+    I["E non la lasci mai senza sorveglianza, per nessuna ragione: né per correre a segnalare, né per darle spazio"] -->|l’alunno che ti è affidato non si lascia mai solo| J["Prima di parlare chiediti: di chi è questa informazione? E falla arrivare lì"]
+
+Blocco 30 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto, prima che lei arrivi: il giro"] -->|sempre lo stesso percorso, con le tre occhiate: a terra, a mezza altezza, che cosa è cambiato da ieri| B["Quello che si sposta con una mano lo sposti; il resto lo segnali al docente, con dove, che cosa e da quando"]
+    B -->|e il cortile lo guardi anche quando piove| C["Secondo gesto: quando vedi un movimento ripetitivo, non dire «ferma»"]
+    C -->|chiediti che cosa, in quel momento, non le sta arrivando; poi apri il diario e annota l’ora e l’attività| D["Dopo una settimana hai qualcosa di preciso da portare ai docenti"]
+    E["Terzo gesto, per il giorno in cui c’è un pericolo vero"] -->|la parola per fermarsi, con il nome; la mano soltanto se serve, quanto basta e per un istante| F["E subito dopo le due cose che non si saltano: spieghi a lei che cosa c’era, riferisci al docente che cosa hai fatto"]
+    G["Sopra questi tre gesti, una domanda sempre accesa"] -->|sto togliendo un pericolo, o sto togliendo un pezzo della sua giornata?| H["Fine"]
+    I["Torniamo dove siamo partiti: via dei Tigli, piano terra, un giovedì mattina"] -->|il collaboratore ha arieggiato presto e ha richiuso le finestre; lungo la parete non c’è niente| J["Sara arriva dal fondo del corridoio, con la mano che segue il muro; Davide è qualche passo dietro, e non dice niente"]
+    J -->|l’anta è chiusa| K["Sara passa"]

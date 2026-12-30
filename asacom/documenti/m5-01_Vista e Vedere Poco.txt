@@ -1,0 +1,130 @@
+Blocco 1 — La domanda di partenza: vedere poco non è vedere tutto un po’ peggio
+graph TD
+    A["Giulia, ipovedente, legge un bigliettino tenuto vicinissimo ma non la lavagna"] -->|il docente conclude: «Vede quando vuole»| B["La domanda sbagliata ha due sole risposte: vede o non vede"]
+    C["La vista non è un interruttore acceso/spento"] -->|è un tavolo con molte manopole: nitidezza, campo, luce, contrasto| D["Ogni persona sta in un punto tutto suo, e le manopole si spostano con la stanchezza e il momento"]
+    D -->|conseguenza| E["Non chiederti «quanto vede», ma «come vede, qui, adesso, in questa situazione»"]
+    E -->|regola per il diario| F["Mai «vede / non vede»: scrivi a quale distanza, con quale luce, in quale momento"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Distinguere nitidezza e campo visivo quando senti dire «vede poco»"]
+    A -->|secondo| C["Riconoscere dai comportamenti dove sta la fatica: dettagli, centro, lati, luce, contrasto"]
+    A -->|terzo| D["Osservare e annotare come vede un’alunna in una situazione precisa: distanza, luce, punto, momento"]
+    A -->|quarto| E["Spiegare a un docente perché legge un bigliettino e non la lavagna, senza parole da diagnosi"]
+    A -->|quinto| F["Riferire i fatti alla docente di sostegno, lasciando allo specialista il nome della condizione e la scelta delle strategie"]
+
+Blocco 3 — Come funziona il vedere
+graph TD
+    A["Quattro passaggi"] -->|primo| B["La luce entra da cornea e pupilla: la pupilla si stringe con tanta luce, si allarga con poca"]
+    A -->|secondo| C["Il cristallino mette a fuoco"]
+    A -->|terzo| D["La retina trasforma l’immagine in segnali"]
+    A -->|quarto| E["Il nervo ottico porta i segnali al cervello"]
+    F["Analogia con la macchina fotografica"] -->|obiettivo = cornea e cristallino| G["Sensore = retina; cavo = nervo ottico"]
+    G -->|dove finisce l’analogia| H["Nessuno dei tre capisce che cosa ha fotografato: capire che quelli sono una finestra e un albero lo fa il cervello"]
+    H -->|conseguenza pratica| I["Chi vede poco non è un apparecchio guasto: deve capire che cosa guarda con meno informazioni di te"]
+    I -->|vedere costa: tre effetti del segnale povero| J["Più lento; confonde cose simili; si stanca"]
+    J -->|conseguenza in classe| K["Vedere poco vuol dire anche faticare a vedere: la fatica è una cosa che si osserva"]
+    K -->|esempio| L["Giulia a fine mattinata si strofina gli occhi e rallenta, non «è svogliata»"]
+
+Blocco 4 — Le due misure
+graph TD
+    A["Nitidezza (residuo visivo)"] -->|quanto sono fini i dettagli che distingue| B["Come una fotografia a fuoco e la stessa sfocata"]
+    C["Campo visivo"] -->|quanto spazio vedi tenendo lo sguardo fermo| D["Centro, lati, alto, basso: quello che noti con la coda dell’occhio"]
+    E["Le due misure sono indipendenti"] -->|può essere ridotta una sola o tutte e due| F["Per questo esistono modi molto diversi di vedere poco"]
+    F -->|per il tuo lavoro| G["Davanti all’alunno non usi i nomi dei modi come diagnosi: descrivi che cosa fa, dove, con quale luce"]
+
+Blocco 5 — I tre modi di vedere poco
+graph TD
+    A["Modo sfocato"] -->|pochi dettagli dappertutto, campo ampio| B["Come un paesaggio dietro un vetro appannato: vedi tutto, niente chiaro"]
+    C["Modo a macchie"] -->|una zona del campo manca o si deforma, di solito al centro| D["Legge male, ma si muove bene: i lati funzionano"]
+    E["Modo a tubo"] -->|campo ristretto, a volte zona centrale nitida| F["Legge una parola anche bene, ma si muove con difficoltà: urti, esitazioni in penombra"]
+    G["Confronto utile"] -->|a macchie: legge male, si muove bene| H["A tubo: legge una parola, ma si muove male"]
+    H -->|perché servono i tre modi| I["Ti dicono che cosa guardare, non che etichetta mettere"]
+    J["L’apparenza inganna"] -->|chi si muove bene può leggere male| K["Chi legge bene può inciampare: non è goffaggine, è un campo che non copre"]
+
+Blocco 6 — Comportamenti che sono strategie, non mancanze
+graph TD
+    A["Girare la testa per non guardarti negli occhi"] -->|sembra maleducazione o distrazione| B["Invece mette il centro del campo — che non vede — lontano da te: ti guarda con la parte che funziona"]
+    C["Avvicinare il foglio, alzarsi per andare alla lavagna, strizzare gli occhi, mettersi di lato"] -->|sono soluzioni trovate da solo| D["Non correggerle: osservale e annotale come fatti"]
+    D -->|esempio| E["«Quando gli parlo da davanti, gira la testa verso destra»: lo riferisci alla docente di sostegno"]
+    F["La prova con la busta e con il tubo di cartone"] -->|ti dà un’idea della fatica| G["Ma tu la busta la togli e ritrovi la tua vista di sempre: l’alunno no"]
+    G -->|dove finisce la prova| H["Non ti dà il diritto di dire «so che cosa prova»: ti fa guardare con più rispetto"]
+    H -->|esempio| I["Davanti a chi esita in corridoio non pensi alla goffaggine: pensi a quanta energia gli costa attraversarlo"]
+
+Blocco 7 — Che cosa cambia la vista della stessa persona nello stesso giorno
+graph TD
+    A["La luce"] -->|troppa: riflessi e abbaglio| B["Troppo poca: si vede meno"]
+    B -->|il passaggio: dal cortile al sole all’atrio buio| C["Gli occhi hanno bisogno di tempo per adattarsi"]
+    D["Il contrasto"] -->|differenza fra ciò che leggi e lo sfondo| E["Matita grigia su foglio bianco è faticosa; pennarello nero deciso è un’altra storia"]
+    F["La pagina"] -->|grandezza delle cose e quante ce ne sono vicine| G["Una scheda fitta fa lavorare più di poche righe"]
+    H["La distanza"] -->|più lontano, meno dettagli| I["La stanchezza: a fine mattinata si vede meno di quando si è cominciato"]
+    J["Le tre cose che servono a Giulia"] -->|luce buona senza riflessi| K["Alto contrasto"]
+    K -->|posto vicino alla lavagna| L["Sono conseguenze di ciò che hai visto, non capricci"]
+    L -->|ma attenzione| M["Devono essere discrete: a dodici anni essere diversi pesa più di qualsiasi difficoltà a leggere"]
+
+Blocco 8 — La risposta al docente: tre mosse
+graph TD
+    A["Il docente: «Vede quando vuole?»"] -->|prima mossa: un fatto con luogo e luce| B["«Dal suo posto, con il sole sulla lavagna, Giulia non legge»"]
+    A -->|seconda: il fatto opposto con le sue condizioni| C["«Da vicino e con l’inchiostro nero, sì»"]
+    A -->|terza: una proposta in forma di domanda| D["«Proviamo a tirare la tenda?»"]
+    D -->|perché una domanda| E["La tenda è del professore: propone una prova, non dà un ordine"]
+    F["Che cosa non dice"] -->|nessun nome di condizione| G["Non dice «ha questa o quella cosa agli occhi»"]
+    F -->|nessuna previsione| H["Non «migliorerà», non «peggiorerà»"]
+    F -->|nessun consiglio sugli occhiali| I["Spettano ai medici e alla famiglia"]
+    J["Perché funziona"] -->|non risponde a un’opinione con un’altra opinione| K["Ma con un’osservazione che l’altro può guardare insieme a te"]
+
+Blocco 9 — Il metodo dell’osservazione: dall’errore alla domanda
+graph TD
+    A["Fatto male: alza tre dita davanti alla classe e chiede «quante sono?»"] -->|due danni| B["Umilia l’alunno davanti a tutti; e non scopre niente, perché la risposta dipende da luce, distanza, sfondo"]
+    C["Fatto bene"] -->|osserva mentre vive le cose vere della giornata| D["Poi, in disparte e a voce bassa, chiede: «Da qui la lavagna com’è? Che cosa ti aiuta?»"]
+    D -->|differenza| E["Misurare la vista spetta all’oculista; tu stai con l’alunno nelle situazioni vere"]
+    F["Tre regole per le domande"] -->|poche e concrete| G["Non «come vedi?», ma «da qui la lavagna com’è?»"]
+    F -->|ascolta senza correggere| H["Se dice «è tutto sfocato», non rispondere «ma prima leggevi!»"]
+    F -->|se dice «non lo so», va bene| I["Le sue parole si scrivono tra virgolette, senza tradurle in termini tuoi"]
+    J["Se la risposta non coincide con ciò che hai visto"] -->|non scegli| K["Scrivi tutte e due le cose e le porti entrambe alla docente di sostegno"]
+
+Blocco 10 — La griglia delle sei domande (più una)
+graph TD
+    A["Prima domanda"] -->|a quale distanza?| B["Il foglio a un palmo, la lavagna in fondo all’aula"]
+    A -->|seconda| C["Con quale luce, e da dove arriva?"]
+    A -->|terza| D["Con quale contrasto e quale grandezza?"]
+    A -->|quarta| E["In quale punto si trova la cosa che guarda? Davanti, di lato, in basso"]
+    A -->|quinta| F["In quale momento della mattinata? La fatica si accumula"]
+    A -->|sesta| G["Con quale postura? Testa inclinata, foglio vicino, occhi strizzati"]
+    H["La settima voce, che non sta fra le sei"] -->|che cosa dice lei| I["La prima esperta di come vede è la persona stessa"]
+    I -->|nessuno vede tutta Giulia| J["Le osservazioni si mettono insieme: ciò che vede l’assistente, ciò che vedono i docenti, ciò che dice lei"]
+
+Blocco 11 — Il diario di bordo: fatti, non giudizi
+graph TD
+    A["Nota sbagliata: «Oggi Giulia vedeva male ed era svogliata»"] -->|giudizio| B["Non dice male rispetto a che cosa, deduce la svogliatezza, non dà a nessuno una cosa da fare"]
+    C["Nota giusta: «Terza ora, sole sulla lavagna: Giulia si è alzata due volte per leggere da vicino. Tirata la tenda, ha letto dal posto»"] -->|fatto| D["Quando, dove, con quale luce, che cosa è successo dopo"]
+    D -->|prova prima di scrivere| E["Un’altra persona, leggendola, saprebbe che cosa è successo? O saprebbe soltanto che cosa penso io?"]
+    F["Perché conta"] -->|le note di tutti, messe insieme, sono ciò che gli specialisti hanno in mano per decidere| G["Una nota chiara può cambiare una strategia; un giudizio no"]
+
+Blocco 12 — Il confine del ruolo: chi decide che cosa
+graph TD
+    A["Come vede l’alunno"] -->|lo accerta il medico oculista con le sue visite| B["Non tu: niente prove della vista, niente dita alzate, niente tabelle improvvisate"]
+    C["Quali strategie e quali sussidi"] -->|lo indicano lo specialista del centro di consulenza e i docenti nel GLO| D["Gli obiettivi li decide il gruppo; tu porti ciò che hai osservato"]
+    E["Con la famiglia"] -->|parlano i docenti e la dirigente| F["Tu riferisci, e loro decidono se e come parlare"]
+    G["Che cosa non fai"] -->|non dici il nome di una condizione o di un modo di vedere| H["Un’etichetta detta da chi non ne ha il compito è la più difficile da togliere"]
+    G -->|non fai previsioni| I["Non «migliorerà», non «peggiorerà»"]
+    G -->|non consigli occhiali o visite| J["Spettano ai medici"]
+    K["La catena"] -->|staffetta| L["Il medico passa il testimone a chi sceglie le strategie; tu corri la parte fatta di fatti e la passi alla docente"]
+    L -->|dove finisce il paragone| M["In una staffetta ognuno corre la sua parte; qui si corre insieme, e il testimone torna indietro"]
+
+Blocco 13 — Il caso dell’alunno senza nome: come si ragiona
+graph TD
+    A["Al banco: legge il libro senza problemi"] -->|dove non c’è difficoltà| B["Anche questo è un fatto, e conta: dice dove la difficoltà non c’è"]
+    C["In palestra: prende il pallone davanti, non quello di lato"] -->|difficoltà ai lati| D["Scrivi giorno, ora, quanta luce c’era"]
+    E["In corridoio in penombra: sfiora il muro con la mano"] -->|difficoltà in poca luce| F["Scrivi com’era la luce, dov’era il tratto, se era vuoto o pieno"]
+    G["Il ragionamento"] -->|difficoltà ai lati e in penombra, centro a posto| H["Fa pensare a un campo ristretto"]
+    H -->|ma il nome non si scrive| I["Il ragionamento resta tuo; il nome lo mette lo specialista"]
+    I -->|che cosa scrivi| J["Tre fatti come in una cronaca, e li riferisci alla docente di sostegno"]
+
+Blocco 14 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|non rispondi con un’opinione| B["Guardi distanza, luce e contrasto di quel momento, e usi le sei domande; proponi una piccola prova in forma di domanda a chi decide"]
+    C["Secondo gesto"] -->|chiedi all’alunna, in disparte, che cosa la aiuta| D["Due domande concrete e il tempo per rispondere: la prima esperta di come vede è lei"]
+    E["Terzo gesto"] -->|scrivi un fatto e lo porti alla docente di sostegno| F["Con luogo, ora e luce, e con le parole dell’alunna: non un giudizio, non un nome"]
+    G["La frase che li tiene insieme"] -->|osservi, annoti, riferisci| H["Aggiungi soltanto che osservi, per primo, come vede, e non quanto"]
+    I["L’immagine finale"] -->|Giulia domani legge la data dal suo posto, senza chiedere a nessuno| J["Nessuno ha fatto qualcosa al posto suo: qualcuno, prima, ha guardato come vede"]

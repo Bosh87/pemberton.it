@@ -1,0 +1,360 @@
+Blocco 1 — Principi di base: musica come strumento educativo
+graph TD
+    A["Musica in laboratorio"] -->|principio| B["Strumento educativo, non terapia"]
+    B -->|chi conduce| C["Esperto, docente o educatore"]
+    C -->|assistente| D["Supporta, applica tecniche di base, sicurezza dei materiali prima di tutto"]
+    E["Non serve saper suonare"] -->|cosa serve| F["Saper ascoltare, tenere un ritmo con il corpo, giocare con la voce, usare strumenti semplici e costruirne qualcuno"]
+    G["Rischio vero in musica"] -->|non è la nota sbagliata| H["È il frastuono: nessuno sente più nessuno e qualcuno resta fuori"]
+    I["Prima regola della musica in laboratorio"] -->|è una regola per fermarsi| J["Regola dello stop"]
+    K["Prima di dare qualsiasi strumento"] -->|serve| L["Una regola che dica a tutti quando fermarsi"]
+    K -->|seconda cosa| M["Un turno: uno strumento alla volta, passato a giro, e non un cesto rovesciato dove vince chi arriva prima"]
+    K -->|terza cosa| N["Una scelta per ciascuno"]
+    O["Tre cose di organizzazione, non di saper suonare"] -->|l’assistente può prepararle| P["Lo stop, il turno, la scelta"]
+
+Blocco 2 — Le cinque parole dell’ascolto
+graph TD
+    A["Quattro qualità del suono"] -->|prima| B["Intensità: forte o piano"]
+    A -->|seconda| C["Altezza: acuto o grave"]
+    A -->|terza| D["Durata: lungo o corto"]
+    A -->|quarta| E["Timbro: la voce di uno strumento, quello che ti fa dire “questo è un tamburello e non un triangolo”"]
+    F["Quinta parola, che non è una qualità ma conta quanto le altre"] -->|il silenzio| G["In musica il silenzio è una pausa, non un vuoto: è il momento in cui tutti hanno lo strumento fermo e aspettano"]
+    G -->|senza silenzio| H["Non c’è ritmo, e non c’è stop"]
+    I["Gesti e parole semplici, non numeri e termini da conservatorio"] -->|esempi| J["Forte, le braccia larghe; piano, le braccia vicine; acuto, la mano in alto; grave, la mano in basso"]
+    K["Tienile con questi nomi, sempre uguali"] -->|in un audio un sinonimo è una parola nuova| L["In un audio un sinonimo è una parola nuova"]
+
+Blocco 3 — Tre giochi di ascolto prima degli strumenti
+graph TD
+    A["Primo gioco: il minuto dei suoni"] -->|come| B["Si sta in silenzio per un minuto intero e si ascolta l’aula"]
+    B -->|poi| C["A turno, ognuno dice o indica che cosa ha sentito"]
+    C -->|esempi| D["Una porta in fondo al corridoio, una sedia che si sposta, il respiro del vicino"]
+    D -->|chi non parla volentieri| E["Può indicare, oppure scegliere un’immagine: nessuno è obbligato a dire"]
+    F["Secondo gioco: chi suona"] -->|come| G["Dietro un telo, appeso a una corda fra due sedie, un adulto suona uno di tre strumenti; il gruppo ascolta e indovina"]
+    G -->|cosa conta| H["Non chi indovina per primo: conta il momento in cui tutti stanno zitti per sentire meglio"]
+    H -->|si usano insieme le qualità del suono| I["Era lungo o corto? Acuto o grave?"]
+    J["Terzo gioco: forte e piano con le mani"] -->|come| K["Un direttore, che può essere l’esperto, la docente o un bambino scelto a turno, allarga le mani e tutti suonano forte; le avvicina e si suona piano; le chiude ed è silenzio"]
+    K -->|nota| L["È già un gioco di stop"]
+    M["Regola che vale per tutti e tre"] -->|chiudere gli occhi è una possibilità, mai un obbligo| N["L’adulto lo dice così: “se vuoi, puoi chiudere gli occhi”; tu li tieni aperti, e guardi come sta il gruppo"]
+    O["Con un alunno che parla lentamente"] -->|la risposta arriva con il suo tempo| P["La sua risposta vale quanto quella dei compagni, e ha richiesto un minuto di ascolto vero"]
+
+Blocco 4 — La regola dello stop
+graph TD
+    A["Regola dello stop"] -->|definizione| B["Un segnale che ferma tutti"]
+    B -->|ha due parti che arrivano insieme| C["La prima si vede: il pugno chiuso del direttore, oppure un cartello"]
+    C -->|la seconda si sente| D["Una parola, sempre la stessa, per esempio proprio “stop”"]
+    E["Allo stop succede una sola cosa"] -->|gli strumenti si posano a terra, davanti a ciascuno, a dormire| F["Non si lasciano sul tavolo e non si tengono in mano"]
+    G["Perché serve prima di ogni strumento"] -->|senza una regola per fermarsi| H["Ti trovi in mezzo a venti strumenti che suonano, e l’unico modo per fermarli è alzare la voce: a quel punto fai rumore anche tu"]
+    H -->|con lo stop| I["Non gridi: mostri il segnale e dici una parola"]
+    J["Chi protegge lo stop"] -->|prima| K["Chi teme i rumori forti: sa che il rumore finirà quando lo decide il segnale"]
+    J -->|seconda| L["Chi non sente e chi non vede: il segnale arriva due volte, una volta agli occhi e una volta alle orecchie"]
+    J -->|terza| M["Tutti gli altri: per ascoltare un compagno bisogna fermarsi"]
+    N["Se lo stop si prova a metà seduta, quando il frastuono è già cominciato"] -->|funziona quasi mai| O["Lo stop si insegna prima, quando tutti sono ancora calmi e hanno le mani libere"]
+    P["Ordine che regge tutta la seduta"] -->|prima| Q["Lo stop"]
+    P -->|poi| R["Gli strumenti"]
+
+Blocco 5 — Come si prova lo stop
+graph TD
+    A["Si prova con le mani vuote, prima di distribuire qualsiasi cosa"] -->|lo guida chi conduce| B["Lo si prova tre volte"]
+    B -->|prima volta| C["Lenta: tutti seduti in cerchio, mani sulle ginocchia; il conduttore mostra il segnale e dice la parola, due o tre volte, per spiegare che cosa succede: mani ferme, silenzio"]
+    B -->|seconda volta| D["Si aggiunge un po’ di movimento: tutti battono piano le mani sulle cosce; segnale, parola, e di colpo si ferma tutto"]
+    B -->|terza volta, la più utile| E["Non avvisa: sta in silenzio un momento, poi dà il segnale a sorpresa; si vede subito chi ha capito e chi ha bisogno di un’altra prova"]
+    E -->|si ripete finché il cerchio si ferma insieme| F["Si ripete finché il cerchio si ferma insieme"]
+    G["Cosa fa l’assistente"] -->|fa da modello| H["Si siede in cerchio, nel posto indicato, e si ferma per primo, con calma, ogni volta"]
+    H -->|e guarda il suo alunno| I["Lo stop lo ha visto? Lo ha sentito?"]
+    I -->|se qualcuno non si ferma| J["Non lo trattieni e non gli sposti le mani: chi conduce aspetta e ripete"]
+    J -->|principio| K["Lo stop si impara con la ripetizione, non con la forza"]
+    L["Due canali"] -->|per chi non sente| M["Il gesto e il cartello"]
+    L -->|per chi non vede| N["La parola"]
+    L -->|per chi ha poca mobilità| O["Il segnale deve essere visibile da dove sta: il cerchio è fatto in modo che veda bene il direttore"]
+
+Blocco 6 — Errori del cesto rovesciato e versione corretta
+graph TD
+    A["Primo errore"] -->|nessuna regola per fermarsi| B["Se qualcosa va storto, nessuno sa come si ferma la musica"]
+    C["Secondo errore"] -->|il cesto rovesciato è una gara| D["Chi arriva prima prende, e chi arriva dopo prende quello che resta"]
+    E["Terzo errore"] -->|venti strumenti, quasi tutti forti, tutti insieme| F["Con un suono così nessuno ascolta più il conduttore, nemmeno i bambini che avrebbero voluto"]
+    G["Quarto errore, il più silenzioso"] -->|nessuno ha pensato al posto di un alunno in carrozzina| H["Il tappeto è basso e la carrozzina non ci sale; per prendere uno strumento avrebbe dovuto farselo portare, e per farselo portare avrebbe dovuto farsi sentire nel frastuono"]
+    I["Cosa pensava l’assistente"] -->|“Così si divertono, e non devo fare io le scelte al posto loro”| J["È quasi una buona idea: il guaio è che lasciare scegliere senza preparare non è lasciare libertà, è lasciare vincere i più veloci"]
+    J -->|verità da ritrovare in mensa, in cortile, in palestra| K["Una scelta è libera solo se tutti possono farla"]
+    L["Versione corretta"] -->|prima| M["Si dispone il cerchio, con un posto largo abbastanza per la carrozzina fra due compagni"]
+    M -->|ragionamento| N["Se il posto non c’è già, l’alunno arriverà ultimo e starà fuori dal cerchio; se c’è, sta in mezzo ai compagni dal primo minuto"]
+    L -->|seconda| O["Il cesto resta chiuso in un angolo"]
+    L -->|terza| P["Si fa la prova dello stop, tre volte, a mani vuote; l’assistente si ferma per primo e guarda il suo alunno"]
+    L -->|quarta| Q["Si presenta uno strumento alla volta: si alza, si dice “ascoltate, forte, piano”"]
+    L -->|quinta| R["Il cesto passa a giro, non viene rovesciato: viene portato davanti a ciascuno, e ognuno sceglie fra due strumenti"]
+    R -->|perché due e non tutti| S["Fra due si sceglie con calma, e fra venti ci si perde"]
+    L -->|sesta| T["Dopo tre minuti si dà lo stop: gli strumenti vanno a terra e poi passano al compagno vicino"]
+    T -->|conseguenza| U["Nessuno resta con il suo strumento per tutta la seduta, e nessuno resta senza"]
+    V["In tutto questo l’assistente non ha suonato niente"] -->|ha preparato, ha fatto da modello e ha guardato| W["Ha preparato, ha fatto da modello e ha guardato"]
+
+Blocco 7 — Il momento della scelta: tre mosse
+graph TD
+    A["Prima mossa"] -->|mostrare i due strumenti| B["Li alza uno alla volta, all’altezza degli occhi dell’alunno, e li fa suonare piano, perché li senta"]
+    C["Seconda mossa"] -->|aspettare| D["L’alunno parla lentamente, e l’assistente lascia passare i secondi che servono"]
+    D -->|tentazione| E["Suggerire: “prendi il tamburello, è più bello”"]
+    E -->|cosa succede se sceglie al posto suo| F["La seduta va avanti, e l’alunno ha in mano uno strumento che non ha scelto: è la differenza fra partecipare e subire"]
+    F -->|conseguenza| G["E lui, un’altra volta, potrebbe smettere di rispondere"]
+    H["Terza mossa"] -->|l’alunno sceglie| I["Lo dice, oppure guarda lo strumento, e l’assistente capisce"]
+    I -->|cosa fare| J["Non glielo mette in mano: lo posa sul tavolino, dove lui lo raggiunge a modo suo"]
+    J -->|principio| K["Scegliere e prendere sono due cose, e la seconda spetta a lui"]
+    L["Dopo tre minuti, a un nuovo stop"] -->|gli strumenti passano| M["Questa volta all’alunno tocca l’altro strumento"]
+    M -->|anche qui, prima di posarlo| N["L’assistente gli chiede se lo vuole"]
+    O["Risultato della seduta"] -->|tutti hanno uno strumento| P["Il conduttore si sente quando parla, e l’alunno ha scelto il suo strumento"]
+    P -->|niente di eroico| Q["Un posto, un segnale, un turno e un po’ di tempo: è “accanto, non al posto” visto in una mattina di musica"]
+
+Blocco 8 — Il ritmo con il corpo
+graph TD
+    A["Quattro suoni senza strumenti"] -->|primo| B["Le mani, battute fra loro: è il suono più forte"]
+    A -->|secondo| C["Le cosce: si apre il palmo e si batte sulla coscia, un suono più morbido"]
+    A -->|terzo| D["I piedi: da seduti, piano"]
+    A -->|quarto| E["Lo schiocco delle dita, per chi ci riesce"]
+    E -->|nota| F["Lo schiocco è un suono bello, ma non tutti ce l’hanno nelle dita, e nessuno resta indietro per questo"]
+    G["Come si propongono"] -->|non si spiegano: si mostrano| H["L’adulto batte, il gruppo guarda e imita"]
+    H -->|se il gioco ha bisogno di tre frasi di spiegazione| I["È troppo complicato: si semplifica"]
+    J["Chi ha poca forza o poca mobilità"] -->|usa il suono che ha| K["Può battere una mano sul tavolino"]
+    J -->|chi non vuole o non può battere| L["Può usare la voce: un suono, una sillaba"]
+    M["Regola per l’assistente"] -->|fai da modello sul tuo corpo| N["Non prendi le mani dell’alunno per guidarle a tempo"]
+    N -->|se non ci riesce| O["Lo guardi, rifai il gesto più piano e aspetti"]
+
+Blocco 9 — Quattro giochi con il ritmo del corpo
+graph TD
+    A["Primo gioco: l’eco"] -->|come| B["L’adulto batte un ritmo corto, per esempio due colpi, e il gruppo lo ripete; poi un ritmo un po’ diverso"]
+    B -->|regola| C["Si comincia dal più semplice, e si allunga solo se tutti ci stanno"]
+    D["Secondo gioco: il nome battuto"] -->|come| E["Ognuno batte le sillabe del proprio nome"]
+    E -->|esempi| F["Sa-ra: due colpi; Lu-ca: due colpi; Tom-ma-so: tre colpi"]
+    F -->|perché è amato| G["Parla di te: il tuo nome diventa un ritmo che tutti riconoscono"]
+    H["Terzo gioco: domanda e risposta"] -->|come| I["Il cerchio si divide in due metà; una metà batte una domanda, l’altra risponde con un ritmo diverso, poi si cambia"]
+    I -->|chi vuole| J["Può fare il direttore"]
+    K["Quarto gioco: il battito che gira"] -->|come| L["In cerchio un solo battito di mani passa da un compagno all’altro, come una palla fatta di suono; poi i battiti diventano due, poi si cambia verso"]
+    L -->|cosa si impara| M["Ad aspettare il proprio turno e a non anticipare"]
+    M -->|nota| N["È il gioco in cui lo stop si sente di più, perché se il battito si ferma, il cerchio lo vede"]
+    O["Modo di condurli"] -->|chi conduce mostra e basta| P["L’assistente sta nel cerchio, con il suo corpo, e fa da modello"]
+    P -->|se l’alunno non batte| Q["Non è sbagliato: forse sta guardando; guarda anche tu, e annota quando ha cominciato a partecipare"]
+    R["Regola che vale in tutti e quattro"] -->|si finisce quando arriva lo stop| S["Si finisce quando arriva lo stop"]
+
+Blocco 10 — L’idea di Carl Orff
+graph TD
+    A["Idea di Carl Orff"] -->|in una frase| B["I bambini fanno musica prima con il corpo, con la voce e con strumenti semplici, e solo dopo con le note"]
+    B -->|primo significato| C["Si comincia da ciò che tutti hanno: le mani, i piedi, il fiato"]
+    B -->|secondo| D["Si usano strumenti che si suonano subito, senza anni di studio"]
+    B -->|terzo| E["Le note scritte vengono dopo, se vengono"]
+    F["Cosa significa per il lavoro dell’assistente"] -->|prima| G["Non devi saper leggere uno spartito per stare in un laboratorio di musica: nessuno te lo chiede"]
+    F -->|seconda| H["La musica si impara facendola: il conduttore non spiega che cos’è un ritmo, lo batte e il gruppo lo ripete"]
+    F -->|terza| I["Se il corpo è il primo strumento, ognuno ha il suo, e ognuno lo usa come può"]
+    I -->|esempi| J["Chi ha molta mobilità batte i piedi; chi ne ha poca usa una mano, il fiato, la voce"]
+    J -->|principio| K["Nessun corpo è il modello giusto per tutti gli altri"]
+
+Blocco 11 — Giochi con la voce
+graph TD
+    A["Prima di cantare, si gioca con la voce"] -->|primo gioco: la sirena| B["La voce parte bassa, sale piano, poi scende, come una sirena che passa lontano"]
+    B -->|si può accompagnare con il braccio che sale e scende| C["Si vede subito l’altezza del suono: acuto in alto, grave in basso"]
+    D["Secondo gioco: lo sbadiglio"] -->|come| E["Un suono lungo e morbido che esce con il fiato"]
+    E -->|sembra niente, ma| F["È un modo di far sentire a tutti la durata"]
+    G["Terzo gioco: il bisbiglio"] -->|come| H["Una voce piccola, quasi senza suono"]
+    H -->|caratteristica| I["È il gioco in cui si sente di più il silenzio"]
+    J["Qualità del suono usate"] -->|altezza| K["Con la sirena"]
+    J -->|durata| L["Con lo sbadiglio"]
+    J -->|intensità| M["Con il bisbiglio"]
+    J -->|timbro| N["È la voce di ciascuno: non c’è bisogno di spiegarlo, si ascolta e basta"]
+    O["Se ti chiedessero di fare una sirena, in mezzo al cerchio, davanti a tutti"] -->|se esiti| P["Capisci un alunno che esita"]
+    P -->|conseguenza| Q["Per questo i giochi con la voce si fanno tutti insieme, mai uno alla volta, e nessuno è costretto"]
+    R["Chi parla poco, o non parla"] -->|partecipa con| S["Un respiro, con un suono, con un gesto, o semplicemente con lo sguardo"]
+    T["Ruolo dell’assistente"] -->|fai la sirena con voce piena, senza gridare| U["Mostri che si può, e che non è ridicolo"]
+    U -->|principio| V["Un adulto che si mette in gioco rende più facile farlo agli altri"]
+
+Blocco 12 — I canti: scelta e regole
+graph TD
+    A["Quattro possibilità di canto"] -->|prima| B["Le filastrocche e le conte: una conta è una piccola rima che si usa per contare o per scegliere chi comincia, e ha già il suo ritmo dentro"]
+    A -->|seconda| C["I canti con i gesti, dove le parole sono accompagnate da movimenti semplici"]
+    A -->|terza| D["Il canto a eco: l’adulto canta una frase, e il gruppo la ripete"]
+    A -->|quarta| E["I canti con un ritornello, cioè una parte che torna sempre uguale"]
+    F["Tre criteri di scelta"] -->|primo| G["Brevi, perché una canzone lunga fa perdere il filo"]
+    F -->|secondo| H["Con un ritornello, perché è il punto dove tutti possono entrare"]
+    F -->|terzo| I["Ripetuti da una seduta all’altra, perché una canzone conosciuta rassicura, e chi la conosce canta più volentieri"]
+    J["Chi li sceglie"] -->|chi conduce con i docenti| K["L’assistente può portare un’osservazione: quella canzone ha funzionato, quella no"]
+    L["Due regole"] -->|prima| M["Nessuno canta da solo se non lo chiede; nessuno deve sentirsi ascoltato mentre canta: si canta tutti insieme, o a gruppi"]
+    L -->|seconda| N["Chi non parla o parla poco partecipa sul ritornello, con un suono, con un gesto, con uno strumento a percussione"]
+    N -->|principio| O["Il suo ritornello vale come quello di tutti"]
+    P["Nota sull’età"] -->|con adolescenti e giovani| Q["Le canzoni le scelgono loro: niente canzoncine da bambini, sarebbe un modo di trattarli da piccoli"]
+    Q -->|se non sai che cosa proporre| R["Riferiscilo a chi conduce, che lo chiederà ai ragazzi"]
+    R -->|tu canti con il gruppo| S["Senza coprire le voci e senza giudicarle"]
+
+Blocco 13 — Gli strumenti a percussione
+graph TD
+    A["Sei strumenti"] -->|primo| B["I legnetti: due bastoncini di legno che si battono fra loro, un suono corto e secco"]
+    A -->|secondo| C["Il tamburello: un cerchio con una pelle tesa e piccoli piattini che tintinnano; si batte con la mano oppure lo si scuote"]
+    A -->|terzo| D["Le maracas: si scuotono e hanno dentro semi o sassolini, un suono continuo, a raffica"]
+    A -->|quarto| E["Il triangolo: un’asta di metallo piegata, si colpisce con una bacchetta e continua a vibrare a lungo, un suono acuto e lungo"]
+    A -->|quinto| F["I sonagli: tanti campanelli piccoli, legati insieme, che tintinnano quando li scuoti"]
+    A -->|sesto| G["Il tamburo: il più grande e il più grave, si suona con le mani oppure con due battenti"]
+    H["Quale strumento per un gioco in cui tutti ascoltano il silenzio"] -->|probabilmente| I["Il triangolo, perché finisce piano e si sente fino all’ultimo"]
+    J["Strumenti da tenere d’occhio"] -->|quelli dal suono forte, come il tamburo| K["Per questo vale una regola semplice: un solo strumento dal suono forte per volta"]
+    K -->|se suona il tamburo| L["Gli altri sono i legnetti, i sonagli, il triangolo"]
+    L -->|conseguenza| M["Così chi conduce si sente sempre e nessuno resta a guardare"]
+    N["Tutti questi strumenti si possono suonare senza saper suonare"] -->|non hanno note da imparare| O["Si scoprono, e ogni alunno finisce per avere il suo preferito"]
+
+Blocco 14 — La sequenza dei piccoli strumenti: sei passi
+graph TD
+    A["Primo passo: si presenta"] -->|come| B["Chi conduce alza uno strumento alla volta e dice: “ascoltate. Forte, piano”"]
+    B -->|sei strumenti, sei presentazioni brevi| C["Ogni strumento ha il suo momento"]
+    D["Secondo passo: si posa"] -->|come| E["Lo strumento non si dà in mano: si posa a terra, davanti a ciascuno, oppure sul tavolino"]
+    E -->|perché| F["Nessuno afferra e nessuno strappa, e per chi non vede lo strumento è sempre nello stesso posto"]
+    G["Terzo passo: il via"] -->|regola| H["Nessuno prende niente finché non c’è il via"]
+    H -->|conseguenza| I["Così si parte insieme, e la regola dello stop ha una compagna: la regola del via"]
+    J["Quarto passo: si cambia"] -->|come| K["Ogni due o tre minuti gli strumenti passano da un compagno al successivo"]
+    K -->|perché due o tre minuti| L["Perché dopo un po’ lo stesso gesto annoia, e perché così nessuno ha sempre il tamburo e nessuno non lo ha mai"]
+    M["Quinto passo: lo stop"] -->|quando| N["Prima di ogni cambio, e alla fine, gli strumenti vanno a terra"]
+    O["Sesto passo: il ritiro"] -->|come| P["Il cesto passa e ognuno ripone il suo strumento: non lo si lancia e non lo si porta via, lo si mette dentro"]
+    P -->|chi non riesce a raggiungere il cesto| Q["Lo posa sul tavolino, e un adulto lo raccoglie"]
+    R["Se un alunno tiene il suo strumento oltre il segnale"] -->|non glielo togli di mano| S["Aspetti, ripeti il segnale vicino a lui, e guardi come sta"]
+
+Blocco 15 — Giochi con gli strumenti
+graph TD
+    A["Primo gioco: l’eco con gli strumenti"] -->|come| B["Chi conduce suona un ritmo corto con il suo strumento, e il gruppo lo ripete con i propri: basta un colpo, poi due, poi tre"]
+    B -->|nota| C["È l’eco di prima, che adesso ha un timbro"]
+    D["Secondo gioco: l’orchestra a famiglie"] -->|definizione di famiglia| E["Una famiglia è l’insieme degli strumenti uguali"]
+    E -->|come si fa| F["Prima suonano solo i legnetti, tutti insieme, e gli altri ascoltano; poi solo i sonagli; poi tutti insieme; e subito dopo lo stop"]
+    F -->|cosa impara chi partecipa| G["Che il suo strumento ha un posto nel gruppo, che a un certo punto tocca a lui e a un certo punto aspetta"]
+    G -->|prezioso per chi fa fatica ad aspettare| H["Ed è una cosa preziosa per chi fa fatica ad aspettare"]
+    I["Regola dei suoni forti"] -->|nell’orchestra a famiglie si realizza da sola| J["Quando suona il tamburo, gli altri tacciono"]
+    K["Due situazioni che vedrai più avanti"] -->|prima| L["Chi non sente può vedere il ritmo e sentirlo appoggiando le mani su un tamburo grande"]
+    K -->|seconda| M["Chi ha poca mobilità può avere lo strumento fermato al tavolino"]
+    N["Ruolo dell’assistente"] -->|suoni piano, ti fermi per primo, e guardi chi guarda te| O["Suoni piano, ti fermi per primo, e guardi chi guarda te"]
+
+Blocco 16 — Alunno che non vede: tre informazioni che non arrivano
+graph TD
+    A["In una seduta di musica, tre cose che a chi non vede non arrivano"] -->|prima| B["Il gesto del direttore: quando allarga o chiude le mani, o alza il pugno per lo stop"]
+    A -->|seconda| C["La posizione degli strumenti: dov’è il cesto, dove ha messo il suo strumento il compagno"]
+    A -->|terza| D["Chi sta suonando: il suono arriva, ma da dove, e da chi?"]
+    E["Sono tre informazioni che gli altri ricevono con gli occhi senza nemmeno accorgersene"] -->|conseguenza| F["Vanno date in un altro modo"]
+    G["Quattro passi per trovare la soluzione"] -->|primo| H["Non si parte dall’alunno, si parte dalla seduta: dove, nelle attività, c’è un’informazione che passa solo dagli occhi?"]
+    G -->|secondo| I["Per ognuna si cerca un altro modo di dare la stessa informazione, che vada bene per tutta la classe e non per l’alunno soltanto"]
+    G -->|terzo| J["Lo si concorda con chi conduce prima, non durante"]
+    G -->|quarto| K["Si lascia all’alunno il compito che le riesce meglio, cioè fare, non guardare"]
+    L["Quattro accordi con chi conduce"] -->|primo| M["Via e stop si dicono anche a voce: non solo per l’alunno, tutta la classe li sente, e a tutti serve"]
+    L -->|secondo| N["Ogni strumento nuovo passa prima dalle mani dell’alunno: lo esplora con le mani (com’è fatta l’asta, com’è la bacchetta), poi lo suona, e lei lo riconosce a orecchio"]
+    L -->|terzo| O["Il cesto è sempre alla sua destra: lo strumento che prende lo rimette dove l’ha preso (la regola: ogni oggetto resta al suo posto)"]
+    L -->|quarto| P["Nel gioco chi suona è l’alunna a suonare dietro il telo, e la classe a indovinare: nel gioco che richiede di guardare, lei ha il ruolo di chi non si vede"]
+    P -->|nota| Q["È una bella inversione, e nessuno l’ha chiesta come favore"]
+    R["Questione di verità"] -->|molti pensano che chi non vede abbia l’udito migliore| S["Non è così: l’orecchio non diventa più fine; l’ascolto si allena, e va insegnato, come a tutti"]
+    T["Ruolo dell’assistente"] -->|per tutto il tempo sta seduto accanto, a un passo, con le mani sulle ginocchia| U["Non guida niente: il suo lavoro era l’accordo con chi conduce, fatto prima"]
+    U -->|è il tipo di intervento più prezioso| V["Quello che si vede di meno"]
+
+Blocco 17 — Costruire strumenti
+graph TD
+    A["Costruzione di strumenti"] -->|tempo| B["Da trenta a quaranta minuti"]
+    B -->|materiali| C["Oggetti comuni, che si trovano in casa e a scuola"]
+    D["Primo strumento: le maracas"] -->|come si fa| E["Una bottiglietta di plastica asciutta, due cucchiai di riso o di legumi secchi, il tappo chiuso; il tappo lo sigilla l’adulto con il nastro adesivo"]
+    E -->|il bello| F["Cambiando il contenuto cambia il suono: con il riso si sente un suono, con i legumi un altro: provare per credere"]
+    F -->|è il timbro che hai in mano| G["È il timbro che hai in mano"]
+    H["Secondo strumento: il tamburo"] -->|come si fa| I["Un barattolo di plastica, oppure una scatola di latta con il suo coperchio, e due cucchiai di legno come battenti"]
+    I -->|se usi la latta| J["Un adulto controlla che i bordi siano lisci"]
+    K["Terzo strumento: il bastone della pioggia"] -->|come si fa| L["Un tubo di cartone lungo; dentro, una striscia di cartoncino piegata a fisarmonica e una manciata di riso; le due estremità si chiudono con cartoncino e nastro"]
+    L -->|come funziona| M["Quando si gira il tubo, il riso scende piano fra le pieghe"]
+    M -->|nota| N["È uno strumento da costruire e da suonare, non un gioco da proporre al gruppo"]
+    O["Cosa hanno in comune questi tre strumenti"] -->|prima| P["Sono fatti con pochi oggetti"]
+    O -->|seconda| Q["Hanno pochi passaggi, e i passaggi si possono ripetere sempre uguali"]
+    Q -->|conseguenza| R["È l’ingrediente giusto per chi ama le routine, e anche per chi ha poca pazienza: si vede subito dove si va a finire"]
+
+Blocco 18 — La sequenza del laboratorio di costruzione e sicurezza
+graph TD
+    A["Primo: prepari tutto prima"] -->|quando arrivano i ragazzi| B["Il tavolo è già pronto: bottigliette asciutte e pulite, riso e legumi in una ciotola, nastro adesivo già tagliato a strisce, cucchiai di legno, tubi di cartone"]
+    B -->|perché conta| C["Un materiale che manca a metà lavoro obbliga a interrompere, e un’interruzione, in un gruppo, apre la porta al disordine"]
+    D["Secondo: i passaggi sono pochi e sempre uguali"] -->|come| E["Si riempie, si chiude, si prova; uno alla volta, nello stesso ordine, per tutti gli strumenti"]
+    F["Terzo: la chiusura la fa l’adulto"] -->|cosa| G["Il tappo, il nastro, il cartoncino sulle estremità del tubo"]
+    G -->|perché| H["I semi devono restare chiusi dentro: alla fine controlli tu che non si muova niente e che non esca nulla"]
+    I["Quarto: materiali che non entrano mai"] -->|niente chiodi, niente palloncini, niente vetro| J["Non è una tua preferenza: è una regola di sicurezza dei laboratori"]
+    K["Con chi porta le cose alla bocca"] -->|i passaggi con i materiali piccoli li fa l’adulto| L["La persona sceglie e decora, tu fai i passaggi in cui compare un seme"]
+    M["Esempio"] -->|conta i tappi prima, e li conta dopo| N["Se ne manca uno, si ferma e lo cerca, con calma, prima di passare ad altro"]
+    O["Finale di una costruzione di trenta o quaranta minuti"] -->|si prova, e chi vuole suona| P["Poi si fa lo stop, e gli strumenti vanno nel cesto"]
+
+Blocco 19 — Preparare un alunno con disabilità intellettiva alla musica
+graph TD
+    A["Prima proposta: partire dalla costruzione"] -->|perché| B["Chi comincia da un lavoro che conosce si sente capace dal primo minuto, e la musica arriva dopo, come un premio dentro lo stesso lavoro"]
+    B -->|principio| C["Partire da ciò che alla persona riesce e piace non è un trucco: è il modo di lavorare di chi sta accanto"]
+    D["Seconda cosa: ognuno suona lo strumento che ha costruito"] -->|così| E["Il lavoro ha un premio, e la musica nasce da quello che ha fatto lui"]
+    F["Terza cosa: la pausa"] -->|come| G["Una pausa a metà, per tutti, prevista dall’inizio: non quando qualcuno è già sovraccarico, ma prima"]
+    G -->|e prima di ogni cambio di attività| H["Gli strumenti tornano nel cesto: così si chiude una cosa e se ne apre un’altra, senza strumenti in mano"]
+    I["Chi decide"] -->|l’assistente propone tre cose e lascia la decisione a chi conduce| J["Non decide lei il programma del conduttore: mette sul tavolo ciò che ha osservato"]
+    K["Cosa ha fatto l’assistente"] -->|non ha detto “non sa fare musica”| L["Ha detto che cosa fa volentieri, e da lì ha costruito la proposta"]
+    L -->|il messaggio non è una diagnosi e non è un elenco di problemi| M["Sono fatti utili per lavorare"]
+    N["Se il sovraccarico arriva lo stesso"] -->|vale il piano condiviso dall’équipe| O["Che non si cambia e non si improvvisa"]
+
+Blocco 20 — La forma di una seduta di musica
+graph TD
+    A["Cinque tempi, d’esempio su cinquanta minuti"] -->|primo| B["Saluto cantato in cerchio: cinque minuti, sempre lo stesso, così tutti sanno che cosa succede"]
+    A -->|secondo| C["Ascolto: da cinque a dieci minuti (il minuto dei suoni, oppure chi suona); è la parte calma, per entrare"]
+    A -->|terzo| D["Ritmo con il corpo: dieci minuti (l’eco, il nome battuto, il battito che gira); è la parte in cui ci si muove, senza strumenti"]
+    A -->|quarto| E["Strumenti: quindici minuti (lo stop, la consegna a giro, il via, lo scambio, l’orchestra a famiglie); è la parte più rumorosa, e infatti sta al centro, circondata da due parti più calme"]
+    A -->|quinto| F["Canto o ascolto tranquillo: da cinque a dieci minuti, così il gruppo si ferma piano"]
+    F -->|infine| G["Saluto e ritiro degli strumenti: il cesto passa e si chiude"]
+    H["Guarda la forma"] -->|calma, movimento, rumore, calma| I["È un’onda"]
+    I -->|e soprattutto si ripete uguale a ogni incontro| J["Si ripete uguale a ogni incontro"]
+    K["A chi serve sapere sempre che cosa verrà dopo"] -->|a molti| L["A chi ha bisogno di prevedere, a chi fa fatica a cambiare, ma anche a chi vuole semplicemente sentirsi sicuro"]
+    M["La forma si può mettere in immagini, una dopo l’altra, in una striscia che il gruppo guarda all’inizio"] -->|un cartoncino per ogni tempo| N["Un cartoncino per il saluto, uno per l’ascolto, e così via"]
+    O["Avvertenza"] -->|la musica registrata si usa solo quando serve, per esempio per l’ascolto, a volume moderato| P["Mai come sottofondo continuo: un sottofondo, in una seduta, copre le voci invece di accompagnarle"]
+
+Blocco 21 — Chi fa che cosa in una seduta di musica
+graph TD
+    A["Conduce l’esperto"] -->|con il docente di classe, oppure l’educatore al centro| B["Decidono il programma, i canti, gli strumenti e il ritmo della seduta"]
+    B -->|l’assistente non conduce da solo| C["L’assistente non conduce da solo"]
+    D["Il posto dell’assistente è accanto, dentro il cerchio"] -->|prima cosa: prepari| E["Arrivi prima e disponi il cerchio, con il posto per chi viene in carrozzina e per chi ha bisogno di vedere bene il direttore; controlli che il cesto sia vicino a chi conduce e che gli strumenti siano quelli concordati"]
+    E -->|durante| F["Distribuisci e ritiri, seguendo il giro: uno strumento alla volta, posato a terra davanti a ciascuno, da prendere al via"]
+    D -->|seconda cosa: fai da modello"] G["Nei giochi di ritmo, di voce e di strumenti, tu mostri sul tuo corpo; se serve, rifai il gesto più lentamente e aspetti"]
+    G -->|non prendi mai le mani dell’alunno per guidarle| H["La mano che batte deve essere la sua, anche se batte fuori tempo"]
+    D -->|terza cosa: prepari il tuo alunno| I["Prima della seduta gli dici che cosa succederà, con parole semplici, oppure gli mostri la striscia di immagini; ricordagli lo stop"]
+    D -->|quarta cosa: osservi| J["Che cosa sceglie, che cosa evita, quanto resta, quando comincia a partecipare"]
+    K["Se l’esperto non c’è"] -->|chi conduce| L["Il docente di classe, o l’educatore: l’assistente non conduce da solo, nemmeno quel giorno"]
+    L -->|continua a preparare, distribuire e fare da modello| M["Continua a preparare, distribuire e fare da modello"]
+
+Blocco 22 — Errori in musica: musica di sottofondo e giudizio sulla voce
+graph TD
+    A["Primo errore: musica registrata lasciata andare per tutta la seduta, a volume alto"] -->|conseguenza| B["Le consegne si perdono sotto la musica: i bambini non sentono né il via né lo stop"]
+    C["Secondo errore: dire a una bambina che canta più forte “così stoni, canta più piano”"] -->|conseguenza| D["La bambina si zittisce, e per il resto della seduta muove solo le labbra"]
+    E["Cosa dice chi conduce"] -->|sulla musica| F["La musica registrata è una buona idea per due minuti, quando serve ascoltare; poi si spegne: il silenzio fa parte della seduta"]
+    E -->|sulla voce| G["In laboratorio tutte le voci fanno parte del coro: a nessuno si dice che stona"]
+    G -->|correggere una tecnica, se serve, tocca a chi conduce| H["Correggere una tecnica, se serve, tocca a chi conduce"]
+    H -->|tu canti con loro| I["Tu canti con loro"]
+    J["Due regole"] -->|prima| K["La musica registrata si accende nel momento dell’ascolto e poi si spegne"]
+    J -->|seconda| L["Giudicare una voce non è il tuo compito: né l’intonazione, né il modo di cantare"]
+    L -->|se noti che qualcuno fa fatica| M["Lo riferisci a chi conduce, con un fatto: “ha smesso di cantare dopo quel commento”"]
+    N["Quale delle due regole sarà più difficile"] -->|di solito la seconda| O["Sembra un consiglio, ed è un giudizio"]
+
+Blocco 23 — Confine del ruolo in musica
+graph TD
+    A["Primo punto"] -->|programma, canti e strumenti li sceglie chi conduce, con i docenti, oppure l’educatore al centro| B["Tu non conduci da solo il laboratorio: prepari, distribuisci e fai da modello"]
+    C["Secondo punto"] -->|non giudichi le voci e l’intonazione| D["In laboratorio tutte le voci fanno parte del coro"]
+    E["Terzo punto"] -->|non guidi le mani dell’alunno per farlo andare a tempo| F["Se la sua mano batte fuori tempo, è la sua mano, e la musica è sua: tu mostri sul tuo corpo"]
+    G["Quarto punto"] -->|non chiami musicoterapia il laboratorio, e non prometti effetti| H["La musicoterapia è un’altra cosa: non è compito dell’assistente"]
+    H -->|un laboratorio di musica è una seduta in cui si ascolta, si batte un ritmo, si canta e si suona insieme| I["Basta questo, e non è poco"]
+    J["Quinto punto"] -->|le cuffie, o altre protezioni per l’udito, si usano solo se sono previste per quell’alunno dalla famiglia e dall’équipe| K["Non le proponi tu di tua iniziativa"]
+    L["Se un genitore dice “con la musica mio figlio sta meglio, vero?”"] -->|cosa rispondi| M["Racconti ciò che hai visto: che cosa ha scelto, quanto è rimasto"]
+    M -->|e per il resto| N["Lo rimandi al docente, che parla con la famiglia"]
+    N -->|principio| O["Non prometti, non spieghi, non scommetti sul futuro: porti ciò che hai osservato"]
+
+Blocco 24 — Osservare, annotare, riferire in musica
+graph TD
+    A["Osservi, annoti, riferisci"] -->|in musica diventa molto concreta| B["Tre cose da osservare"]
+    B -->|prima| C["Quali suoni hanno dato fastidio"]
+    B -->|seconda| D["Per quanti minuti il tuo alunno è rimasto dentro il gioco"]
+    B -->|terza| E["Che cosa ha scelto"]
+    F["Ti servono fatti, con i minuti, non impressioni"] -->|confronto| G["Frase uno: “la musica gli è piaciuta molto” (giudizio, e nessuno può farci niente)"]
+    G -->|frase due| H["“Luca ha scelto i sonagli e li ha tenuti fino allo scambio, circa tre minuti; dopo l’ultimo gioco con i tamburi ha smesso di partecipare per due minuti” (fatto, e chi conduce può usarlo per preparare la seduta dopo)"]
+    I["Dove lo annoti"] -->|nel diario di bordo, con la data e l’attività| J["Che cosa ha funzionato, che cosa no, che cosa riferire e a chi; fatti, non giudizi"]
+    K["A chi lo riferisci"] -->|prima| L["A chi conduce, cioè all’esperto e al docente di classe, oppure all’educatore al centro"]
+    K -->|seconda| M["Se riguarda gli orari o l’organizzazione, alla coordinatrice della cooperativa"]
+    N["Quando"] -->|subito dopo la seduta, finché il ricordo è fresco| O["Oppure appena ti viene dato modo"]
+    P["Se un suono ha dato fastidio"] -->|non decidi da solo che cosa cambiare| Q["Non togli uno strumento al gruppo e non cambi il programma: riferisci, e chi conduce, con i docenti o con l’educatore, decide"]
+    Q -->|è questo il modo di essere utili| R["Portare ciò che hai visto a chi deve decidere"]
+
+Blocco 25 — Tre gesti finali per la prossima volta che c’è musica in classe
+graph TD
+    A["Primo gesto"] -->|prima degli strumenti, lo stop| B["Provato con le mani, tre volte, a cerchio fatto"]
+    B -->|se chi conduce non lo propone| C["Chiedilo con garbo: “maestro, proviamo lo stop prima di aprire il cesto?”"]
+    C -->|chi conduce è quasi sempre contento che qualcuno ci abbia pensato| D["Chi conduce è quasi sempre contento che qualcuno ci abbia pensato"]
+    A -->|secondo gesto| E["Uno strumento alla volta, e il tuo alunno messo in condizione di scegliere"]
+    E -->|significa| F["Il posto in cerchio, il tempo per rispondere, gli strumenti da esplorare con le mani se serve"]
+    F -->|non scegli al posto suo, e non lo prendi per mano| G["Non scegli al posto suo, e non lo prendi per mano"]
+    A -->|terzo gesto| H["Fai da modello sul tuo corpo, non sul suo"]
+    H -->|e poi annota| I["Che cosa ha scelto e per quanti minuti è rimasto nel gioco"]
+    J["Traguardo di tutto l’argomento"] -->|una seduta in cui si sente la musica| K["E si sente anche chi la fa"]
+    L["Principio finale"] -->|il cesto resta chiuso finché lo stop non è stato provato| M["Il cesto resta chiuso finché lo stop non è stato provato, e l’alunno ha sul tavolino lo strumento che ha scelto lui"]
+    M -->|il giorno in cui sono i bambini a ricordare lo stop| N["Hai fatto un passo indietro"]

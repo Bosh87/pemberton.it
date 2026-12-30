@@ -1,0 +1,141 @@
+M1-13 Bisogni educativi speciali, disturbi specifici dell'apprendimento e piano didattico personalizzato
+
+Blocco 1 — BES: che cosa sono e le tre sotto-categorie
+graph TD
+    A[BES] -->|cosa sono| B[Alunni che hanno bisogno di qualcosa in più o di diverso]
+    B -->|non sono| C[Una diagnosi]
+    C --> C1[Origine: direttiva ministeriale 27/12/2012, non una legge]
+    A -->|tre sotto-categorie| D[Disabilità]
+    D --> D1[Disabilità certificata → PEI]
+    A -->|seconda| E[Disturbi evolutivi specifici]
+    E --> E1[Include i DSA, il linguaggio, le abilità non verbali, la coordinazione motoria, l'attenzione/iperattività]
+    A -->|terza| F[Svantaggio socio-economico, linguistico, culturale]
+    F --> F1[Decide il consiglio di classe, motivando a verbale]
+    A -->|regola| G[Quando senti la sigla, chiediti quale delle tre sotto-categorie]
+    G --> G1[Da lì dipende: documento, chi lo approva, se ci sei tu]
+    A -->|regola di linguaggio| H[Mai usare la sigla come nome della persona]
+
+Blocco 2 — DSA: quattro disturbi, quattro abilità
+graph TD
+    A[DSA] -->|legge| B[Legge 170/2010]
+    A -->|quattro disturbi| C[Dislessia → leggere]
+    A -->|secondo| D[Disgrafia → tracciare le lettere]
+    A -->|terzo| E[Disortografia → scrivere corretto]
+    A -->|quarto| F[Discalculia → calcolare]
+    A -->|cosa dice la legge| G[Le capacità cognitive sono adeguate]
+    G --> G1[La fatica è in un'abilità specifica, non nel capire]
+    A -->|due condizioni del manuale diagnostico| H[Durata: almeno 6 mesi nonostante un aiuto mirato]
+    A -->|seconda condizione| I[Non spiegabili da disabilità intellettiva, né da problemi di vista o udito]
+    I --> I1[Con una disabilità intellettiva, visiva o uditiva la spiegazione c'è già: non è DSA]
+    A -->|luoghi comuni da smontare| J[“Non si applica” → scambia fatica per svogliatezza]
+    A -->|secondo| K[“Non ci arriva” → le capacità cognitive sono adeguate]
+
+Blocco 3 — La diagnosi di DSA: chi la fa
+graph TD
+    A[Diagnosi di DSA] -->|primo passo| B[La scuola individua casi sospetti]
+    B --> B1[“Sospetto” non è diagnosi]
+    A -->|secondo passo| C[I docenti parlano con la famiglia]
+    A -->|terzo passo| D[La famiglia si rivolge ai servizi sanitari]
+    D --> D1[Gli specialisti valutano e, se serve, fanno la diagnosi]
+    A -->|quarto passo| E[La famiglia consegna la diagnosi alla scuola]
+    A -->|dove sta l'assistente| F[Fuori dai quattro passi]
+    F --> F1[Può solo notare un fatto e portarlo al docente]
+
+Blocco 4 — I tre diritti di chi ha una diagnosi
+graph TD
+    A[DSA con diagnosi] -->|tre diritti, non favori| B[Didattica personalizzata]
+    A -->|secondo| C[Strumenti compensativi]
+    A -->|terzo| D[Misure dispensative]
+    A -->|se un supplente toglie lo strumento| E[Si toglie un diritto]
+    E --> E1[L'assistente può dire: con il collega lavora così, chiedi a lui]
+    E1 --> E2[E lo riferisce al docente di sostegno]
+
+Blocco 5 — Strumenti compensativi e misure dispensative
+graph TD
+    A[Strumento compensativo] -->|cosa fa| B[Aggiunge qualcosa sul banco]
+    B --> B1[Permette lo stesso compito per un'altra via]
+    B1 --> B2[Il compito resta, cambia la via]
+    A -->|esempi| C[Sintesi vocale]
+    A -->|secondo| D[Calcolatrice]
+    A -->|terzo| E[Tabella delle formule]
+    A -->|quarto| F[Mappa]
+    A -->|chi lo decide| G[I docenti, materia per materia, nel PDP]
+    A -->|cosa NON fa| H[Non abbassa il traguardo]
+    A2[Misura dispensativa] -->|cosa fa| I[Toglie qualcosa dalla richiesta]
+    I --> I1[Toglie una prestazione che non serve a mostrare ciò che sa]
+    A2 -->|esempi| J[Non leggere ad alta voce davanti alla classe]
+    A2 -->|secondo| K[Tempo in più nelle verifiche]
+    A2 -->|chi la decide| L[I docenti, nel PDP]
+    A -->|frase da smontare| M[“Così è facilitato”]
+    M --> M1[Facilitare = abbassare il traguardo]
+    M1 --> M2[Qui il traguardo resta: si toglie un ostacolo]
+
+Blocco 6 — PEI vs PDP: quattro domande
+graph TD
+    A[PEI vs PDP: quattro domande] -->|per chi| B[PEI: disabilità certificata]
+    A -->|PDP| C[DSA o altri BES senza certificazione]
+    A -->|chi lo approva| D[PEI: GLO]
+    A -->|PDP| E[Consiglio di classe]
+    A -->|cosa comprende| F[PEI: sostegno e assistenza]
+    A -->|PDP| G[Didattica personalizzata, strumenti compensativi, misure dispensative]
+    G --> G1[Nessun docente di sostegno, nessun assistente previsto dalla legge 170]
+    A -->|da dove nasce| H[PEI: accertamento della condizione di disabilità]
+    A -->|PDP| I[Diagnosi DSA oppure decisione motivata dei docenti]
+    A -->|conclusione| J[Non si indovina il documento guardando l'alunno]
+    J --> J1[La parola “assistenza” compare solo nel PEI]
+
+Blocco 7 — L'assistente lavora dentro un PEI
+graph TD
+    A[Assistente] -->|lavora dentro| B[Un PEI]
+    B --> B1[Di un alunno preciso]
+    B1 --> B2[Con un numero preciso di ore assegnate a quel nome]
+    A -->|regola| C[Non misurare l'utilità dal numero di alunni aiutati]
+    C --> C1[Ma da quanto riesce a fare l'alunno il cui nome sta sulle tue ore]
+    A -->|cosa non fare| D[Non dividersi fra più alunni senza decisione dei docenti]
+    D --> D1[L'alunno affidato perde ore non decise da nessuno]
+    D1 --> D2[I compagni ricevono aiuti non decisi dai docenti]
+    D2 --> D3[La classe si abitua all'idea che l'assistente sia l'aiuto di tutti]
+
+Blocco 8 — Se vedi un compagno in difficoltà: tre gesti
+graph TD
+    A[Se vedi un compagno in difficoltà] -->|primo gesto| B[Resti con l'alunno che ti è affidato]
+    A -->|secondo gesto| C[Annoti il fatto senza dargli un nome]
+    C --> C1[Che cosa, quando, quante volte]
+    A -->|terzo gesto| D[Lo dici al docente presente, e a nessun altro]
+    D --> D1[Non alla famiglia, non ai colleghi in corridoio]
+    A -->|regola di linguaggio| E[Non “quel bambino ha”, ma “quel bambino fa”]
+    E --> E1[Un fatto, un giorno, una misura]
+
+Blocco 9 — Materiale preparato per uno che può servire a molti
+graph TD
+    A[Materiale preparato per un alunno] -->|può servire a molti| B[Ma chi lo usa in classe e per chi lo decide il docente]
+    A -->|cosa fai tu| C[Proponi al docente presente e al docente di sostegno]
+    C --> C1[Non distribuisci di tua iniziativa]
+    A -->|principio| D[Il materiale pensato per uno può rendere la lezione più accessibile a tutti]
+
+Blocco 10 — Domande che superano il tuo ruolo
+graph TD
+    A[Domanda che supera il tuo ruolo] -->|esempio: perché io no e lui sì| B[Non rispondere con la condizione dell'altro]
+    B --> B1[Non rivelare documenti]
+    B1 --> B2[Non chiudere la porta con “non ti riguarda”]
+    A -->|risposta| C[“Qui ognuno ha ciò che gli serve per lavorare”]
+    C --> C1[E poi: “Questa domanda è buona, falla al docente”]
+    A -->|regola| D[Dei compagni non parli con l'alunno che segui]
+    D --> D1[Dell'alunno che segui non parli con i compagni]
+    D1 --> D2[Quando la domanda supera il tuo ruolo, hai il nome del docente a cui rimandarla]
+
+Blocco 11 — Tre casi: quale documento, chi lo approva, c'è l'assistente?
+graph TD
+    A[Primo caso: diagnosi di discalculia consegnata alla scuola] -->|documento| B[PDP]
+    B -->|approvazione| B1[Consiglio di classe]
+    B1 -->|assistente| B2[No: legge 170 non lo prevede]
+    B2 -->|sul banco in verifica| B3[Calcolatrice o tabella]
+    A -->|secondo caso: disabilità certificata] --> C[PEI]
+    C -->|approvazione| C1[GLO]
+    C1 -->|assistente| C2[Sì]
+    A -->|terzo caso: alunno arrivato da poco, non parla italiano, nessuna diagnosi] --> D[PDP per svantaggio linguistico]
+    D -->|approvazione| D1[Consiglio di classe, con motivazione a verbale]
+    D1 -->|assistente| D2[No]
+    D2 --> D3[Non manca la capacità di comunicare: manca, per ora, una lingua]
+    A -->|le due domande che sciolgono ogni dubbio| E[Chi lo approva?]
+    E -->|e| E1[C'è l'assistente?]

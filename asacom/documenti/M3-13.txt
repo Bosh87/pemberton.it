@@ -1,0 +1,383 @@
+Blocco 1 — Principio: costruire accanto, non al posto
+graph TD
+    A["Laboratorio di costruzione"] -->|domanda guida| B["Questo lavoro, alla fine, sarà suo oppure mio?"]
+    B -->|risposta corretta| C["Deve essere suo: l’alunno sceglie, prova, sbaglia, corregge"]
+    C -->|ruolo dell’assistente| D["Preparare il tavolo, mostrare il primo pezzo, tenere fermo ciò che serve"]
+    D -->|non fare| E["Costruire al posto suo"]
+    F["Lavoro perfetto fatto dall’adulto"] -->|conseguenza| G["Il bambino lo guarda come l’oggetto di un altro: non lo sente come parte di sé"]
+    G -->|principio del corso| H["Accanto, non al posto"]
+    H -->|e| I["Un passo indietro appena puoi"]
+    J["Regola pratica"] -->|ogni volta che prendi in mano forbici e colla| K["Chiediti: questo lavoro sarà suo o mio?"]
+
+Blocco 2 — Tre porte per stare in scena attraverso qualcosa
+graph TD
+    A["Stare in scena attraverso qualcosa"] -->|prima porta| B["Il personaggio"]
+    B -->|caratteristica| B1["Ti metti nei panni di un altro e parli come lui; servono corpo e viso"]
+    B1 -->|esposizione| B2["Sei tu, davanti a tutti, con un’altra voce"]
+    A -->|seconda porta| C["La maschera"]
+    C -->|caratteristica| C1["Il viso è coperto; chi guarda vede la maschera e non la tua faccia"]
+    C1 -->|conseguenza| C2["Lo sguardo degli altri si sposta su un oggetto"]
+    A -->|terza porta| D["Il burattino"]
+    D -->|caratteristica| D1["Parla lui, non tu; sta in alto o davanti al pubblico, e chi lo anima sta di lato o nascosto"]
+    D1 -->|conseguenza| D2["La battuta è del burattino, non di chi lo anima"]
+    E["Bambino che parla pochissimo o si imbarazza"] -->|con il personaggio| F["È in vetrina"]
+    E -->|con la maschera| G["Ha la faccia coperta"]
+    E -->|con il burattino| H["Ha davanti qualcuno che parla al posto suo, e lui può starsene accanto"]
+    I["Esperienza di chi conduce"] -->|osservazione| J["Attraverso burattino o maschera l’imbarazzo cala, e chi parla poco trova più spesso un posto nel gruppo"]
+    J -->|avvertenza| K["È esperienza sul campo, non un effetto garantito: a qualcuno non serve, a qualcuno non piace"]
+    K -->|conseguenza| L["Non proporre questi strumenti come una cura e non promettere risultati: offrili come tre porte diverse"]
+
+Blocco 3 — Chi conduce e che cosa fa l’assistente
+graph TD
+    A["Chi conduce un laboratorio di burattini"] -->|non l’assistente| B["L’esperto di teatro, con il docente di classe"]
+    B -->|decide| B1["Che cosa si fa, in che ordine, con quale storia e con quali materiali"]
+    C["Assistente"] -->|ruolo| D["Supporta docenti, educatori ed esperti nelle attività dei laboratori e applica le tecniche di base di rappresentazione e drammatizzazione"]
+    D -->|applicare tecniche di base significa| E["Sapere come si costruisce un burattino semplice, come si fa muovere, come si prepara una maschera che l’alunno possa portare"]
+    E -->|e| F["Saper mostrare un passaggio con calma, e poi sostenere l’alunno mentre lo prova"]
+    F -->|non significa| G["Inventare lo spettacolo"]
+    H["Laboratori"] -->|sono strumenti educativi| I["Servono a stare insieme, a comunicare, a trovare un posto"]
+    I -->|non sono| J["Musicoterapia, arteterapia, psicomotricità terapeutica: sono professioni diverse, di altri professionisti"]
+    J -->|conseguenza| K["Un burattino in mano a un assistente è un burattino, e basta"]
+    L["Prima cosa da sapere entrando in laboratorio"] -->|non “che cosa costruire”| M["Ma “chi conduce, e che cosa mi chiede di fare accanto al mio alunno”"]
+
+Blocco 4 — Tre tipi di burattino
+graph TD
+    A["Burattino a bastone"] -->|tempo d’esempio| B["Venti minuti"]
+    B -->|come si fa| C["Si disegna una figura su cartoncino, si ritaglia e si incolla su uno stecco o su un cucchiaio di legno"]
+    C -->|e| D["Sotto la figura si lega un quadrato di stoffa, che è il vestito"]
+    D -->|come si muove| E["Si tiene con una mano e si muove alzandolo e inclinandolo"]
+    F["Burattino a sacchetto"] -->|tempo d’esempio| G["Venti minuti"]
+    G -->|come si fa| H["Un sacchetto di carta: il fondo ripiegato diventa la bocca"]
+    H -->|come si muove| I["Si infila la mano, e la bocca si apre e si chiude"]
+    I -->|dettagli| J["Occhi e capelli di carta incollata"]
+    K["Burattino a calzino"] -->|tempo d’esempio| L["Trenta minuti"]
+    L -->|materiale| M["Un calzino spaiato"]
+    M -->|bocca| N["La piega che si forma fra il pollice e le altre dita"]
+    N -->|occhi| O["Feltro incollato oppure disegnati con il pennarello"]
+    O -->|capelli| P["Lana"]
+    Q["Due avvertenze che non cambiano mai"] -->|prima| R["Con i più piccoli niente bottoni e niente perline: finiscono in bocca, e per terra"]
+    Q -->|seconda| S["La colla a caldo e i tagli difficili li fa l’adulto, prima, quando i bambini non sono ancora al tavolo"]
+    T["Sicurezza nei laboratori"] -->|ha un incontro dedicato nel modulo| U["Qui basta ricordare chi fa quei due lavori"]
+    V["Quando si preparano i materiali"] -->|sapere già| W["Quale burattino serve, quanto tempo richiede, che cosa va preparato prima che il gruppo si sieda"]
+
+Blocco 5 — Costruzione del burattino a calzino, passo per passo
+graph TD
+    A["Primo passo: infilare la mano nel calzino e cercare la bocca"] -->|come| B["Pollice sotto, le altre dita sopra, e la piega che si forma è la bocca"]
+    B -->|perché cominciare da qui| C["È la parte che si muove: se la bocca non funziona, nessuna faccia bellissima salva il burattino"]
+    D["Secondo passo: segnare due puntini per gli occhi"] -->|come| E["Con il pennarello, dove andranno gli occhi"]
+    E -->|perché un puntino e non subito la colla| F["Un segno si cancella o si sposta, la colla no"]
+    F -->|nota| G["Se un occhio finisce un po’ più in alto dell’altro, non è un errore: è un burattino con un carattere"]
+    H["Terzo passo: incollare feltro e lana"] -->|come| I["Due pezzi di feltro sui puntini, con la colla in stick; poi la lana per i capelli, da un lato solo"]
+    I -->|perché la colla in stick| J["Non cola sulle dita e non si allarga: chi ha poca pazienza o poca forza la controlla meglio"]
+    K["Quarto passo: dare una voce"] -->|come| L["Lo alzi, lo fai girare verso l’interlocutore e gli chiedi come si chiama"]
+    L -->|può essere| M["Un nome, una parola, un verso"]
+    M -->|perché adesso| N["Una voce arrivata alla fine sembra un’aggiunta, mentre una voce nata mentre lo costruisci è già sua"]
+    O["Modo di lavorare"] -->|mostrare un passaggio| P["Poi aspettare, poi mostrare il successivo; mai tutti i passaggi in un fiato"]
+    P -->|con un gruppo| Q["L’adulto fa il primo gesto, il bambino fa il resto"]
+    Q -->|se serve| R["Il primo gesto si mostra su un burattino dell’adulto, senza toccare il suo"]
+    S["Regola del tavolo"] -->|un passaggio per volta| T["E il burattino resta in mano a chi lo costruisce"]
+
+Blocco 6 — Preparare il tavolo
+graph TD
+    A["Preparazione del tavolo"] -->|per ogni posto, lo stesso set| B["Nello stesso ordine: cartoncino, stecco, quadrato di stoffa, calzino o sacchetto, feltro, lana, colla in stick"]
+    B -->|perché| C["Chi ha bisogno di prevedere che cosa viene dopo trova tutto dove se lo aspetta"]
+    C -->|e| D["Chi non vede sa dove mettere la mano: se ogni oggetto sta sempre nello stesso punto, lo ritrova da solo"]
+    D -->|e| E["Chi si distrae non perde tempo a cercare"]
+    F["Quello che sul tavolo non c’è"] -->|colla a caldo, tagli difficili e ciò che richiede attenzione speciale| G["Li prepara l’adulto prima che i bambini si siedano: pezzi già ritagliati, stecchi già pronti"]
+    G -->|con i più piccoli| H["Niente bottoni e niente perline"]
+    I["Materiali"] -->|li sceglie chi conduce| J["L’assistente gli porta ciò che sa del suo alunno"]
+    J -->|esempi| K["Porta tutto alla bocca? Non sopporta certe stoffe sulle mani? Si agita davanti alla lana?"]
+    K -->|sono informazioni da dare in due frasi, prima| L["Sono informazioni da dare in due frasi, prima"]
+    M["Controllo finale"] -->|tre cose| N["Stesso set davanti a ciascuno; ogni cosa sempre nello stesso posto; niente di pericoloso a portata di mano"]
+
+Blocco 7 — Costruire al posto suo vs preparare le condizioni
+graph TD
+    A["Fatto male"] -->|situazione| B["L’alunno è in difficoltà con la colla e l’assistente costruisce il burattino al posto suo"]
+    B -->|caratteristiche| C["Un solo burattino già deciso; colla liquida che cola sulle dita; passaggi detti a parole per una classe intera"]
+    C -->|risultato| D["Un lavoro perfetto consegnato a un bambino che lo guarda da lontano"]
+    D -->|causa| E["Affetto e fretta, i due errori più comuni di chi comincia"]
+    F["Fatto bene: quattro cambiamenti"] -->|primo| G["Mettere sul banco i passaggi in quattro immagini in fila: l’alunno sa che cosa viene prima e che cosa viene dopo, e vede quando ha finito"]
+    F -->|secondo| H["Mostrare due tipi di burattino e lasciare scegliere: scegliere è già un modo di fare"]
+    F -->|terzo| I["Sostituire la colla liquida con quella in stick: non cambia il lavoro, cambia l’ostacolo"]
+    F -->|quarto| J["Mostrare il primo pezzo una volta sola, e poi fare un passo indietro"]
+    K["Conseguenza"] -->|nessuno dei quattro cambiamenti richiede più tempo di quello perso costruendo da soli| L["Nessuno dei quattro cambiamenti richiede più tempo di quello perso costruendo da soli"]
+    M["Davanti a un alunno bloccato"] -->|non chiederti come finire il lavoro per lui| N["Chiediti che cosa lo sta fermando: la colla, la scelta, il ritmo, o tutto il resto"]
+
+Blocco 8 — Quattro regole per animare un burattino
+graph TD
+    A["Prima regola"] -->|il burattino che parla si muove| B["Quello che ascolta sta fermo"]
+    B -->|perché| C["Il pubblico guarda quello che si muove: se si muovono tutti e due insieme, nessuno sa dove guardare"]
+    D["Seconda regola"] -->|il burattino guarda il pubblico o l’altro burattino| E["Mai il soffitto"]
+    E -->|perché| F["Un burattino che guarda in alto sembra assente"]
+    F -->|succede all’inizio| G["Perché la mano si stanca e il braccio si abbassa"]
+    H["Terza regola"] -->|entra ed esce di lato o dal basso| I["Non cade in scena"]
+    I -->|perché| J["Un burattino che compare di colpo dall’alto sembra caduto da qualche parte; uno che arriva di lato sembra uno che sta andando da qualche parte"]
+    K["Quarta regola"] -->|ogni personaggio ha una voce o un suono suo| L["Può essere una voce acuta o grave, un verso, un rumore, uno strumento"]
+    L -->|serve a chi guarda| M["Per capire chi parla"]
+    M -->|e serve a chi parla poco| N["Un suono è già una voce"]
+    O["Come proporle con un gruppo"] -->|una alla volta| P["E se ne prova una sola per ogni giro"]
+    P -->|chi conduce di solito le fa scoprire giocando| Q["L’assistente le conosce per ricordarle al suo alunno quando serve, con una parola sola: ferma, guarda, di lato, voce"]
+    R["Davanti a un burattino che non funziona"] -->|non dire che è sbagliato| S["Cerca quale delle quattro regole manca"]
+
+Blocco 9 — Il teatrino e l’altezza accessibile
+graph TD
+    A["Teatrino"] -->|primo modo| B["Un telo teso su un filo fra due sedie: i burattinai stanno dietro, e i burattini compaiono sopra il filo"]
+    A -->|secondo modo| C["Un tavolo con un telo davanti: i burattinai stanno seduti dietro il tavolo, e i burattini si alzano sopra il bordo"]
+    B -->|si monta e smonta in pochi minuti| D["Si porta ovunque: in un’aula, in un corridoio, in un centro diurno"]
+    C -->|si monta e smonta in pochi minuti| D
+    E["Scelta più importante: l’altezza"] -->|chi anima tiene il braccio alzato| F["Dopo qualche minuto si stanca"]
+    F -->|conseguenza| G["L’altezza si sceglie perché si possa animare anche da seduti"]
+    G -->|significato| H["Il bordo da cui compare il burattino sta a un’altezza raggiungibile da una persona seduta, anche in carrozzina, senza stendere il braccio al massimo"]
+    I["Come si decide in pratica"] -->|si prova| J["Ci si siede dove starà il burattinaio, si alza il burattino, e si guarda se il braccio resiste in alto per un paio di minuti"]
+    J -->|e se qualcuno usa una carrozzina| K["Si prova con lui, non per lui"]
+    L["Sicurezza"] -->|sedie stabili| M["E filo teso e ben visibile, perché nessuno ci inciampi"]
+    N["Principio"] -->|se una persona del gruppo non può usarlo com’è montato| O["È il teatrino a dover cambiare, non la persona"]
+
+Blocco 10 — Animazione a vista
+graph TD
+    A["Animazione a vista"] -->|definizione| B["Il burattinaio sta davanti al pubblico, con il burattino in mano, e tutti lo vedono"]
+    C["Perché serve"] -->|chi sta dietro un telo| D["Perde il contatto con il gruppo"]
+    D -->|e| E["Chi ha bisogno di vedere i compagni per capire quando tocca a lui"]
+    E -->|e| F["Chi ascolta anche guardando i visi"]
+    F -->|e| G["Chi, chiuso in uno spazio stretto e buio, si sente a disagio"]
+    G -->|conseguenza| H["Per loro il telo non protegge: isola"]
+    I["Come funziona"] -->|il burattinaio resta visibile| J["Accanto o dietro il teatrino, a faccia scoperta, e guarda il burattino mentre lo muove"]
+    J -->|effetto| K["Se il burattinaio guarda il burattino, anche il pubblico finisce per guardare il burattino, e non lui"]
+    K -->|conseguenza| L["Il burattino resta il protagonista anche quando chi lo anima si vede"]
+    M["Un gruppo può mescolare i due modi"] -->|qualcuno dietro il telo| N["Qualcuno a vista, secondo quello che serve a ciascuno"]
+    N -->|chi decide| O["Chi conduce, ascoltando le informazioni portate dall’assistente"]
+    P["Principio"] -->|a vista non è una soluzione di ripiego| Q["È un modo vero di fare teatro con i burattini"]
+
+Blocco 11 — Le maschere: tre tipi e criteri di scelta
+graph TD
+    A["Piatto di carta"] -->|tempo d’esempio| B["Venticinque o trenta minuti, decorazione compresa"]
+    B -->|come si fa| C["Due fori per gli occhi, un elastico dietro la testa, poi si decora con colori, carta, stoffa"]
+    C -->|caratteristica| D["È la più veloce da preparare, e copre tutto il viso"]
+    E["Mezza maschera di cartoncino"] -->|come si fa| F["Copre la parte alta del viso, intorno agli occhi, e lascia libera la bocca"]
+    F -->|conseguenza| G["Chi la indossa può parlare e respirare con più facilità, e chi lo guarda vede la bocca"]
+    H["Maschera a bastoncino"] -->|come si fa| I["Un cartoncino attaccato a un bastoncino"]
+    I -->|come si usa| J["Non si indossa: si tiene in mano, davanti al viso, e si abbassa quando si vuole"]
+    J -->|conseguenza| K["Il viso resta libero, sempre"]
+    L["Criteri di scelta"] -->|alunno che ama coprirsi tutto il viso| M["Piatto di carta"]
+    L -->|alunno che porta gli occhiali| N["Maschera a bastoncino: occhiali ed elastico si disturbano, e la può abbassare quando vuole"]
+    L -->|alunno che non sopporta niente addosso| O["Maschera a bastoncino: niente sul viso, niente dietro la testa"]
+    O -->|vale anche per chi porta un apparecchio vicino all’orecchio| P["L’elastico potrebbe urtarlo"]
+    Q["Regola"] -->|nessuno è obbligato a coprirsi il viso| R["La maschera a bastoncino è la maschera di tutti, perché si può sempre abbassare"]
+    R -->|conseguenza| S["Prepara sempre qualche maschera a bastoncino per l’intero gruppo, così nessuno si sente quello a cui danno la versione speciale"]
+
+Blocco 12 — Avvicinare alla maschera in quattro tempi
+graph TD
+    A["Primo tempo: guardare"] -->|come| B["La maschera sta sul tavolo, e ciascuno la guarda da lontano e da vicino, quanto vuole"]
+    C["Secondo tempo: toccare"] -->|come| D["La si prende in mano, se ne sente la forma, il bordo, il materiale, il peso"]
+    E["Terzo tempo: vedere un adulto che la mette e la toglie"] -->|come| F["Davanti a tutti, con calma, più volte"]
+    F -->|perché| G["Chi vede che sotto la maschera c’è sempre la stessa persona si tranquillizza"]
+    H["Quarto tempo: provarla, ma solo chi vuole"] -->|regola| I["Nessuno è obbligato: chi dice no, o resta a guardare, partecipa lo stesso"]
+    J["Cose da sapere"] -->|prima| K["Certi bambini si spaventano davanti a un viso coperto, anche se è un adulto che conoscono: si avvisa prima (“adesso metto una maschera, fra poco la tolgo”)"]
+    J -->|seconda| L["Chi non vede esplora la maschera con le mani prima che i compagni la indossino: altrimenti si ritrova accanto un compagno trasformato senza sapere perché"]
+    J -->|terza| M["Chi non sopporta niente sul viso, chi porta gli occhiali o un apparecchio vicino all’orecchio ha la maschera a bastoncino, e la tiene davanti al viso"]
+    N["Principio"] -->|davanti a una maschera nuova non dire “mettila”| O["Di’ “guardiamola”"]
+
+Blocco 13 — Accessibilità per chi non sente: maschere e segnali
+graph TD
+    A["Maschera intera"] -->|toglie tre cose| B["La bocca: chi ascolta anche con gli occhi, guardando chi parla, perde le parole"]
+    A -->|seconda cosa tolta| C["L’espressione del viso: sorpresa, dubbio, scherzo, che sono già messaggi"]
+    A -->|terza cosa tolta| D["Una parte della lingua dei segni: se il viso fa parte della lingua, un viso coperto vuol dire un messaggio incompleto"]
+    E["Domanda da farsi davanti a una maschera"] -->|chi in questo gruppo ha bisogno di vedere un viso per capire?| F["Chi in questo gruppo ha bisogno di vedere un viso per capire?"]
+    G["Adattamenti possibili, decisi da chi conduce"] -->|primo| H["Niente maschere intere: mezze maschere di cartoncino, che coprono la parte alta del viso e lasciano libera la bocca"]
+    H -->|conseguenza| I["Chi non sente vede le bocche e le espressioni dei compagni, e i compagni vedono la sua"]
+    G -->|secondo| J["Burattinai a vista: non nascosti dietro il telo, ma visibili accanto al teatrino, così chi non sente vede chi dà l’attacco e chi lo aspetta"]
+    G -->|terzo| K["Due narratori in scena, in piena luce e di fronte al gruppo, al posto del narratore nascosto"]
+    K -->|conseguenza| L["Il racconto passa da uno all’altro, e chi non sente può seguirli entrambi"]
+    G -->|quarto| M["Il testo anche su cartelli: il racconto non passa solo dalla voce, ma anche dalla scrittura"]
+    M -->|con parole semplici e frasi brevi| N["Preparate con chi conosce bene l’alunno"]
+    G -->|quinto| O["Gli attacchi si danno con un segnale che si vede, concordato con il gruppo"]
+    P["Nota"] -->|nessuno di questi cambiamenti riguarda solo un alunno| Q["Le mezze maschere le vedono meglio tutti; i burattinai a vista aiutano chi si distrae; un segnale che si vede serve anche a chi, con il tamburo che suona forte, non sente più la voce del compagno"]
+    R["Modo di parlarne"] -->|non “maschera speciale per un alunno”| S["Ma “un laboratorio fatto in modo che tutti vedano”"]
+
+Blocco 14 — Lingua dei segni e interprete
+graph TD
+    A["Lingua dei segni italiana"] -->|riconosciuta dalla Repubblica dal 2021| B["La Repubblica la riconosce, la promuove e la tutela"]
+    B -->|norma| C["Decreto-legge 41/2021, articolo 34 ter, che riconosce anche l’interprete come professionista"]
+    A -->|è una lingua vera| D["Con una grammatica sua"]
+    D -->|usa insieme| E["Mani, viso e postura"]
+    E -->|non è| F["L’italiano tradotto con le mani"]
+    G["Racconto in due lingue"] -->|come| H["Un alunno racconta nella sua lingua, mentre un compagno legge lo stesso testo a voce"]
+    H -->|conseguenza| I["Il pubblico riceve la storia due volte, in due modi, nello stesso momento"]
+    I -->|per funzionare serve| J["Preparare il testo prima, con l’interprete e con il docente, così le due versioni raccontano la stessa storia e nessuno improvvisa a metà spettacolo"]
+    K["Assistente che conosce la lingua dei segni"] -->|non è l’interprete| L["Non traduce lo spettacolo"]
+    L -->|cosa può fare nelle prove| M["Aiutare il gruppo a organizzarsi: dove sta chi racconta, con quale luce, chi dà l’attacco e con quale segnale"]
+    M -->|sono tre domande pratiche| N["Non richiedono di conoscere nessuna lingua: richiedono occhi aperti"]
+    O["Se l’assistente traducesse"] -->|primo problema| P["L’alunno dipenderebbe da lui invece che dal gruppo"]
+    O -->|secondo problema| Q["L’assistente, mentre traduce, non vedrebbe più nessuno"]
+    R["Principio"] -->|accanto, non al posto| S["Quando c’è una persona che usa la lingua dei segni, non chiederti se sai tradurre: chiediti chi è l’interprete, chi prepara il testo e che cosa puoi organizzare tu perché tutti vedano e tutti sappiano quando tocca a loro"]
+
+Blocco 15 — Racconto a più voci
+graph TD
+    A["Prima mossa"] -->|un testo breve diviso fra tre o quattro narratori| B["Ciascuno ha la sua parte, corta, che può imparare o leggere"]
+    B -->|conseguenza| C["Nessuno deve reggere tutta la storia da solo"]
+    A -->|seconda mossa| D["Un ritornello che tutto il gruppo ripete"]
+    D -->|caratteristiche| E["Una frase corta, sempre uguale, a ogni passaggio importante"]
+    E -->|fa due cose| F["Dice al pubblico che la storia va avanti, e dà una voce anche a chi non vuole o non riesce a parlare da solo"]
+    F -->|nel coro| G["Nessuno si sente solo"]
+    A -->|terza mossa| H["Un suono per ogni personaggio"]
+    H -->|esempi| I["Il lupo è un tamburo, la bambina un sonaglio"]
+    I -->|regola| J["Ogni volta che il personaggio entra, suona il suo strumento"]
+    K["A chi serve"] -->|chi non vede| L["Sente il tamburo e sa che il lupo è entrato, anche senza guardarlo"]
+    K -->|chi non parla| M["Suonare il sonaglio quando entra la bambina è un ruolo, e sta dentro la storia"]
+    K -->|chi si distrae| N["Il suono richiama l’attenzione"]
+    O["Raccomandazione pratica"] -->|gli strumenti stanno sempre nello stesso ordine sul tavolo| P["Da sinistra a destra, perché chi non vede li ritrovi sempre al loro posto"]
+    Q["Scelta dei suoni"] -->|se uno è troppo forte| R["Per chi ha paura dei rumori forti diventa una minaccia"]
+    S["Quando ti chiedono un racconto a più voci"] -->|pensa subito a| T["Chi porta le voci, chi il ritornello e chi i suoni"]
+
+Blocco 16 — Lo spettacolo: piccolo, breve, vicino
+graph TD
+    A["Spettacolo per un gruppo di bambini e ragazzi"] -->|tre aggettivi| B["Piccolo, breve, vicino"]
+    B -->|piccolo| C["Poche scene e pochi spettatori"]
+    B -->|breve| D["Un tempo che il gruppo regge: un esempio è un quarto d’ora, venti minuti al massimo"]
+    D -->|nota| E["È un esempio, non una regola: lo stabilisce chi conduce, guardando il gruppo"]
+    B -->|vicino| F["Un luogo e un pubblico che i ragazzi conoscono"]
+    F -->|primo pubblico| G["Una classe parallela, cioè dei compagni"]
+    G -->|poi, se il gruppo se la sente| H["Le famiglie"]
+    F -->|luogo| I["Uno spazio conosciuto: l’aula, la palestra, la sala del centro"]
+    I -->|perché conosciuto| J["Ogni posto nuovo porta con sé cose nuove, e alcune non si vedono da lontano: la luce, il rumore, l’eco, la distanza fra le sedie e la scena"]
+    K["Regola di buon senso"] -->|almeno una prova nel luogo vero| L["Si controlla dove sta il teatrino, se da lì passa una carrozzina, da dove arriva la luce, quanto rimbomba la sala"]
+    L -->|chi lo scopre il giorno dello spettacolo| M["Scopre anche che è troppo tardi"]
+    N["Ruolo dell’assistente nella prova nel luogo vero"] -->|osserva| O["Non decide dove mettere le cose, ma nota: qui la luce abbaglia, qui il rumore è forte, qui il passaggio è stretto"]
+    O -->|e lo dice a chi conduce| P["E lo dice a chi conduce"]
+    Q["Quando senti la parola spettacolo"] -->|non pensare a un evento| R["Pensa a un momento piccolo, breve e vicino, in cui ciascuno può farcela"]
+
+Blocco 17 — I ruoli necessari
+graph TD
+    A["Ruoli, in quattro gruppi"] -->|primo| B["Burattinai e narratori: quelli che si vedono, o che si sentono"]
+    B -->|i burattinai animano| B1["I narratori raccontano, anche a più voci"]
+    A -->|secondo| C["Suoni, luci e sipario: chi dà il primo suono, chi accende o spegne la luce, chi apre e chiude il sipario"]
+    C -->|sono ruoli precisi, di tempo| C1["Se non arrivano al momento giusto, la storia si ferma"]
+    A -->|terzo| D["Chi passa gli oggetti: chi porta in scena il burattino, la cassetta, l’oggetto che fa andare avanti la storia"]
+    D -->|dietro le quinte| D1["È un ruolo tranquillo e molto importante"]
+    A -->|quarto| E["Chi accoglie e chi presenta: chi sta all’ingresso e dà il benvenuto al pubblico, chi dice due frasi per cominciare, chi consegna la locandina"]
+    F["Ogni ruolo è reale"] -->|nessuno è un ripiego per chi non ce la fa| G["Nessuno è un ripiego per chi non ce la fa"]
+    G -->|e ciascuno ha una sua misura| H["C’è chi si stanca presto, chi ha paura del buio, chi ama gli oggetti, chi ama le persone"]
+    I["Domanda di controllo su un ruolo"] -->|se oggi mancasse, ce ne accorgeremmo?| J["Si fa a un ruolo, non a una persona"]
+    J -->|se no| K["È un ruolo di facciata"]
+    J -->|se sì| L["È un ruolo necessario"]
+    M["Ruolo necessario"] -->|non è un ruolo difficile| N["Può essere piccolo, semplice, anche di una sola azione: un colpo di tamburo, un sipario che si apre"]
+    N -->|ciò che lo rende necessario è il momento| O["Arriva quando serve, e non c’è altro modo di farlo"]
+    P["Errore contrario"] -->|inventare un ruolo finto e chiamarlo importante| Q["Spesso un ragazzo lo capisce dopo due prove: se nessuno si accorge che manca, è un ruolo di facciata con un altro nome"]
+    R["Come si usa la domanda"] -->|l’assistente non decide i ruoli| S["Li propone chi conosce l’alunno, e li decidono chi conduce e i docenti, insieme agli alunni"]
+    S -->|ma la domanda la puoi fare a voce, nel momento giusto, a chi conduce| T["“Questo ruolo, per lui, se oggi mancasse, ce ne accorgeremmo?”"]
+
+Blocco 18 — Locandina, piano di riserva, compagno di ruolo
+graph TD
+    A["Locandina"] -->|un foglio appeso all’ingresso| B["Con tutti i nomi"]
+    B -->|tutti significa| C["Burattinai e narratori, ma anche chi dà i suoni, chi apre il sipario, chi passa gli oggetti, chi accoglie"]
+    C -->|perché tutti| D["Un nome scritto dice che quel ruolo conta, e lo dice davanti alle famiglie"]
+    D -->|per tanti ragazzi| E["È una cosa piccola e per tanti ragazzi è enorme"]
+    F["Piano di riserva"] -->|se qualcuno si blocca| G["Il narratore prosegue"]
+    G -->|“si blocca” è la parola giusta| H["Può essere paura, emozione, un rumore che spaventa, un oggetto che non si trova"]
+    H -->|succede anche agli adulti| I["Succede anche agli adulti"]
+    I -->|non è sfiducia| J["È una garanzia per chi è in scena: sa che, se si ferma, la storia non si ferma con lui, e nessuno lo guarda come uno che ha rovinato lo spettacolo"]
+    K["Ogni ruolo ha un compagno che lo conosce"] -->|significato| L["Un secondo ragazzo che sa che cosa fa il primo, e che può prendere il suo posto per un momento"]
+    L -->|esempio| M["Chi dà il primo suono: se oggi non c’è, o non ce la fa, chi lo sostituisce?"]
+    M -->|se la risposta è “nessuno”| N["Il ruolo è fragile"]
+    N -->|se la risposta è “un compagno che lo ha visto fare dieci volte”| O["Il ruolo regge"]
+    P["Riprese e fotografie"] -->|seguono le regole che dà la scuola o il centro| Q["E hanno un incontro tutto loro nel modulo"]
+    R["Quando prepari lo spettacolo con il tuo alunno"] -->|chiedi a chi conduce tre cose| S["C’è la locandina con tutti i nomi? C’è un piano di riserva? C’è un compagno per ogni ruolo?"]
+
+Blocco 19 — Ruolo di facciata vs ruolo necessario nello spettacolo
+graph TD
+    A["Fatto male"] -->|situazione| B["Un alunno con disabilità non ha un ruolo preciso: al momento delle parti gli tocca un ruolo di facciata, in fondo alla scena, fermo, con un cartello in mano"]
+    B -->|e l’assistente| C["Gli resta accanto, in piedi, davanti a tutti, per tutto lo spettacolo, per proteggerlo"]
+    C -->|cosa vede il pubblico| D["Un ruolo di facciata con una persona adulta vicino"]
+    D -->|cosa pensa l’alunno| E["Che serve poco, e che da solo non sa stare"]
+    E -->|nota| F["Nessuno ha voluto fare male: eppure quel ruolo non lo fa sentire parte dello spettacolo, lo fa sentire un caso"]
+    G["Fatto bene"] -->|situazione| H["All’alunno tocca un ruolo senza il quale lo spettacolo non parte: apre il sipario, oppure dà il primo suono, oppure porta in scena l’oggetto che fa andare avanti la storia"]
+    H -->|e l’assistente| I["Sta dietro le quinte, oppure fra il pubblico, in un punto concordato prima"]
+    I -->|non in piedi davanti a tutti| J["In un posto da cui vede, e da cui, se serve, può raggiungere l’alunno"]
+    J -->|perché concordato| K["Perché la regia è di chi conduce, e l’alunno deve sapere dove sei"]
+    L["Differenza misurabile con una domanda"] -->|se oggi mancasse, ce ne accorgeremmo?| M["Si fa al ruolo, non alla persona"]
+    M -->|ruolo di facciata| N["No: lo spettacolo andrebbe avanti identico"]
+    M -->|ruolo necessario| O["Sì: la storia non partirebbe, o il pubblico guarderebbe un telo chiuso"]
+
+Blocco 20 — Applausi e rumori forti: preparare la giornata
+graph TD
+    A["Applausi"] -->|per la maggior parte delle persone| B["Sono una festa"]
+    A -->|per un alunno che teme i rumori forti| C["Sono un rumore forte e improvviso, della stessa famiglia della campanella e dell’allarme"]
+    C -->|conseguenza| D["Un pubblico che batte le mani tutto insieme può essere il momento peggiore di tutto lo spettacolo"]
+    E["Preparazione"] -->|non per togliere il rumore, perché il rumore ci sarà| F["Ma per togliere la sorpresa"]
+    F -->|regola| G["Prevedibilità e avvisi prima dei cambiamenti: quello che per altri è un imprevisto, per lui diventa una cosa che sa già"]
+    H["Quattro mosse concrete, d’accordo con chi conduce"] -->|prima| I["La giornata entra nell’agenda visiva: insieme alle immagini di sempre c’è un cartoncino nuovo, quello dello spettacolo"]
+    I -->|conseguenza| J["L’alunno lo vede al mattino, sa che c’è, sa quando arriva"]
+    H -->|seconda| K["Una prova con cinque compagni che applaudono piano, qualche giorno prima: l’alunno sente il rumore in piccolo, fatto da persone che conosce"]
+    K -->|poi| L["Lo si alza un po’ alla volta, se lui sta bene"]
+    L -->|se non sta bene| M["Ci si ferma"]
+    H -->|terza| N["Un posto vicino all’uscita laterale: se il rumore diventa troppo, l’alunno può uscire senza attraversare la sala"]
+    N -->|nota| O["Sapere che l’uscita c’è, spesso, vuol dire non averne bisogno"]
+    H -->|quarta| P["L’immagine per chiedere pausa nella sua tabella di comunicazione: è sempre lì, a portata di mano, e lui sa che può usarla"]
+    Q["Accordo con chi conduce"] -->|il rumore degli applausi non lo gestisce l’assistente da solo| R["Si concorda con chi conduce, che conosce il pubblico e la sala"]
+    R -->|non si può chiedere alla sala di non applaudire| S["Si può, con chi conduce, chiedere di applaudire in un altro modo"]
+    S -->|se la richiesta non è accolta| T["Non è un fallimento: vuol dire che le altre quattro mosse devono essere ancora più solide"]
+    U["Se quel giorno l’alunno non entra in scena"] -->|non è un fallimento| V["Si annota che cosa è successo, dove, a che ora, che cosa è stato fatto, e se ne parla con il docente"]
+    V -->|quel fatto serve per la prossima volta| W["Non per un giudizio su di lui"]
+    X["Principio"] -->|per un alunno che teme i rumori forti| Y["Prepara la giornata come un viaggio: dove si va, che cosa si incontra, come si esce se serve"]
+
+Blocco 21 — Ruolo costruito su ciò che l’alunno sa fare bene
+graph TD
+    A["Alunno con disabilità intellettiva, poche parole e molti gesti"] -->|cosa funziona| B["Routine chiare, pause, lavori manuali"]
+    B -->|nei momenti di sovraccarico| C["Possono comparire comportamenti come mordersi la mano o lanciare oggetti"]
+    C -->|conseguenza| D["Per questo l’équipe ha un piano condiviso, che vale più di qualsiasi idea dell’assistente"]
+    E["Spettacolo di burattini"] -->|preparazione di quattro settimane| F["L’alunno costruisce burattini a bastone: sei in tutto"]
+    F -->|lavoro| G["Sempre con gli stessi tre passaggi, nello stesso ordine: la figura di cartoncino, lo stecco, la stoffa legata sotto"]
+    G -->|conseguenza| H["Niente di nuovo da capire, niente da improvvisare: ogni volta viene un burattino"]
+    I["Come questa scelta rispetta l’alunno"] -->|non gli si chiede di parlare in scena| J["Né di reggere una scena lunga"]
+    J -->|gli si chiede quello in cui funziona| K["Una routine chiara, un lavoro delle mani, con pause quando servono"]
+    L["Alla fine"] -->|ha davanti sei burattini che ha fatto lui| M["E sono il materiale dello spettacolo"]
+    N["Ruolo dell’assistente in queste settimane"] -->|gli sta vicino| O["Gli prepara il tavolo, gli mostra il primo passaggio"]
+    O -->|e osserva| P["Quando si stanca, quando il rumore del laboratorio gli pesa, quando una pausa serve"]
+    P -->|annota e riferisce| Q["Annota e riferisce a chi conduce"]
+    R["Principio"] -->|per ogni alunno, comincia chiedendoti che cosa sa fare bene| S["E costruisci lì il suo ruolo"]
+
+Blocco 22 — Il giorno dello spettacolo: ruolo necessario, lontano dal pubblico, con uscita
+graph TD
+    A["Ruolo dell’alunno"] -->|passa i burattini ai compagni| B["Uno alla volta, nello stesso ordine di sempre"]
+    B -->|perchè è necessario| C["Senza di lui, i burattini non arrivano in mano ai compagni"]
+    C -->|ed è lontano dal pubblico| D["Nessuno lo guarda"]
+    D -->|e ha una via d’uscita già prevista| E["Dopo l’ultimo burattino va nella stanza tranquilla, prima degli applausi"]
+    E -->|deciso con lui| F["L’ha capito"]
+    G["Ruolo dell’assistente"] -->|sta dietro le quinte, non davanti| H["Il suo posto è accanto a lui, in un punto concordato"]
+    H -->|sta a mezzo passo| I["Senza toccarlo e senza parlare"]
+    I -->|se compaiono i segnali di sovraccarico| J["Segue il piano dell’équipe: non inventa niente"]
+    K["Principio"] -->|quando prepari un ruolo| L["Prepara anche la sua uscita"]
+
+Blocco 23 — Dopo le prove: osservi, annoti, riferisci
+graph TD
+    A["Osservi"] -->|nelle prove guardi il tuo alunno e guardi il gruppo| B["Dove la luce abbaglia; quale suono spaventa; chi non vede l’attacco; chi si stanca verso la fine; chi si stacca dal gruppo e va verso la finestra"]
+    B -->|non servono interpretazioni| C["Servono occhi"]
+    D["Annoti"] -->|nel diario di bordo| E["Data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi"]
+    E -->|fatti, non giudizi| F["Esempio: non “oggi era agitato”, ma “alla seconda prova, quando il tamburo ha suonato forte, si è coperto le orecchie e ha indicato l’immagine della pausa”"]
+    F -->|il primo è un giudizio| G["Il secondo è un fatto che chi legge può usare"]
+    H["Riferisci"] -->|a chi conduce| I["Non per dire come si fa, ma per dire che cosa hai visto, con le parole del diario"]
+    I -->|e subito| J["Non a spettacolo finito"]
+    K["Esempi di riferimenti utili"] -->|prima| L["Portare le informazioni a chi conduce con dieci minuti di anticipo"]
+    K -->|seconda| M["Scrivere la frase sul primo pezzo che l’alunno ha fatto da solo"]
+    K -->|terza| N["Riferire i segnali di sovraccarico osservati"]
+    O["In tutti e tre i casi"] -->|l’assistente non ha preso la regia| P["Ha messo in mano a chi la tiene ciò che serviva"]
+    Q["Dopo ogni prova, prima di andare via"] -->|chiediti| R["Che cosa ho visto, l’ho scritto, l’ho detto a chi conduce?"]
+
+Blocco 24 — Confine del ruolo in tre punti
+graph TD
+    A["Primo punto"] -->|costruisci accanto, non al posto| B["Mostri il primo passaggio, sostieni mentre il tuo alunno lo prova, e fai un passo indietro"]
+    C["Secondo punto"] -->|non decidi i ruoli e non prometti| D["I ruoli li decidono chi conduce e i docenti, insieme agli alunni; tu proponi, e porti le informazioni che servono"]
+    D -->|non prometti all’alunno, né a un genitore, che salirà in scena| E["Nessuno può saperlo, e se non succede resta una promessa rotta"]
+    E -->|la regia è di chi conduce| F["La regia è di chi conduce"]
+    G["Terzo punto"] -->|non parli con le famiglie e non fai l’interprete| H["Gli inviti allo spettacolo non li fai tu, e con le famiglie non prendi accordi su riprese e fotografie: sono cose della scuola o del centro"]
+    H -->|se una famiglia te lo chiede| I["Rimandi al docente o a chi conduce"]
+    I -->|e non fai da interprete| J["L’interprete è un professionista; anche chi conosce la lingua dei segni, in laboratorio non traduce"]
+
+Blocco 25 — Tre gesti finali per la prossima volta che costruisci o vai in scena
+graph TD
+    A["Primo gesto"] -->|la prossima volta che si costruisce un burattino| B["Metti in fila i passaggi, in immagini se serve, mostra il primo pezzo una volta sola e lascia che lo costruisca lui, anche storto"]
+    B -->|principio| C["Togli l’ostacolo, non il lavoro"]
+    A -->|secondo gesto| D["La prossima volta che si scelgono le maschere, prima che si scelgano, di’ a chi conduce chi ha bisogno di vedere i visi e chi non sopporta niente sul viso"]
+    D -->|perché| E["Un’informazione data dieci minuti prima delle prove può cambiare il progetto per tutto il gruppo"]
+    A -->|terzo gesto| F["La prossima volta che si prepara uno spettacolo, proponi un ruolo necessario, prepara con il tuo alunno la giornata e scegli il tuo posto: dietro le quinte, in un punto concordato"]
+    G["Principio finale"] -->|accanto, non al posto| H["Un passo indietro appena puoi"]

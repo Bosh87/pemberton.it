@@ -1,0 +1,242 @@
+Blocco 1 — La scena della mensa e i tre secondi
+graph TD
+    A["Luca, sette anni, in mensa sulla carrozzina con cintura allacciata e tavolino"] -->|ha finito, è stanco, ha i pastelli sul tavolino| B["Chiara dà le spalle per pochi secondi: sente un clic, la fibbia"]
+    B -->|Luca si è slacciato e si piega in avanti verso un pastello rosso caduto sotto| C["Il busto scende verso il pavimento"]
+    C -->|domande| D["Che cosa succede nei prossimi tre secondi se nessuno fa niente? E se Chiara lo afferra per un braccio e lo strattona?"]
+    D -->|quando la fibbia fa clic è tardi per pensare| E["Quello che fai in quei secondi lo decidi adesso, con calma"]
+
+Blocco 2 — I cinque traguardi dell’incontro
+graph TD
+    A["Che cosa sai fare alla fine"] -->|primo| B["Riconosci in anticipo i momenti a rischio e leggi i piccoli segnali che lo annunciano"]
+    A -->|secondo| C["Lavori sull’ambiente: togli l’occasione e offri una via sicura per la stessa cosa"]
+    A -->|terzo| D["Sai interrompere con una scala di cinque gradini: dalla voce alla messa in sicurezza dell’ausilio"]
+    A -->|quarto, il più delicato| E["Distingui l’intervento fisico ammesso davanti a un pericolo grave e immediato dall’uso della forza o dell’ausilio per punire e farsi obbedire"]
+    A -->|quinto| F["Sai raccontare l’episodio a chi deve saperlo: fatti, orari, quello che hai fatto tu"]
+
+Blocco 3 — Il barattolo dei biscotti: le quattro mosse senza nome
+graph TD
+    A["Un bambino piccolo vuole i biscotti sul ripiano alto: trascina una sedia, ci sale, si allunga"] -->|prima volta: corri e lo tiri giù; seconda: lo sgridi| B["Terza volta, la cosa più intelligente: sposti il barattolo sul ripiano basso, oppure gli dici che i biscotti si chiedono e glieli dai davvero"]
+    B -->|il bambino non è diventato più prudente| C["Semplicemente non ha più un motivo per arrampicarsi"]
+    C -->|che cosa hai fatto| D["Hai capito che cosa cercava: i biscotti, non il pericolo"]
+    D -->|seconda mossa| E["Hai cambiato l’ambiente invece di cambiare lui"]
+    E -->|terza| F["Gli hai dato un altro modo per arrivare alla stessa cosa"]
+    F -->|quarta| G["Quando sulla sedia c’è salito, hai tenuto ferma la sedia prima di toccare lui"]
+    G -->|a scuola cambia una cosa sola, ma pesa| H["Fra te e l’alunno c’è un ausilio: carrozzina, freni, cintura, tavolino"]
+    H -->|un ausilio usato bene protegge; lo stesso ausilio slacciato o spinto nel modo sbagliato diventa il punto da cui parte il rischio| I["Accanto, non al posto: proteggere senza togliere all’alunno il diritto di provare"]
+
+Blocco 4 — Rischioso non vuol dire vietato
+graph TD
+    A["La scheda regionale chiede di prevenire e, oppure, interrompere comportamenti nocivi o rischiosi"] -->|nocivo: fa danno| B["Rischioso: può farlo"]
+    B -->|prima distinzione| C["Rischioso non vuol dire vietato"]
+    C -->|esempi che fanno crescere| D["Provare una cosa nuova, impastare la terra, correre una gara: rischi che fanno crescere, e toglierli vuol dire togliere un pezzo di infanzia"]
+    D -->|di che cosa parliamo allora| E["Di un rischio diverso: farsi male davvero, o far male a un altro"]
+    E -->|esempi| F["Una caduta dalla carrozzina, un dito schiacciato, un compagno travolto"]
+    G["I due errori ai lati della strada"] -->|l’assistente che toglie ogni rischio| H["Tiene Luca in disparte: non cade mai, ma non prova mai niente, e l’autonomia non cresce"]
+    G -->|l’assistente che il rischio non lo vede| I["Gentile e presente, ma guarda altrove nel momento sbagliato: non protegge"]
+    I -->|il tuo posto è in mezzo| J["Davanti a un gesto che ti allarma, la domanda: qui Luca rischia di sbagliare, o rischia di farsi male?"]
+
+Blocco 5 — Quattro famiglie di comportamenti rischiosi
+graph TD
+    A["Quattro cassetti per il movimento e gli ausili"] -->|prima: con l’ausilio| B["Slacciare la cintura, sporgersi oltre i braccioli, portare un compagno in piedi sul retro della carrozzina elettronica"]
+    A -->|seconda: senza l’ausilio| C["Lasciarsi scivolare giù dalla seduta, provare ad alzarsi da solo, arrampicarsi dove non arriva"]
+    A -->|terza: con gli oggetti| D["Dita fra i raggi di una ruota, un oggetto lanciato senza guardare chi c’è in mezzo"]
+    A -->|quarta: i comportamenti dei compagni| E["Giocare con la carrozzina di un altro, salirci sopra, spingerla"]
+    F["Cosa non c’è in questo elenco"] -->|non ci sono le crisi, né i comportamenti problema di chi è sovraccarico| G["Quelli hanno il modulo M7"]
+    G -->|qui restiamo sul movimento e sugli ausili| H["Gesti di un bambino tranquillo, che vuole una cosa e sceglie la strada più corta"]
+    H -->|la famiglia ti dice dove cercare la prevenzione| I["Con l’ausilio: la domanda va a Federica; senza: c’è una scomodità o una voglia di muoversi; con gli oggetti: dove stanno le cose; dei compagni: una regola di classe, che dà la maestra"]
+    I -->|non fermarti al gesto| J["Dagli il nome, e il nome ti dice con chi parlarne"]
+
+Blocco 6 — Momenti a rischio e segnali precoci
+graph TD
+    A["Un comportamento rischioso ha i suoi orari, un po’ come la fame"] -->|per Luca: fine della mattina e pomeriggio, quando è stanco| B["Le attese, quando non c’è niente da fare"]
+    B -->|i cambi di attività, quando c’è confusione| C["I minuti in cui l’adulto è occupato con qualcun altro"]
+    C -->|l’ora della fibbia è l’una e dieci: attesa e adulto con le mani occupate| D["Fai questo lavoro sull’orario vero del tuo alunno: tre segni a matita, e sai dove stare"]
+    E["Fra il momento a rischio e il gesto c’è quasi sempre un avviso: dura pochi secondi, e lo dà il corpo"] -->|primo segnale| F["Si agita sulla seduta: cambia appoggio, spinge sui braccioli, stacca la schiena"]
+    E -->|secondo| G["Tocca la fibbia: la mano scende sulla cintura, ci gioca, torna su; può farlo tre o quattro volte"]
+    E -->|terzo| H["Fissa un oggetto lontano: lo sguardo si ferma lì, e dopo un momento il busto lo segue"]
+    H -->|che cosa cambia| I["Chi vede solo il gesto ha un secondo; chi vede il segnale ne ha dieci, e in dieci secondi si cammina, ci si china, si chiede"]
+    J["Due avvertenze"] -->|prima| K["Questi sono i segnali di Luca: Irene ne ha altri, il tuo alunno ne avrà di suoi; si imparano guardando e segnandoli"]
+    J -->|seconda| L["Tu descrivi, non interpreti: scrivi che stacca la schiena, non che ha dolore"]
+
+Blocco 7 — La domanda che cambia tutto: che cosa sta cercando di ottenere?
+graph TD
+    A["Sei parole: che cosa sta cercando di ottenere?"] -->|per Luca, quando si sporge o si slaccia, vuole quasi sempre una di queste cose| B["Prendere un oggetto: il pastello, il quaderno troppo in là"]
+    B -->|seconda| C["Cambiare posizione, perché è scomodo: spostarsi da solo costa fatica"]
+    C -->|terza| D["Muoversi: ha sette anni, e stare fermi è un lavoro"]
+    D -->|quarta| E["Fare come gli altri: i compagni si alzano, si chinano, corrono"]
+    E -->|ce n’è una sbagliata?| F["No: sono bisogni legittimi, tutti; di diverso c’è solo la strada"]
+    G["Perché cambia il tuo lavoro"] -->|se pensi che stia facendo una cosa che non deve| H["Il compito diventa fermarlo: lo fermerai dieci volte al giorno, guastando il rapporto"]
+    G -->|se pensi che stia cercando una cosa giusta nel modo pericoloso| I["Il compito diventa trovargli il modo sicuro"]
+    I -->|il bisogno lo ipotizzi tu, poi lo verifichi con lui| J["«Luca, che cosa volevi prendere?»: una domanda vera, non un rimprovero travestito"]
+    J -->|tieni insieme le due cose| K["Il gesto si ferma, il bisogno si rispetta"]
+
+Blocco 8 — Togliere l’occasione e dare una via sicura
+graph TD
+    A["Si lavora sull’ambiente prima che sulla persona"] -->|non chiedi a Luca di resistere a una tentazione venti volte al giorno| B["Fai in modo che la tentazione non ci sia"]
+    B -->|il pastello rotola perché il tavolino è liscio: vaschetta con il bordo e tappetino antiscivolo| C["Il pastello non cade; se non cade, non c’è niente da raccogliere; la fibbia resta chiusa"]
+    C -->|stesso principio, altre mosse| D["Tutto a portata di mano; freni a ogni sosta; qualcosa da fare nelle attese; pause di movimento previste e annunciate"]
+    E["Il metodo"] -->|parti dal gesto| F["Chiediti che cosa lo ha reso possibile un attimo prima; cambia quella cosa, e soltanto quella"]
+    F -->|poi prova per qualche giorno e annota| G["Se il gesto cala, la mossa era giusta; se non cala, l’occasione era un’altra"]
+    H["Il modo sbagliato di togliere l’occasione"] -->|togliere l’attività| I["Niente pastelli in mensa, Luca in fondo alla sala: il rischio sparisce, ma sparisce anche la cosa che stava facendo"]
+    I -->|togliere l’occasione vuol dire| J["Lasciare l’attività e cambiare il modo"]
+    K["Confine"] -->|dove sta il banco, come ci si dispone, quali materiali| L["Lo decidono la maestra e la scuola; tu arrivi con una proposta precisa e con il suo motivo"]
+    M["La via sicura"] -->|togliere l’occasione non basta se il bisogno resta senza strada| N["Prendi il bisogno e gli dai una mossa nuova, semplice, che funziona ogni volta: «Se ti cade qualcosa, mi chiami»"]
+    N -->|dove si rompe| O["Nel tempo: se la via sicura è più lenta e meno certa di quella pericolosa, Luca sceglierà quella pericolosa, e avrà ragione"]
+    O -->|va resa conveniente| P["Chiara sta dove Luca la vede e la sente; quando lui chiama, si gira subito e aspetta che finisca la frase; e la cosa chiesta arriva"]
+
+Blocco 9 — Le regole si dicono in positivo
+graph TD
+    A["Se ti dico «non pensare a un pastello rosso», a che cosa pensi?"] -->|al pastello rosso| B["Con i gesti succede lo stesso: «non sporgerti» nomina proprio la cosa che non vuoi"]
+    B -->|«Schiena allo schienale» indica un gesto preciso| C["Le regole si dicono in positivo: dicono che cosa si fa"]
+    C -->|seconda regola| D["Sono poche: due o tre, non dieci; da stanchi ci si ricorda poco"]
+    D -->|terza| E["Sono sempre uguali, e le conoscono tutti gli adulti: se Chiara dice «schiena allo schienale», la maestra «stai composto» e il maestro Paolo «siediti bene», per Luca sono tre richieste diverse"]
+    E -->|per questo Chiara non le inventa da sola| F["Le porta alla maestra Lucia, le scelgono insieme al maestro Paolo, e da quel giorno tutti usano le stesse parole"]
+    F -->|e a casa?| G["Con la famiglia le regole le condivide la scuola: Chiara riferisce alla maestra, ed è lei che ne parla con la signora Anna"]
+    G -->|le regole le dici una volta, con calma, aspettando che il corpo risponda| H["Scegli le parole, e poi tienile ferme"]
+
+Blocco 10 — La scala di cinque gradini per interrompere
+graph TD
+    A["Si sale uno alla volta, e ci si ferma appena basta"] -->|primo gradino: la voce| B["Nome e istruzione breve, in positivo, voce calma: «Luca, schiena allo schienale»"]
+    B -->|molte volte finisce qui| C["Secondo gradino: la posizione"]
+    C -->|ti avvicini camminando e ti metti dal lato del pericolo| D["Il tuo corpo, fermo lì, è già una protezione, e non hai toccato nessuno"]
+    D -->|terzo gradino: metti in sicurezza l’ausilio o l’oggetto| E["Inserisci i freni, appoggi una mano sul telaio, allontani ciò che è pericoloso: si tocca prima l’ausilio che la persona"]
+    E -->|quarto gradino: chiedi aiuto al docente e allontani gli altri| F["«Maestra, mi serve una mano»; «Bambini, due passi indietro»"]
+    F -->|quinto gradino: il contatto fisico con la persona| G["Sta in cima, per ultimo, e vale solo in un caso preciso"]
+    G -->|i primi quattro gradini non toccano il corpo dell’alunno| H["È lì che lavori quasi sempre: più fai presto sui primi, meno ti capita di arrivare all’ultimo"]
+    H -->|filastrocca| I["Voce, posizione, ausilio, aiuto; e solo poi, se serve davvero, il contatto"]
+
+Blocco 11 — Come non interrompere: urla, minacce, prediche
+graph TD
+    A["Nei secondi della paura dalla bocca escono tre cose"] -->|prima: le urla| B["Un bambino che sente un urlo sobbalza: e un sobbalzo, in chi è già piegato senza cintura, è l’ultima spinta"]
+    B -->|il primo gradino dice voce calma| C["Non è buona educazione, è sicurezza"]
+    A -->|seconda: le minacce| D["«Se lo rifai, oggi niente cortile»: arriva a pericolo finito, non protegge, non insegna la via sicura"]
+    D -->|e dice a Luca che da Chiara bisogna guardarsi| E["La prossima volta si slaccerà quando lei non vede"]
+    A -->|terza: le prediche davanti ai compagni| F["«Quante volte te l’ho detto, guarda che ti fai male»: la classe ascolta, e Luca capisce che è stato messo in mostra"]
+    G["Che cosa fai dopo aver interrotto"] -->|poco| H["Ti assicuri che stia bene, dici una frase sola a bassa voce: «Ci sono, adesso sei a posto»"]
+    H -->|riprendi l’attività| I["Se c’è qualcosa da capire insieme, lo fai più tardi, in disparte, con il suo tempo"]
+    I -->|e alla classe, se c’è da dire qualcosa| J["Lo decide la maestra: interrompere e sgridare sono due azioni diverse"]
+
+Blocco 12 — L’intervento fisico: la formula in quattro frasi
+graph TD
+    A["Formula da imparare così com’è"] -->|prima frase| B["L’assistente previene: conosce i segnali, riduce gli stimoli, chiede aiuto presto"]
+    A -->|seconda| C["L’assistente non lega, non chiude in una stanza, non usa la forza per punire o per farsi obbedire"]
+    A -->|terza| D["Solo davanti a un pericolo grave e immediato può fermare o allontanare la persona, con la minima forza e per il minimo tempo"]
+    A -->|quarta| E["Poi avvisa subito docenti e dirigente"]
+    F["Ogni parola della terza frase è un limite"] -->|solo| G["È l’eccezione, non la regola"]
+    F -->|pericolo grave| H["Un danno serio al corpo: non un fastidio, non un disordine"]
+    F -->|immediato| I["Sta succedendo adesso, non fra dieci minuti"]
+    F -->|fermare o allontanare| J["Due verbi soltanto, e nessuno dei due vuol dire tenere a lungo"]
+    F -->|minima forza e minimo tempo| K["Quella che basta, i secondi che servono; e poi le mani si tolgono"]
+    L["Prima di toccare, due domande"] -->|è grave?| M["È adesso?"]
+    M -->|se no e no| N["Il quinto gradino non esiste, nemmeno per un secondo"]
+
+Blocco 13 — Lo stato di necessità e le tre condizioni
+graph TD
+    A["Da dove viene la formula"] -->|articolo 54 del codice penale, stato di necessità| B["Non è punibile chi agisce per salvare qualcuno da un pericolo attuale di danno grave alla persona, se ciò che fa è proporzionato al pericolo"]
+    B -->|tre condizioni, tutte insieme| C["Prima: il pericolo è attuale e il danno è grave"]
+    C -->|seconda| D["Non era evitabile in altro modo: se bastavano voce, freni o una mano sul telaio, andavano usati quelli"]
+    D -->|ecco perché la scala ha quattro gradini prima del quinto| E["Terza: la risposta è proporzionata"]
+    F["Due frasi da tenere strette"] -->|prima| G["L’agitazione da sola non basta: un alunno che si muove molto o protesta non è un pericolo grave e immediato"]
+    F -->|seconda| H["Finito il pericolo, si smette: la mano si toglie in quel momento, non resta per sicurezza e non resta per fargli capire"]
+    H -->|questa cornice non dà un permesso in anticipo| I["È una porta stretta, e tale resta"]
+
+Blocco 14 — Le tre frasi da non ripetere
+graph TD
+    A["Frasi sicure dette nei corridoi"] -->|prima: «C’è un protocollo nazionale, basta applicarlo»| B["Non è così: per la scuola non ci sono indicazioni nazionali specifiche; valgono il piano della scuola e il PEI"]
+    A -->|seconda: «La legge autorizza l’assistente a contenere un alunno»| C["Non dirla mai: nessuna norma contiene un’autorizzazione del genere"]
+    C -->|c’è soltanto la porta stretta dello stato di necessità| D["Un’autorizzazione sarebbe uno strumento di lavoro; lo stato di necessità è un’eccezione che si spera di non incontrare"]
+    A -->|terza: «Basta conoscere la presa giusta»| E["In questo corso non trovi prese o tecniche: non si descrivono a parole e non si improvvisano"]
+    E -->|un gesto imparato da un racconto, provato su un bambino spaventato, fa male a lui e a te| F["Regole nazionali per la scuola non ce ne sono, autorizzazioni non ce ne sono: guardiamo il piano della scuola e il PEI, e chiediamo a chi decide"]
+
+Blocco 15 — Perché tanta prudenza: diritti e proporzione
+graph TD
+    A["Usare la forza su una persona tocca i suoi diritti fondamentali"] -->|vale per un adulto, per un bambino di sette anni, per chi ha una disabilità come per chiunque altro| B["Il Comitato Nazionale per la Bioetica, parere 2015: riguarda i luoghi di cura, non la scuola"]
+    B -->|non è una regola per te| C["Ma il principio è generale: perfino nei luoghi di cura legare una persona è l’ultima risorsa, e l’obiettivo è arrivare a non farlo più"]
+    C -->|da qui vengono le due misure della formula| D["Minimo tempo, perché ogni secondo in più è un secondo tolto alla libertà di qualcuno"]
+    D -->|pensa a te: se qualcuno ti afferrasse un braccio per tirarti via da un’auto, lo ringrazieresti; se continuasse a tenertelo dopo per spiegarti come si attraversa, ti arrabbieresti| E["Il gesto è lo stesso: a renderlo giusto o sbagliato sono il pericolo e la durata"]
+    E -->|Luca non ha le parole pronte per dire «lasciami»| F["Tocca a te saperlo prima: proteggere il suo corpo è un dovere, e rispettare la sua libertà anche"]
+
+Blocco 16 — La scena della mensa rifatta: fatto male e fatto bene
+graph TD
+    A["Fatto male: Chiara urla, corre, lo afferra per un braccio e lo tira indietro di scatto"] -->|«Così impari, oggi niente cortile»; riallaccia la cintura e la stringe più forte| B["Luca non dice niente, i compagni guardano"]
+    B -->|gli errori| C["L’urlo lo fa sobbalzare mentre è in bilico; il braccio tirato di scatto può fare male da solo; la punizione arriva a pericolo finito; la cintura cambiata di testa sua, per castigo"]
+    C -->|e quello che non ha fatto| D["Non ha messo i freni, non ha raccolto il pastello, non ha chiesto niente"]
+    D -->|ha vissuto come una sola due cose diverse| E["Ha interrotto, e ha punito: interrompere era necessario, punire no"]
+    F["Fatto bene: voce ferma e bassa, «Ci sono, schiena indietro», mano ai freni"] -->|la voce non basta, l’ausilio fermo non basta: pericolo grave e immediato| G["Appoggia una mano aperta davanti al busto, lo sostiene per i pochi secondi che servono, poi toglie la mano"]
+    G -->|dopo raccoglie il pastello, non lo sgrida, non gli toglie il cortile| H["Gli chiede: «Che cosa c’era?»; Luca dice che gli faceva male stare seduto così"]
+    H -->|riallaccia la cintura com’era, senza stringerla di più, e riferisce alla maestra| I["Solo nella seconda Chiara ha saputo perché si era slacciato: dopo una punizione Luca non glielo avrebbe detto"]
+    I -->|ordine da ricordare| J["Voce, freni, e la mano solo se serve, per il tempo che serve"]
+
+Blocco 17 — L’ausilio usato come forza
+graph TD
+    A["Un modo di usare la forza che non alza nemmeno una mano: passa dagli ausili"] -->|primo gesto| B["Stringere la cintura perché l’alunno disturba, non perché lo richiede la postura"]
+    A -->|secondo| C["Bloccare i freni per castigo: «Stai lì e non ti muovi finché non hai finito»"]
+    A -->|terzo| D["Allontanare la carrozzina o il deambulatore: l’alunno sul tappeto, l’ausilio dall’altra parte della stanza"]
+    A -->|quarto| E["Spegnere la carrozzina elettronica di Irene per farsi ascoltare"]
+    E -->|che cosa hanno in comune| F["Un oggetto nato per dare libertà viene usato per toglierla: è usare la forza per farsi obbedire"]
+    F -->|fai la prova con un compagno che cammina| G["Lo legheresti alla sedia perché chiacchiera? Gli nasconderesti le scarpe perché si alza troppo?"]
+    H["Il criterio: tre domande"] -->|prima| I["Lo farei anche se fosse tranquillo e in silenzio?"]
+    H -->|seconda| J["Chi lo ha indicato? Se sto facendo una cosa diversa e la decido io sul momento, mi fermo"]
+    H -->|terza| K["Se adesso mi chiede di muoversi, può?"]
+    K -->|il freno messo per una sosta si toglie appena la sosta finisce; quello messo per castigo si toglie quando lo dico io| L["Il freno protegge, non punisce"]
+
+Blocco 18 — Irene: autodeterminazione e sicurezza
+graph TD
+    A["Istituto superiore, ricreazione: un compagno sale in piedi sul retro della carrozzina elettronica di Irene"] -->|«Portami fino al cancello»; Irene ride e parte| B["Più avanti il cortile scende: c’è un tratto in discesa"]
+    B -->|il confine ha un nome: autodeterminazione| C["Irene è quasi adulta: ha diritto di scherzare, di fare una sciocchezza, di ridere come si ride a diciassette anni"]
+    C -->|se Marta corre, le prende il comando e la sgrida davanti a tutti| D["La sicurezza forse è salva, ma ha trattato Irene da bambina davanti alla sua classe"]
+    D -->|e da domani Irene farà in modo che Marta non veda| E["D’altra parte il rischio c’è: sono in due, uno è in piedi senza appiglio, e c’è una discesa"]
+    F["Che cosa fa Marta: tre mosse, la scala"] -->|prima| G["La chiama per nome, a voce normale: «Irene»"]
+    F -->|seconda| H["Dice ciò che vede: «Siete in due, e lì c’è la discesa»; non dice «fermati», non dice che cosa fare"]
+    F -->|terza| I["Mentre parla, cammina e si mette dal lato della discesa: se le parole non bastano, è già fra i ragazzi e la pendenza"]
+    I -->|Irene rallenta e si ferma; il compagno scende| J["Irene dice che non vuole essere trattata da bambina: «Infatti non ti ho detto che cosa fare, ti ho detto che cosa vedevo»"]
+    K["E se non si fosse fermata"] -->|pericolo grave e immediato| L["Marta si sarebbe messa davanti: minima forza, minimo tempo, e subito dopo l’avviso al docente e al dirigente"]
+    L -->|con una ragazza grande i gradini non cambiano, ma il primo cambia tono| M["Non dai un’istruzione, dai un’informazione"]
+
+Blocco 19 — La regola mancante e il ruolo di Marta
+graph TD
+    A["Marta riferisce al professor Esposito: fatti, con l’ora"] -->|dice chiaro che cosa non spetta a lei: «Le regole non le fisso io»| B["«Però per il cortile una regola non c’è, e senza regola la prossima volta decido io sul momento: non è giusto nemmeno per lei»"]
+    B -->|«Ne parlo con il dottor Caruso, e la regola la scriviamo con Irene seduta al tavolo»| C["La carrozzina è sua, ed è grande abbastanza per dire come vuole muoversi"]
+    C -->|poi la portiamo in classe: riguarda anche chi ci sale sopra| D["Marta intanto annota sul diario di bordo e riferisce alla dottoressa Valeri"]
+    D -->|con una ragazza quasi adulta, il tuo compito non è scrivere la regola| E["È far notare che manca"]
+
+Blocco 20 — Scrivere l’episodio: fatto, non giudizio
+graph TD
+    A["Due note molto diverse"] -->|prima: «Oggi Luca è stato pericoloso e non ha voluto ascoltare»| B["Chi la legge domani non sa quando, dove, che cosa ha fatto Luca né che cosa ha fatto Chiara: ci trova solo un giudizio"]
+    B -->|e un giudizio, su un quaderno, resta attaccato alla persona| C["Seconda nota, riga per riga"]
+    C -->|ora e luogo| D["Ore 13:10, mensa"]
+    C -->|che cosa ha fatto lui| E["Si è slacciato la cintura e si è piegato in avanti per raccogliere un pastello"]
+    C -->|che cosa ho fatto io| F["Ho messo i freni e l’ho sostenuto al busto per pochi secondi; nessuna caduta"]
+    C -->|a chi l’ho detto| G["Riferito alla maestra Lucia alle 13:20"]
+    G -->|la terza riga è la più importante quando c’è stato un contatto fisico| H["Dice quale, e per quanto: chi legge deve capire che è stato minimo e breve"]
+    H -->|Chiara aggiunge una riga con le parole di Luca| I["Dice che gli faceva male stare seduto così: riporta ciò che ha detto lui, senza spiegazioni"]
+    I -->|la regola| J["Osservi, annoti, riferisci: fatti, orari, e ciò che hai fatto tu"]
+
+Blocco 21 — I destinatari della nota
+graph TD
+    A["A chi va la nota: quattro destinatari, ognuno con il suo motivo"] -->|primo: il docente presente| B["Va avvisato subito, a voce: è lui che in quel momento risponde della classe"]
+    A -->|secondo: la dirigente scolastica| C["A lei si arriva quando c’è stato un intervento fisico, anche minimo: «Poi avvisa subito docenti e dirigente»"]
+    A -->|terzo: la coordinatrice della cooperativa| D["È il tuo riferimento per le difficoltà e le segnalazioni, e non deve venirlo a sapere da altri"]
+    A -->|quarto: la fisioterapista| E["Se c’entra l’ausilio: una cintura slacciata, un bambino che scivola in avanti"]
+    F["Manca qualcuno? La famiglia"] -->|ha tutto il diritto di saperlo| G["Ma chi glielo dice? La scuola, con le parole e nel momento che sceglie la maestra"]
+    G -->|se la mamma ti ferma all’uscita| H["Non fai finta di niente e non le dai la tua versione: le dici che la maestra vuole parlarle, e la accompagni da lei"]
+    H -->|conta sulle dita| I["Docente, dirigente, coordinatrice, fisioterapista; e la famiglia, attraverso la scuola"]
+
+Blocco 22 — Quiz: Luca e lo scivolo
+graph TD
+    A["Cortile, ricreazione: i compagni fanno la fila allo scivolo, Luca allunga le braccia e afferra la scaletta"] -->|che cosa vuole| B["Salire sullo scivolo, come gli altri: il bisogno di fare come i compagni"]
+    B -->|da quale gradino cominci| C["Dal primo, e sali in fretta: voce («Luca, ci sono»), posizione (accanto, dal lato della scaletta), ausilio (freni inseriti)"]
+    C -->|che cosa non fai| D["Non lo issi tu sullo scivolo per farlo contento: i passaggi si fanno in due, e nessuno ha detto che lo scivolo sia sicuro per lui"]
+    D -->|e non gli dici| E["«Tu non puoi»: quella frase chiude il desiderio, non il rischio"]
+    E -->|che cosa gli dici| F["«Vuoi andare sullo scivolo: lo chiediamo alla maestra», e lo fai davvero, quel giorno stesso"]
+    F -->|se Luca può salire, e in che modo| G["Lo decidono la maestra Lucia e Federica"]
+    G -->|hai tenuto insieme tre cose| H["Hai fermato un gesto pericoloso, non hai umiliato nessuno, e il desiderio di Luca è diventato una domanda fatta a chi può rispondere"]
+
+Blocco 23 — Chiusura: tre gesti
+graph TD
+    A["Cerca il bisogno dietro il gesto"] -->|la prossima volta che vedi una mano sulla fibbia, prima di dire no| B["Chiediti che cosa sta cercando"]
+    C["Tocca prima l’ausilio che la persona"] -->|la prossima volta che devi interrompere| D["Sali la scala in ordine: voce, posizione, freni e telaio, aiuto del docente; il contatto solo davanti a un pericolo grave e immediato, con la minima forza e per il minimo tempo"]
+    E["Scrivi i fatti e dilli a chi decide"] -->|quattro righe| F["L’ora, che cosa ha fatto lui, che cosa hai fatto tu, a chi l’hai riferito"]
+    G["All’inizio ti ho chiesto che cosa succede nei tre secondi dopo il clic"] -->|la risposta si prepara molto prima| H["In una vaschetta, in una regola detta in positivo, in un quaderno"]
+    H -->|due frasi da portare via| I["Rischioso non vuol dire vietato, e proteggere non vuol dire tenere fermi"]
+    I -->|tu stai accanto| J["Abbastanza vicino da arrivare in tempo, abbastanza indietro da lasciarlo provare"]

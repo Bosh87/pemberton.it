@@ -1,0 +1,321 @@
+Blocco 1 — Perché una scheda scritta invece di una frase detta
+graph TD
+    A["Organizzare un laboratorio solo a voce"] -->|conseguenza| B["Per chi ha bisogno di prevedibilità, l’improvvisazione degli altri è una porta chiusa"]
+    C["Pagina scritta"] -->|prima funzione| D["Obbliga a chiarire l’idea: quando provi a scriverla arrivano le domande (chi, cosa, come, quanti)"]
+    C -->|seconda funzione| E["Mette d’accordo gli adulti su chi fa che cosa"]
+    E -->|senza| E1["Ognuno immagina a modo suo, e di solito tutti immaginano che ci pensi un altro"]
+    C -->|terza funzione| F["Lascia traccia per la volta dopo: se c’è una pagina, si riparte da lì e si cambia una riga; se non c’è, si ricomincia da zero"]
+    G["Laboratorio"] -->|definizione| H["Attività in cui si impara facendo: si costruisce, si recita, si cucina, si gioca"]
+    H -->|è il momento più libero della settimana| I["E proprio per questo il più difficile per chi ha bisogno di ordine"]
+    J["Per alcuni alunni"] -->|la pagina scritta è la differenza fra| K["Esserci e restare fuori"]
+
+Blocco 2 — Chi scrive la scheda e qual è il ruolo dell’assistente
+graph TD
+    A["Chi scrive e decide la scheda"] -->|chi è responsabile dell’attività| B["Il docente a scuola, l’educatore al centro"]
+    B -->|sceglie| B1["Che cosa si fa, perché si fa, come si capisce se ha funzionato"]
+    C["Ruolo dell’assistente"] -->|verbo| D["Supportare"]
+    D -->|contiene tre azioni| E["Portare informazioni"]
+    D -->|seconda azione| F["Proporre"]
+    D -->|terza azione| G["Preparare"]
+    D -->|non contiene| H["Decidere"]
+    I["Assistente come supporto alla progettazione"] -->|cosa fa| J["Supporta docenti ed educatori nella progettazione di situazioni ludiche ed educative adeguate alle caratteristiche delle persone assistite, e nella preparazione dei relativi materiali"]
+    K["Formula da tenere a mente"] -->|porti, proponi, prepari| L["Decide chi è responsabile dell’attività"]
+    M["Frase tipica sulla porta"] -->|“al tuo alunno ci pensi tu”| N["Chiede all’assistente di stabilire da solo che cosa farà l’alunno: non è il suo compito"]
+    N -->|compito corretto| O["Andare dal docente con le informazioni giuste e chiedere di guardare insieme il progetto"]
+
+Blocco 3 — Le cinque informazioni che solo l’assistente possiede
+graph TD
+    A["Cinque informazioni"] -->|fonte| B["Dal diario di bordo, non dalla memoria"]
+    A -->|prima| C["Che cosa gli piace"]
+    A -->|seconda| D["Che cosa fa da solo"]
+    A -->|terza| E["Dove si blocca"]
+    A -->|quarta| F["Quali sono i segnali di fatica o di sovraccarico"]
+    F -->|sovraccarico significa| F1["Arrivano troppi stimoli insieme: voci, luci, movimento"]
+    F1 -->|segnali| F2["Arrivano prima del momento difficile, ed è prezioso conoscerli"]
+    A -->|quinta| G["Quali aiuti funzionano"]
+    H["Perché solo l’assistente le ha"] -->|il docente ha una classe intera da guardare| I["L’assistente, per molte ore la settimana, guarda da vicino un alunno solo"]
+    J["Ordine delle cinque"] -->|prime due| K["Dicono da dove si può partire"]
+    J -->|terza e quarta| L["Dicono dove stare attenti"]
+    J -->|quinta| M["Dice che cosa mettere in campo"]
+    N["Esercizio"] -->|prendi il diario di un alunno che segui| O["Prova a riempire le cinque righe: se una resta vuota, hai scoperto che cosa osservare domani"]
+
+Blocco 4 — Tre regole per dire le informazioni
+graph TD
+    A["Prima regola: fatti, non giudizi"] -->|giudizio| B["Dice che cosa pensi tu dell’alunno, e non suggerisce niente"]
+    A -->|fatto| C["Dice che cosa è successo, quando, e che cosa ha funzionato: dentro c’è già un’idea per la volta dopo"]
+    D["Seconda regola: la misura"] -->|significato| E["Porti solo ciò che serve al docente per quell’attività"]
+    E -->|esempio| F["Che l’alunno teme i rumori forti serve; quello che la mamma ha raccontato al cancello sulle loro serate, no"]
+    G["Terza regola: la fonte"] -->|le informazioni vengono dal diario di bordo| H["Con la data accanto"]
+    H -->|non dalla memoria| I["Che arrotonda"]
+    H -->|e non dal sentito dire| J["Se una cosa te l’ha riferita un’altra persona, lo dici"]
+    K["Prima di una riunione"] -->|rileggi le tue righe e togli gli aggettivi| L["Quello che resta è ciò che serve"]
+
+Blocco 5 — La scheda di attività: dieci voci in tre blocchi
+graph TD
+    A["Scheda di attività"] -->|avvertenza| B["Un modello unico non esiste: ogni scuola e ogni centro ha il suo foglio; le voci che contano sono dieci, sempre nello stesso ordine"]
+    A -->|primo blocco: che cosa si fa e per chi| C["Voce 1: titolo e idea in una riga (se l’idea non sta in una riga, non è ancora chiara)"]
+    C -->|seconda voce| D["Destinatari: chi partecipa, quanti sono, di che cosa hanno bisogno"]
+    D -->|terza voce| E["Obiettivi: che cosa vogliamo che succeda"]
+    A -->|secondo blocco: come si svolge| F["Voce 4: fasi dell’incontro (apertura, lavoro, chiusura)"]
+    F -->|quinta voce| G["Spazi"]
+    G -->|sesta voce| H["Materiali"]
+    H -->|settima voce| I["Tempi"]
+    A -->|terzo blocco: chi fa che cosa e con quali attenzioni| J["Voce 8: ruoli degli adulti"]
+    J -->|nona voce| K["Adattamenti e sicurezza: che cosa cambiamo perché tutti possano partecipare, e a che cosa stiamo attenti"]
+    K -->|decima voce| L["Che cosa osserviamo, più un piano di riserva: che cosa facciamo se qualcosa non va come previsto"]
+    M["Uso della scheda"] -->|come una lista della spesa| N["Quando qualcuno ti parla di un laboratorio, scorri le dieci voci e chiediti quali mancano"]
+    O["Frase tipica a voce"] -->|riempie solo quattro voci, e due a metà| P["Non perché chi parla sia distratto: a voce, dieci voci non ci stanno"]
+
+Blocco 6 — Voce 2: destinatari, senza diagnosi
+graph TD
+    A["Voce 2: destinatari"] -->|trappola| B["La scheda non resta nel cassetto: passa di mano (docente di sostegno, assistente, collaboratore scolastico)"]
+    B -->|conseguenza| C["Su un foglio che passa per tante mani non si scrive la diagnosi"]
+    C -->|si scrive| D["Ciò che serve per lavorare"]
+    E["Confronto"] -->|prima versione| F["“In classe c’è un alunno con un disturbo dello spettro dell’autismo”"]
+    F -->|problema| G["Rivela un dato sulla salute a chiunque prenda in mano il foglio, e non aiuta nessuno"]
+    E -->|seconda versione| H["“Un alunno ha bisogno di sapere prima che cosa succede e teme i rumori forti”"]
+    H -->|conseguenza| I["Non rivela niente di riservato, e dice agli adulti due cose pratiche: annunciare i passaggi, tenere d’occhio il rumore"]
+    J["Base"] -->|la diagnosi è un dato sulla salute| K["Si usa solo quando è necessaria; per organizzare un gioco non lo è"]
+    L["La scheda la scrive il docente"] -->|ma riguarda anche l’assistente in due momenti| M["Quando porta le cinque informazioni: bisogni e aiuti, non etichette"]
+    L -->|secondo momento| N["Quando legge una bozza e trova una diagnosi per esteso: lo fa notare con garbo a chi l’ha scritta"]
+    O["Allenamento"] -->|ogni volta che ti viene in mente una parola da certificato| P["Chiediti: in pratica, in questa attività, che cosa significa? La risposta è la riga giusta"]
+
+Blocco 7 — Voce 3: obiettivi pochi e osservabili
+graph TD
+    A["Obiettivo osservabile"] -->|definizione| B["Dice chi fa che cosa, in quale situazione, con quale aiuto"]
+    B -->|test di verifica| C["A fine pomeriggio due adulti diversi, davanti alla stessa scena, devono poter dire tutti e due sì è successo, oppure no non è successo"]
+    D["Confronto 1"] -->|vago| E["“Socializzare”"]
+    E -->|non dice| E1["Chi socializza, facendo che cosa, come me ne accorgo"]
+    D -->|osservabile| F["“Ogni gruppo di quattro costruisce cinque caselle e a turno le presenta alla classe”"]
+    G["Confronto 2"] -->|vago| H["“Migliorare l’autonomia”"]
+    G -->|osservabile| I["“L’alunno lavora nel gruppo per quindici minuti, seguendo la sequenza in immagini”"]
+    I -->|contiene| J["Chi, che cosa fa, in quale situazione, con quale aiuto"]
+    K["Perché serve all’assistente la distinzione"] -->|primo motivo| L["Dopo il laboratorio sarà lui ad annotare che cosa ha fatto l’alunno, e si può annotare solo ciò che si vede"]
+    K -->|secondo motivo| M["Se nella bozza trova una parola vaga, può fare al docente la domanda giusta: che cosa dovrei vedere per dire che è andata bene?"]
+
+Blocco 8 — Di chi sono gli obiettivi: PEI e GLO
+graph TD
+    A["Gli obiettivi dell’attività"] -->|li decide| B["Il docente"]
+    C["Gli obiettivi dell’alunno con disabilità"] -->|non nascono il martedì per il giovedì| D["Vengono dal PEI"]
+    D -->|elaborato e approvato da| E["Il GLO: docenti, genitori, figure professionali che lavorano con l’alunno"]
+    F["In pratica"] -->|il laboratorio è un’occasione per lavorare su un obiettivo che c’è già| G["Non inventa niente di nuovo: offre un posto in più dove esercitarsi, con i compagni e con qualcosa che piace"]
+    H["Errore tipico"] -->|l’assistente pensa a un obiettivo nuovo, nato in due giorni e da una persona sola| I["Magari è buono, magari è troppo: non spetta a lui stabilirlo"]
+    I -->|gesto giusto| J["Lo dice al docente come osservazione: sarà il docente, con il gruppo di lavoro, a decidere se e quando parlarne"]
+    K["Regola"] -->|tu non aggiungi obiettivi tuoi| L["Colleghi l’attività a un obiettivo che esiste, e porti ciò che vedi"]
+
+Blocco 9 — Voci 5-6-7: spazi, materiali, tempi
+graph TD
+    A["Spazi: quattro domande"] -->|prima| B["Ci arrivano tutti? (scale, porte, distanza dall’aula)"]
+    A -->|seconda| C["Quanto rumore c’è, e quanta eco?"]
+    A -->|terza| D["Dove sta ciascun gruppo?"]
+    A -->|quarta| E["C’è un punto tranquillo, dove chi è stanco può fermarsi qualche minuto?"]
+    F["Esempio: un corridoio"] -->|ci arrivano tutti| G["Sì, è appena fuori dalla porta dell’aula"]
+    F -->|rumore ed eco| H["Un corridoio è lungo, vuoto, con muri lisci: una classe che esulta fa molto più rumore che in aula"]
+    F -->|gruppi| I["Se non si decide prima, si ammassano tutti intorno al tabellone"]
+    F -->|punto tranquillo| J["In corridoio non c’è: può essere l’angolo lettura dell’aula"]
+    K["Chi vede queste cose"] -->|chi sa che cosa succede all’alunno quando il rumore sale| L["E chi pensa allo spazio che in aula manca: la scheda serve a mettere insieme i due sguardi"]
+    M["Materiali: tre domande"] -->|prima| N["Che cosa serve a ogni gruppo, più una scorta"]
+    M -->|seconda| O["Chi li prepara e per quando"]
+    M -->|terza| P["Dove si conservano fra un incontro e l’altro"]
+    Q["Perché contano"] -->|se a un gruppo manca la colla| R["Qualcuno si alza, va a chiederla, discute: per quasi tutti è un contrattempo, per chi regge il lavoro solo se sa che cosa viene dopo è un cambiamento non annunciato"]
+    R -->|soluzione| S["Una vaschetta per gruppo, con dentro tutto, toglie di mezzo molti piccoli imprevisti"]
+    T["Chi prepara"] -->|servono un nome e un giorno, scritti| U["La preparazione dei materiali è la parte della progettazione in cui la qualifica dell’assistente lo chiama in causa direttamente, concordata con il docente"]
+    V["Tempi: quattro domande"] -->|prima| W["Quanti incontri"]
+    V -->|seconda| X["Quanto dura ciascuno"]
+    V -->|terza| Y["Quanto dura ogni fase: apertura, lavoro, chiusura"]
+    V -->|quarta, quasi nessuno se la fa| Z["Che cosa succede a metà? (una campanella, un cambio d’ora, un’altra classe che attraversa il corridoio)"]
+    AA["La scheda trasforma un imprevisto in un appuntamento"] -->|se sulla scheda c’è scritto a che punto suona| AB["Basta un gesto: un minuto prima, si mostra l’immagine della campanella"]
+
+Blocco 10 — L’orario dell’assistente: prima di tutto
+graph TD
+    A["Domanda da farsi per prima sui tempi"] -->|il laboratorio cade nelle ore in cui sei presente?| B["Non è scontato: le ore di assistenza non si scelgono giorno per giorno"]
+    B -->|sono scritte| C["Nel PEI, sezione 9: orario settimanale con le ore in cui è presente l’assistente"]
+    B -->|e nel piano di lavoro settimanale dell’assistente| D["Con le ore per ciascun alunno"]
+    E["Se il laboratorio cade in ore in cui l’assistente è con un altro alunno"] -->|prima strada sbagliata| F["Non dire niente e spostarsi quel giorno"]
+    F -->|due danni| G["Lascia scoperto l’altro alunno, che quelle ore le ha assegnate; e mette l’assistente in un posto dove per il suo orario non dovrebbe essere"]
+    E -->|seconda strada giusta| H["Dirlo subito al docente e alla coordinatrice"]
+    H -->|perchè| I["La scheda conta su una persona che potrebbe non esserci; l’organizzazione del servizio passa dalla coordinatrice"]
+    J["L’orario non lo cambi di tua iniziativa"] -->|può darsi che una soluzione si trovi| K["Uno scambio di ore concordato, oppure un altro giorno per il laboratorio: la trovano scuola e cooperativa"]
+    L["Azione pratica"] -->|appena senti la data di un laboratorio| M["Apri il tuo piano di lavoro prima ancora del diario"]
+
+Blocco 11 — Voce 8: i ruoli degli adulti
+graph TD
+    A["Ruolo del docente di classe"] -->|cosa fa| B["Sceglie attività e obiettivi, conduce il gioco, alla fine valuta com’è andata e che cosa hanno imparato"]
+    C["Ruolo del docente di sostegno"] -->|cosa fa| D["Cura gli adattamenti e il collegamento con il PEI; durante il laboratorio lavora con tutta la classe e segue da vicino il gruppo dell’alunno"]
+    E["Ruolo dell’assistente"] -->|prima| F["Porta le cinque informazioni e prepara i materiali (sequenza in immagini, vaschette per gruppo)"]
+    E -->|durante| G["Affianca l’alunno, lo avvisa dei cambi, sta sul bordo del gruppo"]
+    E -->|dopo| H["Annota e riferisce"]
+    I["Stare sul bordo del gruppo"] -->|significato| J["Non in mezzo fra l’alunno e i compagni: se l’assistente si siede dentro il cerchio, i compagni parlano con lui e la colla la passano a lui"]
+    J -->|con l’assistente mezzo passo indietro| K["La colla la passano all’alunno"]
+    L["Confronto con la frase di partenza “ad Andrea ci pensi tu”"] -->|c’erano tre righe schiacciate in una| M["Scegliere, adattare, affiancare: solo la terza è dell’assistente"]
+    N["Principio"] -->|un ruolo non scritto finisce sempre in un “ci pensi tu”| O["Quando in una scheda la riga dei ruoli è vuota, chiedi che venga riempita: stai chiedendo qual è il tuo lavoro, e fin dove arriva"]
+
+Blocco 12 — La riga dell’assistente: prima, durante, dopo
+graph TD
+    A["Prima"] -->|prepara| B["La sequenza in immagini dell’incontro, usando immagini che l’alunno conosce già (dalla sua agenda visiva), non inventando un sistema nuovo"]
+    A -->|prepara| C["Le vaschette con il docente"]
+    A -->|concorda| D["Quando mostrare la sequenza all’alunno: il giorno prima e di nuovo prima di cominciare"]
+    D -->|principio| E["Il laboratorio, per lui, inizia il giorno prima"]
+    F["Durante"] -->|sta accanto all’alunno, sul bordo del gruppo| G["Un minuto prima di ogni cambio gli mostra l’immagine che viene dopo"]
+    F -->|non fa| H["Non incolla al posto suo, non risponde al posto suo quando un compagno gli chiede qualcosa"]
+    F -->|se vede i segnali che conosce| I["Gli indica il punto tranquillo e fa un cenno al docente"]
+    J["Dopo"] -->|cosa manca spesso| K["La traccia"]
+    J -->|cosa fare| L["Apre il diario di bordo e annota ciò che si era deciso di osservare: per quanto tempo l’alunno è rimasto nel gruppo, con quale aiuto, chi ha lavorato con lui"]
+    L -->|tre righe, con la data| M["Poi le riferisce al docente di classe e di sostegno"]
+    N["In nessuno dei tre momenti l’assistente"] -->|non ha scelto l’attività| O["Non ha fissato un obiettivo, non ha dato un giudizio"]
+    O -->|eppure senza di lui| P["Quell’alunno in quel corridoio non ci sarebbe"]
+    Q["Riga da imparare a memoria"] -->|prima porti e prepari| R["Durante affianchi e avvisi, dopo annoti e riferisci"]
+
+Blocco 13 — La scheda compilata: come si legge e come si riconosce una buona scheda
+graph TD
+    A["Scheda ben fatta"] -->|si riconosce da| B["Le righe si parlano fra loro"]
+    B -->|esempio| C["Venti alunni in gruppi di quattro fanno cinque gruppi; cinque gruppi per cinque caselle fanno venticinque caselle, che sono le venticinque caselle dei materiali"]
+    D["Obiettivi dell’alunno nella scheda"] -->|non c’è scritto che deve divertirsi o stare buono| E["C’è scritto che cosa fa, per quanto tempo, con quale aiuto: così l’assistente sa già che cosa guardare, senza interpretare niente"]
+    F["Fasi e tempi: tre fasi sempre uguali, nello stesso ordine"] -->|apertura| G["Cinque minuti: il docente dice che cosa si fa oggi, e lo indica sulla sequenza alla lavagna"]
+    F -->|lavoro a gruppi| H["Quaranta minuti"]
+    F -->|chiusura e riordino| I["Quindici minuti: ogni gruppo mostra a che punto è, e le vaschette tornano al loro posto"]
+    J["Perché tre fasi sempre uguali per quattro incontri"] -->|non è noioso| K["È riposante: quando la cornice è sempre la stessa, la testa è libera per il contenuto, che cambia ogni volta"]
+    K -->|per chi ha bisogno di prevedibilità| L["Vale ancora di più: il primo incontro la sequenza è nuova, il secondo la riconosce, il terzo forse è lui a guardare la lavagna prima che qualcuno gliela indichi"]
+    M["Proporzioni dei tempi"] -->|quindici minuti di chiusura su sessanta sembrano tanti| N["Ma la chiusura è il momento in cui un laboratorio si rovina più facilmente: si fa tardi, si riordina di corsa, le voci si alzano"]
+    N -->|un tempo largo, scritto prima| O["Tiene bassa la fretta"]
+    P["Dettaglio importante"] -->|l’obiettivo dell’alunno parla di quindici minuti nel gruppo| Q["Non di quaranta: nessuno gli chiede di reggere l’intera fase di lavoro"]
+    R["Quando leggi i tempi di una scheda, cerca tre cose"] -->|prima| S["L’ordine delle fasi"]
+    R -->|seconda| T["Quanto è larga la chiusura"]
+    R -->|terza| U["Che cosa succede nel mezzo"]
+
+Blocco 14 — Voce 9: adattamenti e due livelli
+graph TD
+    A["Voce 9: adattamenti e sicurezza"] -->|dentro ci sono due livelli diversi| B["Primo livello: ciò che è stato pensato per tutti"]
+    B -->|esempi| C["La sequenza dell’incontro alla lavagna; il cartello che segnala il cambio di fase; la vaschetta per gruppo"]
+    C -->|nati pensando all’alunno con disabilità| D["Ma servono a venti bambini: chi si distrae ritrova il filo, chi fatica a staccarsi dal lavoro si prepara, nessun gruppo perde tempo a cercare la colla"]
+    A -->|secondo livello| E["Ciò che è aggiunto per uno solo"]
+    E -->|esempi| F["L’avviso prima della campanella; la casella speciale al suo gruppo; il compito di mettere le caselle in ordine di numero"]
+    F -->|sono poche righe, piccole| G["Sono poche righe, piccole"]
+    H["Confronto con la scheda scritta al contrario"] -->|nessuna sequenza alla lavagna, nessun cartello| I["E per l’alunno dieci attenzioni speciali"]
+    I -->|visto dai compagni| J["L’alunno diventa il bambino per cui si fa tutto diverso"]
+    H -->|con i due livelli| K["La sequenza la guardano tutti, e lui è uno dei venti che la guardano"]
+    L["Regola"] -->|prima si cerca la soluzione per tutti| M["Poi si aggiunge il minimo per uno: quello che serve, non una cosa in più"]
+    N["Chi stabilisce questo ordine"] -->|chi progetta| O["Ma l’assistente può favorirlo nel modo in cui propone"]
+    O -->|invece di dire “all’alunno serve la sequenza in immagini”| P["Dì: “se la sequenza la mettiamo alla lavagna, serve anche agli altri”"]
+    Q["Domanda da farsi prima di proporre un aiuto"] -->|così com’è, potrebbe servire a tutti?| R["Così com’è, potrebbe servire a tutti?"]
+
+Blocco 15 — Voce 10: osservare e piano di riserva
+graph TD
+    A["Piano di riserva"] -->|comincia con una parola piccola| B["“Se”"]
+    B -->|esempio| C["“Se il corridoio è troppo rumoroso, si gioca in aula, con il tabellone a terra”"]
+    D["Perché scriverlo, se magari non servirà"] -->|in un laboratorio qualcosa cambia sempre| E["Piove e il cortile non si usa; manca un adulto; il corridoio è occupato da un’altra classe"]
+    E -->|senza quella riga| F["Si decide sul momento, a voce alta, davanti ai bambini, con la fretta addosso: il cambiamento arriva a tutti nello stesso istante, senza avviso"]
+    F -->|per chi ha bisogno di prevedibilità| G["Il costo più alto"]
+    H["Con la riga scritta"] -->|prima cosa buona| I["Gli adulti sanno già che cosa fare, e lo fanno senza discutere"]
+    H -->|seconda cosa buona| J["L’assistente, sapendo che il gioco potrebbe spostarsi in aula, può preparare anche quell’immagine: perfino il cambio di programma, per l’alunno, è una cosa già vista"]
+    K["Chi decide di passare al piano di riserva"] -->|chi conduce| L["Il docente"]
+    L -->|compito dell’assistente| M["È la più vicina all’alunno e vede per prima i segnali: se le mani gli salgono alle orecchie, lo fa sapere subito al docente"]
+    M -->|non sposta lui la classe| N["Dà l’informazione a chi può farlo"]
+    O["Quando leggi una scheda"] -->|cerca la riga con il “se”| P["Se manca, chiedi: e se quel giorno non va, che cosa facciamo?"]
+
+Blocco 16 — Attività a parte: ultima scelta, non prima
+graph TD
+    A["Proposta di attività a parte"] -->|esempio| B["Colorare un treno al banco, da solo, con un adulto di fianco"]
+    B -->|ragione| C["“Così sta tranquillo”"]
+    C -->|risultato| D["È tranquillo, ed è fuori: i compagni costruiscono un gioco che lui non ha toccato"]
+    E["Proposta che sta dentro l’attività"] -->|esempio| F["Portare le cinque informazioni e proporre che una casella speciale del gioco sia affidata al suo gruppo, che a mettere in ordine le caselle sia lui, che la sequenza in immagini la prepari l’assistente"]
+    F -->|risultato| G["L’alunno ha un compito vero, che serve a tutta la classe"]
+    H["Errore dalla parte opposta"] -->|pensare che l’attività a parte sia vietata in ogni caso| I["Non lo è: può esserci un giorno in cui l’alunno è stanco, o un laboratorio che per lui è davvero troppo"]
+    I -->|in quei casi| J["I docenti possono prevedere un momento separato, e scriverlo nella scheda"]
+    K["Regola"] -->|l’attività a parte è l’ultima scelta, non la prima| L["Ci si arriva dopo aver cercato un ruolo dentro, non per risparmiarsi la fatica di cercarlo"]
+    M["Domanda da farsi"] -->|quando ti viene in mente una cosa tranquilla da far fare all’alunno in un angolo| N["Sto cercando un posto per lui, o un posto lontano dagli altri?"]
+
+Blocco 17 — Attività che sembra impossibile: chiedi quale parte passa da un’altra strada
+graph TD
+    A["Attività che sembra tutta da guardare"] -->|esempio| B["Teatro delle ombre: lenzuolo bianco, lampada dietro, sagome di cartone"]
+    C["Reazione sbagliata 1"] -->|dire subito “non può”| D["E chiudere il discorso"]
+    C -->|reazione sbagliata 2| E["Non dire niente e aspettare il giorno dell’attività"]
+    E -->|cosa hanno in comune le due| F["L’informazione arriva tardi, o non arriva affatto"]
+    G["Mossa corretta"] -->|prima, alla riunione| H["Aprire il diario e leggere i fatti: che cosa piace all’alunno, che cosa fa da solo, dove si blocca, quali segnali dà, quali aiuti funzionano"]
+    H -->|non proporre una soluzione| I["Fare una domanda: in questa attività, quale parte non passa dagli occhi?"]
+    I -->|esempi di risposta| J["La storia (qualcuno deve raccontarla), i rumori (i passi, il vento, la porta che sbatte)"]
+    K["Ruoli veri che nascono dalla domanda"] -->|primo| L["La voce che racconta"]
+    K -->|secondo| M["I rumori di scena"]
+    M -->|sono veri perché| N["Senza qualcuno che narra e senza suoni un teatro delle ombre resta muto: ne ha bisogno tutta la classe"]
+    O["Confini rispettati"] -->|primo| P["Non ha deciso i ruoli: ha portato due righe del diario nel momento giusto"]
+    O -->|secondo| Q["Sui materiali da toccare ha indicato chi ne sa più di lui (lo specialista)"]
+    O -->|terzo| R["Non ha attribuito doti particolari: ha detto che gli piace raccontare, ed è un fatto"]
+    S["Principio"] -->|davanti a un’attività che sembra impossibile| T["Non partire da ciò che manca: chiedi quale parte di questo lavoro passa da un’altra strada"]
+
+Blocco 18 — “Aiuta dove serve”: la riga generosa che scrive un pomeriggio vuoto
+graph TD
+    A["Riga “aiuta dove serve”"] -->|sembra generosa| B["In realtà scrive già un pomeriggio: non dice da dove cominciare, né quando il lavoro è concluso"]
+    B -->|conseguenza| C["L’alunno resta vicino a un banco, in attesa; una compagna gentile dice “lascia, faccio io”; e lui passa due ore a guardare"]
+    C -->|nessuno lo esclude| D["Semplicemente, non ha fatto niente di suo"]
+    E["Mossa dell’assistente"] -->|prima| F["Comincia da un fatto osservato, non da una critica alla bozza"]
+    E -->|seconda| G["Propone una riga, d’accordo con il docente di sostegno"]
+    E -->|terza| H["Offre il suo lavoro: la ricetta in sei passi la prepara lui"]
+    E -->|quarta| I["Si ferma lì: quale preparazione scegliere lo decide il docente, che conosce ricette, tempi e regole del laboratorio"]
+    J["Formula"] -->|un’osservazione, una riga proposta, un materiale offerto| K["E la decisione lasciata al docente"]
+    L["Trasformazione della riga"] -->|prima| M["“Aiuta dove serve”"]
+    L -->|dopo| N["“È responsabile di una preparazione, dalla pesata al vassoio”"]
+    N -->|conseguenza| O["Domani, quando gli ospiti si serviranno, quel vassoio sarà il suo"]
+
+Blocco 19 — Il confine del ruolo per intero
+graph TD
+    A["La scheda la approva chi è responsabile dell’attività"] -->|tu non la modifichi di tua iniziativa| B["Nemmeno per migliorarla"]
+    A -->|e non introduci attività tue| C["Se ti viene in mente un gioco in più, lo proponi per la volta dopo"]
+    D["Perché tanta rigidità"] -->|quella pagina regge su| E["Tre adulti che fanno affidamento ciascuno sul lavoro dell’altro: se una riga cambia senza che gli altri lo sappiano, l’accordo salta"]
+    F["Se durante il laboratorio qualcosa non funziona: tre destinatari diversi"] -->|primo caso: riguarda l’attività| G["Lo dici al docente, lì per lì, a bassa voce"]
+    F -->|secondo caso: riguarda l’organizzazione del servizio| H["Lo dici alla coordinatrice"]
+    F -->|terzo caso: riguarda la famiglia| I["Con le famiglie parla la scuola: tu riferisci al docente"]
+    J["Mettiti alla prova"] -->|esempio| K["A metà gioco l’assistente si accorge che una casella è troppo vicina alla porta delle scale: non la sposta lei, lo dice al docente che sceglie se spostarla subito o alla partita successiva; dopo, lo annota"]
+    L["Domanda da farsi prima di cambiare qualcosa"] -->|di chi è quella riga?| M["Se non è tua, la tua mossa è una frase detta alla persona giusta"]
+
+Blocco 20 — Il confine con le famiglie: non promettere ciò che non dipende da te
+graph TD
+    A["Al cancello, un genitore chiede che cosa farà l’alunno"] -->|fatto male| B["Rispondere di slancio: “farà il capostazione, giocherà tutto il pomeriggio con i compagni”"]
+    B -->|due promesse, nessuna dipende dall’assistente| C["La prima è un ruolo: la scheda può ancora cambiare, e comunicarla tocca alla scuola"]
+    C -->|la seconda è un risultato| D["Tutto il pomeriggio con i compagni: l’obiettivo scritto parla di quindici minuti nel gruppo"]
+    D -->|se giovedì lavora venti minuti e poi va nell’angolo lettura| E["Per la scheda è andata benissimo; per il genitore, che aspettava un pomeriggio intero, è una delusione"]
+    E -->|conseguenza| F["La prossima volta il genitore crederà un po’ meno all’assistente, e alla scuola"]
+    A -->|fatto bene| G["Rispondere che giovedì c’è un laboratorio nuovo, e che sarà il docente a spiegare com’è organizzato"]
+    G -->|e poi, rientrando| H["Riferirlo al docente: il genitore ha chiesto di giovedì"]
+    H -->|non è una risposta fredda| I["È una risposta vera, e lascia al genitore la persona giusta con cui parlare"]
+    J["Regola"] -->|non si promette ciò che non dipende da te| K["E nemmeno un risultato, anche quando ci speri con tutto il cuore"]
+
+Blocco 21 — Come si scrive la riga del proprio ruolo: i verbi
+graph TD
+    A["Riga del ruolo dell’assistente"] -->|schema| B["Prima, durante, dopo"]
+    B -->|prima| C["Preparare qualcosa che serva all’alunno senza togliere niente agli altri"]
+    B -->|durante| D["Fare qualcosa che serva all’alunno per entrare nel gioco, senza togliergli ciò che può fare da solo"]
+    B -->|dopo| E["Annotare"]
+    F["Come scriverla"] -->|cerca i verbi| G["Se trovi solo “aiuta”, la riga è ancora da scrivere: “aiuta” vuol dire tutto e niente, ed è parente stretto di “aiuta dove serve”"]
+    G -->|esempio di verbi precisi| H["Prepara, descrive, annota"]
+    I["Adattamento nella stessa riga"] -->|parti dalle informazioni del diario| J["L’alunno fa da solo se ogni cosa è al suo posto, e si blocca quando non sa che cosa sta succedendo"]
+    J -->|l’attività porta oggetti nuovi che per lui sono sconosciuti| K["Allora l’adattamento è un tempo, prima dell’incontro: esplora con le mani gli oggetti nuovi"]
+    K -->|e poi ogni cosa resta al suo posto| L["Se qualcosa si sposta, qualcuno glielo dice"]
+    L -->|principio| M["Non serve un materiale speciale: serve un po’ di tempo, messo nel punto giusto"]
+    N["Cosa osservare"] -->|regola degli obiettivi| O["Si osserva ciò che si vede, non un giudizio"]
+    O -->|esempio di osservazione utile| P["Se l’alunno entra nel suo turno da solo, o se aspetta un segnale dell’assistente; quali compagni gli parlano durante le prove"]
+    P -->|a che cosa servono queste osservazioni| Q["La prima dice se l’aiuto dell’assistente si può togliere (un passo indietro appena puoi); la seconda dice se il laboratorio ha fatto il suo mestiere, cioè mettere l’alunno in mezzo agli altri"]
+
+Blocco 22 — I cinque strumenti del supporto alla progettazione
+graph TD
+    A["Cinque cose che l’assistente sa fare alla fine"] -->|prima| B["Leggere una scheda di attività e riconoscere le dieci voci, e quali mancano"]
+    A -->|seconda| C["Portare le cinque informazioni del diario, in forma di fatti e senza diagnosi"]
+    A -->|terza| D["Proporre un ruolo dentro l’attività, non un’attività a parte"]
+    A -->|quarta| E["Preparare i materiali il giorno prima, concordati con il docente"]
+    A -->|quinta| F["Annotare dopo il laboratorio ciò che si era deciso di osservare, e riferirlo"]
+    G["Formula che tiene tutto insieme"] -->|osservi, annoti, riferisci| H["Funziona due volte nella progettazione: prima dell’attività (hai osservato per settimane, annotato nel diario, riferisci a chi progetta); dopo l’attività (osservi ciò che la scheda chiedeva di guardare, lo annoti, lo riferisci di nuovo)"]
+    I["In mezzo c’è una pagina scritta da altri"] -->|ed è una pagina migliore| J["Perché dentro ci sono le cose che hai visto tu"]
+    K["Non pensare che il tuo contributo sia piccolo perché non lo firmi"] -->|la firma è del docente| L["Lo sguardo da vicino, quello che ha messo una casella speciale sul tabellone, è il tuo"]
+
+Blocco 23 — Tre gesti quando senti “al tuo alunno ci pensi tu”
+graph TD
+    A["Primo gesto"] -->|chiedi dieci minuti per guardare insieme le voci della scheda| B["Non serve un modulo, non serve una riunione ufficiale: va bene a voce, va bene in piedi sulle scale"]
+    B -->|le dieci voci le hai in testa| C["Scorrile, e fai le domande su quelle che mancano: dove, quando, che cosa succede a metà, chi fa che cosa"]
+    A -->|secondo gesto| D["Porta le tue cinque informazioni, prese dal diario di bordo"]
+    D -->|e insieme| E["Porta una proposta di ruolo dentro l’attività: dentro, non a parte"]
+    E -->|poi fermati| F["Lascia decidere chi è responsabile"]
+    A -->|terzo gesto| G["Prepara i materiali il giorno prima, non la mattina stessa"]
+    G -->|e dopo il laboratorio| H["Annota ciò che avevate deciso di osservare, e riferiscilo"]
+    I["Tre cose che non fai in quei dieci minuti"] -->|prima| J["Non scrivi obiettivi tuoi"]
+    I -->|seconda| K["Non cambi l’orario"]
+    I -->|terza| L["Non prometti niente a un genitore"]
+    M["Tutto il resto è lavoro tuo, e conta"] -->|risposta pronta alla frase sulla porta| N["“Ci pensiamo insieme. Hai dieci minuti?”"]

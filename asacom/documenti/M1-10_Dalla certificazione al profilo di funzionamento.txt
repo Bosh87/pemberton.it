@@ -1,0 +1,526 @@
+M1-10_Dalla certificazione al profilo di funzionamento
+
+Blocco 1 — La catena dei documenti: quattro anelli e i loro autori
+graph TD
+    A[Primo anello: certificato medico] -->|lo scrive| B[Azienda sanitaria locale]
+    B -->|serve ai genitori per| C[Secondo anello: accertamento dell'INPS]
+    C -->|lo presenta la famiglia| C1[Domanda dei genitori]
+    C1 -->|l'INPS risponde entro| C2[30 giorni]
+    C -->|si chiama| C3[Accertamento della condizione di disabilità in età evolutiva ai fini dell'inclusione scolastica]
+    C -->|produce| D[Terzo anello: profilo di funzionamento]
+    D -->|lo scrive| D1[Unità di valutazione multidisciplinare dell'azienda sanitaria]
+    D1 -->|insieme a| D2[Genitori]
+    D1 -->|insieme a| D3[Scuola]
+    D -->|serve per fare| E[Quarto anello: PEI]
+    E -->|lo elabora e lo approva| E1[GLO, Gruppo di Lavoro Operativo]
+    A -.->|nota| F[Ogni anello si aggancia a quello prima]
+    F -.->|senza il certificato non si presenta la domanda| F1[Con il certificato si presenta la domanda]
+    F1 -.->|senza accertamento non si scrive il profilo| F2[Dopo l'accertamento si scrive il profilo]
+    F2 -.->|senza profilo il gruppo di lavoro lavora al buio| F3[Senza profilo al gruppo manca la base per fare il PEI]
+
+Blocco 2 — Chi manca nella catena
+graph TD
+    A[Quattro autori] -->|azienda sanitaria| B[Certificato]
+    A -->|genitori| C[Domanda all'INPS]
+    A -->|INPS| D[Accertamento]
+    A -->|azienda sanitaria con famiglia e scuola| E[Profilo di funzionamento]
+    A -->|GLO| F[PEI]
+    A -->|chi manca| G[Tu, l'assistente]
+    G -->|non scrivi il certificato| G1[Non fai l'accertamento]
+    G1 -->|non scrivi e non firmi il profilo| G2[Nel PEI entri come figura professionale che lavora con l'alunno]
+    G2 -->|porti| G3[Quello che hai osservato]
+    G3 -->|le decisioni le prende| G4[Il gruppo]
+    A -.->|perchè il tuo posto conta lo stesso| H[Nessuno dei quattro autori passa ore accanto all'alunno]
+    H -->|il medico lo vede in ambulatorio| H1[La commissione lo incontra per la visita]
+    H1 -->|tu lo vedi in corridoio, in classe, alla ricreazione| H2[Quello che vedi tu nessuna carta lo contiene ancora]
+
+Blocco 3 — Il primo motore della catena: i genitori
+graph TD
+    A[Chi mette in moto tutto?] -->|i genitori| B[La domanda all'INPS la presentano loro]
+    B -->|non la scuola| B1[Non la maestra]
+    B1 -->|non il medico| B2[Non il medico]
+    A -->|una volta scritto il profilo| C[Sono ancora i genitori a trasmetterlo alla scuola]
+    C -->|le carte viaggiano nelle mani di madre e padre| D[Ha senso: quelle carte parlano della salute di un figlio]
+    D -->|chiedere un accertamento è una scelta della famiglia| E[E spesso è una scelta faticosa]
+    E -->|c'è chi ci arriva subito| E1[E chi ha bisogno di tempo]
+    E1 -->|sono tempi che vanno rispettati| E2[Tu ascolti con rispetto, non spingi e non freni]
+    E2 -->|quello che hai ascoltato lo riferisci| E3[Al docente di sostegno]
+    A -->|errore tipico al cancello| F[Una mamma chiede: secondo lei mio figlio dovrebbe fare la 104?]
+    F -->|risposta sbagliata| G[“Sì, secondo me sì, la faccia subito”]
+    G -->|sembra un aiuto ed è un passo fuori dal ruolo| G1[Chiara non è un medico e non conosce le pratiche]
+    F -->|risposta giusta| H[“Signora, di questo parli con le maestre. La scuola sa a chi indirizzarla.”]
+    H -->|e poi| H1[“Io riferisco al maestro Paolo che me lo ha chiesto”]
+
+Blocco 4 — Accertamento, certificazione, verbale: tre parole diverse
+graph TD
+    A[Accertamento] -->|è| B[La verifica fatta dalla commissione]
+    A2[Certificazione] -->|è| C[Il foglio che esce dall'accertamento]
+    A3[Verbale] -->|nel parlare comune| D[È lo stesso foglio della certificazione]
+    D -->|quindi| E[Certificazione e verbale indicano la stessa carta]
+    E -->|accertamento indica| E1[Il lavoro che c'è stato prima]
+    A -.->|esempio dalla vita| F[Patente: c'è una visita e c'è un certificato]
+    F -->|visita| F1[Quello che fa il medico]
+    F1 -->|certificato| F2[Il foglio che ti resta in mano]
+    F2 -.->|qui| F3[Accertamento = verifica della commissione]
+    F3 -.->|certificazione = foglio che ne esce| F4[Quel foglio molti lo chiamano verbale]
+
+Blocco 5 — Legge 104/1992 e riforma 62/2024: che cosa è cambiato
+graph TD
+    A[Legge 104 del 1992] -->|legge quadro sui diritti delle persone con disabilità| B[Ancora in vigore]
+    B -->|modificata più volte| C[Non cancellata]
+    A -->|modifica importante| D[Decreto legislativo 62 del 2024]
+    D -->|ha riscritto| E[Articolo 3 della legge 104]
+    D -->|ha cambiato| F[Alcune parole]
+    A -.->|cosa te ne fai| G[Quando senti “è arrivato il verbale di quel bambino”, sai che si parla del foglio dell'accertamento]
+    G -->|non del profilo| G1[Non del PEI]
+    G1 -->|quel foglio non è scritto per te| G2[Non lo chiedi e non lo sfogli se lo trovi su un tavolo]
+    G2 -->|se ti serve sapere qualcosa per lavorare| G3[Lo domandi al docente di sostegno]
+
+Blocco 6 — Le parole superate e le parole di oggi
+graph TD
+    A[Verbale di qualche anno fa] -->|ci trovi| B[Articolo 3, comma 3]
+    B -->|e poco più in là| C[La parola “gravità”]
+    C -->|erano le parole con cui la legge indicava| D[Chi ha bisogno di più sostegno]
+    A -->|oggi la legge dice| E[Necessità di sostegno elevato o molto elevato]
+    E -->|in due parole| F[Sostegno intensivo]
+    A -.->|differenza di sguardo| G[La parola vecchia sembrava descrivere la persona]
+    G -->|le parole nuove descrivono| G1[Il sostegno: quello che va messo intorno alla persona]
+    A -->|tre livelli di sostegno| H[Lieve]
+    H -->|poi| H1[Medio]
+    H1 -->|poi| H2[Intensivo]
+    H2 -->|significa| H3[Elevato o molto elevato]
+
+Blocco 7 — Due date per le parole e per la definizione
+graph TD
+    A[Parole nuove] -->|valgono| B[Già in tutta Italia]
+    B -->|dal| B1[30 giugno 2024]
+    A2[Nuova definizione di persona con disabilità] -->|vale oggi| C[Solo nelle province in sperimentazione]
+    C -->|varrà ovunque dal| C1[1 gennaio 2027]
+    C1 -->|aggiungi sempre| C2[Salvo nuovi rinvii]
+    A -.->|conseguenza pratica| D[Per un po' vedrai convivere carte scritte nel modo vecchio e carte scritte nel modo nuovo]
+    D -->|nessuna delle due è sbagliata| D1[Dipende da quando e da dove viene]
+    A -->|cosa fai tu| E[Quando leggi la parola vecchia la riconosci e non ti spaventi]
+    E -->|quando parli tu| E1[Usi le parole di oggi]
+    E1 -->|meglio ancora| E2[Dici di che cosa ha bisogno: più tempo, un ausilio, una persona accanto in certi momenti]
+
+Blocco 8 — Il caso di Chiara e il comma 3
+graph TD
+    A[A inizio anno Chiara legge “Articolo 3, comma 3”] -->|qualcuno le ha detto| B[Quella riga vuol dire “grave”]
+    B -->|Chiara si spaventa| C[Nella sua testa parte un ragionamento che sembra logico]
+    C -->|prima premessa| D[Se è grave, non gli si può chiedere niente]
+    D -->|seconda premessa| E[Se non gli si può chiedere niente, il mio compito è risparmiargli la fatica]
+    E -->|conseguenza| F[Il giorno dopo, alla domanda della maestra, Chiara risponde al posto di Luca]
+    F -->|lo fa per proteggerlo| F1[Lo fa anche nei giorni seguenti]
+    F1 -->|dopo due settimane| G[Luca smette di provarci]
+    G -->|quando la maestra fa una domanda| G1[Non apre più la bocca, gira gli occhi verso Chiara e aspetta]
+    G1 -->|ha imparato che| G2[La risposta arriva da lì]
+    A -.->|dove sta l'errore| H[Ha letto una riga sola in un documento che non era scritto per lei]
+    H -->|e ci ha costruito sopra| H1[Un'idea di Luca]
+    H1 -->|ha scambiato| H2[Un livello di sostegno per un giudizio sulla persona]
+
+Blocco 9 — La frase del docente di sostegno
+graph TD
+    A[“Quella riga dice quanto sostegno gli serve”] -->|non dice| B[Che cosa Luca può imparare]
+    B -->|Luca parla lentamente| B1[Ma capisce tutto]
+    B1 -->|che cosa gli serve davvero| C[Tempo]
+    C -->|come si fa| C1[Conta fino a dieci dentro di te prima di aprire bocca]
+    C1 -->|e guarda| C2[Lui, non la maestra]
+    A -.->|cosa cambia fra le due scene| D[Luca è lo stesso bambino]
+    D -->|la carta è la stessa carta| D1[È cambiato quello che Chiara ci ha letto dentro]
+    D1 -->|prima| E[Ci ha letto un limite e ha tolto a Luca la parola]
+    D1 -->|dopo| F[Ha ascoltato chi lo conosce e ha saputo una cosa che in quella riga non c'era]
+    F -->|cioè| F1[A Luca serve tempo per rispondere]
+
+Blocco 10 — Prima la persona, poi la condizione (anche nell'ordine della conoscenza)
+graph TD
+    A[Prima la persona, poi la condizione] -->|di solito la si intende come| B[Regola del parlare]
+    B -->|si dice| B1[“Luca, che ha sette anni e usa la carrozzina”]
+    B1 -->|non| B2[Il nome di una condizione al posto del suo]
+    A -->|ma vale anche per| C[L'ordine in cui conosci un alunno]
+    C -->|prima| D[Lo incontri, lo guardi, impari che cosa sa fare]
+    D -->|poi, se serve| E[Arrivano le informazioni delle carte]
+    E -->|Chiara aveva fatto il contrario| F[Prima la riga, poi il bambino]
+    F -->|e la riga le aveva coperto| F1[Il bambino]
+    A -.->|forma dell'errore tipico| G[Comincia sempre con un “se”]
+    G -->|“Se hai sostegno intensivo, allora non capisce”| G1[“Se la carta dice così, allora non può”]
+    G1 -->|ogni volta| G2[Da una quantità di aiuto si passa a un giudizio sulla persona]
+    G2 -->|e il giudizio diventa un gesto| G3[Rispondere al suo posto, scegliere al suo posto, parlargli come a un bambino più piccolo]
+    A -->|cosa fare invece| H[Trasforma la frase in una domanda per il docente di sostegno]
+    H -->|“Che cosa gli serve per riuscirci?”| H1[Di solito la risposta è un gesto piccolo che puoi fare già domani]
+
+Blocco 11 — Riforma in corso di attuazione e accertamento
+graph TD
+    A[Decreto legislativo 62 del 2024] -->|introduce| B[Valutazione di base: procedimento unico che riconosce la condizione di disabilità]
+    B -->|nelle province in sperimentazione| C[L'accertamento per la scuola non è più un percorso a parte]
+    C -->|rientra nella| D[Valutazione di base]
+    D -->|per la famiglia vuol dire| E[Una sola visita]
+    E -->|per i minori| E1[La valutazione si conclude entro 30 giorni]
+    A -->|date per la Campania| F[Provincia di Salerno: dal 1 gennaio 2025]
+    A -->|seconda data| G[Provincia di Caserta: dal 1 marzo 2026]
+    A -->|terza data| H[Province di Napoli, Avellino e Benevento: dal 1 gennaio 2027, salvo nuovi rinvii]
+    H -->|quella data è già stata spostata una volta| H1[Per questo la formula “salvo nuovi rinvii” non la tolgo mai]
+    A -.->|che cosa te ne fai| I[Ti servono per non stupirti]
+    I -->|può capitarti di lavorare in due scuole di province diverse| I1[E sentire due racconti diversi dello stesso passaggio]
+    I1 -->|in una: una visita sola| I2[Nell'altra: più passaggi]
+    I2 -->|nessuna delle due si sbaglia| I3[Sono a due punti diversi della stessa riforma]
+    A -->|la tua frase quando se ne parla| J[“È una riforma in corso di attuazione: per le pratiche la famiglia si rivolge alla scuola e ai servizi”]
+
+Blocco 12 — Il profilo di funzionamento: cos'è
+graph TD
+    A[Profilo di funzionamento] -->|risponde alla domanda| B[Che cosa quell'alunno sa fare e in quali condizioni]
+    B -->|non è un elenco di esami| B1[Dice che cosa sa fare, in quali situazioni ci riesce, che cosa lo mette in difficoltà, che cosa lo aiuta]
+    A -->|previsto da| C[Decreto legislativo 66 del 2017, art. 5]
+    C -->|scritto secondo| D[Modello biopsicosociale dell'ICF]
+    D -->|per questo non si ferma al corpo| D1[Descrive che cosa l'alunno fa e in quali condizioni]
+    D1 -->|mette in fila| D2[Barriere e facilitatori]
+    A -->|a scuola| E[Si scrive a parole, senza codici]
+    E -->|non è una pagina di sigle| E1[È un testo che un adulto attento riesce a seguire]
+    A -->|due date| F[Dal 1 settembre 2019 il profilo sostituisce due documenti di prima]
+    F -->|i due documenti di prima| F1[Diagnosi funzionale]
+    F -->|secondo documento di prima| F2[Profilo dinamico funzionale]
+    F1 -->|nomi superati| F3[Li puoi ancora incontrare nei documenti vecchi]
+    F2 -->|nomi superati| F3
+    A -->|seconda data| G[Linee guida del Ministero della Salute: 14 settembre 2022]
+    A -->|a che cosa serve| H[A una cosa sola, ma decisiva: serve per fare il PEI]
+    H -->|è la base su cui| H1[Il gruppo di lavoro costruisce il piano]
+    H1 -->|senza profilo| H2[Al gruppo manca il terreno sotto i piedi]
+
+Blocco 13 — Certificazione vs profilo di funzionamento
+graph TD
+    A[Certificazione] -->|risponde a| B[Che cosa ha]
+    B -->|dice| B1[Questa condizione c'è e si chiama così]
+    B1 -->|è scritta nel linguaggio| B2[Dei medici, con i codici della diagnosi]
+    B2 -->|serve a| B3[Commissioni, uffici, servizi]
+    A2[Profilo di funzionamento] -->|risponde a| C[Come funziona]
+    C -->|dice| C1[Questo alunno, in queste condizioni, fa queste cose]
+    C1 -->|dice anche| C2[Questo lo ostacola, questo lo aiuta]
+    C2 -->|è scritto a parole| C3[Serve alla scuola]
+    A -.->|attenzione a non farne una gara| D[La certificazione non è una carta di minor valore]
+    D -->|senza di lei non ci sarebbero| D1[Né il docente di sostegno né le tue ore]
+    D1 -->|fa semplicemente| D2[Un altro lavoro]
+    A -->|a te, di regola, della prima non arriva niente| E[Della seconda ti arriva una sintesi dalle mani del docente di sostegno]
+    E -->|ed è quella la parte| E1[Che devi saper leggere bene]
+
+Blocco 14 — Chi scrive il profilo: l'unità di valutazione multidisciplinare
+graph TD
+    A[Unità di valutazione multidisciplinare] -->|di chi è| B[Dell'azienda sanitaria locale]
+    A -->|redige| C[Il profilo di funzionamento]
+    C -->|insieme a| C1[Genitori]
+    C -->|insieme a| C2[Scuola]
+    A -->|multidisciplinare significa| D[Più discipline, più mestieri intorno allo stesso alunno]
+    D -->|ne fanno parte| E[Un medico: neuropsichiatra infantile oppure altro medico specialista]
+    D -->|e almeno altre due figure fra| F[Un professionista della riabilitazione]
+    F -->|oppure| F1[Uno psicologo dell'età evolutiva]
+    F1 -->|oppure| F2[Per l'ente locale, un assistente sociale o un pedagogista]
+    A -.->|dai un volto a queste parole| G[Il medico: il neuropsichiatra infantile]
+    G -->|il professionista della riabilitazione| G1[Una logopedista o una fisioterapista]
+    G1 -->|lo psicologo| G2[Lo psicologo dell'età evolutiva]
+    A -->|perchè ti serve saperlo| H[Primo: capisci quanto lavoro c'è dietro quelle pagine e le tratti con rispetto]
+    H -->|secondo| H1[Sai a chi appartengono le parole che ti vengono lette]
+    H1 -->|se in classe vedi qualcosa di diverso| H2[Lo annoti e lo riferisci al docente di sostegno]
+    H2 -->|sarà lui a portarlo| H3[Al gruppo di lavoro]
+
+Blocco 15 — Multidisciplinare vs multidimensionale
+graph TD
+    A[Unità di valutazione multidisciplinare] -->|di chi è| B[Azienda sanitaria]
+    B -->|lavora per| B1[La scuola]
+    B1 -->|scrive| B2[Il profilo di funzionamento]
+    A2[Unità di valutazione multidimensionale] -->|viene dalla| C[Riforma]
+    C -->|è il gruppo che lavora| C1[Al progetto di vita della persona con disabilità]
+    A -->|trucco per l'orecchio| D[Disciplinare, le discipline, cioè i mestieri degli specialisti]
+    D -->|quindi| D1[Il profilo per la scuola]
+    A2 -->|trucco per l'orecchio| E[Dimensionale, le dimensioni della vita]
+    E -->|quindi| E1[Il progetto di vita]
+    A -.->|errore da evitare| F[Sentirai colleghi usare le sigle]
+    F -->|tu non usarle| F1[A volte le due unità diventano identiche e una famiglia non capisce più di chi si parla]
+    F1 -->|di il nome intero| F2[Anche se è lungo]
+
+Blocco 16 — Il posto dell'assistente nel profilo
+graph TD
+    A[“In tutto questo il mio nome dove compare?”] -->|sul profilo di funzionamento| B[Non compare]
+    B -->|tu non lo scrivi| B1[E non lo firmi]
+    B1 -->|non è una dimenticanza| B2[Il profilo è un documento della sanità, costruito con la famiglia e con la scuola]
+    A -->|se una collega in buona fede ti dice| C[“Dai, aggiungi tu due righe, tanto lo conosci meglio di tutti”]
+    C -->|che cosa rispondi| D[Le tue due righe hanno un altro posto]
+    D -->|stanno nel| D1[Tuo diario di bordo]
+    D1 -->|e da lì arrivano| D2[Al docente di sostegno]
+    A -->|regola| E[I documenti sanitari li scrive chi ne ha il compito]
+    E -->|tu porti| E1[I fatti osservati con la data alla persona giusta]
+
+Blocco 17 — Quando si aggiorna il profilo
+graph TD
+    A[Profilo di funzionamento] -->|non è per sempre| B[Si aggiorna]
+    B -->|la legge dice quando| C[A ogni passaggio di grado di scuola]
+    C -->|esempio| D[L'alunno ha finito la primaria ed è entrato in prima media]
+    D -->|è un passaggio di grado| D1[Quindi il profilo si aggiorna]
+    D1 -->|lo aggiorna| E[Unità di valutazione multidisciplinare]
+    E -->|con| E1[Genitori]
+    E -->|con| E2[Scuola]
+    E2 -->|come arriva a scuola| E3[Lo trasmettono i genitori]
+    A -.->|perchè proprio in quel momento| F[Che cosa cambia per un ragazzo fra la quinta primaria e la prima media?]
+    F -->|cambia quasi tutto| F1[Una maestra che lo conosce da anni lascia il posto a tanti professori]
+    F1 -->|un'aula sola diventa| F2[Aule, palestra, laboratori]
+    F2 -->|si studia di più sui libri| F3[Si scrive di più]
+    F3 -->|per un alunno che legge e scrive con fatica| F4[È una barriera che cresce]
+    F4 -->|un profilo scritto per la primaria| F5[Non descriverebbe più la sua giornata]
+    A -->|cosa fai quando ti affidano un alunno appena arrivato da un altro grado| G[Chiedi al docente di sostegno se il profilo è quello aggiornato]
+    G -->|non per controllare qualcuno| G1[Per sapere se le righe che ti leggono parlano del ragazzo di oggi]
+
+Blocco 18 — Quando il profilo manca ancora
+graph TD
+    A[PEI che si appoggia a documenti precedenti] -->|perchè| B[Per quel ragazzo il profilo di funzionamento non è stato ancora redatto]
+    B -->|dove il profilo manca ancora| C[Il PEI usa i documenti precedenti]
+    C -->|con quale regola| D[Si lavora con quello che c'è]
+    A -.->|cosa fai tu| E[Riconosci il nome superato, ma non lo adotti]
+    E -->|quando parli con i colleghi dici| E1[“Il profilo di funzionamento” oppure “i documenti precedenti”]
+    A -->|secondo gesto, più delicato| F[Non commenti con la famiglia il ritardo]
+    F -->|sarebbe un commento su una cosa che non dipende da te| F1[E che non sai spiegare]
+    F1 -->|se lo dici| F2[Il padre si allarma oppure si sente accusato]
+    F2 -->|tu non hai né la risposta né il compito di darla| F3[Quindi taci con la famiglia e parli con il docente di sostegno]
+    F3 -->|è lui con la scuola| F4[A sapere a che punto sono le carte]
+
+Blocco 19 — I codici della diagnosi (ICD)
+graph TD
+    A[Codici ICD] -->|cosa sono| B[La classificazione internazionale delle malattie]
+    B -->|nei documenti trovi codici di due versioni| C[Quella che porta il numero 9]
+    C -->|e quella che porta il numero 10| C1[Servono a far parlare fra loro medici, ospedali e uffici]
+    C1 -->|sono fatti per loro| C2[Non per te]
+    A -->|che cosa ne fai| D[Niente]
+    D -->|non li decifri| D1[E non li cerchi in rete]
+    D1 -->|prima ragione| E[Un codice dà un nome a una condizione]
+    E -->|e il nome non ti dice come lavorare| E1[Il nome non ti dice come lavorare]
+    D1 -->|seconda ragione| F[Dietro lo stesso codice ci sono persone diversissime]
+    F -->|quello che trovi in rete parla di una categoria| F1[Non del ragazzo che hai davanti]
+    D1 -->|terza ragione| G[Quello che leggi ti resta in testa]
+    G -->|e rischi di guardare l'alunno| G1[Attraverso una pagina trovata sul telefono]
+    A -->|regola del linguaggio| H[Non dici mai “questo bambino ha...” seguito dal nome di una condizione]
+    H -->|la diagnosi è dello specialista| H1[Se proprio devi riferirti a una carta usi due formule]
+    H1 -->|prima| I[“La certificazione riporta...”]
+    H1 -->|seconda| J[“Il profilo descrive...”]
+    I -->|dicono da dove viene l'informazione| I1[E che non è tua]
+    J -->|dicono da dove viene l'informazione| J1[E che non è tua]
+
+Blocco 20 — Il caso del codice cercato in rete
+graph TD
+    A[Fatto male] -->|una sera Chiara ripensa a una sigla| B[Non resiste: prende il telefono e cerca]
+    B -->|in pochi minuti legge tre pagine| B1[Piena di parole difficili e di previsioni]
+    B1 -->|va a dormire agitata| B2[La mattina dopo, al cancello, la mamma le chiede com'è andata]
+    B2 -->|Chiara le racconta che cosa ha scoperto| C[Che cosa succederà a Luca fra qualche anno]
+    C -->|che cosa non potrà fare| C1[La mamma ha ricevuto una previsione sul futuro di suo figlio]
+    C1 -->|da una persona che non è un medico| C2[E che ha letto tre pagine la sera prima]
+    A -.->|tre errori in fila| D[Primo: ha interpretato un codice]
+    D -->|secondo| D1[Ha trasformato una pagina generica in una frase su Luca]
+    D1 -->|terzo| D2[Ha commentato la certificazione con la famiglia]
+    A2[Fatto bene] -->|stessa sera, stessa curiosità| E[Chiara lascia il telefono dov'è]
+    E -->|la mattina dopo va dal docente di sostegno e chiede| F[“Per lavorare bene con Luca che cosa mi serve sapere?”]
+    F -->|il docente non le legge codici| G[Le dice: dagli tempo per rispondere e fallo scegliere]
+    G -->|nel pomeriggio| G1[Tieni d'occhio la postura e la fatica]
+    G1 -->|all'uscita la mamma fa la stessa domanda| H[Chiara risponde con i fatti della giornata]
+    H -->|“Oggi Luca ha scelto lui il libro”| H1[“E ha risposto a due domande della maestra”]
+
+Blocco 21 — Riservatezza: la regola
+graph TD
+    A[Regola della legge] -->|in Italia la materia è regolata anche dal| B[Decreto legislativo 196 del 2003]
+    B -->|principio che ti riguarda ogni giorno| C[Si usano soltanto i dati necessari]
+    C -->|necessari a che cosa| D[Al compito di ciascuno]
+    D -->|il medico ha bisogno di| D1[La storia clinica]
+    D -->|il gruppo di lavoro ha bisogno di| D2[Il profilo]
+    D -->|tu hai bisogno di sapere| D3[Come comunica l'alunno, che cosa lo facilita, a che cosa stare attento]
+    D3 -->|di più non ti serve| E[E quindi di più non ti viene dato]
+    A -->|seconda regola, proprio per chi fa il tuo lavoro| F[L'assistente tratta i dati dell'alunno solo secondo le istruzioni ricevute]
+    F -->|da chi| G[Dalla scuola con la dirigente]
+    G -->|e dalla| G1[Cooperativa con la coordinatrice]
+    G1 -->|sono loro a stabilire| G2[Che cosa leggi delle carte, dove lo leggi e da chi lo ricevi]
+    A -->|conseguenza| H[Non esiste un tuo diritto di vedere il fascicolo]
+    H -->|esiste il tuo bisogno di lavorare bene| H1[E a quello rispondono le istruzioni]
+
+Blocco 22 — Riservatezza: quattro no e un sì
+graph TD
+    A[Primo no] -->|non chiede il fascicolo in segreteria| B[Non si presenta allo sportello dicendo “sono l'assistente, mi fa vedere la cartella”]
+    A -->|secondo no| C[Non fotografa]
+    C -->|nemmeno una pagina| C1[Nemmeno per ricordarsi una frase]
+    C1 -->|una fotografia sul telefono esce dalla scuola| C2[E finisce dove lui non la controlla più]
+    A -->|terzo no| D[Non porta copia a casa]
+    D -->|quello che legge lo legge a scuola| D1[Nel posto e nel momento che gli vengono indicati]
+    A -->|il sì| E[Riceve ciò che gli serve per due strade]
+    E -->|prima strada| F[Il docente di sostegno gli legge o gli fa leggere la parte che riguarda il suo lavoro]
+    E -->|seconda strada| G[Il PEI, che riporta una sintesi del profilo di funzionamento]
+    G -->|è lì che trovi, già scelto da chi ne ha il compito| G1[Quello che devi sapere]
+
+Blocco 23 — Il bivio della cartellina aperta
+graph TD
+    A[Primo giorno, docente di sostegno assente] -->|sul tavolo della sala docenti c'è la cartellina del tuo alunno aperta| B[Hai due strade]
+    B -->|prima strada| C[“Do un'occhiata, tanto riguarda il tuo lavoro”]
+    C -->|effetto| C1[Stai leggendo una carta che non è scritta per te]
+    B -->|seconda strada, quella giusta| D[La chiudi]
+    D -->|e la consegni| D1[A un docente o in segreteria]
+    D1 -->|e lo dici| D2[Il primo giorno lavori osservando l'alunno: è una fonte che hai sempre a disposizione]
+    A -->|se hai un dubbio su che cosa puoi leggere| E[La domanda va a due persone]
+    E -->|prima| E1[Alla coordinatrice]
+    E -->|seconda| E2[Al docente di sostegno]
+
+Blocco 24 — La sintesi del profilo: tre righe e tre gesti
+graph TD
+    A[Prima riga: come comunica] -->|“La prima lingua è la lingua dei segni italiana”| B[“L'italiano scritto lo legge e lo produce con fatica”]
+    B -->|gesto di domani| C[Le consegne dei professori gliele porto anche in forma visiva]
+    C -->|non solo a voce| C1[E non solo scritte]
+    C1 -->|cosa non fa| C2[Non pensa “l'italiano glielo spiego io”: quello è il lavoro dei professori]
+    C2 -->|pensa invece| C3[Una consegna che arriva solo per iscritto è una barriera: io posso affiancarle una forma visiva]
+    A2[Seconda riga: che cosa lo facilita] -->|“Lo aiutano i supporti visivi, un compagno che prende appunti, l'interprete in alcune ore”| D[Gesto di domani]
+    D -->|“Mi accordo con voi docenti su chi prende appunti per lui, ora per ora”| D1[Non sceglie lui il compagno]
+    D1 -->|i compagni e l'organizzazione della classe| D2[Sono dei docenti]
+    D2 -->|sull'interprete non aggiunge niente| D3[Le ore dell'interprete sono già stabilite da altri]
+    A3[Terza riga: a che cosa stare attento] -->|“Il profilo segnala il rischio che si isoli durante la ricreazione”| E[Gesto di domani]
+    E -->|“Alla ricreazione osservo e annoto che cosa succede”| E1[Dove va, con chi sta, chi si avvicina]
+    E1 -->|non prova subito a fare qualcosa| E2[Prima guarda]
+    E2 -->|fra una settimana porta quello che ha visto| E3[E i docenti decidono che cosa proporre alla classe]
+
+Blocco 25 — Perché non basta “stargli accanto” alla ricreazione
+graph TD
+    A[L'assistente conosce la lingua dei segni] -->|potrebbe passare ogni ricreazione accanto all'alunno| B[L'alunno non sarebbe più solo]
+    B -->|problema risolto| C[No: problema spostato]
+    C -->|l'alunno starebbe con un adulto| C1[Non con i compagni]
+    C1 -->|l'isolamento dai ragazzi della sua età| C2[Restarebbe uguale e soltanto meno visibile]
+    A -->|per questo comincia dall'osservare| D[Vuole sapere se resta in aula]
+    D -->|se esce in corridoio| D1[O se c'è un compagno che lo cerca]
+    D1 -->|sono fatti| D2[Con quei fatti i docenti possono pensare una proposta per tutta la classe]
+
+Blocco 26 — Lo schema da portare via
+graph TD
+    A[Schema in tre righe] -->|prima riga| B[Come comunica?]
+    A -->|seconda riga| C[Che cosa lo facilita?]
+    A -->|terza riga| D[A che cosa stare attento?]
+    A -->|a ogni riga corrisponde| E[Un gesto per domani]
+    E -->|consegna anche in forma visiva| E1[Un accordo sugli appunti]
+    E1 -->|un'osservazione alla ricreazione| E2[In nessuno dei tre gesti c'è il nome di una condizione]
+    E2 -->|e in nessuno c'è un codice| E3[Il tuo quaderno dopo un incontro così ha due colonne]
+    E3 -->|a sinistra| F[La riga del profilo, con le parole del docente]
+    E3 -->|a destra| G[Il gesto di domani]
+    G -->|se la colonna di destra resta vuota| G1[Fai un'altra domanda]
+
+Blocco 27 — Il caso di Luca: quattro informazioni e la domanda finale
+graph TD
+    A[Prima informazione: parla lentamente ma capisce tutto] -->|è l'informazione sulla comunicazione| B[Seconda notizia che pesa più della prima: capisce tutto]
+    B -->|vuol dire| B1[Gli parli come a ogni bambino di sette anni]
+    B1 -->|lentamente vuol dire| B2[Che la risposta arriva, ma dopo]
+    B2 -->|gesto di domani| B3[Fai la domanda e poi aspetti senza suggerire]
+    A2[Seconda informazione: usa una carrozzina manuale, il tavolino e il sistema di postura] -->|sono facilitatori| C[Strumenti che permettono all'alunno di stare in classe e di lavorare al banco]
+    C -->|come si usano| C1[Non lo impari da una riga: te lo mostra la fisioterapista in presenza]
+    A3[Terza informazione: funziona a dargli tempo per rispondere e farlo scegliere] -->|è il facilitatore| D[Guarda bene: qui il facilitatore non è un oggetto]
+    D -->|sei tu quando aspetti| D1[Ed è la maestra quando gli propone due alternative]
+    D1 -->|gesto di domani| D2[Fra due quaderni, fra due colori, fra due giochi: glieli mostri e lasci che indichi lui]
+    A4[Quarta informazione: attenzione alla postura e alla fatica del pomeriggio] -->|è l'attenzione| E[La terza cosa che cerchi]
+    E -->|domanda da farsi| F[Sei accanto a lui dopo la mensa: che cosa fai domani pomeriggio?]
+    F -->|due risposte generose e sbagliate| G[“Lo lascio riposare e gli risparmio i compiti più pesanti”]
+    G -->|seconda risposta sbagliata| G1[“Quando lo vedo scivolare, lo rimetto dritto io”]
+    G1 -->|perchè sono fuori dal tuo ruolo| H[Quanto lavora nel pomeriggio lo stabiliscono le maestre]
+    H -->|come va sistemata la postura| H1[Lo indica la fisioterapista]
+    F -->|risposta giusta: tre verbi| I[Osservi: quando comincia a stancarsi, a che ora, durante quale attività, da che cosa te ne accorgi]
+    I -->|secondo verbo| J[Annoti: nel diario di bordo, con la data e l'ora]
+    J -->|fatti, non giudizi| J1[Non “era svogliato”]
+    J1 -->|ma| J2[“Alle tre, durante il dettato, ha smesso di rispondere”]
+    J2 -->|terzo verbo| K[Riferisci al docente di sostegno]
+    K -->|cosa ci fa il docente con le tue righe| L[Dopo due settimane di annotazioni hai in mano qualcosa che nessun documento contiene]
+    L -->|l'orario reale della fatica| L1[Con quello le maestre possono spostare un'attività]
+    L1 -->|e la fisioterapista può dire| L2[Se il sistema di postura va ricontrollato]
+    L2 -->|tu non hai deciso niente| L3[Eppure senza di te avrebbero deciso con meno elementi]
+    F -->|conclusione| M[L'attenzione scritta nel profilo non è un allarme da tenere in testa]
+    M -->|è un compito di osservazione| M1[Con un orario e un destinatario]
+
+Blocco 28 — Quello che nel profilo non c'è e non ci può essere
+graph TD
+    A[Documento] -->|fotografa| B[Un momento]
+    B -->|viene scritto in una certa settimana| B1[In una certa stanza]
+    B1 -->|da persone che hanno incontrato l'alunno per un certo numero di ore| B2[L'alunno intanto cambia ogni settimana]
+    B2 -->|cresce| C[Fa amicizia]
+    C -->|litiga| C1[Scopre una materia che gli piace]
+    A -->|esempio| D[Il profilo dice come comunica, che cosa lo facilita, a che cosa stare attenti]
+    D -->|dice con quale compagno si trova bene| E[No]
+    E -->|dice che cosa lo fa ridere| E1[No]
+    E1 -->|non per mancanza di chi l'ha scritto| E2[Sono cose che si vedono soltanto stando lì]
+    E2 -->|nel cambio dell'ora| E3[In palestra]
+    E3 -->|in fila per uscire| E4[Le vede chi passa ore la settimana accanto a lui]
+    A -->|ed è proprio il materiale di cui i docenti hanno bisogno| F[Per pensare la ricreazione, i gruppi, i posti in aula]
+    F -->|ecco il tuo contributo| G[Osservi, annoti, riferisci]
+    G -->|non è il compito di chi non può fare altro| G1[È il compito di chi ha un punto di vista che nessun altro ha]
+    A -->|leggi la sintesi del profilo come una mappa| H[Ti dice da dove partire]
+    H -->|il territorio lo conosci camminandoci dentro| H1[E lo racconti a chi la mappa la deve aggiornare]
+
+Blocco 29 — La strada di un'osservazione
+graph TD
+    A[Prima tappa] -->|parte dal| B[Tuo diario di bordo]
+    B -->|ci scrivi il fatto con la data| B1[“Martedì, ricreazione: l'alunno è rimasto in aula con un compagno, a sfogliare insieme un fumetto”]
+    A -->|seconda tappa| C[Il docente di sostegno]
+    C -->|a lui la riferisci| C1[A voce o per iscritto, come siete d'accordo]
+    A -->|terza tappa| D[Il gruppo di lavoro]
+    D -->|il docente la porta al GLO| D1[Oppure la porti tu, se partecipi alla riunione]
+    D1 -->|e lì finisce il tuo compito| D2[Perché comincia quello degli altri]
+    A -->|quarto passaggio| E[È il gruppo di lavoro a decidere]
+    E -->|se e come cambiare il PEI| E1[Può darsi che dalla tua osservazione nasca un'attività nuova]
+    E1 -->|può darsi che venga soltanto tenuta da parte| E2[In tutti e due i casi hai fatto la tua parte]
+
+Blocco 30 — Quando il profilo invecchia
+graph TD
+    A[Passano i mesi e ti accorgi che un alunno è cambiato davvero] -->|la sintesi che ti hanno letto a settembre| B[Non gli somiglia più]
+    B -->|che cosa succede al profilo e chi se ne occupa| C[Se le condizioni dell'alunno cambiano, il profilo si aggiorna]
+    C -->|ma non lo aggiorni tu| D[E nemmeno il docente di sostegno da solo]
+    D -->|lo fa chi lo ha scritto| E[L'unità di valutazione dell'azienda sanitaria]
+    E -->|con| E1[La famiglia]
+    E -->|con| E2[La scuola]
+    A -->|il tuo pezzo è lo stesso| F[Fatti osservati con la data portati alla persona giusta]
+    F -->|sono quelli a far capire alla scuola| F1[Che la fotografia è invecchiata]
+    A -->|quindi| G[Non correggere mai una carta, né con la penna né a parole]
+    G -->|aggiungi osservazioni| G1[E il tuo modo di renderla più vera]
+
+Blocco 31 — Il cancello: la mamma chiede di rifare il profilo
+graph TD
+    A[La mamma dice: “Il profilo di mio figlio è vecchio, non gli somiglia più. Me lo fa rifare lei?”] -->|prima tentazione| B[“Certo, ci penso io”]
+    B -->|è una promessa su una cosa che non dipende da te| B1[Promessa su una cosa che non dipende da te]
+    A -->|seconda tentazione, peggio| C[“Guardi, deve andare all'azienda sanitaria, chiede a questo modulo, poi faccia così”]
+    C -->|è un'istruzione su una pratica che non conosci| C1[Se sbagli un passaggio, la mamma perde settimane]
+    A -->|risposta fatta bene| D[“Signora, capisco”]
+    D -->|seconda frase| E[“Di questo parli con il maestro Paolo”]
+    E -->|terza frase| F[“La scuola e il servizio del neuropsichiatra sanno come si fa”]
+    F -->|quarta frase| G[“Io gli riferisco oggi stesso che me l'ha chiesto”]
+    G -->|e poi lo fa davvero| H[Prima di andare via cerca il docente di sostegno]
+    H -->|e gli riporta le parole della mamma| H1[Così come le ha sentite, senza aggiungere il proprio parere sul profilo]
+    A -->|regola| I[Quando una famiglia ti chiede una cosa che non è tua, non rispondere né sì né no]
+    I -->|rispondi con un nome| I1[E con un impegno piccolo che mantieni il giorno stesso]
+
+Blocco 32 — La mappa delle decisioni
+graph TD
+    A[Chiedere l'accertamento] -->|lo decidono| B[I genitori]
+    A -->|sui documenti sanitari, profilo compreso, decide| C[L'azienda sanitaria con la famiglia]
+    A -->|su obiettivi e modifiche del PEI decide| D[Il gruppo di lavoro]
+    A -->|su che cosa l'assistente può leggere decidono| E[La scuola con la dirigente e la cooperativa con la coordinatrice]
+    A -->|a te che cosa resta| F[Le osservazioni di ogni giorno]
+    F -->|quelle sono tue| F1[Le annoti e le riferisci]
+
+Blocco 33 — Tre cose che l'assistente non fa, anche quando gliele chiedono con gentilezza
+graph TD
+    A[Primo divieto] -->|non consiglia una famiglia| B[Di chiedere una certificazione]
+    B -->|non lo consiglia| B1[E non lo sconsiglia]
+    A -->|secondo divieto| C[Non commenta una diagnosi]
+    C -->|né per dire che è giusta| C1[Né per dire che è esagerata]
+    A -->|terzo divieto| D[Non accompagna la famiglia nelle pratiche con l'INPS]
+    D -->|non compila moduli| D1[Non telefona agli uffici]
+    D1 -->|non va agli appuntamenti| D2[Non va agli appuntamenti]
+    A -->|forse ti sembra di lasciare sola una mamma| E[Prova a guardare la cosa dall'altra parte]
+    E -->|se la aiuti tu e sbagli| F[La famiglia perde tempo e perde fiducia in te e nella scuola insieme a te]
+    F -->|se invece dici “di questo parli con il docente di sostegno”| G[Le consegni un indirizzo sicuro]
+    G -->|indirizzare bene| G1[È un aiuto vero]
+
+Blocco 34 — Tre mosse al primo incarico
+graph TD
+    A[Prima mossa] -->|chiedi alla coordinatrice e al docente di sostegno| B[Che cosa sei autorizzato a leggere]
+    B -->|e dove| B1[Chiedilo tu, senza aspettare che qualcuno te lo dica]
+    A -->|seconda mossa| C[Nella sintesi del profilo cerca tre cose]
+    C -->|prima| C1[Come comunica]
+    C -->|seconda| C2[Che cosa lo facilita]
+    C -->|terza| C3[A che cosa stare attento]
+    C3 -->|e accanto a ognuna scrivi| C4[Un gesto per il giorno dopo]
+    A -->|terza mossa| D[Scrivi tre domande per il docente di sostegno]
+    D -->|prima| D1[Come lo saluto?]
+    D -->|seconda| D2[Dove mi siedo?]
+    D -->|terza| D3[Che cosa faccio se si ferma?]
+    D3 -->|e nessuna delle tre è| D4[“Che cos'ha?”]

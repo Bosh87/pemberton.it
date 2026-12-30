@@ -1,0 +1,239 @@
+Blocco 1 — La zucca: due strade per conoscere
+graph TD
+    A["Zucca sulla cattedra: i compagni la conoscono in un colpo d’occhio"] -->|Sara, cieca dalla nascita, la conosce in tre minuti con le mani| B["Segue le coste, trova il picciolo, bussa e sente il suono vuoto"]
+    B -->|non la conosce meno: la conosce per un’altra strada| C["Un pezzo alla volta, da vicino, con più tempo"]
+    C -->|perché funzioni servono| D["Esperienze vere, ordine, qualcuno accanto che dia un nome alle cose"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Dividere un argomento nuovo in tre gruppi: ciò che Sara conosce con le mani, con l’udito, con modello o parole"]
+    A -->|secondo| C["Adattare tempi, ordine e parole quando arriva un oggetto da esplorare, lasciando libere le mani"]
+    A -->|terzo| D["Distinguere un tempo più lungo da un’incapacità: evitare di fare al posto suo o di toglierle l’attività"]
+    A -->|quarto| E["Rispondere a chi dice «chi non vede sente meglio» con le parole giuste, senza fare la lezione"]
+    A -->|quinto| F["Osservare come esplora e quali parole usa senza esperienza dietro, annotarlo e riferirlo"]
+
+Blocco 3 — Le mani conoscono in un altro modo
+graph TD
+    A["Prova: cerca le chiavi in borsa senza guardare"] -->|ci arrivi un pezzo alla volta, scartando le altre cose| B["Con gli occhi le avresti trovate in un attimo"]
+    C["Differenza grande fra te e Sara"] -->|tu cerchi qualcosa che hai già visto mille volte| D["Sara, cieca dalla nascita, non ha quel ricordo fatto con gli occhi"]
+    D -->|le sue mani non solo riconoscono: molto spesso conoscono per la prima volta| E["Quando ti sembra che ci metta troppo, non sta perdendo tempo: fa con le dita quello che tu fai con uno sguardo"]
+
+Blocco 4 — Tre canali, tre tipi di notizie
+graph TD
+    A["Vista"] -->|tutto insieme e da lontano| B["Dal banco vede la zucca, la cattedra, la maestra, la finestra: in un attimo"]
+    C["Tatto"] -->|un pezzo alla volta e solo a portata di braccio| D["Prima una costa, poi il picciolo, poi il fondo; ciò che è sulla cattedra per le mani non esiste finché non arriva"]
+    E["Udito"] -->|lontano come la vista, ma dice solo che qualcosa c’è e da che parte| F["Sente il tonfo della zucca: capisce che è pesante, non com’è fatta"]
+    G["Chi rimette insieme i pezzi?"] -->|Sara, con la memoria e con le parole| H["Tiene a mente la prima costa mentre tocca la seconda: è un lavoro vero, che costa attenzione"]
+    H -->|conseguenza| I["Tempo e ordine non sono un favore: sono gli attrezzi della sua strada, e a te tocca non toglierglieli"]
+
+Blocco 5 — I cinque passi dell’esplorazione
+graph TD
+    A["Primo passo: dire che cosa arriva e dove"] -->|«Sara, ti metto la zucca sul banco, davanti a te»| B["Senza quella frase le arriva un colpo e basta: con la frase le mani partono sapendo dove andare"]
+    C["Secondo passo: il giro largo con due mani"] -->|prima la forma intera, poi i particolari| D["Il tatto dà pezzi, e i pezzi hanno bisogno di una cornice"]
+    E["Terzo passo: i particolari in ordine, dall’alto in basso"] -->|picciolo, coste, fondo| F["Un ordine fisso permette di ricordare i pezzi e rimetterli insieme"]
+    G["Quarto passo: le altre vie"] -->|peso, suono, odore| H["Ogni via aggiunge una notizia che le altre non danno: il peso non si vede nemmeno con gli occhi"]
+    I["Quinto passo: rimettere insieme con le parole"] -->|«A che cosa somiglia?»| J["I pezzi senza un legame restano pezzi: il confronto con una cosa già conosciuta li lega e li mette in memoria"]
+    J -->|attenzione| K["Il confronto lo trova Sara, non tu: un confronto preso con gli occhi può non funzionare per le sue mani"]
+    K -->|regola| L["Non fare tu il riassunto: fa’ una domanda che la aiuti a farlo lei, e ascolta quali confronti sceglie"]
+
+Blocco 6 — Che cosa fa l’assistente in quei tre minuti
+graph TD
+    A["Prima cosa"] -->|dà tempo| B["Un cenno alla maestra: due minuti ancora; lei dà la parola a un altro bambino"]
+    C["Seconda"] -->|dà un nome a ciò che Sara tocca| D["A bassa voce, e solo dopo che le dita ci sono arrivate: «Questo è il picciolo»"]
+    E["Terza"] -->|non spiega prima che lei abbia finito| F["Se le parla sopra, Sara deve scegliere fra ascoltare e toccare"]
+    G["Quarta cosa, che in classe non si vede"] -->|quel cenno è una toppa| H["Il tempo in più non si strappa durante la lezione: si prevede prima, e prevederlo spetta alla maestra"]
+    H -->|finita l’ora, Davide le fa presente un fatto| I["«Oggi a Sara sono serviti tre minuti»; non le dice che cosa fare"]
+    I -->|la maestra trova da sola la soluzione| J["La prossima volta l’oggetto parte dal banco di Sara mentre gli altri preparano il quaderno"]
+
+Blocco 7 — Le cose che le mani non raggiungono
+graph TD
+    A["Sei motivi, in tre coppie"] -->|troppo grande / troppo piccolo| B["L’albero o la scuola intera; la formica che sotto le dita non si distingue"]
+    A -->|troppo lontano / pericoloso| C["La nuvola e la luna; la fiamma, di cui si sente il caldo ma non la forma"]
+    A -->|fragile / in movimento| D["La bolla di sapone; l’uccello che vola"]
+    E["Quattro strade per arrivarci"] -->|una parte vera| F["Un ramo, una piuma, una foglia"]
+    E -->|un modello| G["Un oggetto più piccolo o più grande, fatto per stare fra le mani"]
+    E -->|un confronto| H["Con qualcosa che conosce già"]
+    E -->|le parole| I["Di chi le sta vicino"]
+    J["Domanda da farti quando la maestra annuncia un argomento"] -->|questa cosa Sara può toccarla tutta, in parte, o per niente?| K["La risposta la porti ai docenti: quale strada usare lo scelgono loro"]
+
+Blocco 8 — L’albero: prima la cosa, poi la parola, poi il modello
+graph TD
+    A["Ciò che Sara può toccare"] -->|tronco, corteccia, radici, ramo basso, foglia| B["Cinque parti vere, toccate una per una"]
+    C["Ciò che non può"] -->|l’altezza| D["Qui serve un confronto (l’albero arriva più su dei due piani) o un modello"]
+    E["Chi sceglie fra confronto e modello"] -->|non l’assistente: la maestra con il docente di sostegno| F["Tu porti ciò che hai osservato: cinque parti trovate, l’altezza chiesta due volte"]
+    G["Perché non basta descrivere"] -->|se io descrivo l’albero, Sara impara delle parole sull’albero| H["Se lo tocca, impara l’albero: le parole gliele dai dopo, e si attaccano a qualcosa"]
+    I["Ordine da tenere"] -->|prima la cosa, poi la parola, poi il modello| J["Il modello è una copia: se arriva per primo, Sara impara la copia"]
+    J -->|quando la cosa vera non c’è| K["Luna o balena: si parte dal modello e dalle parole, e lo si dice chiaramente"]
+
+Blocco 9 — Le mani non si afferrano: avvisa, avvicina, chiedi
+graph TD
+    A["Fatto male: le prende i polsi e le sposta le mani lui"] -->|in venti secondi ha finito| B["Sara ha subito, si è irrigidita, non ha cercato: ha toccato la zucca, ma non l’ha esplorata"]
+    C["Fatto bene"] -->|avvisa: «Ti metto la zucca davanti»| D["La avvicina finché la buccia sfiora il dorso della mano, poi si ferma"]
+    D -->|è lei che gira la mano e parte con il giro largo| E["Se il picciolo non lo trova, Davide chiede: «Posso farti sentire dov’è?»; poi si toglie"]
+    E -->|la parola che conta| F["Permesso"]
+    G["Tre verbi, nell’ordine in cui li usi"] -->|avvisa| H["Prima che un oggetto arrivi, Sara sa che cosa è e da che parte viene"]
+    G -->|avvicina| I["Fino a sfiorare il dorso della mano: dal dorso è lei che gira la mano e prende"]
+    G -->|chiedi| J["Se serve indicare un punto preciso, prima lo domandi; e accetti anche un no"]
+    K["Confine"] -->|come si guida un’esplorazione non si impara ascoltando| L["I gesti si provano in laboratorio con un formatore; per Sara le indicazioni le dà lo specialista"]
+    M["Il principio che regge tutti i gesti"] -->|per chi non vede le mani sono lo strumento per conoscere| N["Nessuno ti prenderebbe il viso per girartelo verso una vetrina: allo stesso modo nessuno prende le mani a Sara"]
+
+Blocco 10 — L’udito: un suono diventa notizia quando ha un nome
+graph TD
+    A["Un suono, da solo, è un rumore"] -->|diventa una notizia quando qualcuno lo ha collegato a una cosa| B["Tu senti un cigolio e alzi gli occhi: il collegamento lo fanno i tuoi occhi"]
+    B -->|Sara sente lo stesso cigolio, ma nessuno glielo regala| C["«È il carrello della mensa in corridoio»: da quel momento il cigolio vuol dire che fra poco si mangia"]
+    D["Il rovescio, che riguarda le persone"] -->|una persona che sta zitta, per Sara, non c’è| E["Se entri in aula senza dire niente, per lei non sei entrato; se ti allontani in silenzio, lei parla al vuoto"]
+    E -->|regola| F["Dai un nome ai suoni nuovi, e fai sentire la tua voce quando arrivi e quando vai via"]
+
+Blocco 11 — «Chi non vede sente meglio»: che cosa rispondere
+graph TD
+    A["Il luogo comune, detto con affetto"] -->|tre frasi gentili per correggere l’idea| B["L’orecchio non diventa più fine"]
+    B -->|seconda| C["In chi è cieco dalla prima infanzia il cervello si riorganizza e in alcuni compiti uditivi rende di più: in alcuni, non in tutti"]
+    C -->|terza| D["L’ascolto si allena, e va insegnato"]
+    E["Perché conta"] -->|primo danno| F["Se sentisse meglio per natura, nessuno si prenderebbe la briga di insegnarle ad ascoltare e di dare un nome ai suoni"]
+    E -->|secondo danno| G["Nel chiasso della mensa qualcuno pensa che sia distratta: in realtà fa fatica come chiunque, e non ha gli occhi per aiutarsi"]
+    H["Sul tatto"] -->|stessa prudenza| I["Di’ soltanto che si allena con l’uso"]
+
+Blocco 12 — Muoversi: il motivo e la fiducia
+graph TD
+    A["Chi vede si muove per raggiungere ciò che vede"] -->|una palla rossa, il viso della mamma, il gatto che scappa| B["La vista mostra una cosa lontana e fa venire voglia di andarci"]
+    C["Per un bambino che non vede"] -->|la palla dall’altra parte della stanza non c’è| D["Gli serve un altro motivo: una voce che lo chiama, un suono, una cosa che sa dov’è"]
+    D -->|e una seconda cosa| E["La fiducia che lo spazio sia sicuro: tu fai un passo perché vedi dove metti il piede, lui solo se si fida"]
+    F["Tempi diversi"] -->|non è disabilità motoria| G["Non dice nulla dell’intelligenza: dice che il motivo per muoversi era un altro"]
+    G -->|conseguenza| H["Davanti a un bambino cieco che si muove poco, non chiederti che cosa non sa fare: chiediti che motivo ha per andare, e se lo spazio gli dà fiducia"]
+
+Blocco 13 — Spazio conosciuto e spazio cambiato
+graph TD
+    A["In aula: va all’armadietto senza esitare, passa fra i banchi senza sfiorarli"] -->|chi entra non si accorge che non vede| B["Ogni cosa ha un posto e quel posto non cambia: è una regola che tutta la classe ha imparato"]
+    C["In palestra: materassini al centro, panche di traverso"] -->|rallenta, accorcia il passo, porta le mani avanti, resta vicina alla parete| D["Sara è la stessa: è lo spazio che è cambiato; la sua cautela è buon senso"]
+    E["Chi insegna a orientarsi"] -->|l’istruttrice di orientamento e mobilità| F["A te basta capire il perché: uno spazio conosciuto dà voglia di muoversi, uno che cambia senza preavviso la toglie"]
+    F -->|due cose semplici| G["Lasci ogni oggetto al suo posto; e quando qualcosa è stato spostato, lo dici a Sara prima che entri"]
+
+Blocco 14 — Oggetti con una storia e oggetti senza storia
+graph TD
+    A["La tazza del caffè: tu sai da dove viene, ha un prima e un dopo"] -->|per chi non vede, molti oggetti questa storia non ce l’hanno| B["Arrivano in mano dal nulla e nel nulla spariscono"]
+    B -->|se a portarli è sempre un adulto| C["La bambina impara che il mondo lo portano gli altri: aspetta, seduta, con le mani ferme"]
+    D["Fatto male: le mette la colla in mano e a fine lavoro la ritira lui"] -->|mezzo minuto risparmiato| E["Per Sara la colla è comparsa ed è sparita: domani dovrà chiederla di nuovo"]
+    F["Fatto bene: «La colla è nel tuo astuccio, nella tasca davanti»"] -->|Sara apre, fruga, la trova, la usa, la rimette e chiude| G["La colla ha avuto una storia, e l’ha scritta lei"]
+    G -->|due dati che conosci| H["Ogni oggetto resta al suo posto; e lei vuole fare da sola"]
+    H -->|regola| I["Prima di allungare la mano, fermati: dille dov’è, non darglielo"]
+
+Blocco 15 — Il papà al cancello: che cosa risponde l’assistente
+graph TD
+    A["«A casa le porto tutto io: così non si fa male, e facciamo prima»"] -->|non dà consigli e non spiega come si cresce una figlia| B["Racconta un fatto di oggi: «Ha cercato la colla, l’ha usata e l’ha rimessa a posto da sola; ed era contenta»"]
+    B -->|poi una frase sola| C["«Di queste cose può parlare con il maestro Paolo: se vuole, lo avviso io»"]
+    C -->|e il giorno stesso lo riferisce al docente e lo scrive nel diario| D["Perché si ferma lì: quel papà protegge sua figlia come sa e come può; e con la famiglia parlano i docenti"]
+    E["La frase del corso vale due volte"] -->|accanto a Sara, non al posto suo| F["E accanto ai docenti, non al posto loro"]
+
+Blocco 16 — Le parole: con esperienza dietro e senza
+graph TD
+    A["Parole con un’esperienza dietro"] -->|ruvido, pesante, zucca| B["Dietro ci sono le coste, il picciolo, il peso, il suono vuoto"]
+    C["Parole imparate senza esperienza"] -->|arancione, nuvola, lontano, specchio| D["Usate al momento giusto e nella frase giusta, ma dietro c’è un’altra parola sentita dire"]
+    D -->|è un problema?| E["No, e non è un difetto da correggere: anche tu parli del fondo dell’oceano senza esserci stato"]
+    E -->|il rischio è uno solo| F["Sentendola parlare bene, gli adulti credono che dietro ogni parola ci sia una cosa conosciuta, e smettono di portarle le cose"]
+    G["Che cosa fare"] -->|ascolta con un orecchio in più| H["L’ha incontrata o l’ha solo sentita? Non tocca a te colmare il vuoto: accorgertene, annotarlo, dirlo ai docenti"]
+
+Blocco 17 — La nuvola: notizie vere e confine dichiarato
+graph TD
+    A["Primo passo: un’informazione onesta su che cos’è"] -->|goccioline piccolissime, molto in alto| B["Nessuno finge che Sara possa vederla attraverso le parole"]
+    C["Secondo passo: a che cosa serve saperlo"] -->|nuvola scura = pioggia| D["Notizia collegabile a cose sue: l’aria che cambia odore, il vento, le prime gocce sulle mani"]
+    E["Terzo passo: un’esperienza vicina, se i docenti la propongono"] -->|il vapore tiepido di una tazza sul viso| F["Goccioline leggere nell’aria: somiglia a una nuvola"]
+    G["Quarto passo, il più importante: dire il limite"] -->|«Somiglia, ma non è una nuvola; e una nuvola non l’ha toccata nessuno, nemmeno chi vede»| H["Che cosa non si fa: dire che è come il cotone (asciutto e stringibile)"]
+    H -->|regola| I["Notizie vere e un confine dichiarato: fin qui il confronto vale, da qui in poi no"]
+
+Blocco 18 — I colori
+graph TD
+    A["Sara dice che la zucca è arancione"] -->|qualcuno si commuove, qualcuno cambia discorso| B["Nessuna delle due reazioni le serve"]
+    C["Che cosa le serve"] -->|conoscere i colori come notizie utili| D["Il rosso del semaforo = fermarsi; la maglia blu = quella che ha addosso oggi"]
+    D -->|i colori sono dappertutto nei discorsi: storie, giochi, vestiti, modi di dire| E["Conoscerli significa stare dentro quei discorsi, e non fuori"]
+    F["Due cose da non fare"] -->|non vietare le parole del vedere| G["«Guarda», «ci vediamo domani», «hai visto che pioggia»: sono parole di tutti, e lei le usa per prima («fammi vedere»)"]
+    F -->|non promettere che un confronto faccia capire un colore| H["«Il rosso è caldo come il fuoco» dà un’associazione, non il rosso: si può dire «molti associano», non «adesso sai com’è»"]
+
+Blocco 19 — La scuola silenziosa dell’imitazione
+graph TD
+    A["Salutare con la mano, fare sì e no con la testa, indicare con il dito"] -->|nessuno te le ha spiegate: le hai prese con gli occhi| B["I bambini imparano moltissimo imitando: una scuola silenziosa, sempre aperta, che non costa fatica"]
+    B -->|Sara a questa scuola non ha accesso| C["Il saluto con la mano: se nessuno gliel’ha detto, non sa che esiste; e se non lo fa, può sembrare scortese"]
+    C -->|il sì con la testa| D["Venti teste si muovono e lei resta ferma: non è che non sappia la risposta, non sa che si risponde così"]
+    D -->|la corda| E["A lei qualcuno deve dire quando la corda tocca terra"]
+    E -->|chi gliele dice| F["Non tu da solo: che cosa proporle e come lo stabiliscono i docenti e la famiglia, con gli specialisti"]
+    F -->|la parte che è proprio tua| G["Accorgerti di ciò che gli altri hanno imparato guardando, e segnalarlo"]
+
+Blocco 20 — Il gioco che cambia: raccontare ciò che lei non vede
+graph TD
+    A["Il gioco sedute in cerchio diventa: ci si alza e a ogni passaggio ci si sposta di un posto"] -->|le altre capiscono al volo, perché vedono la prima alzarsi| B["Sara resta seduta, con le mani aperte, ad aspettare una palla che non arriva"]
+    C["Prima strada sbagliata"] -->|non fai niente: si arrangiano| D["Sara resta fuori"]
+    E["Seconda strada sbagliata"] -->|fermi tutte e chiedi di aspettare Sara| F["Il gioco si spegne, e agli occhi delle compagne la colpa è sua"]
+    G["La terza strada"] -->|si abbassa alla sua altezza e le dice che cosa stanno facendo| H["«Adesso si sono alzate, e a ogni passaggio si spostano di un posto verso destra; alla tua destra hai la tua compagna di banco»"]
+    H -->|poi si scosta di tre passi| I["Sara si alza, chiede a voce alta a chi tocca, una compagna le risponde: è dentro"]
+    I -->|che cosa ha fatto l’assistente| J["Le ha dato l’informazione che alle altre era arrivata con gli occhi: niente di più, e poi un passo indietro"]
+
+Blocco 21 — I quattro principi pedagogici
+graph TD
+    A["Dal concreto all’astratto"] -->|prima la cosa, poi la parola, poi il modello o il disegno in rilievo| B["Per Sara è indispensabile: il passaggio che gli altri fanno guardando una figura, per lei non c’è"]
+    C["Imparare facendo"] -->|si impara ciò che si fa con le proprie mani| D["Non ciò che si guarda fare a un altro: lo hai visto con la colla"]
+    E["Dalle parti al tutto"] -->|chi vede parte dall’insieme e scende ai particolari| F["Il tatto fa il percorso contrario: raccoglie pezzi; serve qualcuno che aiuti a ricomporli"]
+    G["Un ambiente ordinato e stabile"] -->|ogni cosa ha un posto, e ci resta| H["Lo hai visto in aula, e al contrario in palestra"]
+    I["A che cosa ti servono, se le attività non le progetti tu"] -->|a capire perché i docenti scelgono un’attività e non un’altra| J["E a osservare meglio: se qualcosa non funziona, spesso uno dei quattro è saltato"]
+    K["Il nome che le lega"] -->|Montessori| L["Il bambino impara attraverso i sensi e il movimento, con materiali da toccare, in un ambiente preparato"]
+    L -->|conseguenza| M["Quello che a Sara è indispensabile, agli altri bambini fa bene: far passare la zucca fra i banchi è una buona lezione per tutti"]
+    N["Confine"] -->|conoscere i principi non ti autorizza a inventare attività| O["Progettano i docenti; tu sei di supporto, prepari se te lo chiedono e racconti come è andata"]
+
+Blocco 22 — Ritagliare: lentezza non è incapacità
+graph TD
+    A["La linea a matita, per le dita di Sara, non esiste: taglia a piccoli colpi tastando il bordo"] -->|errore di chi vuole bene: Chiara prende le forbici e finisce lei| B["La foglia sull’albero c’è, ma non è di Sara, e Sara lo sa"]
+    C["Errore opposto"] -->|«Questo Sara non lo può fare»: le mette in mano della pasta da modellare in un angolo| D["Le è stata tolta l’attività, e con l’attività i compagni"]
+    D -->|che cosa hanno in comune| E["Tutti e due hanno letto la lentezza come incapacità: uno ha rimediato facendo, l’altro togliendo; nessuno si è chiesto perché fosse lenta"]
+    F["Fatto bene"] -->|guarda le mani, nota due cose: più tempo e un contorno che si senta con le dita| G["Va dalla maestra e glielo fa notare; la maestra decide: contorno con un filo di colla in rilievo, due foglie invece di quattro"]
+    G -->|regola| H["Tu fai notare, chi insegna decide"]
+
+Blocco 23 — La domanda giusta al posto di «ce la fa?»
+graph TD
+    A["«Ce la fa?»"] -->|sembra neutra, e invece chiude: ha solo due risposte| B["Se rispondi no, togli l’attività; se rispondi forse, la fai tu"]
+    C["La domanda giusta è doppia"] -->|quale esperienza le manca, e quanto tempo le serve?| D["Questa non chiude: apre"]
+    D -->|esempi| E["Non versa l’acqua: forse nessuno le ha mai lasciato versare; non sa dire che forma ha un triangolo: un triangolo fra le mani; ci mette tre minuti per la zucca: quei tre minuti, basta prevederli"]
+    E -->|con la prima domanda il problema sta dentro Sara| F["Con la seconda sta fuori: in un’esperienza che non c’è ancora stata, o in un orologio che corre troppo"]
+    F -->|e le cose che stanno fuori si possono cambiare| G["Attenzione: quale esperienza manca davvero lo valutano i docenti; a te serve per osservare e parlare"]
+    G -->|come si dice alla maestra| H["Non «Sara non sa ritagliare», ma «segue il bordo con le dita, e la linea a matita non la sente»"]
+
+Blocco 24 — Il quiz del fiume
+graph TD
+    A["Che cosa Sara può toccare"] -->|un fiume intero no, ma alcune parti vere sì| B["L’acqua che scorre in una canaletta inclinata; i sassi lisci; la sabbia bagnata che si compatta e si sbriciola"]
+    C["Che cosa può sentire"] -->|l’acqua che corre e l’acqua ferma| D["La prima scroscia e gorgoglia; la seconda tace, e parla solo se ci lasci cadere un sasso: e a ogni suono va dato il suo nome"]
+    E["Che cosa va dato con un modello o con le parole"] -->|sorgente, foce, lunghezza| F["Un percorso in rilievo da seguire con il dito, oppure un racconto ben fatto"]
+    G["Quarto passo: che cosa dici alla maestra"] -->|tre osservazioni su Sara e nessuna sulla lezione| H["Tre minuti da prevedere; dall’insieme ai particolari; prima la cosa vera, poi il modello"]
+    H -->|poi una domanda| I["«Che cosa posso preparare io?»: così si mette a disposizione senza prendere il posto di nessuno"]
+    I -->|la scelta resta di chi insegna| J["Porta fatti e disponibilità: la proposta didattica resta ai docenti"]
+
+Blocco 25 — Che cosa guarda l’assistente (quattro gruppi)
+graph TD
+    A["Le mani"] -->|una o due? Parte dall’insieme o da un punto qualsiasi?| B["Non c’è un modo giusto da pretendere: c’è il suo modo, da conoscere e far conoscere"]
+    C["Il tempo"] -->|quanto le serve per un oggetto nuovo? Quando si ferma o chiede?| D["La domanda sul picciolo dice che la parola le mancava"]
+    E["Le parole"] -->|quali usa senza un’esperienza dietro?| F["Non la correggi e non la interroghi: ascolti e tieni a mente"]
+    G["L’autonomia"] -->|che cosa fa da sola, senza che nessuno glielo dica?| H["Ha riposto la colla, ha chiesto a chi toccava: sono le cose più facili da non vedere, perché quando vanno bene non fanno rumore"]
+    I["Perché proprio tu"] -->|sei la persona che passa più ore accanto a Sara| J["Quello che osservi ogni giorno, gli altri non possono vederlo: senza quelle notizie scelgono con meno informazioni"]
+
+Blocco 26 — Il diario di bordo: fatti, non giudizi
+graph TD
+    A["Nota sbagliata: «Oggi Sara è stata bravissima, molto interessata, anche se un po’ lenta»"] -->|tre giudizi| B["Lenta rispetto a chi? Brava a fare che cosa? Chi legge non sa che cosa è successo"]
+    C["Nota giusta: «Ha esplorato la zucca per tre minuti con due mani; ha chiesto che cosa fosse il picciolo»"] -->|tre fatti: un tempo, un modo, una domanda| D["Il docente sa quanto tempo prevedere, sa che usa due mani, sa che la parola era nuova"]
+    E["Altro esempio: «Sara in palestra è insicura»"] -->|oppure| F["«In palestra, con i materassini spostati, ha camminato lungo la parete tenendo le mani avanti»"]
+    G["Controllo semplice"] -->|chiunque fosse stato lì avrebbe visto la stessa cosa?| H["Bravissima, no; per tre minuti e con due mani, sì"]
+
+Blocco 27 — A chi si riferisce che cosa
+graph TD
+    A["L’assistente osserva, annota, riferisce"] -->|si ferma lì, e non è poco| B["Non valuta lo sviluppo, non decide gli adattamenti"]
+    C["Maestra di classe e docente di sostegno"] -->|decidono attività, materiali, tempi, adattamenti| D["A loro riferisce a voce e con le righe del diario"]
+    E["Lo specialista del centro di consulenza"] -->|dà le indicazioni specialistiche| F["Come proporre un oggetto alle mani, quali materiali scegliere"]
+    G["L’istruttrice di orientamento e mobilità"] -->|si occupa del movimento nello spazio| H["Se Sara in palestra è cauta, lo dici ai docenti: sarà lei a lavorarci"]
+    I["Con la famiglia"] -->|parlano i docenti| J["Esempio: Sara dice che a casa nessuno le lascia versare l’acqua: la ascolti, dici che lo riferirai, e il giorno stesso lo porti al docente di sostegno"]
+    J -->|per ogni osservazione chiediti di chi è la decisione| K["Osservi, annoti, riferisci: tre verbi, e nessuno dei tre è decidi"]
+
+Blocco 28 — Chiusura: quattro gesti e due frasi
+graph TD
+    A["Primo gesto"] -->|dici a Sara che cosa è e dove lo metti| B["Una frase, prima che l’oggetto tocchi il banco"]
+    C["Secondo gesto"] -->|le lasci le mani libere e il tempo| D["Mentre esplora, dai un nome a ciò che tocca, dopo che le dita ci sono arrivate; non le prendi le mani, e se serve indicare un punto chiedi"]
+    E["Terzo gesto"] -->|quando ha finito, la aiuti a rimettere insieme con le parole| F["Con una domanda: «A che cosa somiglia?»; e lasci che sia lei a riporre l’oggetto o a passarlo al compagno"]
+    G["Quarto gesto"] -->|scrivi un fatto nel diario: quanto tempo, quante mani, quale domanda| H["E lo porti al docente di sostegno"]
+    I["Ripensa ai tre minuti dell’inizio"] -->|ora sai che cosa sono| J["Il tempo che serve alle mani per fare il lavoro di un colpo d’occhio: il giro largo, le coste, il picciolo, il peso, il suono vuoto"]
+    K["Le due frasi del corso"] -->|prima| L["Un passo indietro appena puoi: avvicina, nomina, si scosta"]
+    K -->|seconda| M["Osservi, annoti, riferisci: il resto lo stabilisce chi ne ha il compito"]
+    M -->|e le mani, ricordalo| N["Sono di Sara"]

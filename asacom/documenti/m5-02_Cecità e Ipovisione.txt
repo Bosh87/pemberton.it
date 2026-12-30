@@ -1,0 +1,137 @@
+Blocco 1 — La riga che non basta
+graph TD
+    A["In documento: «cieco parziale ai sensi della legge 138/2001»"] -->|Marta si chiede: «Parziale in che senso? Vede metà? Gli preparo tutto in Braille?»| B["Due idee sbagliate: «parziale» = metà; da una parola si capisce come legge"]
+    B -->|risposta di Davide| C["Quella riga dice in quale categoria di legge rientra, non come legge"]
+    C -->|mossa da tenere| D["Davanti a una categoria: che cosa mi dice esattamente? E che cosa non mi dice?"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Riconoscere le cinque categorie della legge 138/2001 e dove stanno le une rispetto alle altre"]
+    A -->|secondo| C["Usare i due criteri, residuo visivo e campo visivo, per capire di quale categoria si parla"]
+    A -->|terzo| D["Spiegare perché cieco totale non vuol dire buio completo, e perché parziale non vuol dire metà"]
+    A -->|quarto| E["Distinguere tre situazioni che cambiano il modo di imparare: cecità dalla nascita, cecità acquisita, ipovisione"]
+    A -->|quinto| F["Scegliere le parole giuste per parlare di un’alunna con disabilità visiva, e riferire i cambiamenti senza attaccare categorie"]
+
+Blocco 3 — I due criteri e le due formule
+graph TD
+    A["Residuo visivo"] -->|quanto vede nitido| B["Frazione: 1/20, 1/10, 2/10, 3/10; più la frazione è piccola, meno vede"]
+    B -->|trappola| C["1/20 è più piccolo di 1/10: la torta tagliata in venti fette fa fette più piccole"]
+    B -->|formula| D["«Non superiore a»: il valore scritto è compreso"]
+    E["Campo visivo"] -->|quanto spazio vede tenendo lo sguardo fermo| F["Percentuale del campo che resta, non di quello che manca"]
+    F -->|valori in scala| G["3%, 10%, 30%, 50%, 60%; più è basso, più grave"]
+    F -->|formula| H["«Inferiore a»: il numero scritto resta fuori"]
+    I["Regola"] -->|forma del numero| J["Frazione = residuo visivo; percentuale = campo visivo: da lì sai già quale formula aspettarti"]
+    K["Misura sempre con"] -->|occhio migliore e lenti| L["La legge guarda che cosa resta dopo la correzione: occhiali forti che fanno vedere bene non portano in nessuna categoria"]
+    M["Cosa la categoria non è"] -->|etichetta tecnica| N["Non è un elenco di aiuti né un programma di lavoro"]
+
+Blocco 4 — La scala delle cinque categorie
+graph TD
+    A["Ciechi totali"] -->|primo gradino| B["Nessuna vista; oppure solo luce/ombra/moto della mano; oppure campo inferiore al 3%"]
+    C["Ciechi parziali"] -->|secondo| D["Residuo non superiore a 1/20, oppure campo inferiore al 10%"]
+    E["Ipovedenti gravi"] -->|terzo| F["Residuo non superiore a 1/10, oppure campo inferiore al 30%"]
+    G["Ipovedenti medio-gravi"] -->|quarto| H["Residuo non superiore a 2/10, oppure campo inferiore al 50%"]
+    I["Ipovedenti lievi"] -->|quinto| J["Residuo non superiore a 3/10, oppure campo inferiore al 60%"]
+    K["Come si usa la scala"] -->|parti dal gradino più grave e scendi| L["Ti fermi al primo in cui la riga entra: un 1/20 entrerebbe in più categorie, ma è cieco parziale"]
+    K -->|su ogni gradino| M["Due criteri, ne basta uno: non devi trovare tutti e due i numeri"]
+    N["Consiglio pratico"] -->|ricopiala a mano e tienila nel quaderno| O["Dopo tre o quattro volte la sai senza averla studiata; non è uno strumento per classificare tu gli alunni"]
+
+Blocco 5 — Le tre parole da smontare
+graph TD
+    A["«Cieco totale»"] -->|non vuol dire buio completo| B["Tre casi: nessuna vista; solo luce e ombra o moto della mano; campo sotto il 3%"]
+    B -->|due errori che nascono dall’idea del buio completo| C["Il sospetto: «accende la luce e dice grazie, allora finge»"]
+    C -->|secondo errore| D["Dare per scontato che la luce non conti: la finestra, la tapparella, l’orientamento"]
+    D -->|che cosa fare| E["Non stupirti, non commentare, prendine nota e riferisci: è un’informazione utile, non una prova da smascherare"]
+    F["«Cieco parziale»"] -->|non vuol dire metà| G["Vuol dire poca vista, usata in un modo che è suo"]
+    G -->|quel modo non si indovina| H["Si chiede, e poi si osserva: dipende dalla persona, dalla luce, dal contrasto, dalla stanchezza"]
+    I["«Ipovedente»"] -->|non vuol dire «vede quasi bene, basta che si impegni»| J["Ha già le lenti giuste e la vista resta ridotta: chiedergli di sforzarsi è chiedergli una cosa che non dipende dalla volontà"]
+    J -->|conseguenza| K["Togli dal vocabolario: «tanto ci vede» e «basta che si avvicini»"]
+
+Blocco 6 — Come si legge una riga: i quattro passi
+graph TD
+    A["Primo passo"] -->|guardo la forma del numero| B["Frazione = residuo visivo (formula «non superiore a»); percentuale = campo (formula «inferiore a»)"]
+    C["Secondo passo"] -->|scelgo la formula giusta per quel criterio| D["E controllo le parole intorno: occhio migliore, con correzione"]
+    E["Terzo passo"] -->|parto dal gradino più grave e scendo| F["Mi fermo al primo in cui la riga entra"]
+    G["Quarto passo, quello che molti saltano"] -->|che cosa ancora non so?| H["La categoria non dice come legge, quanto regge, come si muove: la domanda va al docente di sostegno"]
+    I["Il percorso inverso"] -->|un docente dice una categoria senza numeri| J["Stesse mosse: ricostruisco i criteri, so quale numero aspettarmi, e so che non so quale dei due vale"]
+    K["Prudenza"] -->|«può corrispondere a quella categoria»| L["La certezza sta nel documento firmato da chi fa l’accertamento, non nel tuo calcolo"]
+
+Blocco 7 — Il caso che sembra assurdo
+graph TD
+    A["Legge un cartello in fondo all’atrio, poi inciampa in un gradino"] -->|chi guarda pensa: distratto, oppure non è vero che ci vede poco| B["Errore di fondo: credere che vedere sia una cosa sola"]
+    B -->|le misure sono due| C["Il cartello stava al centro (nitidezza c’è); il gradino in basso, fuori dal campo ristretto"]
+    D["Il caso opposto: campo ampio, residuo bassissimo"] -->|si accorge del gradino come di una linea più scura| E["Ma non legge il cartello nemmeno da vicino"]
+    E -->|possono stare nella stessa categoria| F["Quando un alunno legge una cosa e ne manca un’altra, chiediti dove stava, nel suo campo, la cosa mancata"]
+    F -->|per gli spostamenti| G["Il lavoro lo imposta l’istruttrice di orientamento e mobilità: tu le porti i fatti"]
+
+Blocco 8 — Perché la categoria non basta
+graph TD
+    A["La riga non contiene almeno quattro cose"] -->|la luce| B["La stessa aula con la tapparella su o giù è un’altra aula; un riflesso cancella una pagina"]
+    A -->|il contrasto| C["Nero su bianco si legge; la stessa scritta a matita su foglio grigio sparisce"]
+    A -->|l’esperienza| D["Usare una vista ridotta si impara: c’è chi è più allenato e chi meno"]
+    A -->|gli strumenti| E["Quelli che ha, e soprattutto quelli che sa usare bene"]
+    F["Sguardo sul funzionamento (modulo M1)"] -->|la disabilità non si descrive senza descrivere l’ambiente| G["E tu, con la luce e il materiale, fai parte dell’ambiente"]
+    G -->|due ragazzi con la stessa riga| H["Stessa categoria, due mattinate che non si somigliano"]
+    I["Sara e Giulia"] -->|di Sara: Braille, sintesi vocale, orientamento e mobilità, vuole fare da sola| J["Un foglio stampato per lei è un foglio vuoto; ogni oggetto va lasciato al suo posto"]
+    I -->|di Giulia: testi ingranditi, videoingranditore, tablet; luce senza riflessi, alto contrasto, posto vicino| K["Non vuole sembrare diversa: gli strumenti a portata di mano senza metterli in mostra"]
+    L["La prova che cercavi"] -->|in tutto questo non c’è una categoria, una frazione o una percentuale| M["Per stare accanto non ti serve il gradino della scala: ti serve sapere come legge, come scrive, che cosa usa e a che cosa tiene"]
+
+Blocco 9 — Che cosa leggi dei documenti
+graph TD
+    A["La professoressa Conti dà a Davide solo le indicazioni del dottor Serra"] -->|«Dimensione dei caratteri, luce, distanza dalla lavagna»| B["La categoria è scritta qui e resta qui: a te serve sapere come legge"]
+    C["Regola del modulo M1"] -->|di un dato sulla salute si usa solo ciò che è necessario| D["La categoria non serve a Davide per lavorare; le indicazioni su caratteri e luce sì"]
+    D -->|e Davide non insiste e non sbircia| E["Mette sul tavolo un fatto che solo lui ha visto: «con il sole di mezzogiorno il videoingranditore le fa riflesso»"]
+    E -->|il tuo contributo| F["Non è conoscere la categoria: è portare al gruppo quello che osservi ogni giorno"]
+
+Blocco 10 — Le tre situazioni che cambiano il modo di imparare
+graph TD
+    A["Cecità dalla nascita"] -->|l’idea delle cose si costruisce con mani, udito, parole| B["Un albero intero non l’ha mai visto: conosce corteccia, rumore, ombra, descrizioni"]
+    B -->|di norma impara il Braille| C["È la sua scrittura, dall’inizio"]
+    C -->|che cosa cambia per te| D["Non dare per scontato che abbia già un’idea: chiediti se l’ha mai toccata o gliel’ha descritta qualcuno"]
+    E["Cecità acquisita"] -->|due cose in direzioni opposte| F["Aiuto: restano i ricordi visivi, da usare nelle descrizioni"]
+    F -->|fatica| G["Deve imparare da capo a leggere, scrivere, muoversi; dentro una perdita che pesa"]
+    G -->|che cosa gli serve| H["Non prediche né incoraggiamenti forzati: qualcuno che resti, che non faccia al posto suo, che non abbia fretta"]
+    I["Ipovisione"] -->|impara con la vista che ha: né senza vista né come chi vede bene| J["Sta in mezzo, e in mezzo si sta scomodi"]
+    J -->|giorno per giorno| K["Legge con testo ingrandito, copia dal posto vicino con più tempo, usa il tablet: il conto lo paga in tempo e fatica"]
+    K -->|pause e tempi più lunghi| L["Non sono un favore: sono ciò che le permette di lavorare"]
+    M["Un cambiamento nel tempo"] -->|chi se ne accorge per primo a scuola| N["Tu, seduto accanto: il foglio si avvicina, la lettura rallenta, si ferma prima"]
+    N -->|va riferito con fatti e date| O["Senza spiegazioni tue e senza allarmi"]
+
+Blocco 11 — Le parole giuste e la riservatezza
+graph TD
+    A["«La cieca della quarta»"] -->|detta bene| B["«Sara, che è cieca dalla nascita»"]
+    C["«I non vedenti»"] -->|espressione superata| D["«Persona cieca, persone cieche»: cieco è la parola giusta"]
+    E["«Minorata della vista»"] -->|superata| F["«Alunna con disabilità visiva»"]
+    G["«È un’ipovedente grave» detto davanti ai compagni"] -->|due errori| H["Condizione al posto della persona; categoria, cioè dato sulla salute, detta ad alta voce"]
+    H -->|detta bene| I["«È una persona ipovedente»: e la categoria non si dice"]
+    J["Domanda prima di parlare"] -->|nella mia frase c’è lei, o c’è solo la sua vista?| K["Prima la persona, poi la condizione: non è cortesia, è un modo di guardare"]
+    L["Perché trovo ancora parole superate nei documenti"] -->|le leggi durano più a lungo delle parole| M["Quando una parola vecchia compare in un documento, la leggi e la capisci; ma non la ripeti e non la scrivi nel diario"]
+    N["Riservatezza (modulo M1)"] -->|la categoria è un dato sulla salute| O["Non si dice in corridoio, non davanti ai compagni, non in chat: neanche a fin di bene"]
+
+Blocco 12 — Marta: due strade e un errore di ruolo
+graph TD
+    A["Fatta male: decide da sola che servirà tutto in Braille e ordina le trascrizioni"] -->|errori| B["Ha dedotto uno strumento da un’etichetta; ha preso una decisione che spetta al gruppo di lavoro"]
+    B -->|e a settembre, se legge con l’ingrandimento| C["Quei libri non servono, e a lui arriva il messaggio: qualcuno ha deciso chi sei prima di conoscerti"]
+    D["Fatta bene: va dal professor Esposito e chiede"] -->|«Come legge e come scrive oggi? Che cosa è già stato deciso?»| E["In due minuti sa ciò che la riga non poteva dire, e riceve un compito che è proprio il suo: osservare"]
+    F["L’errore di ruolo più sottile"] -->|dall’attenzione nasce: «Secondo me è peggiorata, sarà diventata grave» detta alla madre| G["Tre errori: interpreta un segno; attribuisce una categoria; parla con la famiglia al posto della scuola"]
+    G -->|fatta bene| H["Scrive: «Da due settimane tiene il foglio più vicino e si ferma dopo mezza pagina», con ore e materiali, e lo riferisce al docente di sostegno"]
+    H -->|confronto| I["«Secondo me è peggiorata» chiude con una sentenza e spaventa; il fatto apre il discorso nel posto giusto"]
+    I -->|regola| J["Osservi, annoti, riferisci: in mezzo non c’è né dedurre né comunicare"]
+
+Blocco 13 — Il confine: tre parti
+graph TD
+    A["Chi fa l’accertamento medico"] -->|stabilisce e scrive la categoria| B["Con esami e misure: nessun altro la stabilisce, non il docente, non la famiglia, non tu"]
+    C["Il gruppo di lavoro"] -->|decide che cosa serve a scuola: strumenti, materiali, tempi| D["Con le indicazioni dello specialista (per Sara e Giulia il dottor Serra)"]
+    E["La tua parte, in tre frasi"] -->|prima| F["Leggi solo ciò che la scuola ti mette a disposizione"]
+    E -->|seconda| G["Non calcoli categorie: la scala serve a capire una riga, non a classificare un alunno"]
+    E -->|terza| H["Non comunichi categorie a nessuno: non ai colleghi, non ai compagni, non alle famiglie"]
+    I["Sembra una parte piccola"] -->|tu sei quello che vede come legge alle dieci e all’una| J["Se lo strumento funziona, se la luce disturba, se la fatica arriva prima: chi fa l’accertamento non le vede"]
+    J -->|il gruppo le sa solo se gliele porti tu| K["La tua parte non è la categoria: è tutto quello che la categoria non dice"]
+
+Blocco 14 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|traduci la riga| B["Numero, formula, scala: sai che cosa dicono quelle parole e non ti confondi quando un collega le usa"]
+    C["Secondo gesto"] -->|ti fermi| D["Dalla riga non ricavi che cosa l’alunno sa fare: non deduci strumenti, non immagini giornate, non prepari niente a scatola chiusa"]
+    E["Terzo gesto"] -->|vai dal docente di sostegno con tre domande| F["Come legge? Come scrive? Come si muove? E dal primo giorno cominci a osservare"]
+    G["L’immagine finale"] -->|Marta aspetta il ragazzo nuovo| H["Sa la categoria e non lo dirà a nessuno; sa come legge perché l’ha chiesto; non sa ancora che cosa gli piace, come scherza, dove vorrà sedersi"]
+    H -->|lo scoprirà stando accanto| I["La categoria dice quanto resta della vista; la persona la conosci lavorando"]
+    I -->|tieni la scala nel quaderno| J["E lo sguardo sull’alunno: hai imparato a leggere una riga, e a non fermarti lì"]

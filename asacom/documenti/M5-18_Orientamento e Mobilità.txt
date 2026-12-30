@@ -1,0 +1,216 @@
+Blocco 1 — La scena: il braccio che non c’è
+graph TD
+    A["Mensa in fila per due: martedì e giovedì Sara va al braccio di Davide; il mercoledì cammina per mano a una compagna"] -->|a metà corridoio la compagna si china per una scarpa e lascia la mano| B["La fila va avanti; dopo dieci, venti secondi Sara è ferma in mezzo al corridoio senza toccare niente"]
+    B -->|il maestro Paolo le chiede dove sia: lei non lo sa; le chiede da che parte sia la mensa e indica incerta la parete| C["Quel tragitto lo fa da mesi; non è distratta, non è svogliata: è una bambina sveglia che vuole fare da sola"]
+    C -->|risposta nella frase di apertura| D["Essere portati non è imparare la strada: se ad arrivarci è sempre il braccio di qualcun altro, la mappa nella testa non si costruisce"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Per ogni spostamento chiederti che tipo di percorso è: nuovo, in apprendimento, acquisito; e da lì regolare quanto aiuto dare"]
+    A -->|secondo| C["Riconoscere lungo un corridoio le cose che stanno sempre al loro posto e distinguerle da quelle che oggi ci sono e domani no"]
+    A -->|terzo| D["Applicare le indicazioni di chi insegna a Sara a muoversi: stesse parole e stesso ordine, ogni volta"]
+    A -->|quarto| E["Accompagnare offrendo il braccio: offrire e non prendere, annunciare scale, porte, passaggi stretti, sedie; non lasciare mai la persona nel vuoto"]
+    A -->|quinto| F["Osservare come si muove, annotare con fatti precisi e far arrivare la nota all’istruttrice e ai docenti"]
+
+Blocco 3 — Il ricordo dell’incrocio
+graph TD
+    A["Un posto dove sei andato mille volte da passeggero"] -->|poi guidi tu e al primo incrocio non sai se girare| B["La strada la impara chi decide a ogni incrocio, non chi sta seduto di fianco"]
+    C["Una bambina cieca al braccio di un adulto"] -->|l’adulto sa dove girare, sa dov’è la porta, sa quando fermarsi: lei segue il braccio| D["È una passeggera: può fare quel tragitto cento volte e non possederlo mai"]
+    E["Regola già vista nel modulo: prima di toccare si dice chi sei e si chiede"] -->|oggi fa un passo in più| F["Bisogna anche chiedersi se in quel momento il tuo braccio serve davvero"]
+    F -->|quando ti viene «vieni, ti posso io»| G["Ricordati com’eri tu da passeggero: comodo, tranquillo, e senza la strada in testa"]
+
+Blocco 4 — L’errore che nessuno vede
+graph TD
+    A["Davide ripensa ai martedì e ai giovedì: usciva con Sara al braccio e intanto parlavano"] -->|minuti piacevoli, arrivo puntuale, nessun motivo di preoccuparsi| B["Lungo quel corridoio Sara non ha mai dovuto chiedersi dove fosse: glielo diceva il braccio"]
+    C["Davide non ha lavorato male: ha fatto quello che fa chi vuole bene e ha poco tempo"] -->|l’errore non l’ha visto nessuno, nemmeno lui, finché un mercoledì il braccio non c’era| D["Quando un’alunna arriva sempre a destinazione, non dare per scontato che conosca la strada"]
+    D -->|chiediti chi prende le decisioni lungo il percorso| E["Se le prendi tutte tu, lei sta viaggiando da passeggera"]
+
+Blocco 5 — Orientamento e mobilità: due parole, non una
+graph TD
+    A["Orientamento"] -->|sapere tre cose: dove sono, dove voglio andare, che cosa c’è in mezzo| B["Sta nella testa: mercoledì Sara aveva le gambe pronte ma le mancavano tutte e tre le risposte"]
+    C["Mobilità"] -->|spostarmi fin lì in sicurezza: senza urtare, senza inciampare, senza gradini inattesi| D["Qui c’entrano il corpo e il modo di muoversi"]
+    E["Al buio in una casa che non conosci"] -->|ti dicono «la cucina è la seconda porta a sinistra»: hai l’orientamento, ti manca la mobilità| F["Se cammini spedito ma non sai dove vai, hai la mobilità senza l’orientamento: servono tutte e due"]
+    G["Chi le insegna a Sara: l’istruttrice di orientamento e mobilità"] -->|l’assistente non è l’istruttore: lavora con lei| H["Da qui in avanti: orientamento = quelle tre risposte; mobilità = spostarsi in sicurezza"]
+
+Blocco 6 — La divisione dei compiti
+graph TD
+    A["Laura sceglie"] -->|quali percorsi insegnare, in quale ordine, con quali tecniche| B["Sono scelte da specialista"]
+    C["Sara impara facendo"] -->|un percorso alla volta, provando e riprovando| D["Tu riproponi quei percorsi negli altri giorni, come Laura ha indicato"]
+    D -->|la parola giusta è «ripropone»| E["Non ne aggiungi di tuoi, non li accorci, non li migliori: come con la fisioterapista, l’esercizio si ripete uguale"]
+    F["Se in quei giorni fai come Laura, il suo lavoro si moltiplica"] -->|se fai a modo tuo, Sara riceve due insegnamenti diversi e si confonde| G["I docenti hanno la vigilanza della classe: nessuno spostamento senza che lo sappiano"]
+    H["Prima di muoverti, due domande"] -->|che cosa ha indicato chi le insegna a muoversi?| I["E il docente sa dove stiamo andando? Se manca una risposta, fermati e chiedi"]
+
+Blocco 7 — La mappa mentale: come si forma
+graph TD
+    A["Tu in un corridoio nuovo: un attimo e con lo sguardo vedi tutto"] -->|chi non vede lo conosce un pezzo alla volta: quello che tocca, sente sotto i piedi, ascolta| B["I pezzi vanno messi in fila e tenuti a mente: questa fila ordinata è la mappa mentale"]
+    C["Casa tua di notte, luce spenta: porta, mobile, svolta, cucina"] -->|tu quella casa l’hai vista mille volte alla luce: al buio ti appoggi a un ricordo visivo| D["Sara è cieca dalla nascita: nessun ricordo visivo; la sua mappa è fatta solo di cose toccate, ascoltate, percorse"]
+    E["La mappa non si forma guardando né ascoltando un adulto che descrive mentre la porta"] -->|si forma in un modo solo: facendo la strada| F["Per capire se ha la mappa di un percorso non chiederle se ci è già stata: chiedile che cosa viene dopo"]
+    G["Quattro mosse per costruirla"] -->|prima: un percorso per volta, con una partenza e un arrivo, sempre uguale| H["Seconda: ripetuto molte volte, e ripetuto facendo: camminando lei, trovando lei la parete, scegliendo lei dove girare"]
+    I["Terza: il ritorno"] -->|per chi non vede il ritorno è un altro percorso: la parete a destra diventa a sinistra, le cose arrivano in ordine contrario| J["Quarta: i collegamenti: quando due percorsi sono suoi, si possono unire; ma è l’ultima mossa, non la prima"]
+    K["Pochi percorsi, sempre uguali, fatti da lei"] -->|il «giro di tutta la scuola in una mattina» fa toccare venti cose e non ne trattiene nessuna| L["Fine"]
+
+Blocco 8 — Punto di riferimento e indizio
+graph TD
+    A["Punto di riferimento"] -->|sta sempre lì, a ogni ora e in ogni stagione| B["E si riconosce senza vedere: con la mano, con il piede, con l’orecchio"]
+    C["Esempi: lo spigolo dove il muro gira, il corrimano, lo stipite, un cambio di pavimento, il suono che si allarga sul vano della scala"] -->|indizio: si riconosce senza vedere, ma c’è solo a volte| D["Odore della mensa verso mezzogiorno, voci della classe accanto durante la lezione, sole caldo nelle mattine serene"]
+    E["Prova: il termosifone sotto la finestra"] -->|il termosifone fissato al muro è punto di riferimento: c’è tutto l’anno| F["Il suo calore è indizio: a maggio non c’è più"]
+    G["Gli indizi aiutano, come conferma"] -->|ma un percorso si costruisce sui punti di riferimento| H["Domanda davanti a ogni aiuto che ti viene in mente: ci sarà anche domani, alla stessa ora e con qualunque tempo?"]
+
+Blocco 9 — Guardare un corridoio con occhi nuovi
+graph TD
+    A["Un giro lento, da solo, in un momento libero"] -->|domanda in testa: qui, che cosa sta sempre al suo posto?| B["Lo spigolo dove il muro gira: la mano lo sente netto"]
+    C["Il corrimano, con il punto preciso in cui finisce"] -->|gli stipiti delle porte, in ordine: prima porta, seconda porta| D["Il tratto in cui il pavimento cambia sotto le scarpe"]
+    E["In fondo il suono si allarga: è il vano della scala"] -->|cinque punti di riferimento in un solo corridoio| F["È un esercizio da fare nella scuola dove lavorerai: serve a te per capire di che cosa parla l’istruttrice e per osservare meglio"]
+    G["Ma i punti di riferimento per lei li sceglie l’istruttrice"] -->|non li scegli tu| H["Il luogo comune: «chi è cieco ha un udito speciale»: l’orecchio non diventa più fine; l’ascolto si allena e va insegnato"]
+    H -->|Sara non riconosce il vano della scala per un dono: qualcuno le ha insegnato a farci caso| I["Se nessuno glielo insegna, quel suono per lei resta soltanto rumore"]
+
+Blocco 10 — La scheda dell’istruttrice: tre righe
+graph TD
+    A["Prima riga: la partenza"] -->|la porta dell’aula: ogni volta si parte da lì| B["Seconda riga: i punti di riferimento, in ordine: bacheca di legno, angolo, seconda porta"]
+    C["Terza riga: l’arrivo"] -->|la porta del bagno, riconosciuta dalla maniglia| D["Tre righe, cinque cose da trovare: una sequenza corta si tiene a mente, una lunga no"]
+    E["Perché così poche"] -->|lungo quel corridoio l’istruttrice ha scartato molte cose: ha tenuto solo quelle che Sara riconosce senza esitare| F["Il dialogo: «se si ferma all’angolo e chiede dove siamo, posso dirle che si gira a destra?» «No: le chiedi che cosa ha trovato»"]
+    F -->|«E il nome è uno solo: angolo. Che lì si gira lo deve dire lei»| G["«Tu usa le mie tre parole: bacheca, angolo, seconda porta. In quest’ordine, e nient’altro»"]
+    H["Se ne salta una? Aspetti: di solito se ne accorge da sola"] -->|la frase gentile aggiunta toglieva a Sara proprio il pezzo da imparare| I["La scheda è una ricetta scritta da un altro: stessi ingredienti, stesse dosi, stesso ordine"]
+    I -->|se cambi una parola, per chi ascolta e non vede hai cambiato la strada| J["Fine"]
+
+Blocco 11 — Tre fasi per usare la scheda
+graph TD
+    A["Prima fase: l’istruttrice è presente"] -->|tu non accompagni e non parli: guardi quando interviene e quando lascia fare| B["E ti segni le parole esatte che usa, non «più o meno le ha detto di cercare il muro»"]
+    C["Seconda fase: i giorni seguenti, quando lei non c’è"] -->|cammini accanto in silenzio| D["Intervieni in due casi soltanto: se c’è un pericolo, oppure se è lei a chiedere"]
+    D -->|e quando chiede, rispondi con le parole della scheda| E["Terza fase: più avanti, quando l’istruttrice lo indica"]
+    E -->|resti indietro, a distanza, e la segui con lo sguardo| F["La fase più difficile è la seconda"]
+    G["Sara supera la seconda porta senza accorgersene e va avanti"] -->|la frase ti sale da sola: «Sara, l’hai passata»: che cosa fai?| H["Aspetti: lei fa qualche passo, sente che qualcosa non torna, si ferma, torna indietro, ritrova lo stipite, entra"]
+    H -->|in quel mezzo minuto in più ha imparato due cose che la tua frase le avrebbe tolto: come ci si accorge di un errore e come lo si ripara| I["Tre cose che in questa fase non fai: non aggiungi scorciatoie, non cambi le parole, non correggi il suo modo di muoversi (quello lo guarda l’istruttrice)"]
+
+Blocco 12 — Tre tipi di percorso, tre comportamenti
+graph TD
+    A["Percorso nuovo"] -->|un posto dove non è mai stata: un’aula che non conosce, il luogo di un’uscita| B["La mappa non c’è e non si costruisce in cinque minuti: offri il braccio e descrivi"]
+    B -->|in questo caso il braccio è l’aiuto giusto, non un errore| C["Percorso in apprendimento"]
+    C -->|quello della scheda: segui la scheda con le stesse parole, lasci provare, stai accanto e non davanti| D["Percorso acquisito"]
+    D -->|lo fa da sola: un passo indietro e la segui con lo sguardo| E["L’aiuto non è tanto o poco in assoluto: dipende dal percorso"]
+    F["Si sbaglia nei due sensi"] -->|chi porta sempre, come è successo con la mensa| G["E chi, in nome dell’autonomia, lascia una bambina in un posto che non conosce dicendole «prova tu»"]
+    H["Prima di ogni spostamento, domanda"] -->|questo, per lei, che percorso è?| I["Ci vuole un secondo, e ti dice che cosa fare"]
+
+Blocco 13 — La mattina di Sara: tre spostamenti
+graph TD
+    A["Alle nove: laboratorio in un’aula dove Sara non è mai entrata"] -->|percorso nuovo: chiedi se le serve il braccio, lei lo prende, e lungo la strada descrivi: «adesso giriamo, adesso c’è una porta»| B["Oggi lo scopo è arrivare bene, non imparare la strada"]
+    C["Alle dieci e mezza: intervallo, si va in cortile"] -->|percorso acquisito: esce con i compagni; tu resti un passo indietro e la segui con lo sguardo fino alla porta| D["Non le stai attaccato e non sparisci"]
+    E["Poco prima di mezzogiorno: bagno"] -->|percorso in apprendimento: avvisi la maestra, cammini accanto in silenzio; lei trova la bacheca, poi l’angolo, esita davanti alla prima porta| F["Tu non parli: lei riparte e trova la seconda"]
+    F -->|stessa bambina, stesso adulto, stessa mattina: tre comportamenti diversi| G["Visto da fuori può sembrare incoerente: sta applicando una regola sola"]
+    G -->|non cercare «il modo giusto di accompagnare»: cerca il modo giusto per quel percorso, in quel giorno| H["Se non sai che tipo di percorso è, la risposta prudente è chiedi a chi lo sa"]
+
+Blocco 14 — «Appena puoi»: chi lo stabilisce
+graph TD
+    A["Un passo indietro appena puoi: è lì che si inciampa"] -->|chi stabilisce quando puoi? Non tu da solo| B["Che un percorso è acquisito lo stabilisce l’istruttrice, che sa valutare come si muove"]
+    C["Insieme ai docenti, che hanno la vigilanza e rispondono di dove si trova ogni alunno"] -->|E insieme alla famiglia: il papà deve sapere che sua figlia fa quel tratto senza un adulto al fianco| D["Tre voci, e servono tutte"]
+    E["Il collega in una mattina piena: «le ultime quattro volte non ha sbagliato niente, può andare»"] -->|due cose che non vanno: quattro volte viste da un assistente non sono la valutazione dell’istruttrice| F["E in quel momento a scegliere non è stata la bravura di Sara: è stata la fretta dell’adulto"]
+    G["La fretta del momento non è un criterio"] -->|tu cammini accanto come dice la scheda, annoti le quattro volte e le fai arrivare all’istruttrice: sarà lei a dire se è ora| H["Un passo indietro è il traguardo, e lo devi desiderare; appena puoi vuol dire quando chi ne ha il compito ha detto che si può"]
+
+Blocco 15 — Il braccio: quattro passi
+graph TD
+    A["Si chiede"] -->|«Ti serve il braccio o fai da sola?»; e la risposta si rispetta, anche quando è no| B["Si offre, non si prende"]
+    B -->|è lei che prende il tuo braccio, non tu che afferri lei| C["Chi prende il braccio può anche lasciarlo quando vuole; chi viene afferrato no"]
+    D["Chi guida sta un poco più avanti"] -->|così lei sente dal braccio quello che succede: se rallenti, se giri, se ti fermi| E["Si parla"]
+    E -->|perché il braccio dice come ci muoviamo, ma non che cosa c’è intorno: la mensa, una finestra aperta, una scala| F["Rimetti in fila: chiedere, offrire, stare un poco avanti, parlare"]
+    G["Il gesto vero con il corpo si prova in presenza, con un formatore"] -->|da un audio lo impareresti sbagliato| H["Fine"]
+
+Blocco 16 — Due modi sbagliati di accompagnare
+graph TD
+    A["Spingere da dietro, con le mani sulle spalle"] -->|lei cammina per prima, verso uno spazio che non conosce; gli ostacoli li incontra prima di chi dovrebbe guidarla| B["Non ha modo di sapere quando ci si ferma"]
+    C["Tirare per la mano"] -->|l’adulto cammina davanti, svelto, con lei a rimorchio: una mano tirata non dice né che si rallenta né che c’è un gradino| D["E il passo è quello dell’adulto, non il suo"]
+    E["In tutti e due i casi la persona viene spostata: il comando del suo corpo ce l’ha un altro"] -->|ricorda quando qualcuno ti ha preso per le spalle in mezzo alla folla: fastidio, forse allarme; e tu vedevi dove ti portavano| F["A scuola capita con i compagni che per affetto la prendono per mano e corrono"]
+    F -->|tu non li sgridi: riferisci ai docenti, che spiegano alla classe come si fa: si chiede, e si offre il braccio| G["Fai tu per primo le cose come vanno fatte, sotto gli occhi di tutti: il tuo modo di accompagnare è una lezione che la classe guarda ogni giorno"]
+
+Blocco 17 — L’atrio: fatto male e fatto bene
+graph TD
+    A["Fatto male: Chiara chiede e Sara prende il braccio; a metà atrio vede un suo alunno in difficoltà e dice «aspetta qui un attimo»"] -->|sfila il braccio e si allontana| B["Sara è in piedi in mezzo a uno spazio aperto: nessuna parete, nessun corrimano, nessuno stipite; passi e voci da tutte le parti"]
+    C["Non può orientarsi, perché non ha un punto di riferimento; e non può muoversi, perché non sa che cosa ha davanti"] -->|quell’attimo per Chiara dura un minuto; per Sara è un tempo senza misura| D["È il mercoledì della mensa, con un’altra faccia: due motivi buoni, lo stesso risultato"]
+    E["L’errore sta in quattro parole dette di fretta: «aspetta qui un attimo»"] -->|fatto bene: qualche passo ancora fino alla parete più vicina, dove c’è la bacheca| F["«Sei accanto alla bacheca, è alla tua sinistra»: Sara allunga la mano e la trova"]
+    G["Poi: «Vado da un bambino vicino alla porta, torno fra un minuto»"] -->|al ritorno: «Sono tornata»| H["Senza quelle due parole una mano che arriva all’improvviso può essere di chiunque"]
+    I["Dieci secondi in più, forse quindici: in cambio non c’è una bambina dimenticata in mezzo a un atrio"] -->|c’è una bambina che aspetta, tranquilla, in un punto che sa riconoscere| J["Regola: chi guida non lascia mai la persona nel vuoto: un punto di riferimento da toccare, dove vai e quando torni, una voce che dice sono tornata"]
+
+Blocco 18 — Annunciare prima: scale, porte, passaggi, sedie
+graph TD
+    A["Prima"] -->|le cose si annunciano prima di arrivarci, non mentre ci si è dentro: come il navigatore che parla un po’ prima dell’incrocio| B["Chi non vede ha bisogno di sapere che cosa sta per cambiare quando ha ancora il tempo di prepararsi"]
+    C["Lo schema, in tre tempi"] -->|rallenti, e davanti alle scale ti fermi proprio| D["Dici il nome della cosa con una parola sola e aggiungi l’informazione che serve"]
+    E["Lasci a lei il tempo di trovare con la mano quello che le hai annunciato"] -->|non le metti tu la mano sul corrimano: la mano che cerca e trova impara dov’è il corrimano| F["Anche dentro un accompagnamento al braccio c’è sempre un pezzo che lei può fare da sola"]
+    G["Le scale: fermati prima del primo gradino"] -->|«Scale, in salita»: che cosa c’è e in che direzione; la direzione non è un dettaglio, perché il piede si prepara in modo diverso| H["«Il corrimano è alla tua destra»; poi taci e aspetti: è lei che allunga la mano e lo trova"]
+    I["Avvisa del primo gradino e dell’ultimo: l’ultimo si dimentica più spesso"] -->|all’inizio siamo attenti, alla fine ci rilassiamo, e proprio lì chi non vede fa un passo aspettandosi un gradino che non c’è| J["«Ultimo gradino»; «Siamo sul pianerottolo»"]
+    K["Manca dove stai tu rispetto a lei mentre salite: non è una dimenticanza"] -->|le posizioni esatte le indica l’istruttrice e si provano in presenza, su una scala vera| L["Le parole da portare via: fermarsi, dire scale e la direzione, dire il corrimano, annunciare il primo e l’ultimo gradino"]
+
+Blocco 19 — Porta, passaggio stretto, sedia
+graph TD
+    A["La porta"] -->|da che parte si apre e da che lato: «porta, si apre verso di noi, a destra»| B["Serve a sapere dove sarà il battente, e quindi dove passare senza prenderlo addosso"]
+    C["Il passaggio stretto"] -->|fra due file di banchi o in un corridoio pieno di zaini: «passaggio stretto»| D["E ci si mette in fila: tu davanti, lei dietro; finito il passaggio lo dici, e si torna come prima"]
+    E["La sedia"] -->|l’errore tipico è far sedere: girarla, premerla giù per le spalle, sistemarla sotto| F["Tu fai una cosa sola: le fai trovare lo schienale e dici «la sedia è davanti a te»"]
+    G["Il resto lo fa lei: sente dov’è il sedile, capisce com’è girata, si siede da sola"] -->|in emergenza non si fa esercizio di autonomia: vale il piano di evacuazione personalizzato| H["Come ci si dispone davanti a una porta e come ci si mette in fila lo indica l’istruttrice e si prova in presenza"]
+
+Blocco 20 — Un percorso nuovo: la stanza del laboratorio
+graph TD
+    A["Arrivi insieme a tutti gli altri? No: cinque minuti prima della classe, d’accordo con la maestra"] -->|una stanza piena di bambini che corrono è rumore e movimento: non si descrive niente e Sara non riesce ad ascoltare| B["Una stanza vuota e silenziosa si lascia conoscere"]
+    C["Sulla soglia ti fermi e descrivi in ordine, come un giro"] -->|«Lungo la parete di destra c’è un tavolo lungo, e dopo il tavolo un armadio»| D["«In fondo, di fronte a noi, c’è una pedana bassa di legno»; «A sinistra ci sono le finestre»; «Al centro ci sono le sedie, a semicerchio, rivolte verso la pedana»"]
+    E["Destra, fondo, sinistra, centro: perché in ordine e non le cose più interessanti per prime"] -->|una mappa ha bisogno di un filo: ogni oggetto ha un vicino| F["Usa sempre lo stesso verso: in un’altra stanza lei saprà già in che ordine arriveranno le tue parole"]
+    G["Seconda metà: la stanza va toccata"] -->|prima il giro delle pareti, insieme, nello stesso verso della descrizione| H["Poi si attraversa la stanza: il centro è la parte più difficile, perché in mezzo non c’è niente da seguire con la mano"]
+    I["Quando le pareti sono note, il centro non è più un vuoto: è lo spazio fra il tavolo e le finestre"] -->|Terzo: la sedia: le fai trovare lo schienale e ti fermi; lei si siede da sola| J["Due cose che non fai: non la spingi giù e non le sposti la sedia mentre si sta sedendo"]
+    K["Quarto: il percorso che le servirà: dalla sedia alla porta, provato una volta prima che arrivino gli altri"] -->|quando entrano i compagni, Sara è già seduta, sa che cosa ha intorno e sa come uscire| L["Sequenza per ogni ambiente nuovo: parole dalla soglia, giro delle pareti, centro, sedia, via per la porta"]
+
+Blocco 21 — I ruoli e le tre tentazioni
+graph TD
+    A["L’istruttrice insegna e decide tecniche e percorsi"] -->|I docenti hanno la vigilanza della classe| B["Tu applichi, osservi, riferisci"]
+    C["Prima tentazione: insegnare a usare il bastone"] -->|quello è un insegnamento dell’istruttrice, con i suoi tempi| D["Seconda: inventare tecniche: niente trucchi tuoi, niente «io con un altro ragazzo facevo così»"]
+    D -->|quello che ha funzionato con un altro alunno non è un’indicazione per Sara| E["E se Sara si muove in un modo che a te sembra strano, non la correggi: lo annoti e lo fai sapere all’istruttrice"]
+    F["Terza: stabilire da solo che Sara va senza di te"] -->|lo stabilisce l’istruttrice, con i docenti e con la famiglia| G["Fine"]
+
+Blocco 22 — Autonomia non vuol dire sparire
+graph TD
+    A["Quando un percorso è acquisito, vai a prenderti un caffè? No"] -->|regola che viene prima di tutte, dal modulo M1: l’alunno che ti è affidato non si lascia mai solo| B["Le due cose stanno insieme nello sguardo: lei cammina da sola, fa lei, sceglie lei, sbaglia e ripara lei"]
+    C["Tu sei più indietro, fermo, e la vedi"] -->|lei è autonoma e tu la sorvegli, nello stesso momento| D["Fare da sola non significa essere sola"]
+    E["Quando fai il passo indietro, fallo con i piedi e non con gli occhi"] -->|resti dove puoi vederla| F["Applichi, osservi, riferisci"]
+
+Blocco 23 — Che cosa riferire: due note a confronto
+graph TD
+    A["«È ancora insicura»"] -->|insicura dove? all’andata o al ritorno? davanti a quale punto di riferimento?| B["E «insicura» è un fatto o l’impressione di chi guardava? Con questa nota l’istruttrice deve ricominciare da capo"]
+    C["«Percorso aula-bagno, tre volte questa settimana; due volte su tre ha superato la seconda porta ed è tornata indietro da sola; al ritorno si è fermata all’angolo e ha chiesto conferma»"] -->|l’istruttrice sa che il punto debole è la seconda porta, che Sara l’errore lo ripara da sé, e che il ritorno è meno sicuro all’angolo"]
+    D["Non c’è un giudizio, non c’è una spiegazione, non c’è una proposta"] -->|non scrivi «secondo me la seconda porta va tolta dalla scheda»: scrivi quello che hai visto| E["Osservi, annoti, riferisci: attraverso i docenti, o all’istruttrice stessa quando è a scuola"]
+    F["Alla fine di uno spostamento, dieci secondi e quattro cose sul diario"] -->|quale percorso, quante volte, dove si è fermata, che cosa ha fatto da sola| G["Fine"]
+
+Blocco 24 — Il mercoledì della mensa, spiegato
+graph TD
+    A["Il tratto aula-mensa, per Sara, che percorso era?"] -->|non acquisito: nessuno gliel’aveva insegnato; non in apprendimento: l’istruttrice non l’aveva ancora messo fra i suoi| B["Era un percorso nuovo: e su un percorso nuovo si offre il braccio"]
+    C["Davide, il primo giorno, ha fatto la cosa giusta"] -->|l’errore è che quel percorso è rimasto nuovo per mesi| D["Un tratto che si fa tutti i giorni non può restare per sempre nella casella del braccio: prima o poi deve passare in quella della scheda"]
+    E["E perché ci passi, qualcuno deve dirlo all’istruttrice"] -->|Davide non l’ha detto: non per pigrizia; l’ora della mensa è stretta, al braccio bastavano due minuti| F["E poi Sara arrivava sempre, serena, chiacchierando"]
+    G["Quando una cosa funziona, nessuno la guarda più"] -->|l’aiuto che funziona troppo bene diventa invisibile| H["Nessuno si lamenta, l’alunna arriva, l’orario è rispettato: e una cosa che poteva essere imparata non viene imparata"]
+    I["Ogni tanto passa in rassegna gli spostamenti che fai sempre al braccio con la stessa alunna"] -->|per ciascuno chiediti: è ancora nuovo, dopo tutto questo tempo?| J["Se la risposta è no, è il momento di parlarne con chi le insegna a muoversi"]
+
+Blocco 25 — La mensa rifatta
+graph TD
+    A["«Sono mesi che la porto io, al braccio; mercoledì è rimasta ferma e non sapeva dov’era»"] -->|«Hai fatto bene a dirmelo. Lo aggiungo: aula-mensa. La prossima volta lo provo con lei e ti lascio la scheda»| B["«E io, nei giorni in cui non ci sei?» «Tre cose: le stesse parole che trovi scritte; nessun aiuto in più; e se sbaglia, lasciala sbagliare e tornare indietro»"]
+    C["Prima cosa: vai dalla maestra con una richiesta precisa: far partire Sara due minuti prima della classe"] -->|una fila che preme alle spalle è il contrario di quello che serve per imparare| D["Con due minuti di vantaggio il corridoio è libero e nessuno ha fretta; organizzare l’uscita spetta alla maestra"]
+    E["Poi, lungo il tragitto, taci"] -->|è Sara a nominare i punti di riferimento, uno dopo l’altro, a voce alta; tu cammini accanto e ascolti| F["I primi giorni si ferma, esita, torna indietro; arrivano quando gli altri sono già seduti"]
+    G["Tu annoti e riferisci"] -->|dopo qualche settimana l’istruttrice, la maestra e il papà sono d’accordo: Sara può andare in mensa in fila con gli altri| H["Tutto è partito da un assistente che ha detto «l’ho sempre portata io», e lo ha detto alla persona giusta"]
+
+Blocco 26 — Giulia: guardare da lontano
+graph TD
+    A["Giulia si muove da sola e non vuole essere accompagnata: è una sua scelta, e va rispettata"] -->|durante gli spostamenti, allora, che cosa fai? Stai a guardare: sì, ed è un lavoro| B["Cambio dell’ora, scale: Giulia scende in mezzo alla folla con le compagne, parlando; tu sei sul pianerottolo, a distanza"]
+    C["Non scendi dietro di lei, non la chiami, non la raggiungi: guardi"] -->|sull’ultimo gradino rallenta e cerca il corrimano; entrando dall’esterno si ferma qualche secondo prima di proseguire| D["Le scrivi così come sono: dove, quando, quante volte"]
+    E["Non scrivi «non vede i gradini» e non scrivi «ha paura delle scale»: quelle sono spiegazioni, e non spettano a te"] -->|e non corri a offrirle il braccio davanti a tutte: sarebbe proprio quello che lei non vuole| F["Con chi sceglie di muoversi da sola il tuo posto è lontano e i tuoi occhi sono attenti"]
+    G["I due fatti vanno alla docente di sostegno, insieme a una terza cosa: «non vuole essere accompagnata, e io non la accompagno»"] -->|per i gradini servirebbe un bordo ben visibile per contrasto: lo segnali tu, decide la dirigente| H["Uscire dall’aula un minuto prima della folla tocca il tempo della lezione: lo decide il docente"]
+    I["In tutti e due i casi hai portato i fatti, e altri hanno deciso"] -->|nessun docente sta sul pianerottolo a ogni cambio dell’ora a guardare un ultimo gradino: quel dato lo avevi soltanto tu| J["Un bordo ben visibile serve a tutti quelli che scendono e non indica nessuno: è un aiuto che Giulia accetta, perché non la fa sembrare diversa"]
+    K["Quando un’alunna rifiuta il tuo aiuto diretto, non hai finito"] -->|cerca i fatti che permettono ad altri di cambiare l’ambiente| L["Fine"]
+
+Blocco 27 — Quiz: le voci della seconda
+graph TD
+    A["Sara impara il percorso aula-bagno con la scheda; all’angolo esita; tu le dici «quando senti le voci della seconda, gira a destra»"] -->|funziona per tre giorni; lunedì la seconda è in gita e il corridoio è silenzioso| B["Sara arriva all’angolo e non gira: tira dritto verso una parte del corridoio che non conosce"]
+    C["Prima la sicurezza: la fermi con la voce, le dici dove siete, tornate all’angolo"] -->|domande: hai fatto due errori, non uno. Quali? E che cosa fai adesso, oggi stesso e nei prossimi giorni?| D["Primo errore: le voci di una classe sono un indizio, non un punto di riferimento; ci sono quando la classe è in aula e fa lezione, non ci sono in gita, in cortile, in mensa, durante una verifica in silenzio"]
+    E["Per tre giorni è andata bene, e proprio per questo era un rischio: Sara ha smesso di cercare l’angolo, perché le voci arrivavano prima"] -->|Secondo errore: quell’aiuto l’avevi aggiunto tu alla scheda; hai messo una quarta riga senza dirlo a nessuno| F["Avevi buone ragioni, ma hai cambiato un insegnamento che non era tuo"]
+    G["Che cosa fai: uno, lo fai sapere all’istruttrice, attraverso i docenti o appena è a scuola"] -->|le dici che cosa hai aggiunto, per quanti giorni, e che cosa è successo lunedì| H["Ammetterlo costa un po’, ed è l’unica strada: lei deve sapere che cosa ha in testa Sara"]
+    I["Due: torni ai punti di riferimento della scheda; l’angolo si riconosce da sé; della seconda non dici più niente"] -->|Tre: finché non hai una nuova indicazione dell’istruttrice, su quel tratto cammini accanto a Sara, non indietro a distanza| J["Perché adesso lì c’è una confusione da sciogliere, e l’hai creata tu"]
+    K["Prudenza"] -->|l’idea che ti viene in corridoio non è vietata: va detta all’istruttrice prima di usarla, non dopo| L["Fine"]
+
+Blocco 28 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|prima di muovere un passo, chiediti che percorso è| B["Nuovo: offri il braccio e descrivi. In apprendimento: segui la scheda con le stesse parole e lasci provare. Acquisito, e lo ha detto chi ne ha il compito: un passo indietro, e la segui con lo sguardo"]
+    C["Secondo gesto"] -->|offri, non prendere| D["Se accompagni, annuncia a voce scale, porte e passaggi stretti un attimo prima; e non lasciarla nel vuoto: un punto di riferimento da toccare, dove vai e quando torni, una voce che dice sono tornata"]
+    E["Terzo gesto"] -->|dopo, annota: che cosa ha fatto da sola, dove si è fermata, quante volte| F["E fai arrivare quella nota a chi le insegna a muoversi"]
+    G["Torniamo dove siamo partiti: è di nuovo mercoledì, la fila va in mensa, tu non sei nel plesso"] -->|a metà corridoio la compagna si ferma per una scarpa; Sara si ferma anche lei, tranquilla| H["Quando il maestro Paolo le chiede dove sono, lei lo sa dire; e gli dice anche che cosa viene dopo"]
+    I["Non è cambiata Sara e non è cambiato il corridoio"] -->|è cambiato chi fa la strada| J["Adesso la strada per la mensa è sua, anche nei giorni in cui tu non ci sei"]

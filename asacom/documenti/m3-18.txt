@@ -1,0 +1,419 @@
+Blocco 1 — Atelier multimediale: definizione e rischio principale
+graph TD
+    A["Atelier multimediale"] -->|definizione| B["Laboratorio creativo: un posto dove si fa, non dove si ascolta"]
+    B -->|multimediale significa| C["Il lavoro usa più canali insieme: immagine, voce, suono, parola scritta"]
+    C -->|messi uno accanto all’altro| D["Raccontano una cosa sola"]
+    E["Che cosa si racconta"] -->|una cosa vissuta| F["Una mattina in cortile, una ricetta cucinata davvero, i rumori della propria scuola"]
+    F -->|si parte da| G["Un’esperienza che gli alunni hanno fatto, non da un argomento da svolgere"]
+    H["Prodotto"] -->|primo| I["Libro digitale: pagine con fotografie, parole e voci"]
+    H -->|secondo| J["Presentazione per la classe"]
+    H -->|terzo| K["Breve filmato"]
+    H -->|quarto| L["Racconto sonoro: soli suoni e voci, senza immagini"]
+    M["Quattro gesti dell’atelier"] -->|prima| N["Scattare"]
+    M -->|seconda| O["Registrare"]
+    M -->|terza| P["Riprendere"]
+    M -->|quarta| Q["Mettere in ordine"]
+    R["Rischio principale"] -->|il tablet, il registratore, la macchina fotografica sono gli unici strumenti che un adulto sa usare molto meglio di un bambino di sei anni| S["Per fare prima, viene naturale prenderli in mano"]
+    S -->|conseguenza| T["Il prodotto viene bene, ma il laboratorio l’ha fatto l’adulto"]
+    T -->|principio| U["Uno schermo in mano all’adulto trasforma il laboratorio in uno spettacolo, e gli alunni in pubblico"]
+    V["Frase del corso"] -->|accanto, non al posto| W["L’assistente sta di fianco all’alunno, non fa al posto suo: la sua bravura si misura da quanto l’alunno riesce a fare senza di lui"]
+    X["Laboratori come strumenti educativi"] -->|non terapie| Y["Le propone il docente, le conducono docenti, educatori ed esperti; l’assistente supporta e applica le tecniche di base"]
+
+Blocco 2 — Prima domanda e destinatario
+graph TD
+    A["Atelier multimediale"] -->|non è un’ora di informatica| B["Non si impara a usare uno strumento per usarlo"]
+    B -->|si usa per| C["Fare un lavoro che ha un destinatario: la classe accanto, le famiglie, i bambini dell’anno dopo"]
+    D["Prima domanda entrando in atelier"] -->|non| E["Che strumento usiamo?"]
+    D -->|è| F["Che cosa vogliamo raccontare, e a chi?"]
+    F -->|conseguenza| G["Lo strumento viene dopo, e spesso è l’ultima cosa da decidere"]
+    H["Un esempio minimale"] -->|un libro digitale con una fotografia, una parola scritta e una voce che la legge| I["Sono tre canali per dire la stessa cosa"]
+    I -->|conseguenza| J["Chi sta imparando a leggere riconosce dalla fotografia; chi scrive con fatica può dirla a voce; chi parla poco può scegliere l’immagine"]
+    J -->|principio| K["Ognuno trova la sua porta d’ingresso"]
+
+Blocco 3 — I quattro gesti, per funzione
+graph TD
+    A["Primo gesto: fotografare"] -->|serve a| B["Fermare un momento, un luogo, un oggetto"]
+    B -->|regola| C["Una fotografia, un’idea"]
+    C -->|se nella stessa foto ci sono troppe cose| D["Non si capisce che cosa guardare"]
+    E["Secondo gesto: registrare voci e suoni"] -->|esempi| F["Una frase letta, una domanda fatta a un adulto, il rumore della mensa"]
+    F -->|come| G["Si registra in un posto tranquillo e si riascolta subito"]
+    G -->|perchè| H["Un suono venuto male si rifà in un attimo, ma solo se te ne accorgi subito"]
+    I["Terzo gesto: riprendere brevi video"] -->|breve significa| J["Un passaggio per volta: un gesto di una ricetta, non la ricetta intera"]
+    J -->|regola| K["Si decide prima che cosa far vedere: spesso sono le mani e il piano di lavoro, non i visi"]
+    L["Quarto gesto: mettere insieme (montaggio)"] -->|cosa si fa| M["Mettere le parti in ordine, togliere quelle che non servono, aggiungere i titoli"]
+    M -->|quale gesto gli adulti si prendono più volentieri| N["Il montaggio: richiede un po’ di mestiere, ed è il momento in cui il lavoro prende forma"]
+    N -->|ma è anche il gesto in cui gli alunni imparano di più| O["Decidere che cosa viene prima, che cosa si toglie, che cosa si dice"]
+    P["Avvertenza"] -->|questi quattro gesti, con le mani sullo strumento| Q["Si provano in presenza, nelle ore di laboratorio e di tirocinio, con un formatore"]
+    Q -->|qui si impara| R["Quando servono e che cosa guardare"]
+
+Blocco 4 — Due principi e un piano B
+graph TD
+    A["Primo principio"] -->|prima l’esperienza, poi lo schermo| B["Prima si va in cortile, si cucina, si ascolta la mensa a mezzogiorno; poi si racconta"]
+    B -->|se si comincia con il tablet in mano| C["Si fotografa senza aver vissuto, e la fotografia dice poco"]
+    B -->|se invece si è vissuto| D["La fotografia diventa il ricordo di una cosa vera"]
+    E["Secondo principio"] -->|il digitale si aggiunge, non sostituisce| F["Non prende il posto del disegno, del libro di carta, della voce della docente che racconta"]
+    F -->|esempio| G["Un bambino che disegna con i pastelli fa una cosa che nessun tablet fa al posto suo, e quel disegno può entrare nel libro digitale come fotografia"]
+    H["Piano B"] -->|gli strumenti si scaricano, si bloccano, la rete non c’è| I["E succede il giorno del progetto, mai il giorno prima"]
+    I -->|cosa fare se il tablet non si accende più| J["Lo dici alla docente, e il lavoro continua su carta: i riquadri disegnati a matita, le parole scritte, la voce della docente che le legge ad alta voce"]
+    J -->|principio| K["Il lavoro su carta è già un prodotto"]
+    K -->|quando lo strumento torna a funzionare| L["Lo si fotografa e lo si registra"]
+    M["Prima di cominciare"] -->|chiedi alla docente dov’è il piano B e prepari i fogli| N["Così, davanti a un guasto, nessun bambino resta senza compito: ha sempre qualcosa da fare con le mani"]
+    O["Principio"] -->|lo schermo racconta, ma prima si vive| P["E se lo schermo si spegne, il racconto non deve fermarsi"]
+
+Blocco 5 — Perché aiuta l’inclusione: più canali
+graph TD
+    A["Perché l’atelier aiuta l’inclusione"] -->|principio| B["Lo stesso racconto si può fare per più strade"]
+    B -->|prima strada| C["Chi scrive con fatica può registrare la voce: il suo pensiero entra nel libro alla stessa ora di quello dei compagni"]
+    B -->|seconda strada| D["Chi dice poche parole può fotografare o scegliere: una fotografia scelta fra due vale una risposta"]
+    B -->|terza strada| E["Chi non vede può curare i suoni: registrare, ascoltare, scegliere il pezzo giusto e metterlo al posto giusto sono compiti veri"]
+    F["Più canali vuol dire più modi di partecipare"] -->|non vuol dire| G["Più schermo"]
+    F -->|e non vuol dire| H["Che ogni alunno ha il suo canale e basta"]
+    H -->|esempio| I["Un bambino che scrive con fatica ha comunque bisogno di imparare a scrivere, e lo farà in altri momenti con la docente"]
+    I -->|conseguenza| J["Qui ha un’occasione in più per contribuire"]
+    K["Domanda da fare prima di cominciare"] -->|non| L["Che cosa non riesce a fare?"]
+    K -->|ma| M["Che cosa gli è accessibile, e che cosa deve imparare con questo lavoro?"]
+    M -->|conseguenza| N["Il canale serve allo scopo, e lo scopo lo fissano i docenti"]
+
+Blocco 6 — Lo stile di apprendimento: luogo comune da smontare
+graph TD
+    A["“Ogni alunno ha il suo stile”"] -->|frase tipica| B["C’è chi impara guardando, chi ascoltando, chi toccando; quindi a ciascuno si dà il suo canale"]
+    B -->|suona bene| C["E qualcosa di vero c’è: ognuno ha preferenze"]
+    D["Cosa si può dire davvero"] -->|prima| E["Ognuno ha preferenze: c’è chi preferisce guardare un video e chi preferisce ascoltare una spiegazione"]
+    D -->|seconda| F["Non è dimostrato che insegnare secondo lo stile faccia imparare meglio"]
+    F -->|conseguenza| G["Non si sceglie il canale per etichetta"]
+    H["Il canale si sceglie guardando due cose"] -->|prima| I["Che cosa è accessibile a quell’alunno"]
+    H -->|seconda| J["Che cosa deve imparare"]
+    K["Esempio di etichetta che toglie una porta"] -->|“è una bambina da immagini, quindi con lei solo immagini”| L["Ma parla e ascolta, e a volte vorrà registrare la sua voce"]
+    L -->|conseguenza| M["Metterla in una casella chiusa le toglie una porta"]
+    N["Domanda giusta"] -->|prima| O["Che cosa le è accessibile?"]
+    N -->|seconda| P["Che cosa deve imparare con questo lavoro?"]
+    Q["Più schermo non vuol dire più inclusione"] -->|significa| R["Più canali accessibili e un compito vero per ciascuno"]
+    R -->|se un alunno ha lo schermo davanti ma non ha niente da fare| S["È dentro la stanza ma fuori dal lavoro"]
+
+Blocco 7 — Le cinque fasi di ogni prodotto
+graph TD
+    A["Prima fase: idea e destinatario"] -->|domanda| B["Che cosa raccontiamo, e per chi?"]
+    B -->|perchè il destinatario conta moltissimo| C["Decide che cosa si mette e che cosa si lascia fuori"]
+    D["Seconda fase: la scaletta su carta"] -->|come| E["Da tre a sei riquadri disegnati a matita, uno per pagina o per scena"]
+    E -->|in ogni riquadro| F["Il bambino disegna o scrive che cosa metterà"]
+    F -->|caratteristica| G["È il progetto del lavoro, e si fa senza schermo"]
+    H["Terza fase: la raccolta"] -->|come| I["Si fanno le fotografie, si registrano le voci e i suoni, si girano le riprese"]
+    I -->|nota| J["Si raccoglie anche qualcosa in più del necessario, perché poi si sceglie"]
+    K["Quarta fase: il montaggio"] -->|come| L["Si mettono le parti in ordine, si toglie quello che non serve, si aggiungono i titoli"]
+    M["Quinta fase: la presentazione"] -->|a chi| N["Alla classe, o a chi era il destinatario"]
+    N -->|significato| O["È il momento in cui il lavoro diventa di tutti, e in cui chi l’ha fatto sente che è servito a qualcosa"]
+    P["Domanda"] -->|se dovessi togliere una fase perché hai fretta, quale toglieresti per prima| Q["Quasi tutti tolgono la scaletta, perché sembra tempo perso"]
+    Q -->|è proprio la fase che salta nelle classi che poi si lamentano di un laboratorio confuso| R["Perché quando manca, chi ha lo strumento in mano decide da solo, e gli altri guardano"]
+
+Blocco 8 — Che cosa prepara l’assistente prima di ogni fase
+graph TD
+    A["Premessa"] -->|le prepari su indicazione del docente| B["Perché il laboratorio è suo: tu lo rendi possibile"]
+    C["Prima cosa: i riquadri vuoti"] -->|come| D["Un foglio con da tre a sei riquadri, già disegnati a matita, uno per ogni pagina o scena"]
+    D -->|regola| E["I bambini li riempiono: tu non disegni niente dentro"]
+    E -->|serve a| F["Far risparmiare mezz’ora di confusione"]
+    G["Seconda cosa: il posto tranquillo per registrare"] -->|come| H["Un angolo con meno rumore possibile, lontano dalla porta e dalla lavagna"]
+    H -->|perchè| I["La registrazione viene più pulita, e chi ha fatica nel rumore può sentire e farsi sentire"]
+    J["Terza cosa: lo strumento carico"] -->|come| K["Carico, nella sua custodia, con la memoria libera, e appoggiato sul banco prima che arrivino i bambini"]
+    K -->|perchè| L["Un tablet che si spegne a metà del montaggio rovina la mattinata di venti persone"]
+    M["Quarta cosa: i turni scritti"] -->|come| N["Un cartoncino con i compiti e i nomi a rotazione: chi fotografa, chi scrive, chi registra, chi controlla"]
+    N -->|perchè| O["Così nessuno si deve mettere d’accordo davanti a tutti, e nessuno resta senza compito"]
+    P["Che cosa hanno in comune queste quattro preparazioni"] -->|nessuna riguarda lo schermo| Q["Sono fogli, un angolo, una custodia, un cartoncino"]
+    Q -->|principio| R["Il tuo lavoro più importante avviene prima che qualcuno accenda qualcosa"]
+    S["Quando prepari"] -->|dillo al docente| T["Gli mostri il foglio con i riquadri, gli dici dove pensi di mettere il posto per registrare; se lui cambia idea, cambi anche tu"]
+
+Blocco 9 — L’errore più comune: schermo prima della scaletta
+graph TD
+    A["Errore più comune"] -->|si accende lo schermo prima della scaletta| B["Un gruppo di quattro bambini, un tablet sul banco, nessuno ha disegnato niente"]
+    B -->|conseguenza| C["Il bambino più svelto prende lo strumento e comincia: una dozzina di fotografie da tutte le parti"]
+    C -->|gli altri tre| D["Aspettano, poi uno si stufa, un altro tira la manica del primo"]
+    D -->|risultato| E["Tante fotografie e nessun libro: nessuno sa quante pagine servono, che cosa manca, chi deve fare che cosa"]
+    F["Stessa scena con la scaletta"] -->|prima, senza schermo| G["I quattro disegnano sei riquadri a matita: lo scivolo, l’altalena, il cancello, e così via"]
+    G -->|conseguenza| H["Ognuno sa che cosa manca e quanto"]
+    H -->|quando si accende lo strumento| I["Ogni fotografia ha già un posto: il bambino che ha in mano il tablet non decide più da solo, deve fotografare quello che c’è nel riquadro"]
+    J["Cosa fai tu"] -->|prima di ogni accensione| K["Chiedi dov’è la scaletta su carta"]
+    K -->|se non c’è| L["Lo dici al docente"]
+    L -->|se lui è d’accordo| M["Prepari i riquadri vuoti, e i bambini li riempiono: disegnano o scrivono loro, tu non disegni niente dentro"]
+    N["Principio"] -->|con la scaletta in mano| O["La raccolta è ordinata e il montaggio non diventa una lite"]
+    P["Domanda da ritrovare alla fine"] -->|dov’è la scaletta?| Q["Dov’è la scaletta?"]
+
+Blocco 10 — Consegna all’alunno: quattro passi
+graph TD
+    A["Primo passo"] -->|ti metti alla sua altezza| B["Di fronte, con il viso ben illuminato, e aspetti che ti guardi"]
+    B -->|perchè| C["Una consegna data a un bambino che sta guardando altrove è una consegna persa"]
+    D["Secondo passo"] -->|una frase, una cosa da fare| E["Per esempio: “Adesso tocca a te scrivere la parola altalena”"]
+    E -->|regola| F["Non tre indicazioni insieme, e intorno non ci sono altre voci"]
+    G["Terzo passo"] -->|non chiede “hai capito?”| H["Perché a questa domanda tutti rispondono di sì, anche quando non hanno capito"]
+    H -->|invece| I["Le chiedi di mostrare: “Fammi vedere che cosa farai”"]
+    I -->|se indica il riquadro giusto| J["Ha capito"]
+    J -->|se indica un altro| K["Avresti ripetuto più piano, con un esempio"]
+    L["Quarto passo"] -->|quando tocca alla registrazione| M["Si va nel posto tranquillo, e le voci si registrano una alla volta, con gli altri in silenzio"]
+    M -->|serve a| N["La registrazione, che viene pulita; e a chi nel rumore fatica"]
+    O["Cosa non fa l’assistente"] -->|non registra al posto dell’alunno| P["Non suggerisce la parola, non corregge la pronuncia (la voce e gli esercizi sono lavoro del logopedista)"]
+    Q["Ordine che conta"] -->|prima la consegna| R["Poi lo strumento, mai il contrario"]
+
+Blocco 11 — L’errore dell’adulto che prende lo strumento
+graph TD
+    A["Perché l’errore è facile"] -->|tre motivi buoni| B["Vuole che il libro venga bene, vuole rispettare i tempi della ricreazione, non vuole che il tablet cada perché è l’unico"]
+    B -->|nessuno è sciocco| C["È per questo che l’errore è così facile da fare"]
+    D["Effetto"] -->|mentre l’adulto inquadra| E["Venti bambini diventano pubblico"]
+    E -->|e l’alunno in prima fila impara una cosa sola| F["Che quello strumento è dell’adulto"]
+    G["Le quattro domande che smontano l’errore"] -->|prima| H["Chi ha scelto che cosa fotografare?"]
+    G -->|seconda| I["Chi le ha scattate?"]
+    G -->|terza| J["Che parte ha avuto l’alunno?"]
+    G -->|quarta| K["Quando leggerete il libro in classe, di chi sarà?"]
+    L["Principio"] -->|un libro bello fatto dall’adulto| M["È la fotografia di un adulto che lavora, non la storia di una classe"]
+    M -->|compito di chi sta accanto| N["Far sì che a ogni pagina qualcuno lo faccia per davvero, e che quel qualcuno sia un bambino"]
+
+Blocco 12 — La regola del banco e delle due mani
+graph TD
+    A["Regola del banco"] -->|il tablet sta appoggiato al banco| B["Oppure lo si tiene con due mani"]
+    B -->|lo usa un bambino alla volta| C["L’assistente sta un passo indietro e interviene solo se serve"]
+    D["Perché due mani"] -->|prima ragione| E["Un tablet tenuto con una mano sola, in cortile, cade"]
+    E -->|seconda ragione| F["Con due mani il bambino sente che lo strumento è suo e che deve averne cura"]
+    G["Perché il banco"] -->|significato| H["Quando serve appoggiare, si appoggia, e nessuno ha più paura di rompere qualcosa"]
+    I["Bilancio: che cosa guadagna la classe"] -->|prima| J["I bambini sono autori del libro e non pubblico"]
+    I -->|seconda| K["Ognuno ha fatto qualcosa di vero con le sue mani"]
+    I -->|terza| L["L’alunno ha scelto il suo compito e lo ha svolto"]
+    I -->|quarta| M["La sera, a casa, ogni bambino può dire: questa fotografia l’ho fatta io"]
+    N["Bilancio: che cosa perde"] -->|prima| O["Un po’ di tempo"]
+    N -->|seconda| P["Un po’ di nitidezza: le fotografie vengono storte, un dito sull’obiettivo, un’altalena tagliata a metà"]
+    Q["Quale delle due cose conta di più per un bambino di sei anni"] -->|risposta| R["Una fotografia storta fatta da loro vale più di una perfetta fatta dall’adulto: la prima è un pezzo di libro che appartiene a chi l’ha fatto"]
+    S["E poi la nitidezza si impara"] -->|come| T["Alla fotografia dopo, qualcuno dice: aspetta, ho il dito davanti"]
+    T -->|è il momento in cui l’atelier funziona| U["E tu lo permetti aspettando, con una frase sola: riprova"]
+
+Blocco 13 — Proporre un compito vero: dati, idea, decisione
+graph TD
+    A["Come si propone un compito vero"] -->|prima| B["Non dire “così è sbagliato”"]
+    B -->|invece| C["Dire: posso proporti una cosa?"]
+    C -->|seconda| D["Portare un fatto: l’alunno conosce la routine, sa fare quella cosa"]
+    D -->|terza| E["Portare un’idea concreta: con una scaletta di sei fotografie, la ripresa puntata sulle mani e sul piano di lavoro"]
+    E -->|quarta| F["Lasciare la decisione a chi è titolare dell’attività"]
+    G["Principio"] -->|con il dato osservato, con un’idea e senza prendere il posto di chi decide| H["Con il dato osservato, con un’idea e senza prendere il posto di chi decide"]
+    I["Perché un compito vero"] -->|prima ragione| J["La routine la conosce, e quando uno fa una cosa che sa fare il video viene naturale"]
+    I -->|seconda ragione| K["In un video si vede chi fa: se a fare sono i compagni, il video racconta che l’alunno guarda; se è lui, racconta che l’alunno cucina"]
+    L["Inquadratura"] -->|regola| M["Sulle mani e sul piano di lavoro: le mani che sbuciano, la frutta, la ciotola"]
+    M -->|conseguenza| N["Si vede il gesto e basta, e lo strumento non ruba la scena"]
+    O["Tecnica"] -->|ogni ripresa è breve e riguarda un solo passaggio| P["Se il passaggio viene male, si rifà quello, non tutta la ricetta"]
+    Q["Regole della cucina"] -->|le spiega il responsabile del laboratorio| R["L’assistente non le aggiunge e non le cambia"]
+
+Blocco 14 — Che cosa guarda l’assistente durante la ripresa
+graph TD
+    A["Primo rischio: i compagni che fanno al posto suo"] -->|come succede| B["Senza cattiveria: per gentilezza e per fretta prendono la frutta e finiscono loro"]
+    B -->|conseguenza| C["La ripresa registra il gesto del compagno, e il video racconta una cosa falsa"]
+    D["Cosa fare"] -->|non mettersi in mezzo e non rimproverare| E["Lo nota e lo riferisce a chi conduce, che sistema i turni al banco"]
+    E -->|principio| F["A lei spetta osservare, a chi conduce organizzare la classe"]
+    G["Secondo rischio: la lode con la voce che si usa con i bambini"] -->|perchè è sbagliata| H["Un tono da bambina è un modo di dirle che qualcosa non va, anche quando le parole sono gentili"]
+    H -->|come si fa invece| I["Se lavora bene, il lavoro si apprezza come si farebbe con qualsiasi altro studente della sua età: la frutta è tagliata bene, passiamo alla ciotola"]
+    J["Ruolo dell’assistente"] -->|prepara la scaletta con il docente di sostegno| K["Propone, osserva, riferisce"]
+    K -->|se il video viene bene| L["Il merito è dell’alunno e dei suoi compagni"]
+    L -->|conseguenza| M["Nessuno chiederà chi ha tenuto lo strumento: vedranno la preparazione e le mani dell’alunno"]
+
+Blocco 15 — Racconto sonoro: suoni, interviste, riferimenti tattili
+graph TD
+    A["Racconto sonoro"] -->|caratteristica| B["Niente immagini: solo suoni e voci"]
+    B -->|esempi di contenuto| C["I suoni dei luoghi della scuola: mensa, palestra, cortile, corridoio"]
+    C -->|e| D["Due interviste a due collaboratori scolastici"]
+    D -->|obiettivo per chi ascolta| E["Indovinare il luogo"]
+    F["Ruoli veri"] -->|primo| G["La tecnica del suono"]
+    F -->|secondo| H["L’intervistatrice"]
+    H -->|perchè sono i più importanti del racconto| I["Senza il suono non c’è il racconto"]
+    J["Regola dell’assistente accanto"] -->|sta a due passi e descrive quello che compare sullo schermo solo quando serve| K["Se l’alunno chiede dove sono i file, glielo dice; se non lo chiede, tace"]
+    L["Prima di ogni registrazione"] -->|regola per tutti, anche per gli adulti| M["Agli adulti che parlano nel racconto si chiede prima se vogliono essere registrati"]
+    M -->|se uno preferisce non esserci| N["Non c’è: la voce di una persona è sua, come lo è la sua fotografia"]
+    O["Un riferimento tattile"] -->|esempio| P["Un bollino in rilievo sul tasto di registrazione: un puntino che si sente con il polpastrello"]
+    P -->|conseguenza| Q["L’alunno trova il tasto in un attimo e sa che quel tasto serve ad avviare e a fermare"]
+    Q -->|senza il bollino| R["Avrebbe dovuto chiedere all’adulto di premere il tasto: un’intervista con un adulto che preme tasti"]
+    S["Principio"] -->|un piccolo riferimento tattile vale più di un adulto che preme il tasto| T["L’intervista è sua"]
+    U["Un passo indietro fatto bene"] -->|non sparire| V["Restare vicino senza toccare: alla fine dire soltanto “grazie, ho sentito tutto”"]
+
+Blocco 16 — Luogo comune sull’udito di chi non vede
+graph TD
+    A["“Chi è cieco ha l’udito migliore”"] -->|non è così| B["L’orecchio di chi è cieco non diventa più fine"]
+    C["Quello che succede davvero"] -->|in chi è cieco dalla prima infanzia| D["Il cervello si riorganizza, e in alcuni compiti di ascolto rende di più"]
+    D -->|precisazione| E["In alcuni, non in tutti"]
+    F["Perché ascolta bene"] -->|si è allenato| G["Ed è stato sostenuto da chi gli ha insegnato ad ascoltare"]
+    H["Principio"] -->|l’ascolto si allena e va insegnato| I["E non soltanto a un alunno: a tutta la classe"]
+    J["Prima di registrare"] -->|gioco di ascolto| K["Occhi chiusi, silenzio, e poi ciascuno dice quanti suoni diversi ha sentito"]
+    K -->|conseguenza| L["I bambini che vedono scoprono che ascoltare è un lavoro"]
+    L -->|e l’alunno cieco scopre| M["Di essere bravo in un’attività che i compagni stanno imparando adesso"]
+    M -->|non è un vantaggio che gli spetta per natura| N["È una competenza che tutta la classe costruisce"]
+
+Blocco 17 — Il montaggio: decisioni di regia e appoggi
+graph TD
+    A["Montaggio"] -->|cosa decide l’alunno| B["L’ordine dei pezzi, ascoltandoli uno per uno"]
+    B -->|esempio| C["Prima il luogo rumoroso, poi la palestra, poi il cortile, per ultimo il luogo più silenzioso: il racconto parte dal rumore e finisce nel silenzio"]
+    C -->|significato| D["Una scelta sua, di regia"]
+    E["Come lo sostiene l’assistente"] -->|prima condizione| F["Gli descrive ciò che compare sullo schermo solo quando serve, per esempio se un file ha preso un nome strano"]
+    E -->|seconda condizione| G["Non sposta niente al posto suo"]
+    G -->|esempio| H["Se due pezzi sono quasi uguali, l’alunno li riascolta e sceglie"]
+    I["Principio"] -->|restare vicino senza toccare| J["Restare vicino senza toccare"]
+
+Blocco 18 — I compiti in un prodotto di classe
+graph TD
+    A["Compiti possibili"] -->|primo| B["Il regista: decide che cosa si racconta in ogni pagina"]
+    A -->|secondo| C["Il fotografo: inquadra e scatta"]
+    A -->|terzo| D["La voce: legge o racconta"]
+    A -->|quarto| E["Il tecnico del suono: avvia, ferma e riascolta"]
+    A -->|quinto| F["Chi scrive i titoli"]
+    A -->|sesto| G["Il custode dello strumento"]
+    A -->|settimo| H["Chi tiene il tempo con la clessidra"]
+    I["Sette compiti, e tutti veri"] -->|a rotazione| J["Così nessuno resta sempre alla stessa cosa e tutti provano la parte più bella"]
+    K["Chi assegna i compiti"] -->|il docente| L["L’assistente non assegna niente"]
+    M["Cosa fa l’assistente"] -->|guarda il gruppo e l’alunno| N["Si chiede che cosa gli è accessibile e che cosa sa già fare"]
+    N -->|poi| O["Fa una proposta al docente"]
+    O -->|se il docente dice di no| P["Si cambia strada, senza risentimento"]
+    Q["Accessibilità"] -->|non si risolve togliendo compiti a una persona| R["Si risolve cercando il compito che usa quello che ha"]
+    R -->|esempio| S["Il regista decide, non preme; chi tiene il tempo può avere la clessidra davanti a sé"]
+    T["Quando serve un aiuto"] -->|pensato fin dall’inizio per essere tolto| U["Un supporto sul banco oggi, e fra qualche settimana nessun supporto"]
+
+Blocco 19 — Compito vero e compito finto
+graph TD
+    A["Prova semplice per riconoscere un compito vero"] -->|domanda| B["Se l’alunno non facesse quel compito, il prodotto cambierebbe?"]
+    B -->|se la risposta è no| C["Il compito è finto"]
+    D["Esempi di compiti finti"] -->|primo| E["“Tu tieni il cavo”: il cavo sta fermo anche senza di lui"]
+    E -->|secondo| F["“Tu guardi come fanno gli altri”: non è un compito, è la panchina"]
+    F -->|terzo| G["“Premi quando te lo dico io”: l’alunno ha un dito, ma la decisione è di un altro"]
+    H["Sono tutte frasi gentili, dette senza intenzione di far male"] -->|e tutte tolgono qualcosa| I["E tutte tolgono qualcosa"]
+    J["Esempi di compiti veri"] -->|primo| K["Il tecnico del suono avvia e ferma la registrazione: se non lo fa, la registrazione non c’è"]
+    J -->|secondo| L["Il fotografo di una pagina sceglie che cosa fotografare: se non lo fa, la pagina resta vuota"]
+    M["Chi decide quando avviare e quando fermare"] -->|ha in mano il ritmo del lavoro| N["Ha in mano il ritmo del lavoro"]
+    O["Differenza"] -->|nel compito vero c’è una scelta che è dell’alunno| P["Nel compito vero c’è una scelta che è dell’alunno"]
+    Q["Cosa fai tu"] -->|guardi che cosa l’alunno sa già fare e ti chiedi in quale compito servirebbe| R["Poi lo proponi al docente, con le parole di quello che hai osservato"]
+    R -->|e aggiungi quale aiuto serve| S["Pensato per essere tolto: un bollino in rilievo, una clessidra, un cartoncino con i turni"]
+    T["Non porti una soluzione già decisa"] -->|porti un’osservazione e un’idea| U["La scelta è del docente, e se preferisce un altro compito lo accetti"]
+
+Blocco 20 — Regole dello schermo
+graph TD
+    A["Lo schermo in atelier"] -->|è uno strumento per fare| B["Non è un premio e non è un passatempo"]
+    B -->|le regole le decide il docente| C["Valgono per tutti e si dicono in positivo"]
+    D["Prima regola: un compito chiaro per ogni accensione"] -->|significato| E["Prima di accendere, ogni bambino sa che cosa deve fare con lo strumento: fotografare il cancello, riascoltare la propria frase"]
+    E -->|se il compito non c’è| F["Lo strumento resta spento"]
+    G["Seconda regola: turni visibili"] -->|come| H["Con una clessidra o un orologio a tempo che si vede"]
+    H -->|conseguenza| I["Nessuno deve chiedere quanto manca, e nessuno può dire che tocca sempre agli stessi"]
+    J["Terza regola: schermo giù quando qualcuno parla"] -->|come| K["Se la docente spiega, o un compagno racconta, lo strumento si appoggia sul banco con lo schermo rivolto in basso"]
+    L["Quarta regola: a fine fase si salva e si spegne"] -->|significato| M["Lo schermo spento fra una fase e l’altra è il segnale che si può parlare, muoversi, disegnare"]
+    N["Domanda: quanti minuti può durare ogni accensione"] -->|non c’è un numero nel corso| O["La regola è: tempi brevi, decisi dal docente"]
+    O -->|se qualcuno ti cita una cifra| P["La chiedi al docente e applichi quella"]
+    Q["Compito dell’assistente"] -->|far rispettare ciò che è stato deciso| R["E riferire ciò che osservi: per esempio, dopo la raccolta tre bambini si agitano"]
+    R -->|lo dici al docente| S["Che decide se anticipare la pausa"]
+    T["La pausa"] -->|si fa senza schermo| U["Si fa senza schermo"]
+
+Blocco 21 — Strumento di classe e dispositivo personale
+graph TD
+    A["Strumento di classe"] -->|definizione| B["Quello della scuola: il tablet, il registratore"]
+    B -->|caratteristiche| C["È di tutti, si usa a turno, con un compito, e si spegne quando la fase finisce"]
+    C -->|valgono su di lui| D["Le regole dello schermo"]
+    E["Dispositivo personale"] -->|definizione| F["Quello che un alunno usa come ausilio: per comunicare, per leggere, per scrivere, per muoversi nel suo mondo"]
+    F -->|esempi| G["Un computer con la sintesi vocale; altri strumenti scelti per lui"]
+    G -->|caratteristiche| H["Non è un gioco: non si presta ai compagni, non si dà per premiare e non si toglie per punire"]
+    H -->|principio| I["Se un alunno ne ha bisogno per partecipare, è come un paio di occhiali: nessuno li tiene in classe a turno"]
+    J["Caso: un compagno chiede di usarlo per registrare una voce"] -->|risposta| K["Con gentilezza: è il suo strumento e non si presta"]
+    K -->|e si propone al compagno| L["Il tablet della scuola, con il suo turno"]
+    L -->|perchè| M["Uno strumento personale può scaricarsi, o avere le impostazioni cambiate, e il bambino resta senza il suo mezzo per comunicare"]
+    N["Chi sceglie e regola gli strumenti personali e gli ausili"] -->|gli specialisti, con l’équipe| O["L’assistente li rispetta e li fa rispettare"]
+    O -->|se vede un problema| P["Lo riferisce"]
+
+Blocco 22 — Schermo come premio o come calmante: errore
+graph TD
+    A["Scena tipica"] -->|un alunno agitato, gira per la classe, si alza, parla ad alta voce| B["L’assistente gli mette in mano il tablet, così sta buono mentre gli altri lavorano"]
+    B -->|oppure la versione dolce| C["“Se fai il bravo, il tablet te lo do alla fine”"]
+    D["Che cosa non va: tre cose"] -->|prima| E["Lo schermo diventa un modo per tenerlo buono: non è il suo scopo, e per quell’alunno può diventare l’unico modo di stare in classe"]
+    D -->|seconda| F["Il bambino ha capito che per avere lo strumento deve agitarsi: domani si agiterà prima"]
+    D -->|terza| G["Il tablet è stato dato senza compito: lo strumento di classe si accende per fare, e lui non ha niente da fare"]
+    G -->|conseguenza| H["Resta dentro la stanza e fuori dal lavoro"]
+    I["Cosa più sottile"] -->|usare lo schermo come rinforzo per un singolo alunno è una scelta educativa| J["Non è un gesto neutro: la prende l’équipe, e sta scritta nel PEI, con il quando, il come e lo scopo"]
+    J -->|conseguenza| K["Non la inventa l’assistente a metà mattina perché le sembra una buona idea"]
+    L["Principio"] -->|anche quando ti sembra la cosa più ovvia| M["Un aiuto che coinvolge lo schermo per un singolo alunno si porta prima al docente"]
+
+Blocco 23 — La scena rifatta: tre mosse
+graph TD
+    A["Prima mossa"] -->|gli dà un compito dentro il prodotto| B["Un compito piccolo e vero: scegliere fra due fotografie quale mettere nella pagina del cancello; oppure premere lui il tasto di registrazione quando un compagno legge la sua frase"]
+    B -->|conseguenza| C["Il bambino ha una cosa da fare, e quello che fa si vede nel libro"]
+    D["Seconda mossa"] -->|se il bambino ha bisogno di fermarsi| E["La pausa si fa senza schermo: un giro in corridoio con l’assistente, un foglio su cui disegnare, un bicchiere d’acqua"]
+    E -->|principio| F["Lo schermo resta quello che deve essere, uno strumento da usare per fare: non diventa il posto dove si va a stare tranquilli"]
+    G["Terza mossa"] -->|riferisce al docente che cosa ha visto| H["Non un giudizio: un fatto. Per esempio: dopo la fase di raccolta, quando è finito il suo turno, ha cominciato ad alzarsi; quando ha avuto il compito di premere il tasto, è rimasto seduto fino alla fine"]
+    H -->|perchè è la mossa che dà valore alle altre| I["Un’osservazione precisa vale più di dieci impressioni"]
+    J["Cosa fa il docente con l’osservazione"] -->|la porta all’équipe| K["Che, se lo ritiene utile, decide se serve una misura, magari proprio quella dello schermo come rinforzo, e la scrive nel piano"]
+    K -->|se la scrive| L["Tu la applichi come è scritta"]
+    K -->|se non la scrive| M["Tu non la fai"]
+    N["Annota nel diario di bordo"] -->|data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi| O["Fatti, non giudizi"]
+
+Blocco 24 — Cura dello strumento: prima e dopo
+graph TD
+    A["Prima"] -->|primo controllo| B["Lo strumento è carico: un tablet scarico a metà mattina vuol dire un laboratorio che si ferma"]
+    A -->|secondo controllo| C["È nella sua custodia: la custodia è la differenza fra una caduta che passa e una che rompe"]
+    A -->|terzo controllo| D["Ha spazio libero in memoria: se la memoria è piena la fotografia non si salva, e il bambino che l’ha inquadrata con tanta cura si ritrova senza"]
+    E["Sono tre controlli che si fanno in un attimo, e che nessuno vede quando vanno bene"] -->|Sono tre controlli che si fanno in un attimo, e che nessuno vede quando vanno bene| F["Sono tre controlli che si fanno in un attimo, e che nessuno vede quando vanno bene"]
+    G["Dopo"] -->|prima| H["I file, cioè fotografie, registrazioni, riprese, hanno un nome chiaro"]
+    H -->|caratteristiche del nome| I["Un nome che tutti capiscono e che dice che cosa c’è dentro: per esempio il luogo e il compito, e non una serie di cifre che nessuno saprà più interpretare fra un mese"]
+    G -->|seconda| J["Restano in un posto solo: sullo strumento oppure nello spazio della scuola; quale dei due lo dice la scuola"]
+    G -->|terza| K["Quando si finisce: si salva, si spegne, si ripone"]
+    K -->|chi lo fa| L["Il bambino che ha il compito di custode dello strumento, con l’assistente accanto"]
+    L -->|conseguenza| M["Custodire lo strumento diventa una parte del lavoro, non una noia da lasciare agli adulti"]
+    N["Domanda da farsi alla fine della mattina"] -->|dove sono finite le fotografie e le registrazioni?| O["Se non lo sai, il lavoro non è chiuso"]
+    O -->|perchè| P["Ti risparmia le ricerche affannose del giorno dopo, quando il docente chiede proprio quella fotografia che aveva visto ieri"]
+
+Blocco 25 — Tre regole per quello che resta dopo il lavoro
+graph TD
+    A["Prima regola: nomi chiari, un posto solo"] -->|nota| B["È la regola più facile da dimenticare"]
+    C["Seconda regola: i guasti"] -->|esempi| D["Il tablet si blocca, l’audio non si sente, la memoria è piena"]
+    D -->|cosa fai| E["Lo dici al docente: che cosa è successo, a che punto del lavoro"]
+    E -->|cosa non fare| F["Non installi programmi, non cambi impostazioni di tua iniziativa, non ti metti a cercare la soluzione sul telefono come faresti con il tuo"]
+    F -->|perchè| G["Lo strumento è della scuola, e chi lo gestisce sa che cosa c’è dentro e che cosa non va toccato"]
+    G -->|mentre si aspetta| H["Scatta il piano B su carta, che hai già preparato"]
+    I["Terza regola"] -->|fotografie, video e voci degli alunni si fanno con lo strumento della scuola| J["Mai con il telefono personale"]
+    J -->|uso| K["Che uso farne lo decide la scuola con le famiglie"]
+    L["Caso: il telefono è in tasca, il tablet è scarico, e il momento è bellissimo"] -->|cosa fa l’assistente| M["Non scatta"]
+    M -->|invece| N["Quel momento lo racconta a parole alla docente, lo scrive nel diario di bordo, e domani, con lo strumento carico, lo si rifà"]
+    N -->|sembra uno spreco| O["Ma una fotografia scattata con il telefono personale è una fotografia che non dovrebbe esistere, e non si può cancellare con una promessa"]
+    P["Principio"] -->|la regola è semplice proprio per questo| Q["Vale anche quando ti costa"]
+
+Blocco 26 — Chi decide che cosa
+graph TD
+    A["Che cosa si racconta, con quale prodotto e come lo si valuta"] -->|lo decide| B["Il docente: il docente di classe, il docente di laboratorio"]
+    B -->|l’assistente non decide| C["Se il docente vuole un libro digitale invece di un racconto sonoro, è una decisione sua e tu la sostieni"]
+    D["Voti e giudizi sul lavoro dei bambini"] -->|non li dà l’assistente| E["Né a loro né alle famiglie"]
+    F["Quali programmi e quali dispositivi usa la classe"] -->|lo decide| G["La scuola"]
+    G -->|conseguenza| H["Tu non installi niente, non scegli niente"]
+    H -->|se pensi che uno strumento non vada bene| I["Lo dici al docente"]
+    J["Strumenti personali e ausili di un alunno"] -->|li scelgono| K["Gli specialisti, con l’équipe"]
+    L["Che uso fare di fotografie, video e voci"] -->|lo decide| M["La scuola, con le famiglie"]
+    N["Cosa fa l’assistente"] -->|prima| O["Prepara: il foglio, il posto, lo strumento carico, i turni"]
+    N -->|seconda| P["Sostiene l’alunno nel suo compito"]
+    N -->|terza| Q["Fa un passo indietro"]
+    N -->|quarta| R["Osserva e riferisce"]
+    S["Cosa non fa l’assistente"] -->|prima| T["Non insegna informatica al posto del docente"]
+    S -->|seconda| U["Non è il fotografo della classe e non è il tecnico"]
+    U -->|principio| V["Quello che sai fare con lo strumento serve per metterlo nelle mani degli alunni, non per tenerlo nelle tue"]
+    W["Caso: un genitore chiede le fotografie del libro"] -->|risposta| X["Che con le famiglie parla il docente, e che riferirai a lui la richiesta"]
+    X -->|principio| Y["Tu non prometti e non rifiuti"]
+    Y -->|frase del corso| Z["Accanto, non al posto"]
+
+Blocco 27 — Osservare, annotare, riferire: come si scrivono i fatti
+graph TD
+    A["Cosa osservare"] -->|prima| B["Chi ha fatto che cosa, e con quanto aiuto"]
+    B -->|non basta scrivere| C["“Ha partecipato”"]
+    C -->|si scrive quello che è successo| D["Esempi: ha scelto di registrare la parola; dopo la consegna ha mostrato il riquadro giusto senza nessun aiuto; ha avviato e fermato la registrazione da solo, trovando il bollino; ha chiesto aiuto una volta, per un file con un nome strano; ha mostrato i sei passaggi della ricetta, e a un certo punto un compagno ha preso la frutta al posto suo"]
+    D -->|caratteristica| E["Tre scene, tre frasi precise, senza aggettivi"]
+    F["Dove si annota"] -->|nel diario di bordo| G["Data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi"]
+    G -->|principio| H["Fatti, non giudizi"]
+    H -->|se un’osservazione ti viene da dentro| I["La scrivi come impressione, e distingui il fatto che l’ha prodotta"]
+    J["A chi si riferisce"] -->|prima| K["I guasti e le difficoltà dell’attività al docente, subito"]
+    J -->|seconda| L["Le difficoltà del servizio, per esempio gli orari o una classe in cui non riesci a lavorare, alla coordinatrice della cooperativa"]
+    M["Perché si fa tutto questo"] -->|gli obiettivi li decide il gruppo di lavoro| N["E tu porti quello che hai osservato"]
+    N -->|un’osservazione precisa, scritta il giorno stesso| O["Può cambiare il compito di un alunno nella settimana dopo, e togliere un aiuto che non serve più"]
+    O -->|principio| P["È così che un aiuto si toglie davvero: guardando bene"]
+
+Blocco 28 — Tre gesti finali
+graph TD
+    A["Primo gesto"] -->|prima dello schermo, chiedi dov’è la scaletta su carta| B["Se c’è, bene"]
+    B -->|se non c’è| C["Lo dici al docente e prepari i riquadri vuoti"]
+    A -->|secondo gesto| D["Guarda chi ha in mano lo strumento"]
+    D -->|se sei tu| E["Passalo: appoggiato al banco o con due mani, un bambino per volta, e tu un passo indietro"]
+    A -->|terzo gesto| F["Alla fine chiediti dove sono finite le fotografie e le registrazioni"]
+    F -->|con un nome chiaro| G["Sullo strumento o nello spazio della scuola"]
+    G -->|e un guasto, se c’è stato| H["Già detto al docente"]
+    I["Ancora una cosa, che non richiede nessuno strumento"] -->|nel diario di bordo scrivi| J["Chi ha fatto che cosa e con quanto aiuto"]
+    J -->|con queste righe| K["Il gruppo di lavoro decide che cosa fare dopo"]
+    L["Principio finale"] -->|accanto, non al posto| M["E un passo indietro appena puoi"]
+    M -->|conseguenza| N["Se riesci a fare questo, il prossimo libro sarà ancora più storto, e ancora più loro"]

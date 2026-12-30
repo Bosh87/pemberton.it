@@ -1,0 +1,243 @@
+Blocco 1 — La scena: il sole sul banco
+graph TD
+    A["Giulia, ipovedente, scheda su foglio bianco lucido, sole dritto sul banco"] -->|si china fino a sfiorare la carta, muove la testa, posa la penna: «mi fa male la testa»| B["Nessuno strumento è rotto: scheda, professoressa, banco e Giulia sono gli stessi. È cambiata una cosa sola: la luce"]
+    B -->|domanda che apre l’incontro| C["Tu sei al posto di Davide: che cosa cambieresti per primo?"]
+    C -->|tieni la risposta, la mettiamo alla prova due volte| D["Fatta male e fatta bene"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere la luce che aiuta e quella che abbaglia: da dove arriva, dove cade, che cosa fa brillare"]
+    A -->|secondo| C["Applicare tre leve — luce, contrasto, dimensione — a un foglio, un banco, un oggetto: una alla volta"]
+    A -->|terzo| D["Preparare leggio, lampada e foglio secondo le indicazioni, controllando riflessi e posizione"]
+    A -->|quarto| E["Osservare i segnali di fatica visiva e l’effetto di ogni cambiamento, e scriverli senza interpretarli"]
+    A -->|quinto| F["Riferire che cosa ha funzionato; le decisioni su posto, strumenti e materiali restano ai docenti e allo specialista"]
+
+Blocco 3 — Tre ricordi da cui parte tutto
+graph TD
+    A["Telefono in pieno sole"] -->|giri le spalle, fai ombra, inclini lo schermo| B["Troppa luce nel posto sbagliato"]
+    C["Menù in pizzeria, luci basse, grigio su crema"] -->|avvicini il foglio, accendi la torcia| D["Poco stacco fra parole e fondo"]
+    E["Modulo d’ufficio con righe fitte"] -->|perdi il segno ogni due parole| F["Lettere piccole e strette"]
+    F -->|in tutti e tre i casi i tuoi occhi erano quelli di sempre: era l’ambiente| G["Tu risolvi per pochi secondi e te ne dimentichi; per un’alunna che vede poco la fatica dura tutte le ore"]
+    G -->|e spesso non lo chiede, per non farsi notare| H["Non si descrive una disabilità senza descrivere l’ambiente (modulo M1)"]
+
+Blocco 4 — Facilitatore
+graph TD
+    A["Parola dai documenti: facilitatore (ICF)"] -->|fattore ambientale che migliora il funzionamento| B["Barriera: fattore che lo ostacola"]
+    B -->|la stessa finestra| C["Prima ora: buona luce di lato → facilitatore; terza ora, sole sul foglio lucido → barriera"]
+    C -->|non è cambiata la finestra, è cambiato l’effetto| D["Un facilitatore non si riconosce dal nome, ma da quello che fa: lo vedi guardando l’alunna mentre lavora"]
+    E["Anche tu sei un fattore ambientale"] -->|abbassare una tenda è facilitare| F["Dire ad alta voce davanti alla classe «a lei serve il foglio speciale» è una barriera, anche se il foglio è perfetto"]
+    G["Facilitatore non vuol dire ingranditore"] -->|l’ingranditore è uno strumento; il facilitatore è qualunque cosa faccia lavorare meglio la vista che c’è| H["Non cura la vista: decide se quella vista riesce a lavorare"]
+    H -->|domanda nuova davanti a un banco| I["Non «che cosa manca a Giulia», ma «che cosa, intorno a lei, la aiuta e che cosa la ostacola»"]
+
+Blocco 5 — Tre leve e due aiuti
+graph TD
+    A["Leva 1: luce"] -->|cade sul compito o negli occhi?| B["Leva 2: contrasto — la figura si stacca dal fondo?"]
+    B -->|leva 3: dimensione| C["Quello che deve leggere è abbastanza grande per lei?"]
+    C -->|aiuto 1: distanza| D["Può avvicinarsi quanto le serve?"]
+    D -->|aiuto 2: ordine| E["Poche cose per volta, o un mucchio in cui cercare?"]
+    F["Prova in dieci secondi sul foglio lucido"] -->|luce sbagliata (rimbalza negli occhi); contrasto c’è ma il riflesso lo cancella; dimensione uguale a ieri| G["Distanza: si avvicina, ma il riflesso la segue; ordine: nessun problema"]
+    H["Limite da dire subito"] -->|ogni ipovisione è diversa: c’è chi con la luce forte sta peggio e chi senza non legge| I["Quale sia la situazione di Giulia lo dicono documenti e specialisti, non tu"]
+    I -->|regola pratica| J["Ciò che aiuta Giulia può disturbare un altro alunno: nessuna misura valida per tutti"]
+    J -->|metodo dell’incontro| K["Prova e osserva: cambi una cosa, guardi che cosa fa, annoti, riferisci"]
+    K -->|filastrocca da tenere| L["Luce, contrasto, dimensione, distanza, ordine"]
+
+Blocco 6 — La luce: la regola
+graph TD
+    A["La luce deve cadere sul compito, non negli occhi"] -->|primo passo: luce naturale| B["Finestra di lato lavora bene; davanti abbaglia; alle spalle l’alunna fa ombra sul proprio foglio"]
+    C["Secondo: lampada orientabile"] -->|la luce va portata sul foglio, non in faccia| D["Dettaglio che si scopre provando: la mano che scrive non deve fare ombra sulla riga"]
+    E["Terzo: luce uniforme"] -->|un foglio a giorno in un’aula in penombra costringe lo sguardo a passare di continuo dal chiaro allo scuro| F["Meglio luce diffusa in tutta l’aula, con la lampada come aggiunta"]
+    G["Quarto: la prova è l’alunna"] -->|indicazione scritta per Giulia: buona luce senza riflessi| H["Buona, non massima: nessuna quantità né tipo di lampadina spetta a te"]
+    H -->|a te spetta guardare| I["Dove cade la luce, dove cade l’ombra, che cosa fa Giulia"]
+
+Blocco 7 — «Più luce, così vedi meglio»
+graph TD
+    A["Racconto di Davide: alza tutte le tende e accende tutte le luci"] -->|l’alunna chiude gli occhi, si fa visiera con la mano, gira la testa verso il muro| B["Più luce data negli occhi, non sul compito"]
+    C["Due cose da portare via"] -->|troppa luce non è più luce: chi è abbagliato vede meno| D["Ci sono persone a cui la luce forte fa male e persone a cui ne serve molta: non si indovina guardando"]
+    E["Diffida della frase «più luce, così vedi meglio»"] -->|detta con affetto, quasi sempre sbagliata| F["La domanda giusta è un’altra: dove sta cadendo, questa luce?"]
+
+Blocco 8 — Abbagliamento, riflesso, sei sorgenti
+graph TD
+    A["Abbagliamento"] -->|luce forte che arriva dritta negli occhi| B["Riflesso: luce che rimbalza su una superficie liscia e arriva da lì"]
+    C["Sei sorgenti in un’aula normale"] -->|finestra di fronte agli occhi| D["Sole sul banco"]
+    D -->|lavagna lucida vista di sbieco| E["Schermo che riflette la finestra"]
+    E -->|foglio plastificato, buste trasparenti| F["Banco chiaro e lucido, che rimanda la luce da sotto"]
+    G["Chi vede bene sposta appena la testa e il riflesso sparisce"] -->|chi vede poco ha meno modi di scansarlo| H["Tocca a te andarli a cercare"]
+    H -->|impara a dire la cosa precisa| I["Non «in quell’aula c’è brutta luce», ma «alla terza ora la lavagna, dal posto di Giulia, riflette la finestra»"]
+
+Blocco 9 — Cinque rimedi, uno alla volta
+graph TD
+    A["Sole o finestra sul banco"] -->|si abbassa quella tenda, di quella finestra, non tutte| B["Lavagna di sbieco: si gira di poco il banco, restando allo stesso posto e d’accordo con il docente"]
+    B -->|cambiare posto è un’altra cosa: la scelgono i docenti| C["Foglio che riflette: si inclina, sollevando appena il bordo lontano"]
+    C -->|scheda lucida| D["Si sostituisce con una copia su carta opaca"]
+    D -->|banco chiaro e lucido| E["Sotto il foglio un cartoncino scuro e opaco: spegne il riflesso e disegna intorno al foglio un bordo netto"]
+    F["Perché uno alla volta"] -->|se cambi quattro cose insieme e va meglio, non sai che cosa ha funzionato| G["E domani dovrai rifare tutte e quattro"]
+    G -->|con un rimedio per volta, in poche mattine sai che cosa serve e che cosa no| H["E puoi dirlo ai docenti con una frase sola"]
+    I["In borsa, cosa costa pochissimo"] -->|qualche foglio di carta opaca e un cartoncino scuro| J["Fine"]
+
+Blocco 10 — Il trucco della sedia e il limite
+graph TD
+    A["Aula vuota: ti siedi al posto dell’alunna, proprio sulla sua sedia, alla sua altezza"] -->|ti chini verso il foglio come si china lei e guardi| B["Che cosa brilla? Da dove arriva la luce più forte?"]
+    C["Da lì vedi cose che in piedi non esistono"] -->|la striscia bianca sulla lavagna, il riflesso della finestra, la lampada specchiata nella busta trasparente| D["Dove finisce il trucco: tu non vedi come vede Giulia"]
+    D -->|sederti al suo posto ti mostra la luce, non la sua vista| E["Trovi i riflessi: che cosa fanno a lei lo dice solo lei, con le parole e il comportamento"]
+    F["Il momento in cui la luce cambia di colpo: il rientro dal cortile"] -->|per tutti, per qualche istante, sembra di entrare al buio| G["Per chi vede poco quel passaggio può richiedere più tempo"]
+    G -->|gesto giusto: fermarsi qualche momento sulla soglia e aspettare| H["Non si tira l’alunna per un braccio perché la classe è già avanti"]
+    H -->|due abitudini| I["Una sedia, la sua, almeno una volta per ogni aula in cui lavori; e una soglia, dove il tempo lo dà l’alunna"]
+
+Blocco 11 — La scena rifatta: fatto male e fatto bene
+graph TD
+    A["Fatto male: «più luce, così vedi meglio», alza tutte le tende e accende tutte le luci"] -->|il sole entra da tutte le finestre, il foglio lucido abbaglia ancora di più; Giulia chiude gli occhi; mezza classe si gira| B["Tre errori: ha scambiato la quantità con la direzione"]
+    B -->|secondo| C["Ha cambiato molte cose insieme: non può sapere che cosa ha peggiorato"]
+    C -->|terzo, il più silenzioso| D["Non ha chiesto niente a Giulia e ha attirato su di lei gli sguardi dei compagni"]
+    E["Fatto bene: abbassa una tenda sola"] -->|il sole sparisce dal banco| F["Torna a sedersi e chiede a bassa voce: «com’è adesso?»; poi tace e aspetta"]
+    F -->|Giulia dice che va meglio, ma il foglio luccica ancora| G["Ha saputo due cose che da solo non poteva vedere: la tenda è servita, e non è bastata"]
+    G -->|solo adesso la seconda cosa: la copia su carta opaca, preparata il giorno prima con la docente| H["Chiede di nuovo com’è; Giulia non risponde nemmeno: ha già ripreso la penna"]
+    H -->|quarto passo: non torna alle sue cose, guarda quanto è vicina al foglio, conta le righe lette di seguito| I["Nessun compagno si è girato; sa con precisione che cosa ha funzionato: prima la tenda, poi la carta"]
+    I -->|risposta alla domanda di apertura| J["Cambi la cosa più piccola che toglie la luce dagli occhi, e subito dopo fai una domanda"]
+
+Blocco 12 — La riga che trasforma il gesto in informazione
+graph TD
+    A["«Ore 11:30, sole sul banco: con la tenda abbassata e la carta opaca legge dieci righe di seguito»"] -->|c’è l’ora, la condizione, le due cose cambiate, il fatto osservato| B["Non c’è «oggi vedeva male»: nessun giudizio, nessuna spiegazione"]
+    C["Nel cambio d’ora, alla docente di sostegno"] -->|legge la riga e aggiunge: «Quindi a quell’ora quel banco prende il sole»| D["«Succede tutti i giorni?» «L’ho visto oggi; nei prossimi giorni guardo di nuovo e te lo scrivo»"]
+    D -->|«Se si ripete, ne parlo con i colleghi e vediamo se spostare il banco»| E["Spostare il banco riguarda classe, lavagna, compagni: la scelta è dei docenti"]
+    E -->|tre tempi, sempre gli stessi| F["Cambi una cosa, scrivi che cosa hai visto, lo dici a chi decide"]
+
+Blocco 13 — Contrasto: figura e fondo
+graph TD
+    A["Contrasto"] -->|quanto la figura (lettera, numero, linea, oggetto) si stacca dal fondo (carta, lavagna, banco)| B["Più sono diversi, meno fatica costa trovare la figura"]
+    C["Buoni esempi"] -->|nero su bianco opaco (sul bianco lucido torna il riflesso)| D["Nero su giallo chiaro; e contrasto invertito, scritta chiara su fondo scuro"]
+    D -->|quale vada meglio lo dicono le indicazioni; se non ci sono, si chiede| E["A te resta accorgerti di quando il contrasto, che sulla carta doveva esserci, in classe non c’è"]
+    E -->|guarda ogni foglio a braccio teso, per un attimo, prima di darlo a Giulia| F["Se da lì la scritta ti sembra pallida, per lei è già un problema"]
+
+Blocco 14 — Dove si perde il contrasto
+graph TD
+    A["Matita chiara su quadretti grigi"] -->|si prova un pennarello nero a punta media| B["Fotocopia sbiadita, copia di una copia: si chiede una stampa nuova dal file"]
+    C["Testo scritto sopra un’immagine"] -->|il testo va su fondo unito, l’immagine a parte| D["Pennarello giallo o verde chiaro sulla lavagna bianca: dal banco sparisce"]
+    E["Gesso consumato su lavagna non pulita"] -->|lavagna cancellata bene e gesso nuovo| F["Una riguarda te: la matita sul banco; e i quaderni con righe marcate si suggeriscono alla docente di sostegno"]
+    G["Le altre quattro riguardano i docenti"] -->|non correggi nessuno: riferisci alla docente di sostegno che cosa hai visto dal posto di Giulia| H["Domanda da allenare: questa figura, da questo fondo, si stacca?"]
+
+Blocco 15 — Mai un’informazione nel solo colore
+graph TD
+    A["«Cerchia in rosso i verbi, in verde i nomi»"] -->|l’informazione sta tutta nel colore| B["Se rosso e verde non si distinguono, la pagina corretta per lei è piena di cerchi uguali"]
+    C["Non è dire che Giulia confonde i colori"] -->|un’informazione affidata al solo colore è fragile per molti: basta una fotocopia in bianco e nero| D["Regola: mai un’informazione nel solo colore"]
+    E["Tre modi di affiancare un secondo segnale"] -->|una forma: cerchio per i verbi, riquadro per i nomi| F["Un tratteggio: linea continua sotto i verbi, tratteggiata sotto i nomi"]
+    F -->|un’etichetta: una lettera o una parola accanto al segno| G["Vale per la grammatica, la cartina con le regioni, il grafico con due linee"]
+    G -->|la consegna è del docente: tu proponi la forma o l’etichetta sulla copia di Giulia| H["Spesso il docente la adotta per tutti, perché aiuta anche gli altri"]
+
+Blocco 16 — Il contrasto sugli oggetti
+graph TD
+    A["Squadra trasparente su foglio bianco: quasi non si vede; i segmenti escono sbagliati; Giulia dice «non la so usare»"] -->|Davide non tira a indovinare: prova un righello opaco e scuro, con tacche chiare| B["Stessa consegna, stessa misura: la misura è giusta, e stavolta senza cercare Davide con lo sguardo"]
+    B -->|Giulia stava per convincersi di una cosa falsa: «non sono capace»| C["Davide scrive e riferisce: con la squadra trasparente sbagliato, con il righello scuro giusto; la conclusione la tira la professoressa"]
+    D["Quattro oggetti che spariscono sul fondo"] -->|colla bianca su banco chiaro: basta appoggiarla su qualcosa di scuro| E["Bicchiere trasparente: uno colorato e opaco si vede"]
+    E -->|bordo del banco poco staccato: un nastro scuro lo segna| F["Foglio: il cartoncino colorato sotto fa vedere dove finisce la pagina"]
+    G["Rimedi poveri e discreti, ma prima due cose"] -->|il banco è della scuola: si propone alla docente| H["E si chiede a Giulia: può darsi che preferisca un astuccio scuro lungo il bordo, che non si nota"]
+
+Blocco 17 — Dimensione: tre modi, e i tre errori
+graph TD
+    A["Tre modi di far crescere una scritta"] -->|carattere più grande| B["Occhi più vicini"]
+    B -->|strumento che ingrandisce (lente, videoingranditore)| C["Giulia usa il secondo: si avvicina"]
+    D["«Stai dritta» non si dice"] -->|avvicinarsi non è una cattiva abitudine: è il suo modo di ingrandire| E["Se la fai stare dritta, le hai rimpicciolito la pagina"]
+    F["«Così vicino ti rovini gli occhi» e «avvicinarsi le fa bene»"] -->|non dici né l’una né l’altra| G["Se avvicinarsi faccia bene o male lo dice lo specialista; la risposta onesta è: non lo so, lo chiediamo a chi la segue"]
+    H["Quello che puoi fare tu"] -->|fare in modo che sia il foglio ad avvicinarsi a lei| I["È il lavoro del leggio"]
+    J["Ingrandire risolve tutto? No"] -->|con caratteri enormi entrano pochissime parole per riga; perde l’inizio della frase| K["C’è una misura giusta per ogni persona, e oltre quella si torna a faticare"]
+
+Blocco 18 — La forma del testo
+graph TD
+    A["Aiuta"] -->|carattere semplice, a bastoncino, senza riccioli| B["Lettere ben distinte fra loro"]
+    B -->|spazio fra lettere, parole, righe; righe non troppo lunghe; testo allineato a sinistra| C["Poche cose per pagina"]
+    D["Ostacola"] -->|il corsivo, dove le lettere si legano| E["Un testo lungo tutto in maiuscolo: parole diventano rettangoli uguali"]
+    E -->|le sottolineature, che si attaccano alle lettere| F["Tu impari le coppie; la misura la chiedi: la indica lo specialista, si verifica con lei"]
+
+Blocco 19 — La riunione con lo specialista
+graph TD
+    A["«Di quanto vanno ingranditi i fogli?»"] -->|«Una misura valida per tutti non c’è: due ragazzi con documenti simili leggono in modo molto diverso»| B["«Con Giulia abbiamo fatto le prove al centro: la misura con cui legge meglio è nella relazione»"]
+    C["«E in classe funziona? Lo chiedo a voi»"] -->|Davide non dà un parere: legge tre righe dal diario| D["Lunedì quinta ora: salta due righe e torna indietro; mercoledì quinta ora sul leggio: non salta, ma rallenta; venerdì seconda ora: legge senza fermarsi"]
+    E["Tre ruoli"] -->|lo specialista indica| F["La docente decide (e parlerà con i colleghi per mettere le letture lunghe nelle prime ore)"]
+    F -->|Davide ha portato tre fatti con giorno e ora| G["Senza quelle righe lo specialista avrebbe avuto solo una misura presa in una stanza tranquilla"]
+    G -->|il tuo quaderno è l’unico posto dove la quinta ora di Giulia sta scritta| H["Fine"]
+
+Blocco 20 — La scheda di geografia: le leve all’opera
+graph TD
+    A["Fotocopia grigia, tre colonne fitte, caratteri piccoli, cartina sbiadita sotto il testo"] -->|leve messe male: contrasto (grigio su grigio, testo sopra immagine), dimensione, ordine| B["La luce non c’entra: è il foglio"]
+    C["Rifatta dal file con la docente"] -->|una colonna, carattere e dimensione indicati, righe distanziate, esercizi numerati| D["La cartina a parte con i contorni ripassati; stampa nuova su carta opaca"]
+    E["Da una pagina a tre"] -->|non è un difetto: tre pagine che si leggono valgono più di una che non si legge| F["Si pinzano e si numerano, perché tre fogli sciolti diventano un problema di ordine"]
+    G["Che cosa non è cambiato"] -->|il contenuto: stesso testo, stesse domande, stessa cartina| H["Confine netto: mentre rifai ti accorgi che tre pagine sono tante, e la tentazione è togliere due domande"]
+    H -->|non farlo: che cosa si studia e quanto lo decide il docente| I["Se per Giulia è previsto un compito più breve, sta nel PEI e lo applicano i docenti"]
+    I -->|tu cambi la veste, non il compito| J["Quattro passi: si parte dal file; il contenuto resta identico e si ricontrolla riga per riga; si pinzano e numerano; si prova il giorno prima"]
+    J -->|prova: mezza pagina a Giulia, chiedendole com’è| K["Dice che le righe vanno bene ma i numeri li vuole più staccati: si corregge e solo allora si stampa tutto"]
+    K -->|mezza pagina di prova evita tre pagine da rifare, e fa di Giulia una persona che sceglie| L["Prima di stampare, due controlli: l’originale accanto, e Giulia davanti"]
+
+Blocco 21 — Il lenzuolo: il facilitatore che non si usa
+graph TD
+    A["Ingrandimento su formato doppio, portato a parte dopo gli altri, aperto sul banco"] -->|copre tutto, l’astuccio finisce per terra, la classe lo nota| B["Giulia ringrazia, poi piega il lenzuolo e lo infila nello zaino; segue sul foglio della vicina"]
+    C["Fatta bene: stesso formato di tutti, testo rifatto dentro, o tablet, consegnato nello stesso giro"] -->|da lontano il suo plico e quello della compagna si somigliano| D["Giulia lo usa per tutta l’ora"]
+    E["La prima prova non è «si legge?»"] -->|è «lo userà, davanti alle compagne?»| F["Un facilitatore che l’alunna si vergogna di usare non facilita"]
+    F -->|quel foglio, in quell’aula, era una barriera: non per come era fatto, per quello che costava usarlo| G["La dignità non è un’aggiunta gentile al lavoro tecnico: ne fa parte"]
+    H["A chi chiedere: poche domande a Giulia, quando sono soli"] -->|«Come preferisci ricevere i fogli: insieme agli altri o prima? La lampada ti va? Se devo dirti una cosa, come?»| I["Risposte: insieme agli altri; lampada sì ma piccola; niente frasi a voce alta"]
+    I -->|riportate alla docente, perché entrino nel modo di lavorare di tutti| J["Rischio opposto: chiedere non vuol dire scaricare su Giulia ogni scelta"]
+    J -->|tre voci: Giulia dice come preferisce, gli specialisti che cosa serve, i docenti come si organizza la classe| K["Aggiungi una domanda al tuo metodo: «così ti va bene?»"]
+
+Blocco 22 — Leggio e piano inclinato
+graph TD
+    A["Tre lavori"] -->|portano il foglio verso gli occhi: Giulia resta vicina quanto le serve, ma è la pagina a salire| B["Tolgono riflessi: un foglio inclinato rimanda altrove la luce del soffitto"]
+    B -->|lasciano le mani libere per scrivere, tenere il segno, usare il righello| C["Come si sistema: stabile (un leggio che scivola è peggio di nessun leggio)"]
+    C -->|fermo in basso, che trattiene il libro| D["Inclinazione: si prova con l’alunna, «un po’ più alto, un po’ più basso, com’è adesso?»; poi un piccolo segno per ritrovarla domani"]
+    D -->|lampada, se c’è: deve illuminare il leggio, non gli occhi| E["Alzato il leggio, ricontrolla dove cade la luce e l’ombra della mano"]
+    E -->|quale leggio e se usarlo lo indicano gli specialisti; lo procura la scuola| F["Tu lo monti bene, ogni giorno, allo stesso modo"]
+    G["Adesso guardi: un leggio si regola osservando l’alunna, non il leggio"] -->|prima: collo e spalle dopo un’ora («a fine ora si massaggia il collo»)| H["Seconda: torna comunque a chinarsi? Forse è lontano, basso, o la scritta è piccola: provi una cosa e guardi"]
+    H -->|terza: sposta il leggio? Non è disordine: spesso lì le fa ombra o riflette| I["Rimetterlo «a posto» senza chiedere è un braccio di ferro che non serve: «qui ti dà fastidio? dove lo vuoi?»"]
+    I -->|fatica: pause brevi e cambi di attività, ma le concorda il docente| J["Tu porti l’osservazione che le rende sensate: a che ora, dopo quale attività, con quali segnali"]
+    J -->|tieni d’occhio la fine dell’ora, più dell’inizio| K["Fine"]
+
+Blocco 23 — Il metodo in quattro mosse
+graph TD
+    A["Prima mossa: cambia una cosa alla volta"] -->|una tenda, un foglio, la posizione del leggio| B["Se ne cambi tre, non sai quale ha funzionato"]
+    C["Seconda: chiedi all’alunna e guarda che cosa fa"] -->|la domanda è corta: «com’è adesso?»| D["Poi guardi: distanza dal foglio, velocità, righe saltate, parole scambiate"]
+    D -->|perché non basta chiedere| E["Davanti a un adulto gentile si risponde «va bene» anche quando non va bene"]
+    E -->|perché non basta guardare| F["Tu vedi il comportamento, non il fastidio: insieme si correggono a vicenda"]
+    G["Terza: annota il fatto, con l’ora, il luogo e le condizioni"] -->|subito, una riga sul diario di bordo| H["Quarta: riferisci a chi decide (per ogni giorno, la docente di sostegno)"]
+    H -->|somigliano alla frase del corso: osservi, annoti, riferisci| I["Qui c’è una mossa in più all’inizio: la prova"]
+
+Blocco 24 — Sei segnali di fatica visiva, in due gruppi
+graph TD
+    A["Sul foglio"] -->|si avvicina sempre di più: non la sua distanza abituale| B["Perde il segno: arriva a fine riga e non ritrova quella dopo"]
+    B -->|rallenta a fine mattina: la pagina che alla seconda ora scorreva, alla quinta si inceppa| C["Su di lei: si stropiccia gli occhi"]
+    C -->|evita il compito: chiede di uscire, sistema l’astuccio, cerca una penna| D["Dice di avere mal di testa"]
+    E["Davanti a questi segnali la mente corre a una spiegazione"] -->|alla quinta ora Giulia salta le righe| F["Scrivi «alla quinta ora salta le righe»; non scrivi «vede peggio»"]
+    F -->|la prima è un fatto; la seconda è una valutazione sulla vista, e spetta allo specialista| G["E potrebbe essere sbagliata: stanchezza, sole sul banco, righe fitte, poco sonno"]
+    G -->|prima di chiudere il diario rileggi e togli ogni «perché»| H["Fine"]
+
+Blocco 25 — Quiz: aula di musica
+graph TD
+    A["Giulia di fronte alla finestra, spartito fotocopia chiara, note piccole, leggio a un braccio; non può chinarsi"] -->|dopo poche battute smette di suonare e fa finta di seguire| B["Leve in gioco: luce (arriva negli occhi, non sul compito), distanza, contrasto, dimensione"]
+    C["Una cosa alla volta: quale per prima?"] -->|la luce si sistema cambiando posto: è un cambio da chiedere al docente a fine ora| D["Contrasto e dimensione: spartito ingrandito e ben nero, da preparare prima"]
+    D -->|la distanza: avvicinare il leggio si può fare subito, in silenzio, senza fermare la musica| E["È la prima mossa: poi chiedi «com’è adesso?», guardi se riprende, annoti"]
+    E -->|criterio per scegliere la prima cosa| F["Quella che si può fare subito, senza disturbare la lezione e senza decidere al posto di altri"]
+
+Blocco 26 — Chi decide, e i tre confini
+graph TD
+    A["Gli specialisti e lo specialista del centro di consulenza"] -->|indicano quali facilitatori servono: luce, contrasto, misura, strumenti| B["I docenti: posto in aula, materiali, tempi"]
+    B -->|lampada, leggio e tende si chiedono alla scuola attraverso i docenti| C["Giulia: come preferisce essere aiutata"]
+    C -->|Davide: applica ogni giorno, osserva, annota, riferisce| D["È l’unico pezzo che succede tutte le mattine, davanti al foglio vero"]
+    E["Tre confini, ciascuno con la sua frase da non dire"] -->|non prescrive| F["«Ti servono occhiali più forti»: è indicazione sanitaria"]
+    E -->|non interpreta| G["«Sta peggiorando»: né a Giulia, né alla mamma, né in sala docenti"]
+    E -->|non sposta il banco di sua iniziativa, nemmeno quando ha ragione| H["Porta le sue righe alla docente; il banco lo spostano i docenti"]
+    H -->|perché tanta fermezza| I["Un posto scelto da te vale finché ci sei tu; un posto deciso dai docenti vale anche quando tu non ci sei"]
+
+Blocco 27 — Il numero sei: che cosa funziona quando tu non ci sei
+graph TD
+    A["Davide è con Giulia sei ore a settimana"] -->|Giulia a scuola passa molte più ore| B["Per la maggior parte del tempo è in classe senza di lui: il sole arriva lo stesso, le schede arrivano lo stesso"]
+    B -->|se la tenda giusta la conosce solo Davide, si abbassa solo quando c’è lui| C["Un assistente bravissimo può diventare, senza volerlo, un problema: tutto funziona finché c’è lui"]
+    D["Due destinatari"] -->|i docenti: ciò che ha scoperto va scritto in poche righe chiare e consegnato alla docente| E["Per esempio: alla terza ora quella tenda va abbassata; schede su carta opaca; leggio regolato sul segno; fogli insieme agli altri"]
+    F["E prima di tutti, Giulia"] -->|una ragazza di dodici anni può riconoscere che cosa la abbaglia e chiederlo| G["All’inizio la tenda la abbassava Davide; poi ha cominciato a chiederle «che cosa cambieresti?»"]
+    G -->|certe mattine è lei che si alza e la abbassa| H["Il facilitatore migliore è quello che l’alunna sa procurarsi da sola"]
+    H -->|misura il tuo lavoro così| I["Che cosa funziona, in quell’aula, nelle ore in cui tu non ci sei?"]
+
+Blocco 28 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|guarda da dove viene la luce, e siediti un momento al suo posto: sulla sua sedia, alla sua altezza| B["Cerca che cosa brilla"]
+    C["Secondo gesto"] -->|guarda il foglio che ha davanti e fagli tre domande| D["Stacca dal fondo? È abbastanza grande? È affollato?"]
+    E["Terzo gesto"] -->|cambia una cosa sola, la più piccola| F["Poi chiedile «com’è adesso?» e, mentre risponde, guarda che cosa fa"]
+    G["Quarto gesto"] -->|scrivi una riga sul diario di bordo, con l’ora e le condizioni, e dilla al docente di sostegno| H["Una riga, non una relazione"]
+    I["In questi quattro gesti non c’è nemmeno un numero né uno strumento costoso"] -->|quanta luce, quale carattere, quale inclinazione: sono scelte di chi ha il compito di farle| J["A te serve un’attenzione, e l’attenzione si allena"]
+    J -->|fra qualche settimana vedrai i riflessi prima ancora di sederti| K["Ricorderai che in quella terza ora è bastato pochissimo: una tenda abbassata, un foglio opaco, e una domanda a bassa voce: «com’è adesso?»"]
+    K -->|il resto lo ha fatto lei| L["Fine"]

@@ -1,0 +1,205 @@
+Blocco 1 — La scena: due righe quasi uguali
+graph TD
+    A["Elisa: «sorda dalla nascita, porta un impianto cocleare»"] -->|sei anni, prima primaria, parla e ascolta con l’impianto, famiglia udente| B["Samuele: «sordità profonda dalla nascita»"]
+    B -->|undici anni, prima media, figlio di genitori sordi, la sua prima lingua è la lingua dei segni italiana, l’italiano lo legge e lo scrive con fatica| C["Due alunni molto diversi, e sulla carta quasi le stesse parole"]
+    C -->|domanda di Chiara: a che cosa servono, allora, quelle parole?| D["Impari a leggerle un’informazione alla volta; e a non chiedere a quelle parole ciò che non possono darti"]
+    D -->|come funziona un alunno, in aula, in mensa, in cortile, non sta scritto in nessuna riga| E["Si scopre guardandolo"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Senti un grado di perdita uditiva o un numero in decibel: lo metti nella fascia giusta della tabella che vale oggi (sette fasce, da meno di 20 a 95 decibel o più)"]
+    A -->|secondo| C["Leggi «trasmissiva», «neurosensoriale», «mista»: sai dire dove sta il problema"]
+    A -->|terzo| D["Leggi che la sordità è cominciata prima o dopo che il bambino ha imparato a parlare: sai dire che cosa cambia nelle tue giornate accanto a lui"]
+    A -->|quarto| E["Una collega chiede come mai due alunni con lo stesso grado sono così diversi: glielo spieghi in due frasi; e sai correggere con garbo «sente al 50%», «è grave quindi non capisce»; e riconosci una tabella che non vale più"]
+    A -->|quinto| F["Quando in classe noti qualcosa lo porti al docente di sostegno, senza commentare la diagnosi e senza correggerla"]
+
+Blocco 3 — La parola «sordo»: una sola, le persone tante
+graph TD
+    A["«Nella mia classe c’è un bambino sordo»: che cosa immagini?"] -->|forse uno che non sente niente, forse uno con gli apparecchi, forse uno che segna| B["La parola è una sola, le persone sono tante"]
+    B -->|c’è chi fatica a sentire un compagno che parla piano dal fondo dell’aula, e chi non sente la campanella| C["C’è chi ha smesso di sentire da grande, e chi è nato sordo"]
+    C -->|per questo i documenti non si fermano alla parola: aggiungono un grado, un tipo, a volte un momento| D["Tu quei documenti non li scrivi: dei documenti di un alunno l’assistente conosce la parte che serve al suo lavoro, e la tratta con riservatezza"]
+    E["Il patto: impari le parole abbastanza bene da capire chi le usa, non per usarle al posto loro"] -->|parola nuova: ipoacusia = l’udito è ridotto| F["La trovi dove ti aspetteresti «sordità»"]
+
+Blocco 4 — Le tre informazioni dietro una riga
+graph TD
+    A["Quanto sente? Il grado"] -->|un numero, misurato in decibel, che cade in una fascia con un nome: lieve, moderata, grave…| B["Nella frase su Samuele il grado c’è: «profonda». Nella frase su Elisa il grado non c’è proprio"]
+    C["Dove sta il problema? Il tipo"] -->|trasmissiva, neurosensoriale, mista| D["Nelle due frasi il tipo non compare"]
+    E["Quando è cominciata? Dalla nascita oppure dopo; prima o dopo la lingua parlata"] -->|in tutte e due le frasi questa informazione c’è, ed è la stessa: dalla nascita| F["Ecco perché si somigliano tanto: hanno in comune il quando"]
+    G["Dove sta scritto che Samuele segna e che Elisa parla? Che lui ha genitori sordi e lei una famiglia udente?"] -->|da nessuna parte| H["Quanto, dove, quando: tre risposte utili a tre domande soltanto. La quarta domanda, «come funziona questo alunno nella sua giornata», in quella riga non c’è"]
+
+Blocco 5 — La soglia: che cos’è e come si legge
+graph TD
+    A["La soglia"] -->|il suono più debole che una persona riesce a sentire| B["Pensa alla soglia di casa: la linea dove finisce il fuori e comincia il dentro"]
+    C["Come si misura"] -->|in decibel, con un esame che fa il medico specialista| D["Il decibel dice quanto è forte un suono, come il chilo dice quanto pesa un sacco di farina"]
+    E["Come si legge il numero"] -->|più alto è il numero, più forte deve essere il suono perché la persona lo senta| F["Quindi un numero alto vuol dire che si sente meno: è il contrario di un voto a scuola"]
+    G["Chiara l’ha capita al rovescio: numero alto, «sente tanto»"] -->|Il maestro Paolo: «Non è quanto sente, è quanto forte deve essere il suono perché lo senta»| H["Dove finisce l’immagine della soglia: ti dice da che punto in su il suono arriva; non ti dice se, una volta arrivato, è chiaro, se le parole si distinguono, se ascoltare costa fatica"]
+
+Blocco 6 — L’audiogramma
+graph TD
+    A["L’esame della soglia lascia una traccia: un grafico, l’audiogramma"] -->|la persona ascolta in cuffia dei suoni via via più deboli e segnala quando li sente| B["Il punto in cui smette di sentirli è la soglia; lo specialista lo segna sul grafico"]
+    C["È la fotografia delle soglie di quella persona, quel giorno"] -->|da lì viene il grado scritto nei documenti| D["Serve agli specialisti: al medico per la diagnosi, e a chi segue gli ausili"]
+    E["La scena: la mamma di Elisa apre la borsa e chiede «me lo sa commentare?»"] -->|non lo prendi in mano per commentarlo: quel grafico lo spiega il medico che l’ha fatto| F["Tu puoi raccontarle un’altra cosa: come hai visto Elisa in classe, nei modi concordati con i docenti"]
+    G["Un audiogramma guardato da chi non è del mestiere produce frasi come «mi sembra peggiorata», dette senza saperlo"] -->|e una mamma quelle frasi se le porta a casa| H["Tre punti fermi: sai che cos’è, sai chi lo legge, sai che non sei tu"]
+
+Blocco 7 — Come si calcola il grado: tre condizioni
+graph TD
+    A["Prima: quattro frequenze, non una"] -->|lo specialista prova suoni diversi, dai più gravi ai più acuti; per ogni frequenza trova una soglia, poi ne prende quattro e fa la media: il grado è quella media| B["Dietro lo stesso numero possono esserci orecchi diversi: la media li fa sembrare uguali"]
+    C["Seconda: un orecchio alla volta"] -->|ogni orecchio ha il suo grado; i due possono non coincidere| D["Monolaterale: la perdita riguarda un orecchio solo. Bilaterale: tutti e due"]
+    E["Se la perdita è da un lato solo, conta da che parte ti metti quando parli, e dove sta il banco rispetto alla cattedra"] -->|dove mettere il banco lo stabiliscono i docenti: tu segnali quello che noti| F["Terza: la misura si fa senza apparecchi"]
+    G["Il grado descrive l’orecchio com’è, non l’orecchio aiutato dagli ausili"] -->|se senti dire «grave» e poi vedi un bambino che con i suoi ausili si gira quando lo chiami, non c’è nessun errore| H["Le tre condizioni: quattro frequenze, un orecchio alla volta, senza apparecchi (raccomandazione del 2026, allineata all’OMS)"]
+
+Blocco 8 — La tabella a sette fasce
+graph TD
+    A["Meno di 20 decibel: udito nella norma"] -->|da 20 a meno di 35: lieve| B["Da 35 a meno di 50: moderata"]
+    B -->|da 50 a meno di 65: da moderata a grave| C["Da 65 a meno di 80: grave"]
+    C -->|da 80 a meno di 95: da grave a profonda| D["Da 95 in su: da profonda a totale"]
+    E["Tre cose da notare"] -->|prima: tre fasce hanno il nome doppio — da moderata a grave, da grave a profonda, da profonda a totale| F["Non sono indecisioni: sono fasce vere con il loro nome intero"]
+    E -->|seconda: ogni fascia va «da» un numero «a meno di» un altro; il primo è dentro, il secondo è fuori| G["Terza: la parola «sordità», da sola, nella tabella non compare; la tabella parla di perdita uditiva e le dà un grado"]
+    H["Ordine dal basso verso l’alto: norma, lieve, moderata, da moderata a grave, grave, da grave a profonda, da profonda a totale"] -->|I["Fine"]
+
+Blocco 9 — L’appiglio per ricordarla
+graph TD
+    A["I sei confini: 20, 35, 50, 65, 80, 95"] -->|sono a distanza regolare: da un confine al successivo il passo è sempre 15| B["Basta ricordare da dove si parte (20) e il passo: il resto lo ricostruisci contando"]
+    C["Ogni confine apre una fascia"] -->|a 20 la lieve; a 35 la moderata; a 50 quella da moderata a grave; a 65 la grave; a 80 quella da grave a profonda; a 95 quella da profonda a totale| D["Prima del primo confine, sotto 20, c’è la norma"]
+    E["Secondo appiglio, per i nomi: semplice, semplice, ponte, semplice, ponte, ponte"] -->|lieve, moderata; da moderata a grave; grave; da grave a profonda, da profonda a totale| F["Prova: quali sono i sei confini? E quale fascia si apre a 65? Se ti viene «grave», la tabella è tua"]
+
+Blocco 10 — Mettere la tabella al lavoro: quattro passi
+graph TD
+    A["Primo passo: cerco i confini vicini"] -->|65 è proprio uno dei sei| B["Secondo: il confine apre la fascia — la grave va da 65 a meno di 80, 65 è il primo numero che ci sta dentro"]
+    C["Terzo: dico il nome intero della fascia, senza accorciarlo"] -->|Quarto, il più importante: mi fermo — ho messo un numero in una casella, dell’alunno non so ancora niente| D["Errore più comune: a 50 dire «moderata»; la moderata si ferma prima, a meno di 50"]
+    E["Collocare il numero ti serve a capire di che cosa si sta parlando intorno a quel tavolo"] -->|non ti autorizza a dire a voce alta «allora è grave»: il grado lo ha scritto lo specialista, tu lo capisci e resti in ascolto| F["Regola: collocato il numero, ci si ferma"]
+
+Blocco 11 — La tabella vecchia
+graph TD
+    A["La tabella a sette fasce è in vigore dal 2026"] -->|prima ce n’era un’altra, del 1996, con fasce diverse: è stata ritirata| B["Te lo dico perché ti capiterà di incontrarla: sta nei manuali stampati prima, in molti siti non aggiornati, nei documenti scritti prima del cambio"]
+    C["Le fasce vecchie non te le dico, e non è una dimenticanza"] -->|se te le dicessi, le ricorderesti accanto a quelle nuove, e fra un mese non sapresti più quali sono quelle giuste| D["Il modo per riconoscere una tabella che non è quella in vigore: guarda quante fasce ha (quella di oggi ne ha sette)"]
+    E["E quali sono i confini: quelli di oggi sono 20, 35, 50, 65, 80, 95"] -->|se i confini sono altri, quella tabella non è la tua: chiudi la pagina| F["Fine"]
+
+Blocco 12 — L’etichetta che non torna in un documento
+graph TD
+    A["La professoressa Conti riassume un documento di Samuele: dentro c’è un’etichetta che non coincide con nessuna riga della tabella"] -->|tre cose, e due sono cose che non fai| B["Prima: non la correggi — non dici «oggi si dice in un altro modo», non riscrivi il grado né a voce né sul diario"]
+    B -->|quell’etichetta l’ha scritta uno specialista, dopo un esame, con le regole che valevano quel giorno| C["E se va aggiornata, la aggiorna uno specialista: non basta una tabella imparata in un corso"]
+    D["Seconda: non la commenti con la famiglia, mai"] -->|se a un genitore arriva «nel documento di suo figlio c’è una cosa che non torna», quella sera non dorme, e il giorno dopo telefona al medico| E["Terza, l’unica cosa da fare: il dubbio si porta al docente di sostegno"]
+    F["Davide dice due cose precise alla professoressa: che cosa ha sentito e che cosa non gli è chiaro; poi si ferma"] -->|sarà lei a valutare se chiedere a chi ha scritto il documento| G["Regola corta: l’etichetta è dello specialista, il dubbio va al docente, la famiglia resta fuori da questa conversazione"]
+
+Blocco 13 — Il grado dice quanto si sente, non misura la disabilità
+graph TD
+    A["Il grado misura un orecchio, in una stanza silenziosa, con suoni mandati uno alla volta"] -->|la disabilità non sta dentro l’orecchio: nasce dall’incontro fra una persona e il suo ambiente| B["Un’aula che rimbomba, un professore che spiega girato verso la lavagna, un gruppo di compagni che parlano tutti insieme: nessuna di queste cose entra nel numero"]
+    C["Con la stessa soglia due persone possono avere difficoltà diverse"] -->|non è un’opinione: è il modo corretto di leggere i gradi| D["Pensa a due persone che portano lo stesso numero di scarpe: sai la lunghezza del piede, non chi corre, chi balla, chi si stanca"]
+    E["«È grave, quindi non capisce»; «È lieve, quindi non ha bisogno di niente»"] -->|sbagliate tutte e due, per lo stesso motivo: chiedono al grado una risposta che il grado non ha| F["Capire dipende dalla lingua che una persona possiede, da come le si parla, da quanto rumore c’è intorno"]
+    G["E una perdita lieve, in una classe rumorosa, può costare a un bambino una fatica che nessuno vede"] -->|ogni volta che senti un grado, aggiungi a mente una frase: «e adesso vediamo come funziona lui»| H["Fine"]
+
+Blocco 14 — Le quattro cose che il grado tace
+graph TD
+    A["La lingua che usa"] -->|Samuele: la lingua dei segni italiana; Elisa: parla e ascolta con il suo impianto| B["Gli ausili che porta"]
+    B -->|a Samuele servono supporti visivi, un compagno che prende appunti, l’interprete in alcune ore; a Elisa serve che la si guardi in viso, che si parli con calma, che si controlli se ha capito; e fa logopedia| C["Quanto si stanca"]
+    C -->|Elisa fatica nel rumore: in mensa, in palestra, quando parlano in tanti| D["Che cosa funziona in classe"]
+    E["Di tutte queste righe, quale potevi ricavare dal grado? Nessuna"] -->|il grado non ti dice quale lingua usa un alunno, quali ausili porta, quanto si stanca, che cosa funziona in classe| F["Tutto questo si è imparato stando accanto, e ascoltando i docenti, le famiglie, gli specialisti"]
+    G["Se domani ti affidano un alunno sordo e ti dicono soltanto il grado: «bene, adesso devo conoscerlo»"] -->|scrivi in cima a una pagina del diario di bordo le quattro voci: lingua, ausili, fatica, che cosa funziona| H["E riempile con quello che vedi, giorno per giorno: in fondo a quella pagina c’è l’alunno vero"]
+
+Blocco 15 — Il tipo: trasmissiva, neurosensoriale, mista
+graph TD
+    A["Trasmissiva"] -->|l’ostacolo è nell’orecchio esterno o medio: il suono fatica ad arrivare; riguarda la trasmissione, cioè la strada| B["Neurosensoriale: l’ostacolo è nell’orecchio interno o nel nervo acustico; il suono arriva ma non viene trasformato o trasportato bene"]
+    C["Mista: ci sono tutte e due le situazioni insieme"] -->|tre nomi, e li sai già collocare| D["Il tipo si vede? No: guardando un bambino non capisci che tipo di perdita ha, e non devi provarci"]
+    E["Il tipo stabilisce come lavori? Nemmeno: non esiste un modo di stare accanto «per la trasmissiva» e uno «per la neurosensoriale»"] -->|tu parti sempre da lui: da come comunica, da che cosa lo aiuta| F["Perché impararli: li senti dire in riunione, e chi non capisce le parole resta fuori dal discorso; e sapere che l’ostacolo può stare in tratti diversi ti toglie la tentazione di spiegarti da solo ciò che vedi"]
+    G["Da che cosa dipendono i tipi e che cosa si fa per ciascuno: domande per il medico"] -->|del tipo tieni questo: è un indirizzo, dice dove; il resto non è materia tua| H["Fine"]
+
+Blocco 16 — «Elisa sembra sentire meno del solito»
+graph TD
+    A["Alle 9 meno un quarto Elisa chiede di ripetere due volte; verso le 9:30 parla a voce più alta e non se ne accorge"] -->|due strade| B["Prima strada: cercare la causa — «sarà il raffreddore», «sarà l’impianto»"]
+    B -->|sono due spiegazioni ragionevoli, e Chiara non ha modo di sapere quale è vera| C["Se dice «è solo raffreddata», la maestra si tranquillizza; e se non era quello, si è perso un giorno"]
+    D["Seconda strada, quella giusta: non spiega, descrive"] -->|due righe sul diario: ha chiesto di ripetere quattro volte, parla a voce più alta; da che ora: dalle 9 meno un quarto| E["Lo riferisce subito alla maestra e al docente di sostegno: saranno i docenti ad avvisare la famiglia, e la famiglia a sentire il centro che segue l’impianto"]
+    F["Nel frattempo fa quello che fa sempre, con più cura: si mette di fronte, parla con calma, controlla che abbia capito"] -->|la domanda non è «perché», è «che cosa ho visto, e da quando»| G["E la risposta va data oggi, non venerdì"]
+
+Blocco 17 — Il quando: congenita, prelinguale, postlinguale
+graph TD
+    A["Congenita"] -->|presente dalla nascita: è la parola dietro le frasi su Samuele e su Elisa| B["Prelinguale: «pre» = prima, «linguale» = lingua; cominciata prima che il bambino abbia imparato a parlare"]
+    C["Postlinguale"] -->|«post» = dopo; cominciata quando la persona parlava già| D["Un’età di confine uguale per tutti non c’è: un numero comodo e poco onesto, perché i bambini non imparano a parlare tutti nello stesso momento"]
+    E["Conta se, quando l’udito è venuto meno, la lingua parlata c’era già oppure no"] -->|se un giorno serve saperlo per un alunno preciso, lo chiedi al docente di sostegno| F["Avvertenza: per le sordità presenti dalla nascita o cominciate prima del linguaggio, la tabella da sola non basta: serve una valutazione individuale del bambino, e la fanno gli specialisti"]
+    G["Quando leggi «congenita» o «prelinguale», accendi una luce: il numero va preso con ancora più prudenza, e la persona guardata ancora meglio"] -->|H["Fine"]
+
+Blocco 18 — Perché il quando pesa tanto
+graph TD
+    A["Due persone smettono di sentire: una a pochi mesi, una da ragazza"] -->|la ragazza ha una lingua: le parole e le frasi le ha già dentro di sé, non le perde perché smette di sentire| B["Continua a parlare, a leggere, a scrivere: quello che le manca è l’ingresso"]
+    C["Il bambino di pochi mesi la lingua parlata non l’ha ancora costruita"] -->|non vuol dire che resterà senza lingua: la sua prima lingua la costruisce per un’altra strada| D["Una è la lingua dei segni: entra dagli occhi, e a Samuele è arrivata subito, in casa"]
+    E["L’altra è l’ascolto con gli ausili e la logopedia: l’italiano parlato si costruisce passo dopo passo, con gli specialisti e la famiglia — è la strada di Elisa"] -->|non c’è una risposta che valga per tutti: la scelta è della famiglia e dei clinici| F["Per te cambia questo: con chi ha perso l’udito dopo aver imparato a parlare, il tuo lavoro riguarda soprattutto l’ingresso"]
+    G["Con chi è sordo dalla nascita, devi prima sapere qual è la sua lingua, e partire da lì"] -->|la prima cosa da chiedere al docente di sostegno non è quanto sente: è in quale lingua vive| H["Fine"]
+
+Blocco 19 — Tre storie a confronto
+graph TD
+    A["Samuele: sordo dalla nascita in una famiglia sorda"] -->|la lingua dei segni gli è arrivata subito, in casa; l’italiano è la lingua che si impara a scuola, per questo lo legge e lo scrive con fatica| B["Che cosa gli serve: supporti visivi, un compagno che prende appunti, l’interprete in alcune ore"]
+    C["Elisa: sorda dalla nascita in una famiglia udente"] -->|i genitori parlano, e con i medici hanno preso la strada dell’impianto e della logopedia; l’italiano parlato si costruisce con l’ascolto, giorno per giorno| D["Che cosa le serve: che la si guardi in viso, che si parli con calma, che intorno ci sia meno rumore possibile"]
+    E["La studentessa di Marta, diventata sorda a tredici anni"] -->|parla come prima: le serve che professori e compagni non dimentichino che non sente, e le parlino di fronte| F["Tre persone, e sui documenti la stessa parola"]
+    G["Quale delle tre informazioni le distingue meglio: il grado, il tipo o il quando?"] -->|il quando, insieme a una cosa che nessun certificato contiene: la famiglia in cui sono cresciuti| H["Davanti alla parola «sordo», non dare niente per scontato: chiediti da quando, e in quale lingua vive quella persona; poi vai a vedere"]
+    I["Il caso della studentessa: la lingua parlata intatta rende la sordità invisibile; Samuele ha una lingua piena ma è un’altra, e la sua sordità la vedono tutti"] -->|stesso «non sente», percorso opposto, bisogni opposti: a lei serve che si parli di fronte, a lui un ponte verso i compagni| J["Marta non ha stabilito niente per conto suo: ha portato ciò che ha visto al docente di sostegno"]
+
+Blocco 20 — La parola «sordo» nella legge
+graph TD
+    A["Dal 2006, in tutte le leggi italiane, c’è scritto «sordo»"] -->|prima c’era «sordomuto»: la legge 95/2006 l’ha cancellata e sostituita dappertutto| B["Quella parola diceva una cosa falsa: la sordità riguarda l’udito, non la voce"]
+    C["Le persone sorde parlano: Elisa parla, la studentessa di Marta parla"] -->|quella parola non la usi; e se la senti da un collega più anziano, puoi dire con semplicità: oggi si dice persona sorda, lo dice anche la legge| D["Chi è «sordo» per la legge: legge 381/1970, art. 1"]
+    E["È sordo chi ha una sordità dalla nascita, oppure comparsa nell’età evolutiva, che ha compromesso il normale apprendimento del linguaggio parlato"] -->|che cosa guarda questa definizione? Non quanto si sente: guarda il quando, e guarda una conseguenza — l’apprendimento del linguaggio parlato| F["Ritrovi qui, in una legge, la stessa idea delle tre storie: il momento in cui la sordità compare cambia la strada verso la lingua"]
+    G["A che cosa serve: a riconoscere, a chi vi rientra, i benefici che la legge prevede"] -->|nella legge «sordo» è una parola con un perimetro preciso, e quel perimetro non lo tracci tu| H["Fine"]
+
+Blocco 21 — Due cose che parlano di sordità: non mescolarle
+graph TD
+    A["La definizione di legge"] -->|guarda a quando la sordità è comparsa e a che cosa ha comportato per il linguaggio parlato; serve per i benefici| B["I gradi: dicono quanto si sente, e del quando non sanno niente"]
+    C["Nel fascicolo di un alunno possono esserci tutti e due, su fogli diversi, scritti da persone diverse in momenti diversi"] -->|non è una contraddizione: sono risposte a domande diverse| D["Pensa alla carta d’identità e alla pagella: parlano della stessa persona, e nessuno si stupisce se non dicono le stesse cose"]
+    E["L’errore nel corridoio: «o è sordo, o è grave»"] -->|tratta due risposte come se fossero una sola| F["Davide: sono due cose distinte, una dice quando e l’altra dice quanto; non tocca a noi dire chi rientra nella definizione di legge, né dare un grado a un alunno"]
+    G["Due cassetti separati: il primo dice quando, il secondo dice quanto"] -->|e nessuno dei due dice come funziona quell’alunno in classe| H["Fine"]
+
+Blocco 22 — La diagnosi precoce
+graph TD
+    A["DPCM 12 gennaio 2017 (LEA), art. 38"] -->|il Servizio sanitario garantisce ai neonati la diagnosi precoce della sordità presente dalla nascita| B["Il controllo dell’udito si fa subito dopo la nascita, ed è indolore"]
+    C["Perché ti riguarda: perché cambia gli alunni che incontri"] -->|per una famiglia, saperlo nei primi giorni invece che anni dopo vuol dire informarsi presto, farsi seguire presto, scegliere presto| D["E gli anni in cui un bambino costruisce la sua prima lingua sono quelli che contano di più"]
+    E["Molti bambini sordi arrivano a scuola con anni di percorso alle spalle: ausili, logopedia, lingua dei segni, secondo la strada scelta con i clinici"] -->|Elisa è arrivata con il suo impianto e il suo italiano in costruzione; Samuele con una lingua piena, quella di casa sua| F["Prima conseguenza: non sei il primo adulto che si occupa di quell’alunno — entri in una storia già cominciata"]
+    G["Seconda: il primo giorno, la domanda giusta non è «che cos’ha», è «che cosa fate già, e che cosa funziona»"] -->|la fai al docente di sostegno; entra in punta di piedi: sei l’ultimo arrivato in una squadra che lavora da anni| H["Fine"]
+
+Blocco 23 — La scena sbagliata in corridoio
+graph TD
+    A["La signora Rosa ferma Chiara: «Quella bambina con l’impianto, come devo fare quando le parlo?»"] -->|Chiara risponde di slancio: «Elisa è sorda profonda, in pratica non sente niente, poverina»| B["Primo errore: ha attribuito a Elisa un grado, «profonda», che non ha mai letto in nessun documento"]
+    C["Secondo errore: ha confuso il grado con quello che Elisa sa fare — «in pratica non sente niente» è falso sotto gli occhi di tutti"] -->|da domani la signora Rosa, convinta che la bambina non senta niente, smetterà di parlarle e le farà dei gesti| D["Terzo errore: ha parlato di dati di salute in un corridoio, con venti bambini intorno"]
+    E["Il difetto più sottile: quel «poverina», che mette addosso a Elisa una compassione che lei non ha chiesto"] -->|e guarda il danno pratico: la signora Rosa aveva fatto una domanda concreta, «come le parlo», e non ha avuto risposta| F["Rifatta bene: Chiara si ferma mezzo minuto, lascia passare la fila, risponde a bassa voce: «Elisa ascolta con l’impianto. Parlale di fronte, con calma, e controlla che abbia capito. Se c’è molto rumore, avvicinati»"]
+    G["Conta che cosa c’è dentro: come comunica Elisa, tre gesti che la signora Rosa può fare da subito; non c’è nessun grado, nessuna diagnosi, nessun aggettivo"] -->|era questo che le serviva| H["Regola di linguaggio: dei documenti di un alunno non si dice mai «questa bambina ha»; si dice «il documento riporta»"]
+    I["Con chi la usi: solo con chi lavora su quell’alunno e ha bisogno di saperlo — docente di sostegno, coordinatrice, gruppo di lavoro"] -->|con la signora Rosa non ti serve nemmeno quella: a lei bastano i gesti| J["A ogni domanda sul «quanto», tu rispondi con un «come»"]
+
+Blocco 24 — La scena sbagliata al cancello
+graph TD
+    A["Chiara ha cercato in rete i gradi di sordità e ha trovato una tabella con fasce diverse da quelle sentite al gruppo di lavoro"] -->|all’uscita si prepara a dire alla mamma: «nel certificato c’è un errore, e comunque Elisa sente al 50%»| B["Il maestro Paolo la ferma un attimo prima"]
+    C["«Quale tabella?» «Una che ho trovato in rete» «Quante fasce aveva? I confini erano quelli che conosci?»"] -->|«Non le ho contate: i confini erano altri, mi pare» «Allora hai trovato la vecchia: è stata ritirata»| D["L’errore era nel sito, non nel certificato; e anche se fosse stato nel certificato, non era una cosa da dire a una mamma sul cancello"]
+    E["I documenti non si commentano con le famiglie: il dubbio lo porti al docente di sostegno"] -->|mezzo minuto dopo, la signora Paola sarebbe tornata a casa con due frasi false in testa, dette da una persona di cui si fida| F["Chiara non aveva cattive intenzioni: aveva una tabella sbagliata, e non aveva chiesto a nessuno"]
+    G["Fatto bene, giorno dopo: Chiara ha parlato prima con il maestro Paolo; al cancello risponde con quello che ha visto, nei modi concordati"] -->|«Oggi in mensa Elisa ha faticato un po’ con il rumore; quando mi sono messa di fronte ha seguito bene. La maestra voleva parlargliene»| H["Nessun grado, nessuna tabella, nessun commento sul certificato: un fatto, e una porta aperta verso chi ha il compito di parlare con la famiglia"]
+
+Blocco 25 — Le quattro regole del cancello
+graph TD
+    A["Prima: i decibel non si traducono mai in percentuali"] -->|«Sente al 50%» non vuol dire niente: 50% di che cosa? La soglia dice quanto deve essere forte un suono perché la persona lo senta; non è una torta| B["Se un genitore lo usa con te, non gli fai una lezione: semplicemente non lo ripeti"]
+    C["Seconda: i documenti non si commentano con la famiglia"] -->|Terza: il dubbio si porta al docente di sostegno, e ci si va prima di parlare, non dopo| D["Quarta: alla famiglia dici quello che hai osservato in classe, e solo nei modi concordati con i docenti"]
+    E["E la ricerca in rete? La curiosità è un pregio: ma quello che trovi lo porti al docente di sostegno come una domanda, non alla mamma come una risposta"] -->|cerca pure, ma prima di aprire bocca chiedi a chi sa| F["Fine"]
+
+Blocco 26 — Quiz: tre righe da tradurre
+graph TD
+    A["«Ipoacusia neurosensoriale bilaterale di grado moderato»"] -->|tipo: neurosensoriale (orecchio interno o nervo acustico); orecchi: bilaterale; fascia: moderata, da 35 a meno di 50| B["«Ipoacusia trasmissiva monolaterale lieve»"]
+    B -->|tipo: trasmissiva (orecchio esterno o medio); orecchi: uno solo — e la riga non dice quale: se ti serve, lo chiedi al docente di sostegno; fascia: lieve, da 20 a meno di 35| C["«Soglia media di 80 decibel»"]
+    C -->|fascia: da grave a profonda, che comincia proprio a 80; se hai detto «grave», ricorda: la grave arriva a meno di 80, e 80 apre la fascia successiva| D["Tipo e orecchi? Non sono detti: davanti a un’informazione che manca, non riempire il buco con la fantasia — non c’è scritto, quindi non lo sai"]
+    E["La quarta domanda, la più importante: che cosa non ti dice nessuna delle tre righe?"] -->|nessuna ti dice quale lingua usa quell’alunno, quali ausili porta, quanto si stanca, che cosa funziona in classe| F["Dietro la stessa riga può esserci una bambina che a fine mattina è sfinita per lo sforzo, oppure un ragazzo che ha smesso di alzare la mano per paura di rispondere fuori tema"]
+    G["Il primo tempo, tradurre, è una competenza: ti fa stare a un tavolo di lavoro capendo le parole degli altri"] -->|il secondo tempo, sapere dove la riga finisce, è il mestiere: chi sa solo tradurre rischia di credere di conoscere un alunno perché ne ha sentito il grado| H["Chi sa dove la riga finisce va a vedere"]
+
+Blocco 27 — Il confine: scrivere, custodire, decidere
+graph TD
+    A["Scrivere: diagnosi, grado e tipo li scrive il medico specialista"] -->|non il docente, non la logopedista, non tu| B["Custodire: i documenti di un alunno li custodisce la scuola"]
+    B -->|a te arriva la parte che ti serve, dal docente di sostegno; non chiedi fotocopie, non fotografi una pagina col telefono, non chiedi di vedere l’audiogramma «per capire meglio»| C["Decidere: gli obiettivi li decide il gruppo di lavoro operativo (GLO) e li scrive nel piano educativo individualizzato (PEI); tu porti quello che hai osservato"]
+    D["A te che cosa resta: la parte che nessuno degli altri può fare"] -->|lo specialista vede l’alunno ogni tanto, in una stanza silenziosa; il docente lo vede in alcune ore; tu dodici ore la settimana, in aula, sulle scale, alla ricreazione| E["Sai in quali ore segue e in quali si perde, sai che cosa lo aiuta: un sapere che non sta in nessun documento finché non ce lo porti tu"]
+    F["Tre cose restano fuori dalla tua bocca: non spieghi la diagnosi ai genitori; non fai previsioni («vedrete che parlerà», «alle superiori non ce la farà»); non dai pareri sui documenti"] -->|loro scrivono, custodiscono, decidono; tu osservi, annoti, riferisci| G["Fine"]
+
+Blocco 28 — Che cosa portare al gruppo di lavoro
+graph TD
+    A["La professoressa Conti chiede a Davide che cosa porterà domani al gruppo di lavoro"] -->|tre cose, tutte dal diario, ciascuna con il giorno e la situazione| B["Prima: nelle ore in cui c’è l’interprete, Samuele segue dall’inizio alla fine e fa domande"]
+    C["Seconda: mercoledì 9, quarta ora, senza interprete, spiegazione a voce di venti minuti — dopo cinque ha smesso di guardare il professore e si è messo a disegnare"] -->|Terza: quello che lo aiuta — quando il docente scrive lo schema alla lavagna prima di spiegare, Samuele resta agganciato; e con gli appunti del compagno recupera, se li ha entro la giornata| D["«Niente sul grado?» «Sul grado no: sta nei documenti dello specialista, e io non ho niente da aggiungere. Se i genitori chiedono, rispondono i medici. Io porto quello che vedo»"]
+    E["La professoressa prende un’osservazione e la trasforma in una proposta per i docenti: «Lo schema alla lavagna lo propongo io ai colleghi»"] -->|funziona così: tu porti i fatti, chi ne ha il compito decide| F["Prima di un gruppo di lavoro, prepara tre righe: quando segue, quando si perde, che cosa lo aiuta"]
+
+Blocco 29 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|collochi il grado nella tabella a sette fasce: parti da 20, sali di confine in confine, ricordi che il confine apre la fascia| B["Ti serve per capire chi parla, non per parlare tu"]
+    C["Secondo gesto"] -->|ti ricordi che cosa dice quel grado: quanto si sente; non dice che cosa la persona sa fare, e non misura la disabilità| D["Se qualcuno accanto a te fa quel salto («è grave, quindi»), lo fermi con garbo"]
+    E["Terzo gesto"] -->|vai a guardare come funziona quell’alunno: in aula, in mensa, in cortile — che lingua usa, che cosa porta, quando si stanca, che cosa lo aiuta| F["E lo scrivi, con la data, per portarlo al docente di sostegno"]
+    G["La risposta di Davide a Chiara"] -->|le parole sul documento sono come l’indirizzo su una busta: ti dicono a quale porta bussare| H["Poi devi entrare, e dentro c’è una persona"]
+    I["Samuele ed Elisa: quasi le stesse parole sulla carta, sordi tutti e due dalla nascita, e due giornate di scuola che non si somigliano in niente"] -->|lui a piazza Mercato, con i segni, l’interprete, il compagno degli appunti; lei a via dei Tigli, con il suo impianto, la voce, la fatica nel rumore| J["Il documento ti orienta: l’alunno lo conosci guardandolo"]

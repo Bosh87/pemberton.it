@@ -1,0 +1,200 @@
+Blocco 1 — La scena: il puntino che non sale
+graph TD
+    A["Sara prova una barra Braille portata dallo specialista; legge una parola tre volte e dice a Davide di aver sbagliato"] -->|Davide guarda lo strumento, non Sara| B["Vede ciò che lei ha scambiato per un errore: in una cella un puntino resta giù e non sale mai"]
+    B -->|Sara non ha sbagliato niente: è la barra che non funziona| C["La classe lavora, la maestra spiega, Sara aspetta una parola"]
+    C -->|domande che aprono l’incontro| D["Che cosa fai nei prossimi due minuti? E che cosa non fai?"]
+    D -->|la risposta torna più avanti, con il caso rifatto passo per passo| E["La barra è una prova di queste settimane: gli adulti attorno a lei stanno osservando come va, e tu sei uno di loro"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Distinguere gli strumenti che si aggiungono al computer: barra Braille, stampante Braille, stampa a rilievo, funzioni di accessibilità di tablet e telefono"]
+    A -->|secondo| C["Applicare la regola: le impostazioni dell’alunna non si toccano, con la barra, il tablet e il telefono"]
+    A -->|terzo| D["Fare con l’alunna, a inizio e fine giornata, il piccolo giro di cura e custodia"]
+    A -->|quarto| E["Davanti a un guasto, annotare il fatto e riferirlo alla persona giusta, senza tentare riparazioni"]
+    A -->|quinto| F["Preparare con i docenti il piano di riserva e farlo partire: l’alunna non resta mai senza accesso alla lezione"]
+
+Blocco 3 — Tre domande davanti a qualsiasi strumento nuovo
+graph TD
+    A["A che cosa serve, e a che cosa non serve"] -->|prima domanda| B["Seconda: chi ne decide le impostazioni, e chi ha il compito di toccarle"]
+    B -->|terza| C["Che cosa faccio quando si ferma, e a chi lo dico"]
+    C -->|sono la spina dorsale dell’incontro| D["Ogni strumento, anche uno che oggi non esiste, lo guarderai con queste tre domande"]
+
+Blocco 4 — La mappa: quattro zone
+graph TD
+    A["Leggere con le dita"] -->|la barra Braille: una striscia che porta sotto le dita la riga che il computer sta leggendo| B["Stampare: stampante Braille per i testi, stampa a rilievo per i disegni"]
+    C["Scrivere"] -->|la tastiera normale; esistono tastiere con i tasti del Braille (solo nominate)| D["Le funzioni di accessibilità dentro tablet e telefoni: non un accessorio, stanno nelle impostazioni"]
+    E["Un solo filo le tiene insieme"] -->|servono a lei per fare da sola| F["Esercizio: in quale zona cade leggere un testo, scrivere un dettato, consegnare un disegno, cercare l’orario di un autobus?"]
+
+Blocco 5 — Nomi di funzione, mai di prodotto
+graph TD
+    A["Gli strumenti cambiano in fretta: un modello esce, un altro lo sostituisce"] -->|per questo si dice solo il nome della funzione| B["Cinque nomi: barra Braille, stampante Braille, stampa a rilievo, funzioni di accessibilità, lettore di schermo"]
+    C["Ma che cosa resta uguale, quando tutto cambia"] -->|il modo di starci accanto| D["Chiedi a che cosa serve per questa alunna; osserva che cosa fa da sola e dove si ferma; annota i fatti; avvisa la persona giusta"]
+    D -->|non cercare di imparare i pulsanti: quelli si imparano in presenza| E["Impara il modo: è quello che ti rimane in tasca, qualunque strumento ti capiti sul banco"]
+
+Blocco 6 — La barra Braille: com’è fatta
+graph TD
+    A["Una striscia sottile sotto la tastiera, con una fila di celle"] -->|ogni cella è una piccola finestra da cui salgono e scendono puntini| B["Quei puntini formano, in Braille, le lettere della riga che il lettore di schermo sta leggendo"]
+    C["Quando il lettore passa alla riga dopo, i puntini si riorganizzano da soli"] -->|con alcuni tasti Sara va avanti e indietro lungo il testo| D["La barra non scrive niente su carta: i puntini si muovono, e poi si muoveranno ancora"]
+    E["Perché è delicata"] -->|ha dentro tante piccole parti che salgono e scendono ogni minuto, per tutta la giornata| F["La barra non prende il posto del lettore di schermo: lavora insieme a lui"]
+    F -->|il lettore sceglie che cosa leggere, la barra lo porta sotto le dita| G["Se il lettore è spento, la barra non ha niente da mostrare: il problema può stare in più punti"]
+    G -->|tu non devi scoprire quale| H["Devi sapere che esiste più di un posto dove cercare, e che a cercarlo è un’altra persona"]
+
+Blocco 7 — Sei punti sulla carta, otto nella barra
+graph TD
+    A["Braille su carta: sei punti, 64 combinazioni (compresa la cella vuota)"] -->|quello che Sara sta imparando a scuola| B["Braille informatico: otto punti, 256 combinazioni"]
+    B -->|ai sei se ne aggiungono due in basso: il 7 sotto il 3, l’8 sotto il 6| C["Più combinazioni vuol dire più segni a disposizione: utile quando il testo esce da un computer"]
+    D["Non ti chiedo di impararli"] -->|ti chiedo di tenere a mente la differenza| E["Se ti chiedono quanti punti ha la cella: sei sulla carta, otto nel Braille informatico"]
+    E -->|se ti chiedono come si leggono| F["Lo spiega chi insegna il Braille: si impara in presenza, con le dita"]
+
+Blocco 8 — Voce e dita: velocità e precisione
+graph TD
+    A["La voce per andare veloce, le dita per essere precisi"] -->|prima situazione: la voce legge una parola e Sara sente un suono, non come è scritta| B["Doppie, apostrofi, maiuscole: all’orecchio possono arrivare uguali, sotto le dita no"]
+    C["Seconda: la maestra spiega e Sara vuole rileggere una riga"] -->|con la voce parlerebbe sopra la maestra; con le dita rilegge in silenzio| D["Terza: nel testo c’è un numero; la voce lo legge tutto di fila"]
+    D -->|con le dita lo rilegge cifra per cifra, quante volte vuole| E["Non ho detto che le dita sono meglio della voce: servono a cose diverse"]
+    E -->|quando vede passare dall’una all’altra, non intervenire e non suggerire| F["Sta scegliendo con la testa: è l’autonomia che questo lavoro vuole costruire"]
+
+Blocco 9 — Il dettato: l’apostrofo e il silenzio di Davide
+graph TD
+    A["Cinque frasi con parole che all’orecchio suonano uguali: l’una e luna, c’è e ce, l’ago e lago"] -->|primo passo: Sara scrive con la tastiera e la voce ripete parola per parola| B["La voce dice «luna» sia che Sara abbia scritto l’una sia luna: giusta o sbagliata, suona uguale"]
+    C["Secondo passo: rilegge sulla barra; sotto le dita l’apostrofo c’è, oppure non c’è"] -->|non è un’opinione: è lì, in rilievo| D["Per la prima volta Sara può accorgersi da sola"]
+    E["Terzo passo: se manca, lo aggiunge, a modo suo, senza che nessuno le dica dove"] -->|quarto passo: Davide sta accanto, in silenzio| F["Non guarda lo schermo per dire «manca l’apostrofo»: toglierebbe a Sara proprio ciò che la barra le ha dato"]
+    F -->|se l’avesse detto, avrebbe risparmiato pochi secondi e tolto il passo che la rende più autonoma| G["Accanto a chi ha uno strumento per accorgersi da solo, tu aspetti"]
+
+Blocco 10 — Osservare e annotare: fatti, non giudizi
+graph TD
+    A["Mentre sta zitto, Davide annota due cose per il docente di sostegno"] -->|quante frasi Sara ha ricontrollato con le dita| B["E in quanto tempo: «quattro frasi su cinque, in circa dieci minuti»"]
+    C["Nessun giudizio"] -->|non «brava», non «ancora lenta»: sono opinioni di chi scrive| D["Quattro frasi su cinque le può leggere chiunque e farsene un’idea sua"]
+    D -->|con questi fatti i docenti capiscono se la barra sta aiutando, e in che cosa| E["La decisione se la barra serve non è di Davide: lui porta i fatti a chi decide"]
+    F["Confine da dire con chiarezza"] -->|leggere il Braille con le dita è un’abilità che si impara in presenza, e a Sara la insegna chi è formato| G["Se Sara chiede «ho letto bene questa parola?»: non un’ipotesi buttata lì; dice che lo chiederà a chi insegna, e lo scrive sul diario"]
+    G -->|osservi, annoti, riferisci: vale per tutti gli strumenti di questo incontro| H["Il tuo contributo vero sono gli occhi: accanto, fermo, attento, con il diario in mano"]
+
+Blocco 11 — La cura della barra durante la giornata
+graph TD
+    A["A inizio giornata: mani pulite e asciutte prima di toccarla"] -->|colla e briciole si infilano fra i puntini, e poi sono difficili da togliere| B["Non è buone maniere: è il modo in cui si evitano i guasti"]
+    C["Durante la mattina: niente liquidi sul banco, né bicchieri né borracce aperte"] -->|e i puntini non si premono e non si forzano, neanche per gioco, neanche per vedere se si muovono| D["Una cella forzata può smettere di funzionare"]
+    E["Pulizia: solo come dice il libretto e come indica chi l’ha messa a disposizione"] -->|non esistono pulizie fai da te| F["Trasporto: sempre nella custodia, mai in fondo allo zaino sotto i libri"]
+    F -->|un libro di geografia che pesa su una striscia di celle può farle male| G["A fine giornata: spenta, nella custodia, nel posto stabilito, e in carica se serve"]
+    H["Chi tiene a mente tutto questo"] -->|prima di tutti Sara, perché la barra la usa lei| I["Tu la aiuti a ricordare, senza fare al posto suo; e ogni tanto le chiedi: «com’è la barra, oggi?»"]
+
+Blocco 12 — Chi fa che cosa nella cura
+graph TD
+    A["Prima persona: Sara"] -->|controlla che ci sia, che sia carica, che le mani siano pulite| B["Non è un compito che le diamo per scuola: è quello che fa chiunque abbia uno strumento suo"]
+    C["Seconda persona: tu, con lei"] -->|verifichi a inizio e a fine giornata| D["La parola importante è «con»: non al posto suo e non mentre lei è altrove"]
+    E["Terza: la scuola"] -->|decide dove la barra si custodisce: un armadietto, un cassetto, una scatola in aula| F["Tu non scegli un posto che ti sembra comodo: chiedi dov’è stato stabilito e poi lo ripeti sempre uguale"]
+    F -->|un oggetto che ha un posto fisso si ritrova; uno che va dove capita si perde| G["Quarta fonte, non una persona: il libretto, insieme a chi ha messo a disposizione la barra"]
+    H["Quiz: è fine giornata, la barra è sul banco e la custodia è nello zaino sotto i libri"] -->|che cosa fai| I["La spegni insieme a Sara, la metti nella custodia, la riporti con lei al posto stabilito"]
+
+Blocco 13 — Stampare: Braille e rilievo
+graph TD
+    A["Per i testi: la stampante Braille imprime i punti su carta spessa"] -->|prima un programma deve trasformare il testo in Braille| B["Regola da imparare subito: il risultato lo ricontrolla chi il Braille lo conosce"]
+    B -->|se il programma sbaglia un segno, il testo arriva sbagliato e Sara non ha modo di accorgersene| C["Tu non ricontrolli: non sei la persona formata per farlo"]
+    D["Per i disegni: la stampa a rilievo fa alzare le linee"] -->|una carta speciale su cui le linee scure si sollevano con il calore| E["Così Sara può toccare una figura, un contorno, uno schema, invece di sentirselo descrivere"]
+    F["Non tutte le scuole hanno questi sistemi"] -->|per questo testi e disegni si chiedono per tempo, attraverso i docenti| G["Se domani serve una figura da toccare, domani è troppo tardi: il modo giusto di aiutare è accorgersi un mese prima"]
+    H["Dove si trovano i materiali"] -->|Biblioteca Italiana per i Ciechi «Regina Margherita»: libri in Braille e testi scolastici| I["Federazione Nazionale delle Istituzioni Pro Ciechi: materiale tiflodidattico e libri tattili"]
+    I -->|tiflodidattico: i sussidi fatti apposta per chi non vede| J["Non telefoni tu: si chiedono attraverso i docenti, che si rivolgono al centro di consulenza o agli enti"]
+    K["Quale compito resta a te"] -->|ricordare al docente la data in cui il materiale serve| L["«La lezione di scienze è fra tre settimane: il materiale per Sara va chiesto adesso?»: una domanda breve che può salvare la lezione"]
+
+Blocco 14 — Tablet e telefono: funzioni di accessibilità
+graph TD
+    A["Per chi non vede"] -->|lettore di schermo, con gesti speciali delle dita; dettatura; lettura a voce di un testo inquadrato con la fotocamera| B["Per chi vede poco: ingrandimento dello schermo, testo più grande e marcato, contrasto aumentato, colori invertiti, fotocamera come lente"]
+    C["Per tutti"] -->|i comandi a voce: parli e il dispositivo esegue| D["Pensa a Giulia: quali di queste funzioni potrebbero servirle? «Forse» di proposito: lo scopre lei provando con i docenti"]
+    E["Due insidie"] -->|prima: con il lettore di schermo attivo il dispositivo non risponde più ai tocchi normali| F["Un adulto che tocca il tablet di Sara non ottiene niente e comincia a premere dappertutto: cambia schermate, chiude programmi"]
+    F -->|consiglio per te e per ogni adulto: se il dispositivo è nelle mani dell’alunna, non si prende e non si tocca; si chiede a lei| G["È una questione di rispetto, prima che di tecnica"]
+    H["Seconda insidia: le funzioni che riconoscono testi e immagini sbagliano"] -->|possono saltare una riga, confondere un numero, leggere male una parola| I["Per le cose importanti si ricontrolla: con un’altra funzione, con un adulto, con un testo su carta"]
+    J["Fuori da scuola"] -->|l’orario dell’autobus, un’etichetta, un messaggio dettato a un’amica| K["La funzione fa la differenza fra dipendere da qualcuno e fare da sola"]
+
+Blocco 15 — Le impostazioni non si toccano: la supplente
+graph TD
+    A["La supplente trova il tablet con le scritte enormi e lo sfondo nero: le sembra impostato male e ripristina le impostazioni normali"] -->|Giulia non dice niente: a dodici anni, per non sembrare diversa, non alza la mano per dire all’adulto nuovo che ha rovinato il tuo strumento| B["Segue sul foglio della vicina e lavora peggio di quanto sapeva fare"]
+    C["Fatto male: nessuno voleva far danni, tutti volevano aiutare"] -->|succede lo stesso con Sara: qualcuno spegne la voce del computer perché disturba, e all’ora dopo Sara non riesce a lavorare e non sa perché| D["Fatto bene: le impostazioni dell’alunna non si toccano"]
+    D -->|se la voce disturba, si usa l’auricolare: la voce non si spegne, si cambia dove arriva| E["Se qualcosa sembra strano, si chiede a lei; e se le impostazioni vanno cambiate, si cambiano con lei e con i docenti"]
+    F["Il dialogo con la supplente"] -->|Davide riconosce l’intenzione: «hai fatto una cosa gentile»| G["Poi spiega con un’immagine: «per Giulia quelle impostazioni sono come un paio di occhiali»"]
+    G -->|infine offre una soluzione, non una colpa: «con la professoressa Conti prepariamo una riga di istruzioni per chi sostituisce»| H["Dovrai dire a un adulto che ha sbagliato, e quasi sempre lo ha fatto con buone intenzioni: dillo come Davide"]
+    I["Perché non succeda più: una riga di istruzioni, scritta con la docente di sostegno"] -->|una supplente all’ora del cambio non legge tre pagine| J["Tre cose in un respiro: le impostazioni non si toccano; se la voce disturba si usa l’auricolare; se qualcosa sembra strano si chiede a lei"]
+    J -->|il terzo punto mette Giulia al centro: non è un adulto a decidere che cosa è strano| K["Chi decide dove sta la riga e a chi arriva: i docenti; a te la proposta"]
+
+Blocco 16 — Il guasto: fatto male
+graph TD
+    A["La tentazione più umana: «ci penso io»"] -->|prima idea: sbloccare il puntino con la punta di una matita| B["Seconda: spegnere e riaccendere dieci volte sperando che vada"]
+    B -->|terza: cercare in rete un programma che aggiorna lo strumento e provarlo lì per lì| C["Nessuna è stupida: sono quelle che avremmo tutti, a casa, con un elettrodomestico che si ferma"]
+    D["Perché sono sbagliate"] -->|prima ragione: il guasto può peggiorare| E["Una cella forzata o un aggiornamento non riuscito possono rendere inutilizzabile uno strumento difettoso in un punto solo"]
+    F["Seconda ragione, la più sottile"] -->|nessuno sa più che cosa è stato fatto| G["Quando il dottor Serra guarderà la barra, vorrà sapere com’era prima: se hai provato dieci cose senza dirlo, chi ripara parte da una barra che non è più quella"]
+    H["Terza ragione, che riguarda Sara"] -->|se ti metti a trafficare, lei resta ferma ad ascoltare i tuoi tentativi, convinta che la colpa sia sua| I["Se ti viene voglia di dire «ci penso io», conta fino a tre"]
+
+Blocco 17 — Il guasto: fatto bene
+graph TD
+    A["Primo: fermati con Sara"] -->|la prima frase è per lei: «non hai sbagliato tu, è una cella della barra»| B["Ha riletto la parola tre volte e si è convinta di aver sbagliato: un’alunna che si dà la colpa di un guasto impara una cosa pessima"]
+    C["Secondo: annota"] -->|che cosa succede, in quale cella (contandola da sinistra), da quando (l’ora)| D["Chi ripara vorrà sapere da quando"]
+    E["Terzo: avvisa"] -->|il docente di sostegno, subito| F["Nel frattempo Sara non resta ferma: continua con la voce del computer"]
+    G["Perché non tocca a te aprire o forzare"] -->|d.lgs 81/2008, art. 20: ogni lavoratore segnala subito i pericoli e non fa di propria iniziativa operazioni che non gli competono| H["Aprire o forzare un apparecchio elettrico non compete all’assistente: non è sfiducia, è un modo di proteggere tutti, lo strumento compreso"]
+    I["La risposta alle domande di partenza"] -->|nei prossimi due minuti: parli a Sara, annoti, avvisi| J["E non fai: niente matita, niente riaccensioni a ripetizione, niente programmi cercati in rete"]
+
+Blocco 18 — La nota: fatto o opinione
+graph TD
+    A["«La barra fa i capricci, ha dei problemi, probabilmente è rotta»"] -->|quasi niente: non quale cella, non da quando, non che cosa ha fatto Sara| B["E c’è un giudizio che chi legge non può verificare"]
+    C["«Alle 9:30 Sara ha riletto tre volte la stessa parola. In una cella, contando da sinistra, un puntino non sale. Le ho detto che non era un suo errore. Avvisato il maestro Paolo alle 9:35. Sara ha continuato con la voce»"] -->|tutto ciò che serve: che cosa, dove, da quando, che cosa si è fatto, a chi è stato detto| D["Nessun giudizio"]
+    E["Struttura del diario di bordo"] -->|data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi| F["Per un guasto aggiungi la cella, l’ora e la persona avvisata"]
+    G["Domanda da farsi scrivendo"] -->|questa riga è un fatto o è un’opinione?| H["Se è un’opinione, riscrivila come un fatto: chi legge domani deve poter agire senza chiederti niente"]
+
+Blocco 19 — La catena delle persone da avvisare
+graph TD
+    A["Subito: all’alunna e al docente presente in aula"] -->|sono le due persone che hanno bisogno di sapere in quell’istante| B["Lo stesso giorno: al docente di sostegno"]
+    B -->|è la persona che tiene insieme il lavoro intorno all’alunna| C["Da lì a chi risponde dello strumento: la scuola, se è della scuola; la famiglia, se è personale"]
+    C -->|ma con la famiglia parla il docente, non l’assistente| D["Se lo ha portato il centro di consulenza, come la barra, si avvisa il dottor Serra"]
+    E["Ultimo destinatario, che si scorda spesso"] -->|la coordinatrice della cooperativa, se il guasto cambia il lavoro dell’assistente| F["Non per ogni puntino che non sale: per ciò che tocca il servizio"]
+    F -->|e tutto finisce sul diario di bordo| G["Alunna e docente subito, sostegno lo stesso giorno, da lì a chi risponde dello strumento, alla coordinatrice se cambia il tuo lavoro"]
+
+Blocco 20 — Di chi è lo strumento: quattro casi
+graph TD
+    A["Della scuola, o affidato alla scuola"] -->|a muoversi è la scuola| B["Personale dell’alunna: a muoversi è la famiglia, e le notizie le porta il docente"]
+    C["Portato dal centro di consulenza, come la barra di Sara"] -->|si torna al dottor Serra, che l’ha messo in prova e sa che cosa fare| D["Fornito dal Servizio sanitario"]
+    D -->|DPCM 12 gennaio 2017 (LEA): piano riabilitativo, prescrizione, autorizzazione, fornitura, collaudo| E["Per l’assistenza, cioè per un guasto o un dubbio, la famiglia si rivolge a chi ha fornito lo strumento"]
+    E -->|non alla scuola e non all’assistente| F["Tu resti al fianco dell’alunna, con la nota scritta in mano"]
+    G["Davanti a un guasto, una domanda sola"] -->|di chi è questo strumento?| H["Se non lo sai, chiedilo al docente di sostegno: è una domanda normale"]
+
+Blocco 21 — Il piano di riserva
+graph TD
+    A["Regola che deve diventare un riflesso: l’alunna non resta mai ferma ad aspettare una riparazione"] -->|una riparazione può durare un’ora, un giorno, una settimana; la lezione va avanti| B["La domanda: se questo strumento si ferma, con che cosa lavora l’alunna al suo posto?"]
+    C["Tre casi"] -->|barra ferma: voce del computer e Braille su carta| D["Computer fermo: tavoletta o macchina Braille, e il testo lo legge il docente"]
+    D -->|tablet scarico o guasto: copia ingrandita su carta e videoingranditore da tavolo| E["Il piano si concorda prima, con i docenti, e sta scritto dove tutti lo trovano"]
+    E -->|il giorno in cui serve potrebbe non esserci l’assistente| F["Se il piano è scritto, Giulia lavora; se non c’è, Giulia aspetta"]
+    G["Chi tiene pronto il materiale di riserva"] -->|l’assistente, perché passa più ore accanto all’alunna e vede per prima che cosa può mancare| H["Copie ingrandite della settimana per Giulia; carta per il Braille per Sara; auricolare, caricatore"]
+    H -->|il materiale sta nello stesso posto, ogni giorno, e lo sa anche il collega che sostituisce| I["Se devi cercare la carta mentre Sara aspetta, il minuto in più lo paga lei"]
+    J["Come finisce la mattina di Sara"] -->|completa il lavoro con la voce; l’ortografia la ricontrolla più tardi, su carta, con il docente| K["Ciò che manca non sparisce: si sposta in un altro momento, con la persona giusta"]
+
+Blocco 22 — Quiz: il tablet che non si accende
+graph TD
+    A["Ora di storia: fotografie da guardare ingrandite; il tablet di Giulia non si accende, lo schermo resta nero"] -->|la classe ha già cominciato, Giulia da lontano non vede niente| B["Tre mosse in disordine: avvisare per iscritto la docente di sostegno; far partire il piano di riserva; fare la cosa più semplice"]
+    C["Quale per prima, quale per seconda, quale per terza"] -->|e che cosa non fai: una cosa riguarda il tuo telefono, una lo strumento di Giulia, una la sua compagna di banco| D["Primo: la cosa semplice, con Giulia: è scarico? Lo chiedi a lei e lo collegate insieme al caricatore"]
+    D -->|non apri niente e non provi niente: colleghi un cavo| E["Secondo: intanto il piano di riserva; le fotografie vanno sotto il videoingranditore o in copia ingrandita; la lezione non si ferma"]
+    F["Terzo: se non si accende nemmeno in carica, nota scritta e avviso alla docente di sostegno"] -->|i fatti: l’ora, che cosa è stato provato, che cosa fa lo schermo| G["Che cosa non fai: non presti il tuo telefono; non apri il tablet; non dici «oggi guardi con la tua compagna»"]
+    G -->|il telefono a scuola segue il regolamento e ciò che i docenti hanno previsto| H["«Guardi con la compagna» toglie a Giulia proprio ciò che ha: il suo strumento e la sua indipendenza"]
+    I["Riassunto"] -->|cavo, riserva, nota| J["E tre cose che resti fermo a non fare"]
+
+Blocco 23 — Chi decide gli strumenti
+graph TD
+    A["Quali strumenti servono a un’alunna"] -->|lo indicano gli specialisti insieme alla famiglia| B["Ciò che è stato indicato viene scritto dal gruppo di lavoro operativo (GLO) nel PEI"]
+    B -->|il GLO riunisce docenti, genitori e figure professionali e approva il PEI; anche l’assistente partecipa con ciò che ha osservato| C["Lo specialista del centro di consulenza fa provare lo strumento e spiega come si usa"]
+    C -->|è lui a mettere la barra in mano a Sara, non l’assistente| D["Dove sta l’assistente in questa strada"] 
+    D -->|non in uno dei passaggi: sta accanto all’alunna mentre prova, e osserva| E["Poi porta al gruppo i fatti che ha annotato"]
+    E -->|«ma la barra serve a Sara?» La risposta onesta non è sì né no| F["«Lo decide il gruppo, e io gli porto i fatti. Intanto la sostengo ogni giorno, come ci è stato chiesto»"]
+
+Blocco 24 — I due confini: quello che non tocca a te e quello che tocca a te
+graph TD
+    A["Non tocca a te"] -->|scegliere gli strumenti: specialisti, famiglia, gruppo di lavoro| B["Comprare o installare applicazioni sul dispositivo dell’alunna"]
+    B -->|usare il tuo telefono personale per fotografare i suoi materiali| C["Insegnare il Braille né l’uso della barra: lo fa chi è formato, in presenza"]
+    C -->|ripararli| D["Ti sembra un elenco di divieti? Guarda l’altra colonna"]
+    E["Tocca a te"] -->|sostenere l’uso di ogni giorno: ricordare, controllare con l’alunna, restare accanto| F["Tenere in ordine: custodia, posto, carica"]
+    F -->|osservare che cosa fa da sola e dove si ferma, e annotarlo con i fatti| G["Segnalare, nell’ordine giusto, ciò che non va"]
+    G -->|tenere pronto il materiale di riserva| H["Non è una colonna povera: è quella che rende possibile la lezione"]
+    I["A scuola l’uso del telefono"] -->|segue il regolamento della scuola e ciò che i docenti hanno previsto per quell’alunna| J["Fuori da scuola le funzioni servono all’autonomia: è lì che si vede quanto contano"]
+    J -->|«ma perché a scuola no?»: non è un tuo divieto, è una regola della scuola; tu porti i fatti| K["L’uso degli strumenti si prova in presenza, con un formatore: qui hai imparato che cosa sono, a che cosa servono e come starci accanto"]
+
+Blocco 25 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|a inizio giornata controlla con l’alunna che lo strumento ci sia, che sia carico e pulito| B["A fine giornata, di nuovo con lei: spento, nella custodia, al suo posto"]
+    C["Secondo gesto"] -->|non toccare le impostazioni, neanche quando sembrano strane, neanche quando vorresti soltanto aiutare| D["Se qualcosa non ti torna, si chiede a lei"]
+    E["Terzo gesto"] -->|se qualcosa non va, fermati, annota, avvisa| F["Fermati, e dillo all’alunna; annota i fatti senza giudizi; avvisa nell’ordine giusto: docente, sostegno, chi risponde dello strumento"]
+    G["Quarto gesto"] -->|chiediti, prima che serva, qual è il piano di riserva per questa ora| H["Se non c’è, proponilo ai docenti"]
+    I["Le due frasi del corso che vivono in tutto questo"] -->|accanto, non al posto| J["Osservi, annoti, riferisci"]
+    K["Pensa ancora a Sara"] -->|la barra ha una cella che non sale, la voce continua a leggere, e lei sa che non è colpa sua| L["Più tardi, su carta, ricontrollerà l’ortografia con il docente; il puntino non sale ancora, e lei, intanto, sta leggendo"]

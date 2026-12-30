@@ -1,0 +1,170 @@
+Blocco 1 — La domanda di partenza: due alunni sordi, una sola regola?
+graph TD
+    A["Una collega nuova ha davanti due alunni sordi, Samuele ed Elisa, e chiede due regole valide per tutti e due"] -->|Davide, dieci anni di servizio, conosce la lingua dei segni| B["La regola è una sola: farsi vedere in viso, sia quando si parla sia quando si scrive alla lavagna"]
+    B -->|per il resto sono due storie| C["Samuele: undici anni, prima lingua la lingua dei segni; Elisa: sei anni, impianto cocleare, a scuola parla e ascolta"]
+    C -->|offrire a Elisa solo ciò che serve a Samuele non servirebbe a niente, e viceversa| D["Non sono due casi da risolvere: sono due persone, con una lingua, una famiglia, una giornata a scuola"]
+    D -->|domanda che regge tutto l’incontro| E["Quando in classe arriva un alunno sordo, la prima mossa non è applicare una regola: è chiedere come comunica"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere i modi in cui le persone sorde comunicano: lingua dei segni, lingua parlata, tutte e due, con un ausilio o senza; senza metterli in classifica"]
+    A -->|secondo| C["Preparare le domande della prima settimana per capire come comunica quell’alunno, e sapere a chi farle"]
+    A -->|terzo| D["Prendere lo stesso avviso di classe e adattarlo a due alunni che comunicano in modo diverso, controllando poi che sia arrivato davvero"]
+    A -->|quarto| E["Correggere con le parole giuste le frasi fatte che senti in sala insegnanti"]
+    A -->|quinto| F["Riferire al docente di sostegno che cosa funziona e che cosa no nella comunicazione, senza giudicare le scelte della famiglia"]
+
+Blocco 3 — L’immagine di «alunno sordo»
+graph TD
+    A["Ti dico «persona sorda» e tu vedi qualcosa: un apparecchio, qualcuno che guarda le labbra, un nonno che alza il volume"] -->|sono immagini vere, e ognuna appartiene a una persona vera| B["Il guaio comincia quando una sola di quelle immagini diventa la regola per tutti"]
+    C["Quello che ti è già capitato: una vicina che chiede di scriverle un messaggio; un compagno che non si voltava quando lo chiamavi da dietro"] -->|e forse qualcuno che sentiva poco e che nessuno aveva notato| D["La parola «sordo» dice una sola cosa: che c’è una perdita uditiva. Come quella persona comunica, la parola non lo dice"]
+
+Blocco 4 — Samuele: la lingua dei segni come prima lingua
+graph TD
+    A["Samuele: undici anni, prima media, sordo profondo dalla nascita"] -->|in casa sua la lingua dei segni italiana (LIS) c’è dal primo giorno: è la lingua in cui lo hanno chiamato, consolato, rimproverato, fatto ridere| B["La sua prima lingua passa dagli occhi"]
+    C["L’italiano, per Samuele, è un’altra cosa"] -->|tre sostegni in classe: supporti visivi (schemi, immagini, parole chiave scritte); un compagno che prende appunti; l’interprete Monica, in alcune ore| D["Ogni settimana Samuele ha dodici ore con Davide, che conosce la lingua dei segni"]
+    E["Prima la persona, poi la condizione: la domanda è «in quale lingua gli sto parlando?»"] -->|la risposta non la ricavi dalla parola «sordo»: la ricavi da lui, dalla sua famiglia e da chi lo segue| F["La lingua dei segni non è un ripiego: è una lingua, con una grammatica propria, e lo sguardo e l’espressione fanno parte della frase"]
+    G["Riconosciuta dalla legge: decreto-legge 41, articolo 34-ter, che riconosce, promuove e tutela la LIS e gli interpreti come professionisti"] -->|quando qualcuno la chiama ripiego, sai che cosa rispondere: è la lingua con cui Samuele è cresciuto| H["La LIS si impara in presenza, in laboratorio, con docenti sordi"]
+
+Blocco 5 — La mattina di Samuele
+graph TD
+    A["Il professore scrive la consegna alla lavagna, in poche righe, e si volta verso la classe"] -->|un compagno prende appunti anche per Samuele; oggi Monica non c’è| B["Davide è seduto un po’ di lato, in un punto da cui Samuele vede insieme il professore, la lavagna e lui"]
+    C["Tre cose da notare: il professore si volta, perché Samuele ha bisogno di vedere il viso di chi parla"] -->|la consegna è scritta ma corta: l’italiano scritto costa fatica, e righe lunghe lo perdono| D["Davide conosce la lingua dei segni e la usa per farsi capire, per esempio per ripetergli un avviso: ma non è l’interprete di Samuele"]
+    E["Suona la campanella: Monica non c’è, il compagno degli appunti raggiunge i suoi amici"] -->|chi resta accanto a Samuele? Davide; e il rischio è che alla ricreazione resti da solo| F["Davide non si inventa soluzioni: osserva, scrive nel diario di bordo e lo porta alla docente di sostegno, che con il gruppo di lavoro decide"]
+
+Blocco 6 — Elisa: impianto, famiglia udente, fatica nel rumore
+graph TD
+    A["Elisa: sei anni, prima primaria, sorda dalla nascita, porta un impianto cocleare"] -->|i suoi genitori sentono: famiglia udente; parla e ascolta attraverso l’impianto| B["Fa logopedia con Francesca; ogni settimana ha nove ore con Chiara"]
+    C["Fra i dati di Elisa non c’è una cosa, e tu non gliela attribuisci"] -->|se una cosa non è scritta e nessuno te l’ha detta, non la dai per scontata| D["La strada della lingua parlata è stata scelta dalla famiglia con i clinici: non è la strada giusta contro quella di Samuele"]
+    E["Che cosa osserva Chiara ogni mattina: Elisa fatica nel rumore"] -->|in una prima, fra sedie che strisciano, voci che si accavallano, un compagno che chiama dall’altra parte dell’aula, ascoltare è un lavoro| F["Controllare vuol dire chiederle di ridirlo; la domanda di Chiara è: con tutto questo rumore, il mio messaggio arriva davvero?"]
+    G["«Con l’impianto sente come tutti»: non è così, e a Elisa fa un torto"] -->|l’impianto cocleare non restituisce un udito normale: è un punto di partenza, da cui si comincia a lavorare con logopedia, scuola, famiglia| H["In mensa la maestra, per i messaggi importanti, aspetta che la classe sia ferma"]
+    I["Il processore dell’impianto, la parte che sta fuori all’orecchio"] -->|Chiara osserva che sia al suo posto e non lo tocca: se qualcosa non va lo segnala; regolarlo, ripararlo, cambiarlo spetta ai tecnici| J["Un ausilio non vede la bambina che ha davanti: tu sì. Se ti sembra che Elisa senta meno del solito, non decidi tu perché: lo riferisci"]
+
+Blocco 7 — Altre quattro persone
+graph TD
+    A["Parla, ascolta con gli apparecchi acustici, guarda il viso di chi parla"] -->|B["Usa la lingua parlata con gli udenti e la lingua dei segni con gli amici sordi: cambia lingua secondo chi ha davanti"]
+    C["È diventata sorda da ragazza e parla come prima"] -->|a chi la ascolta sembra che senta| D["Sente poco e nessuno se n’è accorto: si siede davanti, anticipa, annuisce"]
+    E["Che cosa hanno in comune queste sei persone, con Samuele ed Elisa?"] -->|un’etichetta sola, la parola «sordo», e basta| F["Nessuna è sorda nel modo giusto o sbagliato: quel modo non esiste. Esistono modi diversi di comunicare, e una persona che sa come comunica lei"]
+    G["Non metterli in fila: sarebbe una classifica"] -->|il tuo lavoro comincia con una rinuncia: chiedi come comunica. Prima la persona, poi la condizione| H["Fine"]
+
+Blocco 8 — Che cosa dicono i gruppi e che cosa decide il grado
+graph TD
+    A["L’OMS distingue due gruppi, con le sue cautele"] -->|da una parte le persone con perdita da lieve a grave: di solito comunicano con la lingua parlata, possono usare apparecchi, impianti, sottotitoli| B["Dall’altra le persone con perdita per lo più profonda: alcune usano la lingua dei segni, alcune no"]
+    C["«Alcune» vuol dire che la risposta sta nella persona, non nel gruppo"] -->|non ti do numeri su quante persone segnano e quante parlano: in classe hai una persona sola| D["Il grado dice quanto si sente, non come una persona comunica né quanta difficoltà ha nella vita di tutti i giorni"]
+    E["Samuele ed Elisa sono sorde tutte e due dalla nascita: Samuele è sordo profondo e ha la lingua dei segni come prima lingua"] -->|nemmeno il grado, da solo, decide la strada| F["Che cosa decide: la storia della persona, la sua famiglia, i clinici che la seguono, e quello che lei stessa dice di preferire"]
+
+Blocco 9 — Due famiglie, due punti di partenza
+graph TD
+    A["Samuele è cresciuto in una famiglia sorda: per Rita e Carlo la lingua dei segni c’è dal primo giorno, e la sordità è la normalità di casa"] -->|in quella casa la lingua di Samuele c’era già, prima ancora che lui nascesse| B["Elisa è cresciuta in una famiglia udente: per i suoi genitori la sordità è arrivata inattesa, hanno dovuto imparare parole nuove e decidere con i clinici"]
+    C["Nessuna delle due ha scelto meglio: sono due punti di partenza, ciascuno con le sue fatiche"] -->|i bambini sordi di genitori sordi crescono con due lingue, quella dei genitori e quella che sentono intorno| D["Rita e Carlo ricevono gli avvisi per iscritto dalla scuola; i genitori di Elisa li ricevono sul diario"]
+    E["Se qualcosa non funziona nella pratica, non lo dici alla famiglia: lo riferisci al docente di sostegno"] -->|accanto, non al posto: vale anche con i genitori| F["Fine"]
+
+Blocco 10 — La sordità che non si vede
+graph TD
+    A["Una carrozzina si vede da lontano; la sordità no"] -->|una persona sorda cammina come gli altri, si siede come gli altri e, se parla bene, sembra che senta| B["Quando una cosa non si vede, le persone si inventano un’altra spiegazione: è distratta, è lento, è maleducato"]
+    C["Due rischi nelle classi"] -->|il primo lascia sola chi non se la cava: non ha sentito, o ha sentito male| D["Il secondo lascia sola chi se la cava: si siede in prima fila, anticipa, annuisce, e nessuno pensa che abbia bisogno di qualcosa"]
+    E["Il valore di chi sta accanto per molte ore: vede ciò che gli altri non vedono"] -->|se risponde a tono, se chiede di ripetere: annoti i fatti, senza interpretarli, e li riferisci a chi spetta| F["Osservi, annoti, riferisci: non decidi tu che cosa ha la persona"]
+
+Blocco 11 — Il caso della studentessa diventata sorda da ragazza
+graph TD
+    A["In corridoio il docente di sostegno la chiama tre volte; un compagno dice: «Fa finta di non sentire»"] -->|due strade: difenderla ad alta voce spiegando alla classe che è sorda; oppure aspettare e parlarne a parte| B["Marta sceglie la seconda: prima con la studentessa, da sola"]
+    C["La studentessa risponde che il modo lo decide lei: vuole che il professore, prima di parlare, si metta dove lei lo vede"] -->|poi con il docente di sostegno, che riceve l’indicazione e la applica| D["Non l’ha giustificata davanti alla classe, non ha messo un’etichetta al compagno: l’ha detta perché da fuori non si vede niente"]
+    E["Frase che sta in mezzo a tutto questo: parlare bene non vuol dire sentire"] -->|F["Fine"]
+
+Blocco 12 — Le cinque domande della prima settimana
+graph TD
+    A["Prima: in quale lingua comunica?"] -->|per Samuele: la lingua dei segni italiana, più l’italiano scritto| B["Seconda: porta ausili, e quando li toglie?"]
+    B -->|per Elisa: l’impianto, e conta sapere in quali momenti| C["Terza: come si richiama la sua attenzione?"]
+    C -->|con Samuele si entra nel suo campo visivo| D["Quarta: che cosa fa quando non capisce, e che cosa lo aiuta?"]
+    D -->|c’è chi chiede di ripetere, c’è chi annuisce e resta fermo: capirlo presto ti risparmia settimane| E["Quinta: come preferisce essere aiutato, anche davanti ai compagni?"]
+    E -->|le domande non sono un interrogatorio: si fanno dentro il lavoro, con parole semplici, in giorni diversi| F["Fine"]
+
+Blocco 13 — A chi fare le domande, e in quale ordine
+graph TD
+    A["Primo: all’alunno"] -->|con Samuele può essere in lingua dei segni, o per iscritto con frasi brevi; con Elisa parole semplici e una domanda alla volta| B["Chiedere all’alunno non è una cortesia: è la fonte più diretta, e gli dice che a scuola qualcuno si interessa a come sta lui"]
+    C["Secondo: al docente di sostegno"] -->|con la parte del PEI riguardante la comunicazione: la professoressa Conti per Samuele, il maestro Paolo per Elisa| D["Terzo: alla famiglia, ma non parli tu direttamente: ci arrivi tramite i docenti o la coordinatrice"]
+    E["Poi alla logopedista e all’interprete"] -->|Francesca per Elisa, Monica per Samuele: occasioni in cui chi sa ti dice che cosa osservare| F["Regola in ogni passaggio: mai dedurre le risposte dalla diagnosi"]
+    F -->|se arrivi con un’idea già fatta, ascolti per confermarla e non per capire| G["Arrivi con una domanda, e con la penna in mano"]
+
+Blocco 14 — Dedurre o chiedere
+graph TD
+    A["Sai di un alunno una cosa sola: è sordo. Se dovessi indovinare come comunica, quante risposte possibili avresti?"] -->|molte: lingua dei segni; tutte e due; parlare come prima e sentire poco| B["Se pensi ai segni e l’alunno parla, passi la settimana a rivolgerti a lui nel modo sbagliato, e lui ti guarda senza capire"]
+    C["Se pensi alla lingua parlata e l’alunno usa la lingua dei segni, parli, parli, e lui annuisce: sembra che segua, e invece non c’è"] -->|in tutti e due i casi nessuno si accorge subito dell’errore, perché l’errore non fa rumore| D["Due strade: dedurre (veloce, dà sicurezza, ti lascia fuori dalla persona) oppure chiedere, osservare e scrivere"]
+    E["La parola sordo e il grado dicono quanto si sente; come la persona comunica devi chiederlo"] -->|con le cinque domande, nell’ordine giusto| F["Sembra lentezza: è il modo più rapido per non sbagliare"]
+
+Blocco 15 — La scheda di comunicazione
+graph TD
+    A["È uno strumento di lavoro, che compili insieme al docente di sostegno e tieni aggiornato"] -->|una pagina sola, parole semplici, scritta in modo che la legga anche una collega che ti sostituisce per un giorno| B["Non è un documento ufficiale: non sostituisce il PEI, che resta il documento del gruppo di lavoro"]
+    C["Nasce per un motivo pratico: le informazioni sulla comunicazione stanno in teste diverse, e una scheda le mette sullo stesso foglio"] -->|quattro passi: osservi per qualche giorno senza correggere; fai le cinque domande; scrivi che cosa funziona e che cosa no; la fai leggere al docente di sostegno, che la corregge"]
+    D["Le voci sono uguali per tutti gli alunni: lingua, ausili, attenzione, che cosa aiuta, fatica, che cosa preferisce"] -->|le risposte no: ed è per questo che il foglio serve, perché ti costringe a scrivere la risposta vera| E["E poi si aggiorna: una scheda scritta a settembre e mai riletta diventa un’etichetta"]
+
+Blocco 16 — Esempi: la scheda di Samuele e quella di Elisa
+graph TD
+    A["Samuele: lingua dei segni come prima lingua; richiamo entrando nel suo campo visivo; aiutano schemi, parole chiave, il compagno degli appunti, l’interprete"] -->|fatica: l’italiano scritto; rischio: la ricreazione| B["Elisa: lingua parlata; attenzione: guardarla in viso, parlare con calma; aiuta: farle ridire; fatica: il rumore; da non dimenticare: il processore in palestra e in cortile"]
+    C["Messe vicine, le due schede quasi non si assomigliano"] -->|se Chiara avesse fatto per Elisa la scheda di Samuele, avrebbe scritto cose false| D["«Per i sordi che cosa si fa?»: dipende da chi, e la scheda serve a scriverlo"]
+
+Blocco 17 — Lo stesso avviso per Samuele e per Elisa
+graph TD
+    A["Avviso: domani uscita al museo, si parte alle 8:30, portare il pranzo al sacco"] -->|per Samuele: primo passo, tagliare il messaggio in tre parole chiave — museo, otto e trenta, pranzo| B["Secondo: scrivere le tre parole alla lavagna e sul diario; terzo: Davide gli ripete l’avviso in lingua dei segni, poi gli chiede di ridirlo"]
+    C["Quarto: a Rita e Carlo l’avviso arriva per iscritto dalla scuola, come a tutti i genitori"] -->|per Elisa: primo passo, la maestra dà l’avviso a classe ferma, perché Elisa fatica nel rumore| D["Secondo: frase breve, di fronte, senza gesti inventati né labbra esagerate; terzo: «Che cosa porti domani?»"]
+    E["Se Elisa risponde che porta il quaderno, Chiara ripete soltanto il pezzo mancante"] -->|quarto: a casa l’avviso va sul diario, e lo manda la scuola| F["Per Samuele: parole chiave scritte, lingua dei segni, ridirlo. Per Elisa: classe ferma, frase breve di fronte, ridirlo"]
+
+Blocco 18 — Il controllo finale: un avviso è dato quando l’alunno lo sa ridire
+graph TD
+    A["«Hai capito?»: a quella domanda si risponde sì anche quando non si è capito"] -->|si risponde sì per educazione, per timidezza, per non restare indietro| B["Un alunno sordo che annuisce non ti sta dicendo che ha capito: ti sta dicendo che non vuole essere il problema"]
+    C["La domanda giusta: «Che cosa porti domani?»"] -->|Samuele può ridirlo nella sua lingua, oppure per iscritto: è un modo di mettere alla prova il messaggio, non l’alunno| D["Se qualcosa manca, non ripeti tutto da capo: ripeti soltanto il pezzo mancante"]
+    E["Previsione: la mattina dopo alle 8:30 uno dei due è senza pranzo o aspetta nel posto sbagliato"] -->|nessuno ha sbagliato per cattiveria: il messaggio non era arrivato, e nessuno lo aveva controllato| F["Un avviso è dato quando l’alunno lo sa ridire: vale per tutti, e con un alunno sordo vale doppio"]
+
+Blocco 19 — L’errore dei gesti inventati
+graph TD
+    A["Chiara, colpita dalla sicurezza di Davide con Samuele, prova anche lei con Elisa: scandisce ogni sillaba, inventa gesti con le mani"] -->|Elisa la guarda e non capisce; il maestro Paolo la ferma a fine mattinata| B["«Hai fatto una cosa gentile nel modo sbagliato: quei gesti non sono una lingua e per Elisa non dicono niente»"]
+    C["Primo: i gesti inventati non sono una lingua e non ne sostituiscono nessuna"] -->|una lingua dei segni vera ha una grammatica e si impara in presenza, con docenti sordi; un gesto inventato è soltanto rumore| D["Secondo: gli strumenti che vanno bene per un alunno non si trasferiscono a un altro; è come prestare gli occhiali di un’altra persona"]
+    E["Il giorno dopo Chiara rifà la scena come la vuole Elisa: di fronte, a un passo, voce normale, con calma; «Elisa, adesso prendi il quaderno blu»"] -->|poi controlla: «Che cosa devi fare adesso?»; Elisa lo ridice e lo fa| F["Ci sono voluti pochi secondi in più, e sono secondi spesi bene"]
+
+Blocco 20 — L’errore del docente: «parlo piano e scandisco dalla cattedra»
+graph TD
+    A["Il professore, sentita una frase in sala insegnanti, spiega la consegna parlando piano e scandendo bene dalla cattedra"] -->|Samuele lo guarda, annuisce, e non parte: il quaderno resta chiuso| B["Il professore ha deciso che la via è quella delle labbra, ma la prima lingua di Samuele è la lingua dei segni"]
+    C["Leggere le labbra è un lavoro faticoso e incompleto: Samuele ha annuito per educazione, per non restare indietro"] -->|Davide se ne accorge e non corregge il professore davanti alla classe| D["Lo ferma al cambio dell’ora e propone tre cose: consegna scritta alla lavagna in due righe; un esempio svolto; il controllo con «ridimmi la consegna»"]
+    E["Il professore ascolta e prova: da quel giorno ogni consegna ha le sue due righe"] -->|l’insegnamento resta del professore, l’accesso alla lezione è il lavoro dell’assistente| F["Fine"]
+
+Blocco 21 — Le deduzioni simmetriche
+graph TD
+    A["Per Samuele: «tanto è sordo, leggerà le labbra»; per la studentessa: «parla bene, non ha bisogno di niente»"] -->|sono frasi simmetriche: tutte e due partono da una cosa vera| B["Tutte e due ne ricavano una conseguenza che nessuno ha verificato, e decidono per la persona senza averle chiesto niente"]
+    C["Che cosa succede alla studentessa: continua a perdere le indicazioni date da dietro, da lontano, nel rumore"] -->|continua a sembrare distratta; per non fare brutta figura, annuisce| D["«Parla bene» racconta com’è andata la sua storia, non come sente adesso: parlare e sentire sono due cose diverse"]
+    E["Quando senti una frase che comincia con «tanto lui» o «tanto lei», fermati: probabilmente è una deduzione"] -->|la smentisci con una domanda; e se non tocca a te farla, la porti a chi può farla: il docente di sostegno| F["Fine"]
+
+Blocco 22 — Le frasi fatte da correggere
+graph TD
+    A["«Sordomuto»"] -->|no: la sordità riguarda l’udito, non la voce. Dal 2006 la legge 95/2006 l’ha sostituita con «sordo» in tutte le norme| B["«Tutti i sordi segnano»: dipende dalla storia di ciascuno: Samuele sì, Elisa no"]
+    C["«Tutti i sordi leggono le labbra»: dipende dalla storia; leggere le labbra costa molta fatica e dà soltanto una parte di ciò che si dice"] -->|«La lingua dei segni è uguale in tutto il mondo»: ogni Paese ha la sua, o più di una| D["«Parla bene, quindi sente»: parlare bene non vuol dire sentire"]
+    E["Come si corregge: non con un tono da maestra davanti a tutti; si dà l’esempio, e se la frase insiste se ne parla a parte con il docente di sostegno"] -->|tocca a te non lasciare che quella frase decida come si tratta un alunno| F["Fine"]
+
+Blocco 23 — Le parole giuste e quelle da lasciare
+graph TD
+    A["Tre termini, sempre uguali"] -->|persona sorda, alunno sordo| B["Lingua dei segni, o LIS quando si parla di quella italiana: è una lingua, e ha una grammatica"]
+    C["Scheda di comunicazione, per il foglio di cui abbiamo parlato"] -->|parole da lasciare: sordomuto (superata e sbagliata, tolta dalle leggi nel 2006); non udente; linguaggio dei segni (superata: è una lingua)"]
+    D["E lascia fuori anche le parole che sembrano gentili ma mettono una distanza: speciale, poverino"] -->|sono persone, con una giornata da vivere| E["Un caso: una collega in corridoio dice «il sordomuto della classe»; la volta dopo usi la parola giusta tu, e se la frase torna ne parli a parte"]
+
+Blocco 24 — Il confine del ruolo
+graph TD
+    A["Come si comunica a scuola con quell’alunno non lo sceglie l’assistente"] -->|la strada — lingua dei segni, lingua parlata o tutte e due — la sceglie la famiglia insieme ai clinici| B["Il gruppo di lavoro la scrive nel PEI, e da quel momento è il progetto della scuola"]
+    C["L’interprete interpreta: è una professionista riconosciuta dalla legge; la logopedista fa logopedia: è un’attività sanitaria"] -->|Davide conosce la lingua dei segni, ma non è l’interprete di Samuele; Chiara non insegna segni a Elisa"]
+    D["L’assistente segue il progetto: sta accanto all’alunno dentro quello che è scritto, osserva che cosa funziona e lo riferisce al docente di sostegno"] -->|ti dà una squadra a cui portare un dubbio, e un modo di essere onesto con una famiglia| E["Accanto, non al posto: anche quando sai fare di più, il tuo compito è lasciare spazio a chi ha il compito di scegliere"]
+
+Blocco 25 — Osservi, annoti, riferisci
+graph TD
+    A["Osservi: non una volta, ma nei giorni"] -->|B["Annoti, con data e momento: fatti, non giudizi"]
+    B -->|per Elisa, scritto da Chiara: «martedì, in cortile, non ha risposto a due chiamate dalle spalle; in aula, con la maestra a classe ferma, ha ridetto l’avviso senza errori»| C["Non c’è scritto: Elisa fa finta"]
+    D["Riferisci: al docente di sostegno, non alla famiglia direttamente, non al collega in corridoio"] -->|se qualcosa non funziona nella strada scelta dalla famiglia, non scrivi «la famiglia sbaglia»: scrivi che cosa funziona e che cosa no nella giornata| E["Il resto lo valuta il gruppo di lavoro, con i genitori: tu non conosci la storia di quella famiglia, non hai visto le visite, le decisioni, le notti"]
+
+Blocco 26 — Quiz: il primo incarico, cinque domande e quattro interlocutori
+graph TD
+    A["Squilla il telefono: la coordinatrice ti assegna un alunno sordo di quinta primaria. Non sai altro"] -->|primo passo: quali tre cose non puoi dare per scontate?| B["Che usi i segni; che legga le labbra; che porti un ausilio, e in quali momenti"]
+    C["Secondo passo: quali domande fai, a chi, in quale ordine?"] -->|le cinque domande: lingua, ausili, attenzione, che cosa aiuta, che cosa preferisce| D["A chi: all’alunno per primo, nel modo che gli è accessibile; al docente di sostegno, con la parte del PEI sulla comunicazione; alla famiglia tramite i docenti; alla logopedista e all’interprete, quando ci sono"]
+    E["Non scrivi la scheda di comunicazione in un giorno: osservi, chiedi, scrivi dopo qualche giorno, la fai leggere al docente e la riscrivi quando serve"] -->|nei primi giorni porti in classe una sola regola, valida per chiunque: farsi vedere in viso| F["Tre cose non date per scontate, cinque domande, quattro interlocutori"]
+
+Blocco 27 — Chiusura: tre gesti e un quarto
+graph TD
+    A["Primo gesto"] -->|non te lo immagini: non immagini che segni, non immagini che legga le labbra, non immagini che senta poco| B["Secondo gesto: chiedi le cinque cose — lingua, ausili, attenzione, che cosa aiuta, che cosa preferisce"]
+    B -->|all’alunno per primo, poi al docente di sostegno, poi alla famiglia tramite i docenti| C["Terzo gesto: guardi come comunica nei primi giorni, scrivi la scheda di una pagina con il docente di sostegno e la tieni viva"]
+    D["Quarto gesto, per la collega che chiede due regole per tutti"] -->|rispondi come Davide: farsi vedere in viso, e poi chiedere| E["Ricordi l’immagine che ti è venuta all’inizio, quando ti ho detto «alunno sordo»?"]
+    E -->|non devi buttarla: devi solo accorgerti che è una di tante| F["Accanto, non al posto: accanto a lui, e non al posto della sua lingua"]

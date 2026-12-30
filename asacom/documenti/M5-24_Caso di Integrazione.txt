@@ -1,0 +1,145 @@
+Blocco 1 — La scena: la supplente e il «vieni qui»
+graph TD
+    A["Lunedì, quarta primaria: alla cattedra c’è una supplente arrivata da dieci minuti"] -->|«Prendete il libro a pagina trenta e guardate la figura»| B["Sara tiene le mani ferme sul banco e aspetta: sa aspettare che qualcuno si ricordi di lei"]
+    B -->|la supplente dice «Sara, vieni qui»: qui dove?| C["Sara non sa se sia alla lavagna, alla cattedra o in fondo all’aula; resta seduta; la supplente si spazientisce"]
+    C -->|il maestro Paolo mostra alla supplente una pagina del registro: «come si lavora con Sara»| D["Quella pagina lavora anche quando Davide è a piazza Mercato"]
+    D -->|domanda che regge la settimana| E["Che cosa deve funzionare, quando l’assistente non c’è?"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["In cinque giornate scegliere l’aiuto minimo che serve a un’alunna cieca per comunicare, muoversi e partecipare: quello che basta, non uno di più"]
+    A -->|secondo| C["Mettere le regole del modulo su un computer con la sintesi vocale e sui materiali della giornata: prepari, segnali, non fai al posto suo"]
+    A -->|terzo| D["Preparare con i docenti un gioco per tutta la classe e lasciare le informazioni giuste perché tutto funzioni anche quando non ci sei"]
+    A -->|quarto| E["Riconoscere due errori tipici e correggerli: rispondere al posto dell’alunna; scrivere alla famiglia una valutazione"]
+    A -->|quinto| F["Riferire a docenti, specialisti e coordinatrice con fatti precisi, per iscritto e nei tempi giusti"]
+
+Blocco 3 — Le persone intorno a Sara
+graph TD
+    A["La maestra di classe"] -->|decide ciò che si fa in classe e come: esercizio, verifica, voto| B["Il docente di sostegno: con la maestra tiene il registro e conosce Sara meglio di chiunque altro dentro la scuola"]
+    C["I collaboratori scolastici"] -->|sono i primi a sapere che cosa è cambiato negli spazi: una porta, uno scaffale, un cartello| D["L’istruttrice di orientamento e mobilità: lavora sugli spostamenti e sul bastone"]
+    E["Lo specialista del centro di consulenza"] -->|viene a scuola, guarda, lascia indicazioni scritte ai docenti| F["La famiglia: il papà scrive e legge ogni giorno sul quaderno di collegamento"]
+    G["L’assistente"] -->|sta accanto e non sostituisce nessuno di loro: osserva, annota, riferisce, prepara| H["Nelle prossime scene, ogni volta che qualcuno decide qualcosa, chiediti: di chi è questa decisione?"]
+    H -->|ciò che spetta a te si riduce a poche cose, e sono le più importanti| I["Fatti precisi, detti alla persona giusta, in tempo"]
+
+Blocco 4 — Il disegno della settimana
+graph TD
+    A["Cinque giornate: due con l’assistente e tre senza"] -->|lunedì, senza| B["La prova a freddo: arriva una persona che non conosce Sara, e tutto ciò che è stato preparato deve reggere da solo"]
+    C["Martedì, con"] -->|il giorno in cui si prepara: giro di controllo, un errore da riconoscere, un esercizio che il computer non sa gestire, l’idea di un gioco| D["Mercoledì, senza"]
+    E["La cosa più delicata: uno specialista viene a scuola e prende decisioni che riguardano il lavoro di tutti"] -->|giovedì, con| F["Una verifica, un guasto, un bastone appeso al banco, una riga scritta con troppo entusiasmo"]
+    G["Venerdì, senza"] -->|il gioco di tutta la classe| H["Nei giorni in cui c’è, l’assistente prepara; nei giorni in cui non c’è, ciò che ha preparato lavora al posto suo"]
+    H -->|e quando torna legge che cosa è cambiato nel frattempo| I["Una settimana è un filo unico, non cinque pezzi separati"]
+
+Blocco 5 — La pagina «come si lavora con Sara»: cinque righe
+graph TD
+    A["Dille chi sei e chiamala per nome"] -->|una persona cieca non vede entrare nessuno e non sa chi è la voce nuova; e una frase detta nell’aria non dice a chi tocca| B["Dì a voce ciò che scrivi e ciò che mostri: la lavagna, per Sara, è muta"]
+    C["Dì dove: mai «qui» e «là»; «alla cattedra», «davanti alla finestra», «al terzo banco»"] -->|con la parola giusta Sara si muove da sola, senza chiedere e senza urtare| D["I suoi materiali stanno sul suo ripiano e sul suo computer: non si spostano, non si prestano, non si cercano altrove"]
+    E["Al bagno va da sola: evita alla supplente la tentazione di accompagnarla per gentilezza"] -->|che cosa manca in quelle righe| F["La diagnosi, le parole difficili, i giudizi"]
+    G["La pagina sta su una facciata: chi sostituisce una collega ha un’intera classe a cui pensare"] -->|controlla ogni riga con una domanda sola| H["Questa cosa serve a chi arriva domattina, senza di me?"]
+
+Blocco 6 — Di chi è la pagina
+graph TD
+    A["Non è dell’assistente: è una pagina dei docenti, tenuta nel registro, dove ogni supplente guarda per prima cosa"] -->|l’assistente contribuisce portando i fatti che ha visto| B["Poi la maestra e il docente di sostegno decidono che cosa entra e come si scrive"]
+    C["Se tutto ciò che serve stesse nella testa dell’assistente, lunedì sarebbe andato in un altro modo, e nessuno avrebbe colpa"] -->|sarebbe solo mancato un posto dove metterlo| D["Fatto male: l’assistente è l’unico che sa; fatto bene: ciò che serve sta scritto, in un luogo condiviso, con parole che chiunque capisce"]
+    E["Che cosa non sta nella pagina: la diagnosi, la storia di Sara, il giudizio su come se la cava"] -->|la diagnosi e le certificazioni sono dati sulla salute: si usano solo quelli che servono| F["A una supplente di un giorno serve sapere come si lavora, non perché"]
+    G["Un giudizio scritto in fretta resta attaccato a una bambina molto più a lungo di un lunedì"] -->|quando noti una cosa utile, non la tieni per te: la scrivi come fatto e la porti ai docenti| H["Che entri nella pagina lo decidono loro"]
+
+Blocco 7 — Martedì: il giro prima di tutto
+graph TD
+    A["Qualche minuto prima che Sara entri: tre cose da fare — leggere il quaderno, fare il giro di controllo, sentire dal docente di sostegno com’è andato il lunedì"] -->|il quaderno dice che Sara ha dormito poco: lo usi per organizzare la giornata, e lo tieni per te| B["Il giro nota una novità: vicino alla porta c’è uno scaffale nuovo, di legno chiaro, con uno spigolo sul lato"]
+    C["Il maestro Paolo vuole parlare subito; Sara sta per entrare"] -->|che cosa fai, e in che ordine? Quale delle tre cose, se la scopri tardi, può far inciampare Sara nella sua stessa aula?"| D["Prima il giro: il quaderno e il racconto cambiano la giornata, lo scaffale cambia il suo primo passo"]
+    E["Quando Sara arriva alla porta, la avvisi: nome, chi sei, la novità con parole semplici"] -->|la lasci toccare lo scaffale per conto suo, per il tempo che le serve| F["Non la guidi tu: le dici dove e aspetti"]
+    G["Solo dopo leggi il quaderno e senti il docente di sostegno"] -->|pochi minuti spostati più avanti, e in cambio la mattina comincia senza inciampi| H["Lo scaffale non lo sposti: se ingombra il percorso lo segnali alla maestra, dicendo il fatto; lo spostamento lo decide chi ne ha il compito"]
+
+Blocco 8 — Il modello in tre mosse
+graph TD
+    A["Fatto, detto com’è"] -->|«La supplente ha detto di guardare la figura; poi ha scritto senza leggere a voce; poi ha chiamato Sara dicendo vieni qui»| B["Proposta, in una frase"]
+    B -->|«Se sul libro c’è una figura, chi insegna la descrive a voce»| C["Decisione, lasciata a chi spetta"]
+    C -->|«La aggiungo io stasera nel registro»| D["La pagina cresce un fatto alla volta, e cresce perché qualcuno porta quel fatto alla persona giusta"]
+
+Blocco 9 — «Come è andata ieri?»: l’errore di chi vuole bene
+graph TD
+    A["La maestra chiede a Sara come è andata ieri; Sara esita un secondo"] -->|l’assistente, che sa tutto dal racconto del maestro Paolo, dice: «Ieri è stata un po’ in difficoltà, vero Sara?»| B["Sara annuisce piano: è più facile annuire che spiegare"]
+    C["Tre cose che non vanno"] -->|ha risposto al posto di Sara: la domanda era per lei; esitare non è non sapere| D["Ha riferito una cosa che non ha visto: lunedì non c’era; i fatti di seconda mano non diventano giudizi sullo stato d’animo"]
+    E["Le ha messo addosso un’etichetta davanti alla classe: «in difficoltà» è una parola che si attacca"] -->|i compagni hanno sentito che Sara è stata in difficoltà, non che la supplente non le ha descritto la figura| F["Fatto bene: la maestra chiede; Sara esita; l’assistente non dice niente e non si muove"]
+    G["È il silenzio più difficile del mestiere"] -->|Sara trova le parole, e la classe sente il fatto vero nelle parole di chi l’ha vissuto| H["Se c’è un fatto utile in più, lo dice dopo, alla maestra, in disparte, e mai al posto di Sara"]
+
+Blocco 10 — La scheda di scienze: un esercizio che il computer non sa fare
+graph TD
+    A["La consegna dice «collega con una freccia ogni animale al suo ambiente»; il file è un testo vero, la sintesi vocale lo legge"] -->|Sara ha capito che cosa deve fare e che cosa non può fare: tiene le cuffie e aspetta, con la testa un po’ bassa| B["Il suo silenzio è un segnale che si vede solo se la stai guardando"]
+    C["Tre strade davanti: tracciare tu le frecce sotto dettatura; cambiare lui l’esercizio; alzarsi e andare alla cattedra"] -->|che cosa fai, adesso, e a chi lo dici?"]
+    D["Prima cosa: lo dici subito alla maestra, a bassa voce, con il fatto: «la consegna chiede di tirare una freccia, e Sara non ha modo di farlo»"] -->|la maestra, che ha scritto la scheda, può decidere in pochi secondi"]
+    E["Seconda: non traccia lui le frecce; e non cambia l’esercizio con una versione sua: l’esercizio è della maestra"] -->|se traccia lui, le idee sono di Sara ma la mano è sua; e la maestra non scopre mai che quella scheda, così com’è, per Sara non esiste"]
+    F["Terza: se la maestra gli chiede un’idea, ne propone una: scrivere le coppie — «rana, stagno», «pesce, mare»"] -->|la stessa cosa richiesta agli altri: collegare un animale al suo ambiente"]
+    G["Dopo la lezione: chiede alla maestra di poter vedere le schede il giorno prima"] -->|non per giudicarle: per accorgersi in tempo delle consegne «da vedere» — frecce, colori, righe da tracciare"]
+
+Blocco 11 — Il gioco dei mimi e l’idea del gioco per tutti
+graph TD
+    A["Venerdì, ultima ora: un gioco a squadre; i bambini scelgono il gioco dei mimi"] -->|il gioco è di sguardi: per Sara, in questo gioco, non c’è un posto| B["E venerdì l’assistente non c’è: se il gioco funzionasse solo con lui accanto, non funzionerebbe"]
+    C["La maestra chiede: «Hai un’idea? Mi piacerebbe che giocassero tutti»"] -->|due errori opposti: tenere Sara con un’altra attività; adattare il gioco in modo che Sara mim*i*, con l’assistente vicino| D["Prima domanda: dove serve la vista? Qui dappertutto: per chi mima e per chi indovina"]
+    E["Seconda: con che cosa la sostituisco? Non un adattamento con Sara dentro un gioco pensato per altri: un gioco in cui la vista non serve a nessuno"] -->|per esempio far indovinare una parola descrivendola a voce, senza mai dirla| F["Terza: resta divertente? Sì, e per tutti: descrivere senza nominare è difficile e fa ridere"]
+    G["I cartoncini in nero per la classe e in Braille per Sara, e quelli in Braille li scrive lei, con il docente di sostegno"] -->|così il materiale del gioco lo prepara anche lei| H["La scelta finale è della maestra: un’idea buona si porta a chi decide, non si impone"]
+
+Blocco 12 — Mercoledì: che cosa lasci per lo specialista
+graph TD
+    A["L’incontro conta: lo specialista guarda Sara e lascia indicazioni scritte, ma ha bisogno di sapere che cosa succede ogni giorno in classe"] -->|questo lo sa soltanto chi in classe ci sta| B["Se l’assistente non lascia niente, le indicazioni si basano su una parte della settimana"]
+    C["Il diario di bordo contiene molto più di quello che serve, e non si porta in blocco su un tavolo"] -->|quello che serve è una pagina: si consegna in dieci secondi e si capisce in un minuto"]
+    D["Prima parte: tre fatti, presi dal diario"] -->|lettura in Braille, quattro righe in quindici minuti: un dato misurato| E["Con la sintesi vocale, in un testo lungo, Sara non ritrova da sola il punto: un fatto osservato"]
+    F["A mensa si versa l’acqua da sola: un fatto buono, accanto agli altri"] -->|Seconda parte: una o due domande precise — «in che forma si possono dare le immagini nelle verifiche?», «come si organizzano i file perché Sara li trovi da sé?»| G["Terza parte: un campione — la scheda di scienze di oggi, con la consegna a frecce"]
+    H["Che cosa non c’è: nessun parere su che cosa sia meglio per Sara, nessuna parola sulla sua vista"] -->|l’assistente non fa diagnosi e non decide che cosa conviene: porta fatti, domande e un esempio| I["Ecco la differenza fra riferire e decidere, in una pagina sola"]
+
+Blocco 13 — Le indicazioni dello specialista: che cosa cambia e che cosa no
+graph TD
+    A["Due indicazioni scritte: nelle verifiche le immagini sono sostituite da una descrizione scritta, concordata con la maestra; i file stanno in una sola cartella, con nomi brevi"] -->|e una scelta presa da altri dopo una discussione a cui l’assistente non era presente: tenere Braille e computer, con un tempo fisso di lettura in Braille ogni giorno| B["Che cosa cambia: le immagini di una verifica non si improvvisano a voce; si concordano con la maestra; e i file si portano nella cartella con il nome corto, annotando come va"]
+    C["E la terza cosa, quella del papà? Qui non cambia niente, e soprattutto non stabilisce niente"] -->|la scelta è stata presa da chi ha il compito di prenderla, dopo un confronto con il papà| D["Non la giudica, non la commenta con Sara e non la commenta con il papà, né per dargli ragione né per dargli torto"]
+    E["Se il papà gli chiede che cosa ne pensa: «Ne parlano i docenti con lo specialista, io porto ciò che osservo»"] -->|il confine sta in una frase: ciò che torna indietro da un incontro si applica, ciò che è una scelta di altri non si discute al posto loro"]
+
+Blocco 14 — La verifica e il guasto
+graph TD
+    A["Verifica di italiano: al computer, con le cuffie, con il tempo in più scritto nel piano educativo; l’assistente ha provato tutto dieci minuti prima"] -->|a metà prova lo schermo non risponde e la voce tace; Sara si ferma e dice a voce chiara che vuole finire| B["Strade sbagliate: leggere le domande a voce e scrivere lui le risposte; dirle di lasciar perdere"]
+    C["Invece si alza, va alla cattedra e parla a bassa voce: «Il computer si è bloccato a metà prova; provo a riavviarlo; lei vuole finire»"] -->|un fatto, un’informazione, una richiesta implicita: che cosa si fa adesso| D["La maestra decide: riavvia, intanto ci penso io; se non riparte, le ultime tre domande a voce, qui vicino alla cattedra"]
+    E["Prima: lo dice subito alla maestra, non aspetta di vedere se riparte da solo"] -->|ogni minuto in cui Sara aspetta è tempo tolto alla sua prova| F["Seconda: riavvia il computer; è un gesto per cui si è preparato; e le dice un fatto, non una promessa: «La maestra lo sa e sceglie lei come recuperare»"]
+    G["Terza: non sostituisce la prova: se lo fa, la verifica non misura più Sara, misura lui; e cambierebbe da solo la forma della prova, che è della maestra"] -->|Quarta: annota l’ora esatta del blocco e i minuti persi, e li riferisce| H["Un guasto non sposta le decisioni: sposta solo la fretta di chi deve prenderle"]
+
+Blocco 15 — Il bastone e lo sguardo dei compagni
+graph TD
+    A["Da questa settimana Sara fa con il bastone il tragitto dall’aula al cortile: lo ha deciso l’istruttrice con Sara"] -->|oggi lascia il bastone appeso al banco e dice, a voce bassa: «Oggi non lo prendo. Mi guardano tutti»| B["Due tentazioni: «Prendilo, è l’accordo» (un ordine, che la fa sentire sbagliata); «Va bene, per oggi puoi farne a meno» (una decisione, che non spetta a te)"]
+    C["L’accordo è fra l’istruttrice e Sara: se si cambia, lo cambiano loro; e il bastone, a scuola, è anche un segno che si vede"] -->|che cosa dici a Sara, che cosa lasci invariato, che cosa fai di quello che ha detto, e a chi lo riferisci?"]
+    D["Non la obbliga e non decide al posto suo"] -->|le ricorda l’accordo e le chiede che cosa la disturba: «Con l’istruttrice avevi detto che questa settimana facevi il tragitto con il bastone. Che cosa ti disturba, oggi?»| E["Non è un interrogatorio: è una domanda che dà a Sara le parole per dire una cosa che pesa"]
+    F["Sara risponde: i compagni la guardano; lui non la contraddice e non fa un discorso: «Ti ho sentita»"] -->|per oggi il tragitto lo fanno come la settimana scorsa: non un passo indietro per sempre, un giorno in cui nessuno sceglie al posto di Sara| G["Annota le parole sue, tali e quali, e le riferisce alla maestra, che le fa arrivare all’istruttrice"]
+    H["Sarà l’istruttrice a decidere se e come parlarne con la classe"] -->|l’assistente non risolve il problema del bastone: riporta il fatto a chi può risolverlo, e intanto resta accanto a Sara senza giudicarla"]
+
+Blocco 16 — Il quaderno: la riga con troppo entusiasmo
+graph TD
+    A["«Oggi verifica di italiano: bravissima, è andata benissimo, vedrete che bel voto! Il computer ha fatto i capricci ma abbiamo risolto»"] -->|prima di chiudere, rilegge immaginando di doverla dire ad alta voce a Sara, accanto a lui| B["Si ferma: una frase che non riesce a leggere ad alta voce davanti alla persona di cui parla, forse non va scritta"]
+    C["Primo errore: ha anticipato una valutazione; il risultato è della maestra, e il voto non è suo da dare"] -->|Secondo: ha dato la notizia del guasto prima della scuola; «ha fatto i capricci» non dice che cosa è successo, e del guasto parla la maestra"]
+    D["Terzo: ha creato un’attesa — «vedrete che bel voto» promette qualcosa che non dipende da lui"] -->|Quarto: la riga non l’ha letta a Sara, e il test non è stato superato| E["Versione corretta: «Oggi Sara ha lavorato alla verifica fino alla fine. Per domani serve il primo volume di scienze»"]
+    F["Due fatti: il primo è vero, e Sara può ascoltarlo con orgoglio; il secondo serve davvero a casa"] -->|nessun voto, nessun guasto, nessuna promessa| G["Trucco: se una riga sul quaderno non la diresti alla persona di cui parla, prima di scriverla ripensaci"]
+
+Blocco 17 — Il passaggio di informazioni in quattro punti
+graph TD
+    A["Che cosa è successo di importante"] -->|«Durante la verifica il computer si è bloccato; la maestra ha fatto terminare le ultime tre domande a voce»| B["Che cosa ho fatto io: i cartoncini del gioco, in nero e in Braille, sono nella busta sul ripiano di Sara, con un timer che suona; i file sono in una sola cartella, come indicato dallo specialista"]
+    C["Che cosa resta da fare: far controllare il computer (non scrive come: lo decide chi se ne occupa)"] -->|A che cosa stare attenti: «A ricreazione Sara non ha voluto il bastone»; «Nel gioco, guardare con chi sta e se legge i cartoncini da sola»| D["Non «Sara è giù», non «Sara sta bene»: scrive che cosa guardare, e lascia che a guardare sia chi c’è"]
+    E["Un solo foglio, quattro punti, un minuto per leggerlo"] -->|il docente, domani, non deve ricostruire niente| F["È il modo in cui un assistente rende il proprio lavoro utile anche quando non è nella stanza"]
+
+Blocco 18 — Il venerdì del gioco
+graph TD
+    A["Le squadre sono sorteggiate; i cartoncini sono nella busta sul ripiano di Sara; il timer è pronto"] -->|Sara pesca il suo cartoncino in Braille e lo legge piano, parola per parola| B["Il tempo vale per tutti: chi legge ha il suo tempo, in nero o in Braille; nessuno protesta e nessuno bisbiglia la risposta"]
+    C["Sara descrive la parola con la voce, senza dirla: «Sta in uno stagno, salta, e fa gracidare»"] -->|la sua squadra indovina, e si sente un piccolo grido di vittoria| D["A fine gioco un compagno le chiede se gli insegna a scrivere il suo nome con i puntini: è la prima volta che un compagno le chiede qualcosa del suo mondo"]
+    E["Di tutto ciò che ha reso possibile quest’ora, che cosa era stato fatto prima? L’idea del gioco, i cartoncini, il passaggio di informazioni, le abitudini dei compagni"] -->|nessuna di queste cose è accaduta venerdì| F["Un passo indietro appena puoi"]
+
+Blocco 19 — La lista di controllo
+graph TD
+    A["Prima che l’alunna arrivi"] -->|il giro di controllo: a terra, a mezza altezza, che cosa è cambiato| B["Il quaderno di collegamento, letto"]
+    C["I materiali della giornata in forma accessibile"] -->|il computer, le cuffie e i file provati prima| D["Durante la giornata: dico chi sono e chiedo prima di aiutare"]
+    D -->|descrivo ciò che gli altri vedono| E["Parto dal gradino più basso della scala degli aiuti"]
+    E -->|mi domando chi decide questa cosa (la voce più importante, perché viene da tutte le scene in cui avevi voglia di fare e hai lasciato fare a chi spettava)| F["Prima di andare via: il diario di bordo, con i fatti"]
+    F -->|il passaggio di informazioni in quattro punti, per chi resta| G["Dieci voci in tutto: è uno strumento del corso, non un documento ufficiale né un obbligo di legge"]
+    G -->|ogni servizio, ogni scuola e ogni alunno hanno le loro cose da controllare: la lista va adattata| H["E ricorda di chi sono le decisioni: la tua lista contiene ciò che fai tu; il resto è di altri, e resta di altri"]
+
+Blocco 20 — La consegna e la chiusura
+graph TD
+    A["Prima parte: riscrivi la lista per un alunno che conosci o che immagini"] -->|cambia almeno tre voci: togline una che non serve, riscrivine una con parole tue, aggiungine una che la settimana di Sara non conteneva| B["Seconda parte: scrivi un passaggio di informazioni in quattro punti per un giorno in cui non ci sarai"]
+    B -->|immagina una persona che arriva al posto tuo, con un solo minuto per leggere: che cosa le serve?| C["Portale in presenza, al formatore: lì c’è chi può guardarle con te e correggere ciò che non va"]
+    D["Che cosa deve funzionare, quando l’assistente non c’è?"] -->|una pagina dei docenti che dice chi sei, dove sono le cose e che cosa mostri a voce| E["Fatti detti alla persona giusta; materiali pronti prima; un foglio in quattro punti; compagni che sanno aspettare"]
+    F["La prossima volta che cominci una settimana accanto a un’alunna che non vede, chiediti ogni giorno due cose"] -->|che cosa ha fatto oggi senza di me?| G["E che cosa ho lasciato, perché domani funzioni anche se non ci sono?"]
+    H["Se la prima risposta cresce e la seconda si riempie, stai facendo il lavoro giusto"] -->|un passo indietro appena puoi| I["È il modo di stare accanto che dura anche quando non ci sei"]

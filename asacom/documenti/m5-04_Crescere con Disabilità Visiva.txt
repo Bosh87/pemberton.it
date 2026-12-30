@@ -1,0 +1,161 @@
+Blocco 1 — La scena e la domanda di fondo
+graph TD
+    A["Giulia lascia la scheda ingrandita nella cartellina e il videoingranditore spento"] -->|fa la segretaria: ricopia ciò che le dettano| B["Davide deve scegliere: portare la scheda, sedersi nel gruppo, o non fare niente"]
+    B -->|nessuna delle tre è la risposta giusta| C["Ognuna ha un pezzo di ragione e un pezzo di rischio"]
+    C -->|chiave dell’incontro| D["Lasciare lo strumento nello zaino non è un rifiuto: sta chiedendo di essere normale"]
+    D -->|conseguenza| E["Distinguere l’aiuto che pesa da quello che libera"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Riconoscere che una richiesta di distanza o un rifiuto dello strumento è richiesta di normalità, non svogliatezza"]
+    A -->|secondo| C["Distinguere l’aiuto che pesa da quello che libera"]
+    A -->|terzo| D["Cambiare posizione, momento e modo dell’aiuto insieme all’alunna, non al suo posto"]
+    A -->|quarto| E["Preparare occasioni di scambio alla pari e scostarti quando la relazione parte"]
+    A -->|quinto| F["Portare alla docente di sostegno i fatti: quanto è costato, che parte ha avuto nel lavoro"]
+
+Blocco 3 — Che cosa cambia crescendo
+graph TD
+    A["A dodici anni conta essere come gli altri, non avere adulti addosso, sapere che cosa pensano di te"] -->|la disabilità visiva non cambia le domande: rende più care alcune risposte| B["Non esiste un modo di crescere valido per tutte: ogni ragazza ha carattere, famiglia, giorni buoni e storti"]
+    C["Quattro cose concrete"] -->|gli strumenti si vedono| D["Il videoingranditore è l’unico oggetto così in aula: funziona come un cartello"]
+    C -->|i visi da lontano non si riconoscono| E["Un saluto non visto diventa un’etichetta: «se la tira»"]
+    C -->|specchio e vestiti| F["La domanda «come sto?» non trova risposta da sola: va fatta a qualcuno di cui si fida"]
+    C -->|muoversi fuori casa| G["Più passaggi da preparare; gli altri allargano il mondo e lei può sentirsi indietro"]
+    H["Regola"] -->|quello che vedi è una situazione che sta vivendo| I["Non è il suo carattere: cambia la spiegazione e cambia ciò che fai dopo"]
+
+Blocco 4 — Il saluto non visto: l’ordine giusto
+graph TD
+    A["Una compagna saluta da lontano, Giulia non se ne accorge, la voce gira"] -->|tentazione: spiegare subito alla classe come vede Giulia| B["Tre ragioni per non farlo: è una cosa sua; scoprirebbe di essere diventata un caso; la classe ascolta e ricorda"]
+    C["L’ordine di Davide"] -->|primo| D["Non spiega niente alla classe"]
+    C -->|secondo| E["Ne parla con lei in disparte: «Ti hanno salutata e non te ne sei accorta. Vuoi che le compagne sappiano che da lontano serve la voce?»"]
+    E -->|la risposta può essere sì, no, non adesso| F["Terzo: riferisce alla docente di sostegno: fatti, non impressioni"]
+    F -->|quarto| G["Decidono i docenti, con il sì di Giulia e della famiglia"]
+    G -->|ai compagni basta una regola| H["Salutare con la voce e dire il proprio nome"]
+    H -->|sintesi| I["Prima lei, poi i docenti, solo alla fine la classe"]
+
+Blocco 5 — Aiuto che pesa e aiuto che libera
+graph TD
+    A["Pesa"] -->|l’adulto sempre accanto| B["I compagni non si avvicinano: sembra già accompagnata"]
+    A -->|l’aiuto non chiesto| C["Dice: da te non mi aspetto niente"]
+    A -->|l’aiuto ad alta voce davanti alla classe| D["Giulia, ti leggo io il testo"]
+    A -->|l’aiuto prima che lei ci abbia provato| E["Le toglie il tentativo"]
+    F["Libera"] -->|l’aiuto a distanza con un segnale deciso insieme| G["Lei sa dove trovarti, tu sai dove trovare lei"]
+    F -->|l’aiuto concordato: «Come vuoi che faccia?»| H["La decisione passa dalle tue mani alle sue"]
+    F -->|l’aiuto preparato prima| I["In classe Giulia fa come gli altri: nessuno ha visto niente"]
+    F -->|l’aiuto che si può togliere| J["Ogni aiuto si dà per poterlo togliere"]
+    K["Le due frasi"] -->|accanto, non al posto| L["Un passo indietro appena puoi"]
+
+Blocco 6 — Preparare prima: l’aiuto che non si vede
+graph TD
+    A["Dieci minuti prima della campanella"] -->|sul banco di Giulia: schede ingrandite, tablet carico, videoingranditore nel posto scelto con lei, luce senza riflessi| B["Materiali dei docenti: Davide aiuta a prepararli e controlla con la docente di sostegno"]
+    B -->|non li porta davanti alle compagne| C["Quando suona, è già tutto lì, come per gli altri"]
+    C -->|senza preparazione| D["A ogni problema l’assistente deve intervenire: portare, spostare, accendere, spiegare: e tutti vedono"]
+    C -->|con la preparazione| E["L’aiuto è già avvenuto prima, e sembra non esserci stato"]
+    F["Tre domande prima che suoni"] -->|che cosa serve per questa ora?| G["È già dove deve essere? La luce è a posto?"]
+    G -->|se un materiale non è pronto| H["Non lo risolvi all’ultimo minuto davanti a tutti: lo dici subito al docente"]
+    H -->|il posto e gli strumenti| I["Si decidono con Giulia, non per lei"]
+
+Blocco 7 — L’errore di dieci anni fa e la posizione giusta
+graph TD
+    A["Davide seduto incollato al banco: sussurra, prende, risponde al posto del ragazzo"] -->|i compagni parlano con Davide, non con il ragazzo| B["Davide diventa la porta e poi il muro: un adulto in più, un compagno in meno"]
+    B -->|il ragazzo smette di tentare| C["Errore di chi vuole bene e ha fretta"]
+    D["Oggi, con Giulia"] -->|materiale già pronto prima, insieme ai docenti| E["In aula sta a due banchi di distanza, dove vede e può essere visto"]
+    E -->|non incollato a lei| F["Segnale concordato per chiamarlo: lo decide lei e per gli altri non vuol dire niente"]
+    F -->|se non lo fa, Davide non si muove| G["Le cose da dirsi si dicono prima o dopo l’ora, quando sono sole"]
+    G -->|posizione come messaggio| H["Dove ti siedi, con chi parli, a che voce: dice alla classe se quell’alunna è una di loro o una che ha il suo adulto"]
+
+Blocco 8 — Il lavoro di gruppo: quattro passi
+graph TD
+    A["Primo passo: mentre il gruppo lavora"] -->|non entra nel gruppo; passando una volta sola e a bassa voce chiede: «Ti serve la scheda grande?»| B["Se la risposta è no, è no: non insiste e non ripassa"]
+    C["Secondo passo: annota fatti"] -->|quanto ha letto da sola, che parte ha avuto, quando ha smesso di provarci| D["Non giudizi: fatti verificabili"]
+    E["Terzo passo: dopo, in disparte"] -->|non chiede perché ha detto no: chiede com’è andata con quella scheda| F["E ascolta: magari il perché sono le compagne che guardano, o lo strumento ingombrante"]
+    G["Quarto passo: riferisce i fatti"] -->|alla docente di classe e alla docente di sostegno| H["Le soluzioni le cercano i docenti con Giulia: scheda sul tablet, consegna letta ad alta voce per tutto il gruppo"]
+    H -->|scopo| I["Non convincerla ad accettare uno strumento: che scelga sapendo quanto le costa ogni scelta"]
+
+Blocco 9 — Fatti, non impressioni
+graph TD
+    A["«Ha tenuto la scheda vicina al viso per qualche secondo, poi l’ha posata»"] -->|fatto: lo potrebbe verificare un’altra persona che c’era| B["«Era a disagio»: impressione"]
+    C["Il tavolo dove arriva tutto"] -->|gruppo di lavoro operativo per l’inclusione (GLO): docenti, famiglia, specialisti| D["Tu porti i fatti alla docente di sostegno; le decisioni le prende il gruppo"]
+    E["Se non riesci a riferire in tre frasi di soli fatti"] -->|di solito manca un’annotazione fatta al momento| F["Per questo esiste il diario di bordo: data, attività, che cosa ha funzionato, che cosa no"]
+
+Blocco 10 — Il costo di rinunciare agli strumenti
+graph TD
+    A["Quattro punti che vedi tu prima degli altri"] -->|prima: la fatica| B["Leggere senza strumento costa energia ogni giorno"]
+    A -->|seconda: una parte da comparsa| C["Nei gruppi ricopia, detta, aspetta: non propone, non sbaglia nemmeno"]
+    A -->|terza: voti che non dicono ciò che sa| D["Il voto rischia di misurare quanto ha letto, non quanto ha capito: i voti sono dei docenti, ma tu puoi dire che cosa è riuscita a leggere"]
+    A -->|quarta: l’idea «non sono capace»| E["Dopo mesi di fatica e parti da comparsa, può convincersi di non essere capace"]
+    F["Che cosa fare"] -->|non forzare mai: la scelta è di Giulia| G["Tieni d’occhio la catena e porta i fatti alla docente di sostegno"]
+    H["Che cosa non dire"] -->|«Dovresti esserne fiera»| I["Le dice che cosa deve sentire: due problemi invece di uno"]
+    H -->|«Guarda che è per il tuo bene»| J["Chiude la conversazione"]
+    H -->|«Gli altri non ci fanno caso»| K["Lei sa che non è vero: qualcuno ci ha fatto caso eccome"]
+    L["Che cosa dire"] -->|un fatto, senza giudizio| M["«Ho visto che la scheda grande non ti andava»: punto, senza domanda dietro"]
+    M -->|poi non forzi| N["Far scegliere, non scegliere al posto di"]
+
+Blocco 11 — Sara e il sacchetto: il diritto di provare
+graph TD
+    A["Sara tira il sacchetto, non si apre; Chiara lo prende e lo apre"] -->|da quel giorno, ogni merenda viene aperta da un adulto diverso| B["Sara impara che il sacchetto non è una cosa che si apre, ma una cosa che qualcuno apre per lei"]
+    C["Fatto bene: Davide ferma Chiara con un cenno"] -->|resta dov’è, non si avvicina, non commenta| D["Sara riprova, poi alza la testa e dice: «Non si apre»: adesso è una richiesta"]
+    D -->|solo allora Davide dà una sola informazione| E["«La tacca per strappare è in alto, sul lato corto»; poi si ritira"]
+    E -->|togliere l’ostacolo cancella il problema e lascia Sara dov’era| F["Dare l’informazione lascia il problema e le dà ciò che serve per risolverlo"]
+    G["Tre cose da portare via"] -->|aspetti: il tentativo viene prima| H["Lasci che sia lei a chiedere"]
+    H -->|quando chiede| I["Dai solo l’informazione che manca, nel modo più corto"]
+    J["Diritto di provare e sbagliare, in sicurezza"] -->|si può sbagliare quando lo sbaglio costa poco: un succo che schizza| K["Ma se c’è un pericolo vero, intervieni"]
+    L["Il lavoro dell’assistente, oggi"] -->|guardare, capire che cosa manca, dirlo con una frase| M["Una frase vale più di dieci sacchetti aperti: domani il sacchetto lo apre da sé"]
+
+Blocco 12 — Aspettative alte e realistiche
+graph TD
+    A["Alte"] -->|a Sara e Giulia si chiede ciò che si chiede ai compagni: stesso compito, stessa attenzione, stessa puntualità| B["Se la classe fa una ricerca, anche Sara fa una ricerca: cambia il modo di arrivarci, non l’asticella"]
+    C["Realistiche"] -->|con gli strumenti e il tempo che servono| D["Il testo ingrandito, il tablet, la sintesi vocale non sono favori: sono un’altra strada per lo stesso punto"]
+    D -->|se li chiami favori| E["L’alunna li sente come favori e fa fatica a chiederli"]
+    F["Il tempo che serve"] -->|a volte è più tempo| G["Mai meno fiducia"]
+    H["Se qualcuno fa al posto suo per cortesia"] -->|è un’aspettativa che si abbassa e nessuno se n’è accorto| I["Quando prepari qualcosa per l’alunna, chiedi prima: che cosa si chiede ai compagni? E poi: che cosa serve per arrivarci?"]
+    I -->|sempre in quest’ordine| J["L’aspettativa resta sul risultato"]
+
+Blocco 13 — Amicizie: scambio, non assistenza
+graph TD
+    A["Due ragazze diventano amiche quando fra loro passa qualcosa in tutte e due le direzioni"] -->|quando passa in una direzione sola si chiama aiuto: bellissimo, ma non è amicizia| B["Primo rischio: la compagna tutor"]
+    B -->|una compagna sempre lì diventa una piccola assistente| C["Le altre non parlano più con Giulia, perché c’è già chi ci pensa; e per la compagna è un peso a dodici anni"]
+    D["Secondo rischio: l’adulto come unico interlocutore"] -->|i compagni smettono di provarci: sembra superfluo| E["Se in una settimana l’alunna ha accanto quasi sempre nessuno, non è un problema che risolvi sedendoti vicino: lo riferisci ai docenti"]
+    F["L’amicizia non è un servizio, ma le occasioni si preparano"] -->|alla pari: parlare, ascoltare musica, ridere di una battuta| G["Un compito vero e utile agli altri: senza quel pezzo il gruppo non va avanti"]
+    G -->|prima la compagna dava e Giulia riceveva; ora Giulia dà qualcosa che serve| H["È questo scambio che trasforma una compagna di banco in un’amica"]
+    H -->|quando l’occasione è pronta e il gruppo parte| I["Ti scosti"]
+
+Blocco 14 — La richiesta di distanza e l’uscita didattica
+graph TD
+    A["«Non sederti vicino a me»"] -->|non è un rifiuto del tuo lavoro| B["È crescita: «Voglio crescere»"]
+    C["L’accordo"] -->|«Dimmi tu dove mi vuoi e come mi chiami»| D["Il posto e il segnale li decide lei"]
+    D -->|se non ti chiama mai| E["Il tuo lavoro funziona: sa che puoi esserci"]
+    F["Uscita didattica: «Domani non voglio che mi stia vicino»"] -->|tre strade| G["Sì e sparisci: la lasci sola proprio dove serve qualcuno"]
+    F -->|no, è il mio lavoro| H["Il ruolo è salvo, ma la richiesta resta senza risposta e lei non chiederà più"]
+    F -->|terza strada| I["Capire che cosa chiede: non essere vista con l’adulto accanto; e che cosa le serve: che tu non si veda, non che non ci sia"]
+    I -->|si concorda distanza e segnale| J["Nei passaggi difficili ti avvicini con naturalezza, come chiunque della classe"]
+    K["Che cosa riferisci alla docente di sostegno"] -->|prima| L["La richiesta di Giulia così com’è, senza interpretarla"]
+    K -->|seconda| M["La proposta: una distanza e un segnale concordati"]
+    K -->|terza, la più importante| N["Chiedi che cosa è stato deciso per la sicurezza: la cornice la stabiliscono i docenti accompagnatori"]
+    N -->|se la cornice non prevede l’accordo| O["Si cambia l’accordo, non la cornice"]
+
+Blocco 15 — Confini, parole e confidenze
+graph TD
+    A["Strumenti e quando usarli"] -->|li decide il GLO con Giulia e la famiglia| B["Tu porti i fatti alla docente di sostegno"]
+    C["Se e come parlare alla classe"] -->|lo decidono i docenti, con il sì di Giulia e della famiglia| D["Tu non spieghi alla classe come vede Giulia"]
+    E["Parlare con la famiglia"] -->|parlano i docenti| F["Tu ascolti e riferisci; non fai promesse"]
+    G["Che cosa fai tu"] -->|osservi, annoti, riferisci| H["Da fatti ben detti, alla persona giusta, nascono decisioni migliori"]
+    I["Tre frasi da non dire mai"] -->|«Poverina»| J["Giudizio sulla persona: la sua vita è un guaio"]
+    I -->|«È bravissima nonostante tutto»| K["Il «nonostante» dice che essere brava è una sorpresa"]
+    I -->|«È un esempio per tutti»| L["Sul piedistallo si sta soli"]
+    M["Che cosa si fa invece"] -->|si parla a lei come a una ragazza di dodici anni, battute comprese| N["Le battute sulla vista le fa lei, se le fa"]
+    O["Se Giulia si confida"] -->|ascolti senza interpretare| P["Non fai lo psicologo"]
+    O -->|non prometti segreti| Q["«Se è una cosa che mi preoccupa, la dico alla professoressa Conti»: glielo dici prima che parli"]
+    O -->|non fai l’amico| R["Fai in modo che gli amici ci siano"]
+    S["Tristezza che dura, ritiro, frasi che allarmano"] -->|si riferiscono subito alla docente di sostegno| T["Non sta a te decidere se è grave: sta a te dirlo a chi può valutarlo"]
+
+Blocco 16 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|non lo prendi come un rifiuto del tuo lavoro| B["È crescita, ed è quasi sempre una buona notizia"]
+    C["Secondo gesto"] -->|non decidi tu e non decidi contro di lei| D["Le chiedi in disparte, con una domanda piccola e senza giudizio: «Com’è andata con quella scheda?»"]
+    E["Terzo gesto"] -->|annoti i fatti e li porti alla docente di sostegno| F["Che cosa ha usato, quanto ha fatto, quando ha smesso di provarci: non impressioni"]
+    G["Quarto gesto"] -->|ti chiedi che cosa puoi preparare prima, per esserci meno durante| H["Il materiale sul banco, il posto, un segnale"]
+    I["Le quattro frasi da ricordare"] -->|non è un rifiuto| J["Le chiedo che cosa le pesa"]
+    J -->|annoto i fatti| K["Preparo prima"]
+    L["La regola che le tiene insieme"] -->|accanto, non al posto| M["Un passo indietro appena puoi"]
+    M -->|il traguardo del tuo lavoro| N["È che ti servano sempre meno: non è una perdita, è il risultato"]
+    N -->|il lavoro riesce quando una ragazza di dodici anni, in un’ora di matematica, dimentica per un momento che a due banchi c’è un adulto| O["Tu resta dove sei, e guarda che cosa fa"]

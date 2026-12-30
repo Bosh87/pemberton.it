@@ -1,0 +1,482 @@
+M1-11_Il piano educativo individualizzato - come è fatto, chi lo scrive, dove compare il tuo intervento
+
+Blocco 1 — Che cos'è il PEI e chi lo decide
+graph TD
+    A[PEI, Piano Educativo Individualizzato] -->|“Piano”| B[Insieme di decisioni per l'anno]
+    A -->|“Educativo”| C[Riguarda la crescita dell'alunno a scuola, non la sua cura]
+    A -->|“Individualizzato”| D[Fatto per quell'alunno, e per nessun altro]
+    A -->|chi lo scrive| E[Non il docente di sostegno da solo]
+    E -->|lo elabora e lo approva| F[GLO, Gruppo di Lavoro Operativo]
+    F -->|ne fanno parte| F1[Docenti della classe, sostegno compreso]
+    F -->|lo presiede| F2[Il dirigente scolastico o un suo delegato]
+    F -->|partecipano| F3[Genitori]
+    F -->|partecipano| F4[Figure professionali che lavorano con l'alunno, compreso l'assistente]
+    F -->|partecipa| F5[Unità di valutazione dell'azienda sanitaria]
+    A -->|cosa decide il gruppo: quattro verbi| G[Fissa obiettivi, strumenti e strategie]
+    A -->|secondo verbo| H[Definisce le ore del docente di sostegno]
+    A -->|terzo verbo| I[Indica l'assistenza igienica e di base, dei collaboratori scolastici]
+    A -->|quarto verbo| J[Propone le risorse per l'assistenza all'autonomia e alla comunicazione]
+    A -->|nota| K[Il PEI si fa a partire dalla scuola dell'infanzia]
+
+Blocco 2 — Rapporto tra profilo di funzionamento e PEI
+graph TD
+    A[Profilo di funzionamento] -->|descrive| B[Come funziona l'alunno nel suo ambiente]
+    B -->|che cosa sa fare| B1[Che cosa lo ostacola]
+    B1 -->|che cosa lo facilita| B2[Che cosa lo facilita]
+    A -->|lo redige| C[Unità di valutazione multidisciplinare dell'azienda sanitaria]
+    C -->|con| C1[Genitori]
+    C -->|con| C2[Scuola]
+    A -->|il PEI parte da lì| D[Il PEI tira le conseguenze per l'anno]
+    A -->|esempio| E[Il profilo dice: parla lentamente ma capisce tutto]
+    E -->|il PEI ne tira la conseguenza| F[Allora lavoriamo sul dargli tempo e sul farlo scegliere]
+    A -->|distinzione| G[Il profilo descrive]
+    G -->|il PEI decide| G1[Che cosa si fa, e chi lo fa]
+
+Blocco 3 — Chi decide: la scena del cancello
+graph TD
+    A[Una mamma chiede di cambiare una cosa del PEI] -->|risposta sbagliata| B[“Il PEI l'ha fatto il docente di sostegno, chieda a lui”]
+    B -->|primo errore| C[Non è vero: il docente non l'ha fatto da solo e non può cambiarlo da solo]
+    B -->|secondo errore| D[Mette in difficoltà il docente]
+    B -->|terzo errore, il più grande| E[La mamma pensa che il PEI sia una cosa degli altri]
+    E -->|invece al tavolo| E1[C'è una sedia anche per lei]
+    A -->|risposta giusta| F[“Il PEI lo decide il gruppo di lavoro, di cui fa parte anche lei”]
+    F -->|poi aggiunge| F1[Riferirà il dubbio al docente, così se ne parla nel posto giusto]
+    A -->|regola| G[Quando un genitore chiede di chi è il PEI, non indicare una persona]
+    G -->|indica il gruppo| G1[E ricordagli che ne fa parte]
+
+Blocco 4 — I quattro modelli nazionali di PEI
+graph TD
+    A[Modelli nazionali di PEI] -->|introdotti da| B[Decreto interministeriale 182 del 2020]
+    B -->|corretto da| B1[Decreto 153 del 2023]
+    B1 -->|in vigore in questa versione| C[Quella del 2023]
+    A -->|sono quattro, uno per grado di scuola| D[Modello infanzia]
+    A -->|secondo modello| E[Modello primaria]
+    A -->|terzo modello| F[Modello secondaria di primo grado]
+    A -->|quarto modello| G[Modello secondaria di secondo grado]
+    A -->|perchè quattro e non uno| H[La scuola cambia con l'età]
+    H -->|a quattro anni| H1[Si lavora sul gioco e sulle prime autonomie]
+    H -->|a quindici anni| H2[Materie, laboratori, pensiero del dopo]
+    A -->|cosa resta uguale| I[L'ossatura]
+    I -->|vantaggio per l'assistente| I1[Non devi imparare un documento nuovo per ogni scuola]
+    I1 -->|ne impari uno| I2[E sai muoverti in tutti]
+
+Blocco 5 — L'ossatura comune
+graph TD
+    A[In tutti e due i fascicoli] -->|si comincia da| B[Chi è l'alunno]
+    B -->|poi| C[Gli obiettivi]
+    C -->|poi| D[Il contesto, cioè quello che c'è intorno]
+    D -->|poi| E[Chi lavora con lui e in quali ore]
+    A -->|conseguenza| F[L'orario si cerca nello stesso punto in qualsiasi PEI]
+    A -->|a settembre in una scuola nuova| G[Sarà il modello del grado di scuola in cui lavori]
+    G -->|cambieranno nomi e abitudini| G1[Ma saprai dove guardare]
+
+Blocco 6 — Il ragionamento del PEI: quattro domande
+graph TD
+    A[Prima domanda: chi è] -->|risposta nella| B[Sezione 2, sintesi del profilo di funzionamento]
+    B -->|poche righe che dicono| B1[Come comunica, come si muove, che cosa lo aiuta]
+    A -->|subito dopo, Sezione 3| C[Raccordo con il progetto individuale]
+    C -->|progetto che guarda alla vita anche fuori dalla scuola| C1[Lo predispone il Comune, d'intesa con l'azienda sanitaria, su richiesta dell'interessato]
+    A -->|seconda domanda: dove vogliamo arrivare| D[Obiettivi, ciascuno con strumenti e strategie]
+    A -->|terza domanda: che cosa c'è intorno| E[Contesto: barriere e facilitatori]
+    E -->|esempio di facilitatore| E1[Il tavolino montato sulla carrozzina]
+    E -->|esempio di barriera| E2[Una domanda fatta di corsa, senza lasciare il tempo di rispondere]
+    E -->|nota| E3[Nel contesto ci sei anche tu: puoi essere facilitatore o barriera]
+    A -->|quarta domanda: che cosa studia e come viene valutato| F[Percorso di studio e valutazione]
+    F -->|di chi è| F1[Dei docenti]
+
+Blocco 7 — Le sezioni da ricordare
+graph TD
+    A[Sezione 2] -->|sintesi del profilo| B[Come comunica, come si muove, che cosa lo aiuta]
+    A -->|Sezione 3| C[Raccordo con il progetto individuale]
+    A -->|Sezione 9| D[Organizzazione e risorse: orario, persone, assistenza]
+    A -->|Sezione 11| E[Verifica finale: obiettivi raggiunti, proposte per l'anno dopo]
+    A -->|Sezione 12| F[PEI provvisorio: per alunni di nuova iscrizione o nuova certificazione]
+    A -->|principio| G[Non serve leggere il PEI dalla prima all'ultima riga]
+    G -->|serve sapere quale domanda hai in testa| G1[E andare alla pagina che risponde]
+
+Blocco 8 — Le dimensioni degli obiettivi
+graph TD
+    A[Dimensioni] -->|chiamate così da| B[Decreto legislativo 66 del 2017]
+    B -->|prima dimensione| C[Relazione]
+    C -->|domanda| C1[Con chi sta volentieri questo alunno?]
+    B -->|seconda| D[Socializzazione]
+    D -->|domanda| D1[Come sta dentro il gruppo dei compagni?]
+    B -->|terza| E[Comunicazione]
+    E -->|domanda| E1[Come capisce, e come si fa capire?]
+    B -->|quarta| F[Interazione]
+    F -->|domanda| F1[Che cosa succede quando qualcuno gli parla, e quando è lui a cercare l'altro?]
+    B -->|quinta| G[Orientamento]
+    G -->|domanda| G1[Come si orienta negli spazi e nella giornata?]
+    B -->|sesta| H[Autonomie]
+    H -->|domanda| H1[Che cosa fa da solo, e con quale aiuto?]
+    A -->|principio| I[Le parole non sono cassetti separati]
+    I -->|esempio| I1[Un obiettivo sulla ricreazione tocca insieme socializzazione e comunicazione]
+
+Blocco 9 — Il tuo pezzo: autonomia e comunicazione
+graph TD
+    A[Nome del tuo mestiere] -->|assistente all'| B[Autonomia]
+    A -->|e alla| C[Comunicazione]
+    A -->|ripensa alle parole del decreto| D[Ne riconosci due: autonomie e comunicazione]
+    D -->|non è un caso| E[Sotto quelle due parole il gruppo di lavoro scrive gli obiettivi per cui la tua presenza conta di più]
+    A -->|le altre ti riguardano lo stesso| F[Ma se hai poco tempo cominci da quelle due]
+
+Blocco 10 — L'anatomia di un obiettivo
+graph TD
+    A[Obiettivo ben scritto] -->|primo pezzo| B[Chi]
+    B -->|il soggetto è l'alunno| B1[Non “l'assistente fa scegliere l'alunno”]
+    B1 -->|ma| B2[Che cosa fa lui]
+    A -->|secondo pezzo| C[Che cosa fa]
+    C -->|azioni che si vedono e si sentono| C1[“Sceglie e lo dice a voce”]
+    C1 -->|per questo si chiama| C2[Obiettivo osservabile]
+    A -->|contro-esempio| D[“Luca migliora nella comunicazione”]
+    D -->|nessuno saprebbe dire quando è raggiunto| D1[Nessuno saprebbe dire quando è raggiunto]
+    A -->|terzo pezzo| E[In quale condizione]
+    E -->|esempio| E1[Le attività proposte sono due, non dieci]
+    E -->|e c'è| E2[Il tempo che gli serve: nessuno gli mette fretta]
+    A -->|quarto pezzo| F[Entro quando]
+    F -->|esempio| F1[Entro giugno, cioè per la verifica finale]
+    A -->|accanto all'obiettivo il PEI scrive| G[La strategia]
+    G -->|esempio| G1[Dargli tempo, farlo scegliere]
+
+Blocco 11 — Dove sta il tuo pezzo nell'obiettivo
+graph TD
+    A[“In quella frase il tuo nome non c'è”] -->|dove sta il tuo pezzo| B[Nelle condizioni]
+    B -->|qualcuno deve preparare le due proposte| B1[Qualcuno deve fare la domanda]
+    B1 -->|qualcuno deve custodire quel tempo| B2[Tutti i giorni, anche quando la classe ha fretta]
+    A -->|regola| C[Quando leggi un obiettivo, cercati lì: nelle condizioni che lo rendono possibile]
+
+Blocco 12 — L'obiettivo portato in classe: tre gesti
+graph TD
+    A[Primo gesto] -->|prima che cominci l'ora| B[Chiedi al docente quali sono le attività]
+    B -->|e prepari sul tavolino tutte e due le cose| B1[I pennarelli da una parte, la carta colorata dall'altra]
+    A -->|secondo gesto| C[La domanda]
+    C -->|ti metti di fianco, alla sua altezza| C1[E chiedi: “Pennarelli o carta?”]
+    A -->|terzo gesto, il più difficile| D[Aspettare in silenzio]
+    D -->|i secondi passano| D1[I compagni hanno già cominciato]
+    D1 -->|viene da dire “Dai, facciamo i pennarelli”| D2[Sarebbe un aiuto dato per affetto che cancella l'obiettivo]
+    D2 -->|invece| D3[Taci e guardi l'alunno]
+    A -->|a fine ora| E[Annoti tre fatti]
+    E -->|primo| E1[Ha scelto? Sì, la carta]
+    E -->|secondo| E2[In quanto tempo? Ha aspettato a lungo, senza che ripetessi la domanda]
+    E -->|terzo| E3[Con quale aiuto? Nessuno: le due cose erano davanti a lui]
+    E -->|senza giudizi| E4[Non “oggi è stato bravo”]
+    A -->|come si dividono le parti| F[L'obiettivo l'ha deciso il gruppo di lavoro]
+    F -->|l'attività l'ha decisa la docente]
+    F -->|l'assistente non ha deciso né l'uno né l'altra| G[Ma senza di lei l'alunno avrebbe avuto in mano i pennarelli scelti da qualcun altro]
+
+Blocco 13 — Il foglio di tre righe: memoria e riservatezza
+graph TD
+    A[“Il PEI l'ho letto, ma in classe non mi torna in mente”] -->|soluzione| B[Un foglio di tre righe]
+    B -->|ricopiate con parole tue| B1[I tre obiettivi in cui hai una parte]
+    A -->|cosa NON c'è scritto| C[Niente nome]
+    C -->|niente classe| C1[Niente che riguardi la salute]
+    C1 -->|se cade dalla tasca| C2[Chi lo trova legge tre frasi qualunque]
+    A -->|due problemi risolti con un foglio solo| D[Memoria: un documento lungo non lo porti in testa, tre righe sì]
+    A -->|secondo problema risolto| E[Riservatezza: il PEI contiene dati sulla salute]
+    E -->|legge li protegge in modo particolare| E1[E chiede di usare solo quelli necessari]
+    E1 -->|tu li tratti secondo| E2[Le istruzioni della scuola e della cooperativa]
+    A -->|come si prepara il foglio| F[Prima chiedi al docente di sostegno se va bene]
+    F -->|condizioni| F1[Nessun nome e nessun dato sanitario]
+
+Blocco 14 — L'idea che ti viene: dal gesto all'osservazione
+graph TD
+    A[Ti viene un'idea su che cosa farebbe bene a un alunno] -->|errore| B[Realizzarla subito]
+    B -->|esempio| C[L'alunno chiede di alzarsi e tu gli porti il deambulatore]
+    C -->|primo problema| C1[Stai usando un ausilio che nessuno ti ha affidato]
+    C1 -->|come e quanto cammina lo indica la fisioterapista| C2[Non chi gli vuole bene]
+    C -->|secondo problema, più sottile| D[Ti sei dato un obiettivo da sola]
+    D -->|“Deve camminare di più” non l'ha scritto nessuno| D1[Non il gruppo, non la fisioterapista, non la famiglia]
+    D1 -->|lavorare così ha un nome| D2[Lavorare a sentimento]
+    A -->|strada giusta| E[Trasforma l'idea in un'osservazione]
+    E -->|non “secondo me dovrebbe camminare di più”| E1[Ma “oggi a ricreazione ha chiesto di alzarsi; guardava i compagni che correvano in cortile”]
+    E1 -->|differenza| F[La prima è una proposta di obiettivo, e non spetta a te]
+    F -->|la seconda è un'osservazione| F1[Quando, dove, che cosa ha detto l'alunno]
+    F1 -->|su un'osservazione così il docente può lavorare| F2[E se serve la questione arriva al gruppo]
+
+Blocco 15 — Sezione 9: la tabella oraria
+graph TD
+    A[Sezione 9] -->|prima cosa| B[La tabella oraria]
+    B -->|giorni in alto| B1[Ore di fianco]
+    B1 -->|in ogni casella| B2[Se c'è il docente di sostegno e se c'è l'assistente]
+    A -->|le ore dell'assistente| C[Non sono state messe a caso]
+    C -->|le ha distribuite il gruppo| C1[Pensando alla giornata dell'alunno]
+    C1 -->|perché in certe ore e non in altre| D[Per coprire i momenti in cui l'aiuto serve di più]
+    D -->|esempio| D1[Il lavoro al banco]
+    D -->|esempio| D2[Il pomeriggio, quando arriva la fatica]
+    A -->|e per non avere| E[Ore con due adulti accanto e ore in cui non c'è nessuno]
+    A -->|sotto la tabella| F[Le uscite didattiche e i viaggi]
+    F -->|il trasporto| F1[Il trasporto]
+    F1 -->|le strategie per i comportamenti problematici| F2[Le strategie per i comportamenti problematici]
+
+Blocco 16 — Sezione 9: i due riquadri
+graph TD
+    A[Primo riquadro] -->|assistenza igienica e di base| B[Si parla dei collaboratori scolastici]
+    B -->|aiuto materiale, non educativo| B1[Riguarda igiene, spostamenti dentro la scuola, mensa]
+    A -->|secondo riquadro| C[Assistenza all'autonomia e alla comunicazione]
+    C -->|tipo di assistenza| C1[Ti dice su che cosa lavori]
+    C -->|numero di ore| C2[Per quante ore la settimana]
+    A -->|perchè due riquadri separati| D[Sono due aiuti diversi, e arrivano da due strade diverse]
+    D -->|collaboratori scolastici| D1[Li assegna lo Stato]
+    D1 -->|assistenza per l'autonomia e la comunicazione| D2[La forniscono gli enti territoriali]
+    A -->|in concreto, l'incarico all'assistente| E[Lo dà la cooperativa]
+    A -->|Sezione 9 dà tre risposte in una pagina| F[Quando lavori: la tabella]
+    F -->|che cosa non è compito tuo| F1[Il primo riquadro]
+    F1 -->|che cosa ci si aspetta da te e per quante ore| F2[Il secondo]
+
+Blocco 17 — Assistenza di base vs assistenza specialistica
+graph TD
+    A[Assistenza di base] -->|che cos'è| B[Aiuto materiale, non educativo]
+    B -->|riguarda| B1[Igiene, spostamenti dentro la scuola, mensa]
+    B -->|spetta a| C[Collaboratori scolastici]
+    A2[Assistenza specialistica] -->|che cos'è| D[Assistenza per l'autonomia e la comunicazione]
+    D -->|parole che contano| E[Azioni educative]
+    E -->|non fare una cosa per l'alunno| E1[Ma lavorare perché impari a farla, o riesca a farsi capire]
+    A -->|“ma tu che assistenza fai?”| F[Rispondi con le parole giuste: specialistica, per l'autonomia e la comunicazione]
+    A -->|esempio che confonde: la mensa| G[Stesso refettorio, stesso piatto, due lavori diversi]
+    G -->|aiuto materiale durante il pasto| G1[Assistenza di base]
+    G1 -->|lavorare perché impari a mangiare da solo, seguendo una strategia scritta nel PEI| G2[Educazione all'autonomia, cioè assistenza specialistica]
+    G -->|non vuol dire lavorare separati| H[Vi parlate, vi passate le informazioni, vi date una mano]
+    H -->|ma nessuna delle due sostituisce l'altra| H1[L'assistenza igienica resta compito del collaboratore]
+    H1 -->|gli obiettivi di comunicazione restano il campo dell'assistente| H2[Gli obiettivi di comunicazione restano il campo dell'assistente]
+
+Blocco 18 — I campi dell'assistenza specialistica
+graph TD
+    A[Assistenza specialistica] -->|primo campo| B[La comunicazione]
+    B -->|riguarda| B1[Alunni con disabilità visiva, uditiva, intellettiva o con disturbi del neurosviluppo]
+    B -->|lavoro va in due direzioni| C[Far arrivare all'alunno quello che succede in classe]
+    C -->|e far arrivare alla classe| C1[Quello che l'alunno vuole dire]
+    A -->|secondo campo| D[Educazione all'autonomia]
+    D -->|esempi del modello| D1[La cura di sé]
+    D -->|secondo esempio| D2[La mensa]
+    A -->|terza voce| E[Esigenze di tipo sanitario]
+    E -->|dove sta| F[Fuori dal tuo riquadro]
+    F -->|nel PEI è una voce separata dall'assistenza| F1[Il modello non la mette fra i compiti dell'assistente]
+    F1 -->|esempio| F2[I farmaci a scuola]
+    F2 -->|per quelli vale solo| F3[Il piano autorizzato da famiglia, medici e scuola]
+
+Blocco 19 — Il riquadro letto per quello che non contiene
+graph TD
+    A[Qualcuno ti dice: “Tanto ci sei tu, pensaci tu”] -->|un genitore di fretta| B[Un genitore di fretta]
+    A -->|un supplente che non conosce la classe| C[Un supplente che non conosce la classe]
+    A -->|tu sai che cosa rispondere, senza scortesia| D[“Quello che faccio io è scritto nel PEI, in questo riquadro”]
+    A -->|leggi il tuo riquadro anche per quello che non contiene| E[Ti protegge]
+    E -->|e protegge| E1[L'alunno]
+
+Blocco 20 — Le ore: definisce e propone
+graph TD
+    A[Quattro verbi del PEI] -->|fissa| B[Gli obiettivi, con strumenti e strategie]
+    A -->|definisce| C[Le ore del docente di sostegno]
+    C -->|dal 1 ottobre 2026| C1[Il PEI definisce le ore di sostegno]
+    A -->|indica| D[L'assistenza igienica e di base]
+    A -->|propone| E[Le risorse per l'assistenza all'autonomia e alla comunicazione]
+    E -->|le tue ore restano una proposta| E1[Il gruppo scrive di quante ore c'è bisogno e di che tipo]
+    E1 -->|ma quel numero non è ancora un'assegnazione| E2[Ma quel numero non è ancora un'assegnazione]
+
+Blocco 21 — La strada della proposta in tre passaggi
+graph TD
+    A[Primo passaggio] -->|il gruppo di lavoro di ogni alunno| B[Scrive la sua proposta nel PEI]
+    A -->|secondo passaggio| C[Il dirigente scolastico trasmette all'ente competente la richiesta complessiva della scuola]
+    A -->|terzo passaggio| D[L'ente attribuisce le risorse]
+    D -->|per infanzia, primaria e secondaria di primo grado| E[L'ente è il Comune]
+    D -->|per la secondaria di secondo grado| F[L'ente è la Regione, oppure l'ente indicato dalla legge regionale]
+    A -->|come ricordare la differenza| G[Pensa a chi fornisce le due figure]
+    G -->|docenti di sostegno| G1[Li assegna lo Stato]
+    G1 -->|assistenza per l'autonomia e la comunicazione| G2[La forniscono gli enti territoriali]
+    A -->|regola| H[Il PEI è un documento della scuola: per ciò che arriva da un altro ente può soltanto proporre]
+
+Blocco 22 — La frase “le ore sono garantite”
+graph TD
+    A[“Nel PEI ci sono scritte dodici ore: quindi sono garantite, vero?”] -->|cosa dice la legge di bilancio 2026| B[Ha definito il livello essenziale delle prestazioni per l'assistenza all'autonomia e alla comunicazione]
+    B -->|livello essenziale significa| C[Ciò che va assicurato a tutti, ovunque abitino]
+    C -->|la legge parla di| D[Supporto adeguato, permanente e personalizzato]
+    D -->|con le ore previste dal PEI| E[Con le ore previste dal PEI]
+    B -->|ma la stessa legge aggiunge| F[Le ore vanno assicurate in via progressiva e nei limiti delle risorse disponibili]
+    F -->|“in via progressiva”| F1[Un po' alla volta]
+    F -->|“nei limiti delle risorse”| F2[Per quanto i fondi lo permettono]
+    A -->|che cosa rispondi alla mamma| G[Non “sì, sono garantite”: non è vero e non dipende da te]
+    G -->|non “no, tanto le tagliano”| G1[Sarebbe un'opinione e spaventerebbe una madre]
+    G1 -->|dici ciò che sai| G2[“Nel PEI le ore di assistenza sono una proposta del gruppo. Poi le attribuisce l'ente. Per sapere a che punto siamo può chiedere al docente o alla dirigente”]
+    A -->|se a settembre le ore sono meno delle proposte| H[Non commenti con i genitori]
+    H -->|la scuola, l'ente e la cooperativa lo sanno già| H1[E sono loro a parlarne con la famiglia]
+    H1 -->|la tua parte| H2[Lavorare bene nelle ore che hai]
+    H2 -->|e dire alla coordinatrice| H3[Che cosa in quelle ore non riesci a coprire]
+    A -->|regola| I[Sulle ore: non prometti e non commenti]
+    I -->|indichi| I1[Chi decide]
+
+Blocco 23 — I tempi del PEI: la regola nuova
+graph TD
+    A[Regola in vigore dal 1 ottobre 2026] -->|viene da| B[Un decreto-legge del 30 settembre 2026]
+    B -->|un decreto-legge vale subito| B1[Ma il Parlamento può ancora cambiarlo]
+    A -->|come dirla| C[“La regola in vigore dal 1 ottobre 2026 prevede che...”]
+    A -->|primo gruppo: alunni di nuova iscrizione o nuova certificazione| D[PEI provvisorio entro giugno]
+    D -->|PEI definitivo| D1[Entro il 15 ottobre]
+    A -->|secondo gruppo: alunni già seguiti nella stessa scuola| E[PEI definitivo entro giugno, per l'anno che viene]
+    E -->|a ottobre| E1[Restano i ritocchi, nelle prime due settimane del mese]
+    A -->|una terza cosa, che vale per tutti| F[Il PEI si può sempre modificare se cambiano le condizioni dell'alunno]
+    A -->|cosa cambia per te| G[Se a settembre segui un alunno già conosciuto dalla scuola, il suo PEI c'è già]
+    G -->|chiedi di leggerlo subito| G1[Chiedi di leggerlo subito]
+    A -->|se segui un alunno appena arrivato| H[Nelle prime settimane lavori sul PEI provvisorio]
+    H -->|ciò che osservi| H1[Serve a scrivere quello definitivo]
+    A -->|domanda da fare a inizio anno| I[Su quale PEI stiamo lavorando?]
+
+Blocco 24 — La regola sui due alunni
+graph TD
+    A[L'alunno faceva la prima e quest'anno fa la seconda nello stesso plesso] -->|in quale gruppo| B[Secondo: alunno già seguito nella stessa scuola]
+    B -->|il PEI definitivo per quest'anno| B1[È stato scritto entro giugno]
+    B1 -->|nelle prime due settimane di ottobre| B2[Il gruppo ha fatto i ritocchi]
+    B2 -->|ecco perché il docente consegna il fascicolo a ottobre| B3[Adesso il PEI è a posto e si può lavorare]
+    A2[L'alunno è entrato a settembre al primo anno dell'istituto superiore] -->|in quale gruppo| C[Primo: nuova iscrizione]
+    C -->|entro giugno è stato preparato| C1[Un PEI provvisorio]
+    C1 -->|il definitivo va approvato| C2[Entro il 15 ottobre]
+    C2 -->|a settembre l'assistente ha lavorato sul provvisorio| D[Ha annotato come l'alunno reggeva le prime settimane]
+    D -->|quando si stancava| D1[Quali consegne capiva subito]
+    D1 -->|in quali ore faceva più fatica| D2[In quali ore faceva più fatica]
+    D2 -->|queste osservazioni le ha portate al docente| E[E sono servite al gruppo per scrivere il PEI definitivo]
+    E -->|anche qui| F[L'assistente non ha deciso niente: ha fornito fatti a chi decide]
+
+Blocco 25 — La prudenza sui tempi
+graph TD
+    A[“Ma io sapevo altre scadenze”] -->|cosa rispondi| B[La regola è cambiata dal 1 ottobre 2026, con un decreto-legge che il Parlamento può ancora cambiare]
+    B -->|e che la cosa sicura è| B1[Chiedere al docente di sostegno com'è oggi]
+    A -->|porta con te due cose| C[I due gruppi]
+    C -->|l'abitudine di verificare| C1[L'abitudine di verificare]
+
+Blocco 26 — Il calendario dell'anno
+graph TD
+    A[Anno del PEI] -->|ottobre, prime due settimane| B[I ritocchi]
+    B -->|poi si lavora| C[Da novembre ad aprile]
+    C -->|il gruppo di lavoro si riunisce almeno una volta per| C1[La verifica intermedia]
+    C1 -->|ci si chiede| C2[Se gli obiettivi stanno funzionando, se le strategie vanno bene, se c'è qualcosa da correggere]
+    C2 -->|poi si lavora ancora| D[Entro il 30 giugno]
+    D -->|verifica finale| D1[Sezione 11]
+    D1 -->|il gruppo guarda l'anno intero| E[E scrive le proposte di risorse per l'anno successivo]
+    E -->|comprese| E1[Le ore di assistenza]
+    A -->|nota| F[Giugno compare due volte]
+    F -->|a giugno si chiude un anno| F1[E se ne prepara un altro]
+    F1 -->|per un alunno già seguito| F2[La verifica finale e il PEI definitivo dell'anno dopo cadono nello stesso periodo]
+
+Blocco 27 — Il quaderno che serve al gruppo
+graph TD
+    A[In queste riunioni, su che cosa si decide se un obiettivo è raggiunto?] -->|non sulle impressioni| B[Sui fatti]
+    B -->|e una parte di quei fatti| B1[Ce l'hai in mano tu]
+    A -->|chi sa quanto tempo l'alunno impiega oggi rispetto a ottobre| C[L'assistente]
+    A -->|il viaggio di tre righe| D[Da novembre, ogni volta che lavori sull'obiettivo annoti gli stessi tre fatti]
+    D -->|primo fatto| D1[Ha scelto?]
+    D -->|secondo fatto| D2[In quanto tempo?]
+    D -->|terzo fatto| D3[Con quale aiuto?]
+    A -->|a febbraio| E[Il docente chiede: alla verifica intermedia, sull'obiettivo che cosa mi dici?]
+    E -->|l'assistente legge le annotazioni| E1[“A novembre in certi giorni non sceglieva, e dovevo ripetere la domanda”]
+    E1 -->|“Da gennaio sceglie quasi sempre, e la domanda la faccio una volta sola”| E2[“Da gennaio sceglie quasi sempre, e la domanda la faccio una volta sola”]
+    A -->|davanti a una proposta di cambiamento| F[L'assistente non improvvisa: resta dentro l'obiettivo scritto]
+    F -->|esempio| F1[“Con tre proposte? Non ho provato: nel PEI ce ne sono scritte due”]
+    A -->|alla riunione il gruppo ha tre strade| G[L'obiettivo è raggiunto e se ne scrive uno nuovo]
+    G -->|seconda strada| G1[L'obiettivo va cambiato, perché così com'è non funziona]
+    G1 -->|terza strada| G2[Va tenuto, perché serve altro tempo]
+    A -->|ma senza quelle righe| H[Su che cosa deciderebbe? Su ricordi vaghi]
+    H -->|le annotazioni possono arrivare al tavolo in due modi| I[Le riporta il docente di sostegno]
+    I -->|oppure le dici tu, se partecipi alla riunione| I1[Oppure le dici tu, se partecipi alla riunione]
+    A -->|principio| J[Il tuo quaderno non è una cosa privata]
+    J -->|è il materiale con cui il gruppo decide| J1[E nessun altro può fornirlo al posto tuo]
+
+Blocco 28 — La richiesta che tocca il PEI
+graph TD
+    A[Una mamma chiede di far scrivere nel PEI che l'alunno resti in classe durante la ricreazione] -->|prima risposta sbagliata| B[“Ha ragione, signora, ci penso io”]
+    B -->|promessa su una cosa che non dipende da te| B1[Promessa su una cosa che non dipende da te]
+    A -->|seconda risposta sbagliata| C[“No, signora, la ricreazione gli fa bene, deve stare con i compagni”]
+    C -->|l'assistente decide lei, in corridoio, contro il parere di una madre| C1[L'assistente decide lei, in corridoio, contro il parere di una madre]
+    A -->|in tutti e due i casi| D[Il PEI viene trattato fra due persone, in piedi, in tre minuti]
+    A -->|cosa fa invece| E[Non dice sì e non dice no]
+    E -->|“Lo riferisco al docente di sostegno”| E1[“Si decide nel gruppo di lavoro, dove c'è anche lei”]
+    E -->|poi lo stesso giorno riferisce davvero| F[Al docente porta la richiesta della mamma, con le sue parole]
+    F -->|e porta ciò che lei stessa vede in cortile| F1[Con chi sta l'alunno, che cosa fa, in quale momento comincia a essere stanco]
+    A -->|cosa c'è in gioco| G[La ricreazione è il momento in cui l'alunno sta con i compagni]
+    G -->|la fatica è un fatto vero| G1[E la mamma lo conosce meglio di tutti]
+    G1 -->|tenere insieme le due cose| G2[Non è lavoro per una persona sola: serve il gruppo, con la famiglia seduta al tavolo]
+    A -->|regola| H[Davanti a una richiesta che tocca il PEI: lo riferisco, e si decide insieme]
+
+Blocco 29 — La mappa delle decisioni
+graph TD
+    A[Chi decide gli obiettivi] -->|il| B[GLO, Gruppo di Lavoro Operativo]
+    B -->|docenti, famiglia, servizi| B1[E tu fra le figure professionali]
+    A -->|chi decide la didattica e la valutazione| C[I docenti]
+    C -->|che cosa si studia, con quali verifiche, con quale voto| C1[È compito del docente di classe e del docente di sostegno]
+    A -->|chi attribuisce le ore di assistenza| D[L'ente]
+    D -->|dopo la proposta del gruppo| D1[E la richiesta trasmessa dal dirigente scolastico]
+    A -->|e a te, che cosa resta| E[Il modo di stare accanto]
+    E -->|dove ti metti| E1[Quanto aspetti]
+    E1 -->|quando fai un passo indietro| E2[Quando fai un passo indietro]
+    A -->|e resta| F[La scelta di che cosa annotare e a chi riferirlo]
+    F -->|non è poco| F1[È il mestiere]
+
+Blocco 30 — La riservatezza del fascicolo
+graph TD
+    A[Hai accesso al PEI perché sei una componente del gruppo di lavoro] -->|e chi partecipa al gruppo| B[Si impegna alla riservatezza]
+    A -->|in pratica vuol dire tre cose| C[Il PEI lo leggi a scuola, dove te lo consegna il docente di sostegno]
+    A -->|seconda cosa| D[Non lo fotografi con il telefono, nemmeno una pagina sola per ricordartela]
+    A -->|terza cosa| E[Non lo porti a casa]
+    E -->|se ti servono poche righe da avere sott'occhio| F[Fai come l'esempio del foglio a tre righe: senza nomi e senza dati sanitari, concordato con il docente]
+    A -->|e di ciò che hai letto| G[Non parli con altri genitori]
+    G -->|con gli amici| G1[Con gli amici]
+    G1 -->|nelle chat| G2[Nelle chat]
+    A -->|tieni insieme le due metà della stessa regola| H[Il PEI lo conosci bene]
+    H -->|e lo custodisci| H1[E lo custodisci]
+
+Blocco 31 — I dieci minuti: quali pagine aprire
+graph TD
+    A[Prima tappa] -->|la sintesi del profilo di funzionamento| B[Ti servono due informazioni sole]
+    B -->|prima| B1[Come comunica questo alunno]
+    B -->|seconda| B2[Che cosa lo facilita]
+    A -->|seconda tappa| C[Gli obiettivi]
+    C -->|non li leggi tutti con la stessa attenzione| C1[Cerchi le due parole del tuo nome: autonomia e comunicazione]
+    C1 -->|e ti segni gli obiettivi in cui hai una parte| C2[E ti segni gli obiettivi in cui hai una parte]
+    C2 -->|per ciascuno ti fai le quattro domande| C3[Chi, che cosa fa, in quale condizione, entro quando]
+    C3 -->|e cerchi il tuo pezzo| C4[Nelle condizioni]
+    A -->|terza pagina| D[La Sezione 9]
+    D -->|guardi la tabella oraria| D1[Per sapere in quali ore sei in classe e con chi]
+    D1 -->|poi il riquadro dell'assistenza specialistica| D2[Tipo di assistenza e numero di ore]
+    A -->|dieci minuti, tre pagine| E[E il resto del PEI?]
+    E -->|non è inutile| E1[Lo leggerai con calma: il contesto, il percorso di studio, le strategie]
+    E1 -->|ma se cominci dalla prima riga e ti fermi dopo poche pagine| E2[Rischi di non sapere ancora che cosa fare domani]
+    A -->|ordine giusto per te| F[Prima chi è]
+    F -->|poi dove si vuole arrivare| F1[Poi dove si vuole arrivare]
+    F1 -->|poi dove e quando ci sei tu| F2[Poi dove e quando ci sei tu]
+
+Blocco 32 — I due gesti per far uscire il PEI dal fascicolo
+graph TD
+    A[Primo gesto] -->|una domanda al docente di sostegno| B[“Su quali obiettivi lavoro io, e come?”]
+    B -->|perchè chiederlo se l'hai appena letto| C[Perché tu hai letto e ti sei fatto un'idea, ma lui conosce l'intenzione del gruppo]
+    C -->|magari su un obiettivo che ti sembrava tuo| C1[Lavora soprattutto la maestra di classe]
+    C1 -->|magari su un altro, che avevi saltato| C2[Ci si aspetta molto da te]
+    C2 -->|e il “come” conta quanto il “che cosa”| C3[E il “come” conta quanto il “che cosa”]
+    A -->|secondo gesto| D[Il diario di bordo]
+    D -->|da quel giorno annoti i fatti che riguardano quegli obiettivi| D1[Non tutto quello che succede: quello che dice se l'obiettivo si avvicina]
+    D1 -->|ha scelto?| D2[Ha scelto?]
+    D1 -->|in quanto tempo?| D3[In quanto tempo?]
+    D1 -->|con quale aiuto?| D4[Con quale aiuto?]
+    A -->|principio| E[Scrivi ciò che servirà alla verifica]
+    A -->|cosa succede se fai solo il primo gesto| F[Lavori bene, ma a febbraio non hai niente da portare]
+    A -->|se fai solo il secondo| G[Annoti tanto, ma forse sulle cose sbagliate]
+    A -->|i due gesti stanno insieme| H[Uno ti dice dove guardare]
+    H -->|l'altro conserva quello che hai visto| H1[L'altro conserva quello che hai visto]
+
+Blocco 33 — La scena finale: il fascicolo in dieci minuti
+graph TD
+    A[Il docente appoggia il fascicolo sul banco] -->|l'assistente non lo sfoglia dall'inizio| B[Va alla sintesi del profilo]
+    B -->|in poche righe ritrova l'alunno| B1[Parla lentamente, capisce tutto, gli servono tempo e scelte]
+    A -->|passa agli obiettivi| C[Cerca autonomia e comunicazione]
+    C -->|si ferma su quello della scelta fra due attività| C1[Si chiede dov'è il suo pezzo]
+    C1 -->|e lo trova| C2[Nelle condizioni]
+    A -->|poi apre la Sezione 9| D[Scorre la tabella oraria e trova le sue ore]
+    D -->|sotto, due riquadri| D1[Nel primo i collaboratori scolastici]
+    D1 -->|nel secondo lei, con le dodici ore e il tipo di assistenza| D2[Nel secondo lei, con le dodici ore e il tipo di assistenza]
+    A -->|chiude il fascicolo e lo restituisce| E[Dieci minuti sono bastati]
+    E -->|poi alza gli occhi e fa la domanda| F[“Su quali obiettivi lavoro io, e come?”]
+    F -->|la risposta| G[“Su quello della scelta, per cominciare”]
+    G -->|“Le due proposte le prepari con la maestra”| G1[“E tieni nota di come va”]
+    A -->|cosa è cambiato| H[Un fascicolo di molte pagine è diventato una cosa da fare domani mattina]
+    A -->|cosa pensava prima| I[Che il PEI fosse una cosa dei maestri]
+    I -->|adesso sa| J[Che è il progetto dell'anno per l'alunno, deciso da un gruppo di cui fa parte anche lei]
+    A -->|dentro c'è il suo posto| K[Gli obiettivi che la riguardano, le ore, il tipo di aiuto]
+    K -->|principio| L[Chi lo sa leggere non lavora a sentimento, non promette ore, e non tratta in corridoio ciò che si decide al tavolo]
+    A -->|cosa fare la prossima volta che ti consegnano un PEI| M[Ricordati di quei dieci minuti: tre pagine, una domanda, un quaderno]
+    M -->|e poi torna in classe| N[Accanto all'alunno]

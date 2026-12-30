@@ -1,0 +1,214 @@
+M2-06_La posizione laterale di sicurezza e l'attesa dei soccorsi
+
+Blocco 1 — Le tre strade e il punto di partenza
+graph TD
+    A[Due domande] -->|prima| B[La persona risponde?]
+    B -->|seconda| C[Respira normalmente?]
+    A -->|da qui escono tre strade| D[Prima strada: risponde]
+    D -->|cosa fare| D1[Resti con lei, osservi, avvisi docente e addetti]
+    A -->|seconda strada| E[Non risponde, ma respira normalmente]
+    E -->|cosa fare| E1[Posizione laterale di sicurezza + controllo continuo del respiro]
+    A -->|terza strada| F[Non risponde e non respira normalmente]
+    F -->|cosa fare| F1[Compressioni, guidato dall'operatore]
+    A -->|regola generale| G[Se non risponde, la chiamata parte subito]
+    G -->|il respiro si valuta dopo| G1[Mentre aspetti che l'operatore risponda]
+    A -->|principio del modulo| H[Prima al sicuro, poi la chiamata, poi i gesti]
+
+Blocco 2 — Posizione laterale di sicurezza: regola e due eccezioni
+graph TD
+    A[Regola] -->|chi non risponde ma respira normalmente| B[Si sistema nella posizione laterale di sicurezza]
+    B -->|e| B1[Si controlla il respiro di continuo]
+    B1 -->|due pezzi uguali| B2[Posizione + controllo]
+    A -->|due casi in cui NON si usa| C[Trauma]
+    C -->|esempio| C1[Caduta dall'alto o colpo forte]
+    A -->|secondo caso| D[Respiro anomalo]
+    D -->|esempio| D1[Respiro strano, a scatti, rumoroso, o assente]
+    A -->|perché| E[Trauma: il collo si muove il meno possibile]
+    E -->|respiro anomalo: siamo sulla terza strada| E1[Servono compressioni, persona sulla schiena]
+    A -->|dubbio sul trauma| F[Se hai il dubbio, ti comporti come se ci fosse]
+    F -->|non giri la persona| F1[Resti accanto, guardi il respiro, lo dici all'operatore]
+
+Blocco 3 — Perché la posizione laterale di sicurezza
+graph TD
+    A[Problema] -->|persona che non risponde| B[Non deglutisce, non tossisce, non gira la testa]
+    B -->|conseguenza| B1[Saliva o vomito restano in bocca e possono chiudere il passaggio dell'aria]
+    A[Soluzione] -->|posizione laterale di sicurezza| C[Persona su un fianco, stabile, bocca verso il basso]
+    C -->|effetto| C1[Ciò che ha in bocca esce invece di andare in gola]
+    C1 -->|e| C2[Il passaggio dell'aria resta libero]
+    A -->|cosa NON fa| D[Non cura e non sveglia nessuno]
+    D -->|protegge solo il respiro| D1[Protegge il respiro mentre arrivano i soccorritori]
+
+Blocco 4 — Come si giudica il risultato del gesto
+graph TD
+    A[Dopo il gesto] -->|tre domande, in ordine| B[È stabile sul fianco?]
+    B -->|togli le mani e guardi| B1[Non rotola in avanti e non ricade sulla schiena]
+    A -->|seconda domanda| C[Respira?]
+    C -->|guardi il torace e ascolti| C1[Il respiro c'era prima e deve esserci dopo, uguale]
+    A -->|terza domanda| D[Il viso è libero?]
+    D -->|bocca e naso scoperti| D1[Niente sciarpa, cappuccio, capelli, zaini]
+    A -->|quale delle tre ripeti durante l'attesa| E[La seconda: il respiro]
+    E -->|perchè| E1[Può cambiare da un momento all'altro]
+
+Blocco 5 — Quattro mosse prima del gesto
+graph TD
+    A[Prima mossa] -->|fai spazio| B[Sposti oggetti o chiedi di spostarli]
+    A -->|seconda| C[Ti abbassi accanto alla persona, alla sua altezza, di fianco]
+    A -->|terza| D[Chiedi aiuto a un adulto, chiamandolo per nome]
+    A -->|quarta| E[Dici a voce che cosa stai per fare]
+    E -->|perché| E1[Rispetto per la persona che non può dire sì o no]
+    E1 -->|e| E2[Chi guarda si calma, chi aiuta sa che cosa arriva]
+    A -->|quattro parole| F[Spazio, altezza, nome, voce]
+
+Blocco 6 — Prima del gesto: il controllo sul trauma
+graph TD
+    A[Domanda] -->|come è finita a terra, questa persona?| B[Se l'hai vista, lo sai]
+    B -->|se arrivi dopo| B1[Chiedi a chi c'era: è caduto? ha battuto?]
+    B1 -->|e guardi il posto| B2[Sedia rovesciata, scala, attrezzo, gradino]
+    A -->|regola| C[Se c'è trauma, la posizione laterale di sicurezza non si usa]
+    C -->|e se hai il dubbio| D[Ti comporti come se il trauma ci fosse]
+    D -->|non giri| D1[Resti accanto, guardi il respiro, lo dici all'operatore]
+    D1 -->|esempio| D2[“Non risponde, respira, non so se è caduta”]
+
+Blocco 7 — L'attesa: controllo continuo del respiro
+graph TD
+    A[Cosa guardare] -->|prima| B[Il torace: si alza e si abbassa?]
+    B -->|stesso ritmo di prima?| B1[Confronto, non fotografia]
+    A -->|seconda| C[Il rumore del respiro]
+    C -->|normale è quasi silenzioso| C1[Guardi se compaiono rumori nuovi, scatti, pause lunghe]
+    A -->|terza| D[Il colore del viso]
+    D -->|non interpreti, ricordi com'era| D1[Per dire “è cambiato”]
+    A -->|quarta| E[La reazione alla voce]
+    E -->|la chiami con calma| E1[Guardi se apre gli occhi, muove una mano, prova a rispondere]
+    A -->|cosa conta di più| F[Le prime due: respiro]
+    A -->|parola chiave| G[Continuo]
+    G -->|non “ogni tanto”| G1[Una persona ha solo questo compito]
+    G1 -->|non telefona, non cerca nulla, non risponde a domande| G2[Se serve qualcosa, lo chiede senza alzare gli occhi]
+
+Blocco 8 — I tre modi in cui finisce l'attesa
+graph TD
+    A[Primo modo] -->|il respiro resta com'era| B[Arrivano i soccorritori, tu consegni]
+    A -->|secondo modo| C[Il respiro cambia o si ferma]
+    C -->|tre cose in ordine| C1[Lo dici subito all'operatore: “il respiro è cambiato” / “non respira più”]
+    C1 -->|seconda| C2[Rimetti la persona sulla schiena]
+    C2 -->|terza| C3[Inizi le compressioni, guidato dall'operatore]
+    A -->|terzo modo| D[La persona si sveglia]
+    D -->|cosa fare| D1[Resti con lei, la tranquillizzi, non la fai alzare di fretta]
+    D1 -->|e| D2[Lo dici all'operatore: “adesso risponde”]
+    D2 -->|la chiamata resta aperta| D3[Non sei tu a stabilire che sta bene]
+
+Blocco 9 — Lista di controllo dell'attesa: 7 voci
+graph TD
+    A[Prima voce] -->|mai sola| B[Qualcuno resta accanto finché non arrivano i soccorritori]
+    B -->|se devi allontanarti| B1[Prima arriva un altro adulto e prende il tuo posto]
+    A -->|seconda| C[Niente per bocca]
+    C -->|né acqua, né zucchero, né cibo| C1[Chi non risponde non deglutisce come una persona sveglia]
+    A -->|terza| D[Coperta]
+    D -->|giacca o coperta, viso libero| D1[Ripara e restituisce riservatezza]
+    A -->|quarta| E[L'orologio]
+    E -->|guardi l'ora e la dici| E1[Qualcuno la annota: ora dell'evento e ora della chiamata]
+    A -->|quinta| F[Il vivavoce resta aperto]
+    F -->|la chiamata non si chiude| F1[Finché non lo dice l'operatore]
+    A -->|sesta| G[Un adulto al cancello]
+    G -->|i soccorritori non conoscono la scuola| G1[Qualcuno va loro incontro e li porta fino a voi]
+    A -->|settima| H[La classe lontano]
+    H -->|il docente allontana i ragazzi e resta con loro| H1[Per la persona a terra e per i ragazzi]
+    A -->|sintesi| I[Mai sola, niente per bocca, coperta, orologio, vivavoce, cancello, classe]
+
+Blocco 10 — Errori tipici durante l'attesa
+graph TD
+    A[Primo errore] -->|tirare su la persona| B[Una persona che non risponde messa dritta su una sedia non ha il respiro protetto]
+    B -->|può cadere| B1[Può cadere]
+    A -->|secondo errore| C[Dare acqua o zucchero]
+    C -->|“per farlo riprendere”| C1[È l'errore più serio: niente per bocca a chi non risponde]
+    A -->|terzo errore| D[Non chiamare subito]
+    D -->|mentre fai altro| D1[Il tempo passa senza che l'operatore guidi]
+    A -->|quarto errore| E[“È sul fianco, siamo a posto”]
+    E -->|conseguenza| E1[Tutti si rilassano, nessuno guarda il respiro]
+    E1 -->|può cambiare in silenzio| E2[Il passaggio alla terza strada avviene senza che nessuno se ne accorga]
+    A -->|principio| F[“È sul fianco” non vuol dire “siamo a posto”]
+    F -->|vuol dire| F1[Adesso qualcuno guarda]
+
+Blocco 11 — Consegnare ai soccorritori: cinque frasi
+graph TD
+    A[Prima frase] -->|che cosa è successo| B[Il fatto come lo hai visto]
+    A -->|seconda| C[Da quanto tempo]
+    C -->|ti serve l'ora annotata| C1[Non indovinare]
+    A -->|terza| D[Se risponde]
+    D -->|“non risponde, né alla voce né al tocco”| D1[Specifica da quando]
+    A -->|quarta| E[Come respira, e se è cambiato]
+    E -->|“respira normalmente, regolare, non è mai cambiato”| E1[Oppure: “è cambiato, è rumoroso, fa pause”]
+    A -->|quinta| F[Che cosa è stato fatto]
+    F -->|“l'abbiamo sistemata sul fianco e coperta, niente per bocca”| F1[Poi un passo indietro]
+    A -->|regola| G[Rispondi alla domanda che ti fanno, con ciò che hai visto]
+    G -->|“non lo so” è una risposta ammessa| G1[Non tirare a indovinare]
+    A -->|da lasciare fuori| H[“Secondo me è…”]
+    A -->|da lasciare fuori| I[Previsioni: “di sicuro si riprende”]
+    A -->|da lasciare fuori| L[Storie riportate: “mi hanno detto che…”]
+
+Blocco 12 — Informazioni sulla salute
+graph TD
+    A[Se la persona è un alunno] -->|la scuola ha documenti e informazioni| B[Non li consegni tu, non li racconti a memoria]
+    B -->|li consegna| C[Il docente o il dirigente]
+    C -->|e solo i dati che servono a chi soccorre| C1[Non tutto il fascicolo]
+    A -->|tu che cosa fai| D[Dici ai soccorritori chi sta arrivando con le informazioni]
+    D -->|esempio| D1[“Il docente e il dirigente vi portano le informazioni”]
+    A -->|motivo in più| E[Intorno ci sono altri ragazzi]
+    E -->|le informazioni sulla salute non si dicono ad alta voce| E1[Due canali separati: tu porti i fatti, la scuola porta lo scritto]
+
+Blocco 13 — Dopo i soccorritori: cosa non fare
+graph TD
+    A[Primo passo in più] -->|spiegare perché| B[Non lo dici: non lo sai, non è il tuo compito]
+    B -->|ai ragazzi rispondi con i fatti| B1[“Non risponde, respira, la stanno aiutando”]
+    A -->|secondo| C[Dichiarare che si è ripresa]
+    C -->|chi stabilisce se può alzarsi| C1[I soccorritori, non tu, non lei]
+    A -->|terzo| D[Seguire l'ambulanza]
+    D -->|tu sei in servizio per un alunno preciso| D1[Non lasci l'alunno per seguire una persona affidata ai soccorritori]
+    A -->|principio| E[Accanto, non al posto]
+    E -->|accanto alla persona finché arrivano i soccorritori| E1[Non al posto dei soccorritori, dei medici, della scuola]
+    A -->|il tuo lavoro finisce con un passo indietro| F[E quel passo fa parte del lavoro]
+
+Blocco 14 — Domande pratiche
+graph TD
+    A[Chi accompagna un alunno in ambulanza?] -->|lo stabilisce| B[La scuola, con il dirigente, e i soccorritori]
+    B -->|non c'è una regola generale| B1[Diffida di chi te la recita]
+    A[Chi telefona ai genitori?] -->|lo stabilisce| B
+    A -->|tu non ti offri e non ti rifiuti| C[Chiedi al docente o al dirigente che cosa è stato deciso]
+    C -->|e fai quello| C1[Fai quello]
+    A -->|se un genitore chiama te| D[Non racconti]
+    D -->|dici| D1[“Il docente sta per chiamarla”]
+    D1 -->|e avvisi subito il docente| D2[E avvisi subito il docente]
+    A -->|cosa resta a te| E[Il diario di bordo]
+    E -->|scrivi fatti e orari| E1[Ora dell'evento, ora della chiamata, che cosa hai visto, che cosa è stato fatto e da chi, ora di arrivo dei soccorritori]
+    E1 -->|niente opinioni| E2[Niente “secondo me”]
+    A -->|poi| F[Riferisci alla coordinatrice lo stesso giorno]
+
+Blocco 15 — Il gesto si impara in presenza
+graph TD
+    A[Posizione laterale di sicurezza] -->|non si impara da una descrizione| B[Si impara in laboratorio, a coppie, con il formatore]
+    B -->|uno fa la persona a terra| B1[L'altro sistema]
+    B1 -->|poi ci si scambia| B2[Conta stare da tutte e due le parti]
+    B2 -->|chi viene girato sente| B3[Che cosa vuol dire essere tirato male o lasciato in bilico]
+    A -->|perché non descriverlo a parole| C[Una descrizione ti lascia l'impressione di saperlo fare]
+    C -->|davanti a una persona vera| C1[Quell'impressione è più rischiosa del sapere di non sapere]
+    A -->|cosa ti porti via da qui| D[Tutto ciò che sta intorno al gesto]
+    D -->|quando si usa e quando no| D1[Trauma, respiro anomalo]
+    D -->|cosa fai prima| D2[Spazio, altezza, nome, voce]
+    D -->|cosa guardi dopo| D3[Stabile, respira, viso libero]
+    D -->|come passi l'attesa| D4[Uno guarda, gli altri fanno]
+    D -->|cosa dici a chi arriva| D5[Cinque frasi]
+    A -->|in laboratorio ci metterai le mani| E[Qui ci hai messo la testa]
+
+Blocco 16 — Tre gesti da portare via
+graph TD
+    A[Primo gesto] -->|la prossima volta che qualcuno non risponde ma respira normalmente| B[La chiamata parte subito]
+    B -->|poi lo sistemi nella posizione laterale di sicurezza| B1[Ma solo se non c'è un trauma]
+    A -->|secondo gesto| C[La prossima volta che il gesto è finito| D[Non ti rilassi]
+    D -->|tieni gli occhi sul respiro e dici ciò che vedi| D1[Oppure chiedi ad alta voce chi lo sta facendo]
+    D -->|a chi non risponde non dai niente per bocca| D2[E se il respiro diventa anomalo, lo dici all'operatore e passi alle compressioni]
+    A -->|terzo gesto| E[La prossima volta che senti i passi dei soccorritori sulle scale| F[Hai cinque frasi pronte]
+    F -->|che cosa è successo| F1[Da quanto tempo]
+    F1 -->|se risponde| F2[Come respira]
+    F2 -->|che cosa è stato fatto| F3[Poi un passo indietro]
+    A -->|cosa fare già domani| G[Pensa all'alunno che segui e fatti la domanda di Irene]
+    G -->|se succedesse a lui o a lei| G1[Chi fa che cosa?]
+    G1 -->|se non lo sai| G2[Chiedilo]

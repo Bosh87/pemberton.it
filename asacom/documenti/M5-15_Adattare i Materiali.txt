@@ -1,0 +1,213 @@
+Blocco 1 — La scena: la cartina della Campania
+graph TD
+    A["La maestra consegna a Davide una cartina fotocopiada della Campania: province, confini, capoluoghi, fiumi, monti, mare, nomi piccoli"] -->|«Me la adatti per Sara? Domani la facciamo in classe»| B["Mancano quaranta minuti alla fine delle lezioni"]
+    B -->|tre domande da tenere in tasca| C["Che cosa vuol dire adattarla? A chi spetta dire che cosa tenere? Si può fare bene per domani?"]
+    C -->|la risposta giusta di Davide comincia con una domanda| D["Non un sì, non un no: una domanda sullo scopo"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Separare forma (si adatta) e contenuto con obiettivo (sono del docente)"]
+    A -->|secondo| C["Guardare ogni immagine e scegliere il suo destino: togliere, descrivere, trasformare; la scelta parte dallo scopo indicato dal docente"]
+    A -->|terzo| D["Preparare, su indicazione, un testo accessibile per chi vede poco e uno per chi non vede"]
+    A -->|quarto| E["Costruire con il docente un materiale tattile semplice e provarlo con l’alunna prima della lezione"]
+    A -->|quinto| F["Riferire quanto tempo serve e com’è andata la prova; in programmazione proporre la versione dell’attività a cui partecipa tutta la classe"]
+
+Blocco 3 — Adattare è forma, non contenuto
+graph TD
+    A["Forma"] -->|il modo in cui l’informazione arriva: il canale| B["Da visivo a tattile, da visivo a sonoro, oppure visivo ma ingrandito e ripulito"]
+    C["Contenuto"] -->|che cosa si studia: province, parti del fiore, frazioni| D["Obiettivo: che cosa l’alunna deve saper fare alla fine"]
+    D -->|contenuto, obiettivo, quantità e tempo sono del docente| E["Di tua iniziativa non li tocchi; se cambiano davvero sta nel PEI, approvato dal gruppo di lavoro"]
+    F["Adattare non è rendere più facile e non è rendere più corto"] -->|è dare un’altra via per arrivare dove arrivano i compagni| G["Il paese è lo stesso: tu lavori sul sentiero, non sposti il paese più in basso"]
+
+Blocco 4 — Le tre domande prima di toccare un foglio
+graph TD
+    A["Che cosa deve imparare l’alunna da questo foglio?"] -->|risponde il docente di classe: tu la chiedi, non la indovini| B["Che cosa, in questo foglio, serve davvero a quello scopo?"]
+    B -->|risponde il docente: sulla cartina la maestra dice province e capoluoghi; fiumi e monti per domani non servono| C["Quale via usa questa alunna per questo tipo di compito?"]
+    C -->|vie: Braille, voce, rilievo, ingrandito; cambiano con il compito, non solo con la persona| D["Per Sara la cartina arriva dal rilievo accompagnato dalla voce"]
+    E["Stesse domande per Giulia"] -->|prime due identiche| F["Cambia solo la terza: per Giulia la via è l’ingrandito, con pochi contorni marcati e colori ben diversi"]
+    F -->|ordine da tenere| G["Se parti dalla terza ti innamori di un materiale; se parti dalla prima prepari quello che serve"]
+
+Blocco 5 — Chi decide che cosa
+graph TD
+    A["Docente di classe"] -->|sceglie contenuto e scopo: le cinque province, le parti del fiore| B["Docente di sostegno"]
+    B -->|progetta l’adattamento: quale forma prende quel contenuto per quell’alunna| C["Specialista del centro di consulenza"]
+    C -->|indica quale sussidio, quale tecnica, che cosa esiste già| D["Tu"]
+    D -->|supporti i docenti nella preparazione dei materiali: prepari su indicazione, provi con l’alunna, riferisci com’è andata| E["Sei l’unico dei quattro che ha le mani sul materiale e gli occhi sull’alunna nello stesso momento"]
+    E -->|domanda davanti a un materiale| F["Di chi è il pezzo che sto per fare? Scopo: docente di classe. Forma: docente di sostegno. Preparazione con prova: tuo"]
+
+Blocco 6 — Esiste già? Tiflodidattica ed enti
+graph TD
+    A["Prima di costruire: esiste già?"] -->|parola nuova: tiflodidattica, la didattica pensata per alunni ciechi e ipovedenti| B["Materiale tiflodidattico: mappe a rilievo, figure da toccare, libri tattili"]
+    C["Centri di consulenza tiflodidattica"] -->|aiutano alunni, famiglie e insegnanti a scegliere sussidi e strategie| D["Tengono i sussidi in mostra: un docente ci va, li tocca, capisce quale fa al caso suo"]
+    E["Due enti nazionali"] -->|Biblioteca Italiana per i Ciechi Regina Margherita: libri in Braille, ingranditi, audiolibri, testi scolastici| F["Federazione Nazionale delle Istituzioni Pro Ciechi: materiale tiflodidattico e libri tattili"]
+    G["Perché ti cambia il lavoro"] -->|invece di tre sere a costruire, una telefonata può portare un materiale migliore| H["Confine: con centro ed enti parlano scuola e famiglia, non tu; al papà non prometti «gliela faccio arrivare io»"]
+
+Blocco 7 — Quanto tempo serve: i sei passaggi
+graph TD
+    A["Il docente consegna il foglio e dice lo scopo"] -->|secondo: con il docente di sostegno si sceglie la forma| B["Terzo: si prepara: materiali, tagli, colla che asciuga"]
+    C["Quarto: prova con l’alunna; quasi sempre dopo la prova qualcosa si rifà"] -->|quinto: il materiale entra in aula| D["Sesto: dopo la lezione si annota che cosa cambiare la volta successiva"]
+    E["In quaranta minuti ce ne stanno forse due"] -->|regola: i materiali si chiedono prima| F["Quanto prima? Nessun numero valido per tutti: testo da ripulire chiede poco, mappa tattile molto di più"]
+    G["A inizio anno, in programmazione"] -->|chiedere di conoscere in anticipo gli argomenti della settimana e ricevere per tempo i fogli con le immagini| H["Non è una pretesa: è la condizione perché Sara abbia il materiale lo stesso giorno dei compagni"]
+    I["Quando l’accordo salta"] -->|tieni pronta la risposta: che cosa si può fare bene per domani e che cosa per la settimana prossima| J["Fine"]
+
+Blocco 8 — Testo per Giulia: quattro mosse
+graph TD
+    A["Parti dal file, non dalla fotocopia"] -->|la fotocopia ingrandita dà lettere sgranate su fondo grigio| B["Togli cornici, sfondi e colonne: una colonna sola, fondo pulito"]
+    C["Applica contrasto, dimensione e spazio indicati per Giulia"] -->|non li scegli a gusto tuo: sono nelle indicazioni della docente di sostegno| D["Numera esercizi e righe: quando la docente dice riga dodici, Giulia la ritrova"]
+    E["Stampa su carta opaca, nello stesso formato del foglio delle compagne"] -->|niente fogli giganti che coprono il banco| F["Se il testo non ci sta, le pagine diventano di più: le numeri e le fermi insieme"]
+    G["Cosa non compare mai in queste quattro mosse"] -->|non si toglie niente: stessi esercizi, stesso numero| H["Hai cambiato la pagina, non il compito"]
+
+Blocco 9 — Immagine del fiore: esempio svolto
+graph TD
+    A["Disegno del fiore, nove nomi, frecce sottili che si incrociano, colori tenui"] -->|prima domanda: che cosa deve imparare Giulia?| B["Riconoscere e nominare tutte e nove le parti: i nomi restano, sono contenuto"]
+    C["Problemi di forma"] -->|contorno sottile| D["Colori che si somigliano"]
+    D -->|frecce incrociate: per chi guarda da vicino sono un labirinto| E["Mosse indicate dalla docente: contorni spessi; colori pieni e diversi; via le frecce"]
+    E -->|al loro posto un numero dentro ogni parte e una legenda a parte ingrandita| F["L’occhio fa un percorso corto: numero, legenda, nome; stesso formato delle compagne"]
+    G["Regola"] -->|non chiederti che cosa lasciare fuori| H["Chiedi al docente di sostegno come rendere corto il percorso dell’occhio"]
+
+Blocco 10 — La prova con l’alunna
+graph TD
+    A["La pagina sembra perfetta, ma manca l’ultimo passo: la prova con Giulia"] -->|il giorno prima, in un momento tranquillo, lontano dagli sguardi| B["«Trovami la parte numero tre e dimmi come si chiama»"]
+    C["Giulia trova il sei e indica l’otto; riprova e li scambia di nuovo"] -->|Davide non dice che Giulia ha sbagliato: a sbagliare è la pagina| D["Non tira conclusioni sulla vista: riferisce il fatto alla docente"]
+    E["La docente guarda la pagina: in quel carattere sei e otto sono quasi gemelli"] -->|si cambia la forma dei numeri; seconda prova: nessuno scambio| F["Senza prova, in verifica Giulia avrebbe scritto il nome giusto accanto al numero sbagliato: il voto avrebbe misurato la pagina, non lei"]
+    G["La prova non è una gentilezza in più"] -->|è il momento in cui scopri gli errori del materiale prima che diventino errori dell’alunna| H["A dire se una pagina si legge è chi la deve leggere"]
+
+Blocco 11 — Testo per Sara: tre strade
+graph TD
+    A["Braille"] -->|stampato su richiesta e per tempo, oppure scritto con la macchina da chi lo conosce: il docente di sostegno e Sara stessa| B["Non tu a occhio: un segno sbagliato è una parola sbagliata che lei prende per buona"]
+    C["Formato digitale"] -->|documento di testo vero, non fotografia; titoli segnati come titoli; immagini con descrizione| D["Sara lo ascolta con la sintesi vocale attraverso il lettore di schermo"]
+    E["Audio"] -->|registrazione, comoda per testi lunghi come un racconto| F["Quale strada per la pagina di domani? Non lo scegli tu"]
+    F -->|materia per materia è scritto nel piano di Sara e lo decidono i docenti| G["Se tutto arrivasse in audio, Sara non leggerebbe mai con le dita: il Braille si impara leggendo"]
+
+Blocco 12 — Documento digitale: quattro passi
+graph TD
+    A["Chiedi il file alla maestra"] -->|se parte dalla fotografia, il computer trova un’immagine e resta muto| B["Ripulisci come indicato: via le colonne, via il riquadro; i titoli segnati come titoli"]
+    C["Perché i titoli: Sara con la tastiera salta da un titolo all’altro e ritrova il paragrafo senza riascoltare tutto"] -->|terzo: le immagini non si cancellano e non si lasciano mute| D["Per ognuna chiedi alla maestra se serve allo scopo; la fotografia del fiume: due righe di descrizione approvate"]
+    E["Lo schema con le frecce: conta la posizione; saranno i docenti a dire se farne un materiale da toccare"] -->|quarto: la prova; Sara apre, ascolta, tu stai zitto e osservi| F["A metà pagina la voce legge una sigla lettera per lettera e Sara si ferma: quel punto si corregge"]
+    G["Davide ha chiesto conferma tre volte"] -->|non è insicurezza: è sapere di chi è ogni pezzo| H["Anche in un lavoro che fai da solo al computer, tieni aperta la porta del docente"]
+
+Blocco 13 — Le immagini: tre destini
+graph TD
+    A["Si toglie"] -->|quando è solo decorazione: fiorellino in cima, cornicetta, pupazzo| B["A chi ascolta o tocca fa solo rumore; che sia decorazione lo dice il docente, tu proponi e lui conferma"]
+    C["Si descrive a parole"] -->|quando racconta una scena o un fatto: una fotografia di mercato, un fiume in piena| D["Si trasforma in materiale tattile"]
+    D -->|quando forma o posizione sono il contenuto: figure geometriche, cartine, schemi, grafici| E["Un triangolo descritto a voce non è un triangolo sotto le dita"]
+    F["La fotografia di un vulcano"] -->|dipende dallo scopo, e lo scopo lo chiedi| G["Se accompagna il racconto di un’eruzione: si descrive; se la maestra vuole la forma a cono e il cratere: serve qualcosa da toccare"]
+
+Blocco 14 — Il principio: oggetto vero, modello, disegno
+graph TD
+    A["Prova della tazza: un ovale, due linee, un mezzo anello"] -->|tu la riconosci perché di tazze ne hai viste migliaia da quell’angolo| B["Sotto le dita di Sara: un ovale, due righe e un mezzo anello, non una tazza"]
+    C["Il disegno è un accordo fra persone che vedono: schiaccia l’oggetto e lo mostra da un punto solo"] -->|per chi non ha mai visto, quell’accordo va imparato| D["Ordine di lavoro in tre gradini: prima l’oggetto vero"]
+    D -->|poi il modello, una cosa più piccola o più grande ma con il suo volume| E["Solo alla fine il disegno a rilievo, quando Sara sa già di che cosa si parla"]
+    F["Quanti gradini servono lo stabiliscono i docenti con lo specialista"] -->|la tua parte è ricordarlo al momento giusto| G["Prima di pensare al rilievo: «Possiamo portare a Sara un fiore vero?»"]
+
+Blocco 15 — Nove regole per la mappa tattile (prime quattro)
+graph TD
+    A["Una mappa, una domanda"] -->|un materiale tattile risponde a una domanda sola, con pochi elementi| B["La regola più difficile: a chi vede un foglio mezzo vuoto sembra povero"]
+    C["Materiali diversi al tatto per cose diverse"] -->|spago, cartoncino ondulato, feltro, carta ruvida, bottoni| D["Se due cose diverse sono fatte con lo stesso materiale, per le dita sono la stessa cosa"]
+    E["Elementi ben staccati fra loro"] -->|quanto basta perché in mezzo passi un polpastrello| F["Nessuna misura: i polpastrelli di una bambina di nove anni non sono i tuoi; si prova con le sue dita"]
+    G["Una legenda tattile a parte"] -->|un cartoncino separato con un pezzetto di ogni materiale usato| H["Perché a parte: tutto ciò che è incollato sulla mappa è una cosa da esplorare; una legenda nell’angolo è un pezzo di regione in più"]
+
+Blocco 16 — Nove regole (le altre cinque)
+graph TD
+    A["Un riferimento per il verso del foglio"] -->|angolo tagliato sempre lo stesso, in alto a destra: Sara lo cerca per prima cosa| B["Una base rigida che non scivola: le due mani libere di esplorare"]
+    C["Niente che punge e niente che si stacca"] -->|niente puntine, fil di ferro, perline incollate male| D["È sicurezza: un bottone che si stacca può finire in bocca a un bambino più piccolo, e lascia sulla mappa un capoluogo in meno"]
+    E["Colori forti e contrastati"] -->|con i colori la mappa serve anche a chi vede poco e ai compagni che la guardano insieme a Sara| F["Un materiale che si usa in due è già un pezzo di inclusione"]
+    G["Le scritte in Braille le fa chi lo conosce, e Sara per prima"] -->|prepararsi le etichette da sola è già studiare la mappa| H["In nove regole non c’è una sola misura: la prova con le dita dell’alunna è il giudice"]
+
+Blocco 17 — La risposta sui tempi: tre pezzi
+graph TD
+    A["Che cosa non si può fare, detto chiaro e senza scuse"] -->|«Per domani una mappa fatta bene non c’è: servono alcuni giorni»| B["Che cosa si può fare bene già domani: descrivergliela a voce mentre la maestra spiega, seguendo il suo ordine"]
+    C["Quando arriva il resto, e con chi: la settimana prossima, con il docente di sostegno, cinque province e capoluoghi"] -->|manca la decisione: la prende la maestra, spostando l’interrogazione| D["Confronto con le due risposte sbagliate: il sì dato per gentilezza (materiale mai provato) e il no secco (la maestra resta sola)"]
+    E["Regola"] -->|quando il tempo non basta, non dire sì e non dire no: di’ che cosa, e per quando| F["Fine"]
+
+Blocco 18 — Costruzione della mappa: decisione per decisione
+graph TD
+    A["Scopo: già deciso dalla maestra: cinque province e capoluoghi"] -->|il docente di sostegno ha sentito lo specialista: una carta completa si può chiedere, per questa lezione ne basta una semplice fatta a scuola| B["Confini: spago grosso per il contorno della regione, filo sottile per i confini fra le province"]
+    C["Tutto il resto: cinque bottoni per i capoluoghi; mare in carta ruvida; legenda a parte; angolo tagliato"] -->|il tracciato dei confini lo disegna il docente di sostegno: un confine messo male è un errore di geografia| D["Fiumi e monti? No: sono un’altra mappa, un altro giorno"]
+    D -->|ogni mappa risponde a una domanda sola| E["Una mappa tattile fatta bene, vista da un adulto, sembra sempre un po’ spoglia: quando ti sembra spoglia, sei sulla strada giusta"]
+
+Blocco 19 — La prova della mappa: i bottoni troppo vicini
+graph TD
+    A["Sara esplora da sola: trova l’angolo tagliato, segue lo spago grosso, sente il mare, arriva ai bottoni"] -->|dice che due sono troppo vicini: sotto il dito sembrano un bottone solo, più lungo| B["I due adulti non le spiegano che sono due e non le dicono di toccare meglio: se le sue dita sentono un bottone solo, sulla mappa c’è un bottone solo"]
+    C["Spostare un bottone più in là metterebbe un capoluogo dove non sta"] -->|il docente di sostegno sceglie un’altra strada: rifare la mappa su una base più grande| D["I capoluoghi restano al loro posto e fra i due bottoni adesso passa un polpastrello"]
+    E["Senza prova: in classe Sara avrebbe risposto quattro capoluoghi, e la classe avrebbe pensato che non ha studiato"] -->|invece Sara ha contato benissimo quello che c’era sotto le sue dita| F["E ha corretto il lavoro di due adulti: la mappa adesso è anche un po’ sua"]
+    G["Alla prova non portare un materiale finito e lucidato"] -->|porta un materiale quasi finito e chiedi all’alunna che cosa non torna| H["Tu annoti e riferisci al docente che cosa va rifatto"]
+
+Blocco 20 — L’ordine di esplorazione
+graph TD
+    A["Primo: il giro dei bordi, con due mani"] -->|le mani partono insieme e fanno tutto il perimetro: è una cartolina o un vassoio?"]
+    B["Poi: il riferimento per il verso"] -->|Sara cerca l’angolo tagliato e lo porta in alto a destra: adesso la mappa è dritta"]
+    C["Dopo: le parti, in un ordine detto a voce"] -->|«Partiamo dall’alto. Segui lo spago grosso verso destra. Ora scendi»: un pezzo alla volta, a ogni pezzo il suo nome"]
+    D["Infine: la legenda"] -->|Sara tocca i campioni sul cartoncino a parte e torna sulla mappa a cercarli| E["Quale ordine seguire lo indica il docente di sostegno: l’importante è che sia sempre uguale"]
+    F["Perché sempre uguale: come il sale al suo posto, di notte, a luce spenta"] -->|un ordine fisso le lascia la testa libera per pensare alla geografia| G["Ma la tua cucina tu l’hai anche vista: quando Sara ha un materiale nuovo, comincia dai bordi"]
+
+Blocco 21 — Mani sue, parole tue, tempo concordato
+graph TD
+    A["Fatto male: l’adulto le prende il polso e le porta il dito sul bottone"] -->|Sara non ha trovato il capoluogo: lo ha trovato l’adulto| B["E una mappa è sapere dove sta una cosa rispetto alle altre"]
+    C["Fatto bene: l’adulto accompagna con le parole"] -->|«Sei sul confine in alto. Scendi piano lungo lo spago sottile. Ancora un po’. Ecco, che cosa senti?»| D["Le mani le muove lei"]
+    E["Se le parole non bastano"] -->|prima si chiede: «Sara, posso guidarti la mano?»| F["Se dice sì, la tua mano si appoggia accanto alla sua e lei ti segue: non la stringi e non la trascini"]
+    G["Il gesto si prova in laboratorio e in tirocinio, con un formatore"] -->|a parole si capisce, ma si impara facendolo| H["Il tempo: ciò che l’occhio coglie in un attimo le dita lo costruiscono pezzo per pezzo"]
+    H -->|va previsto con il docente prima della lezione, non rubato durante| I["Tre cose: parole tue, mani sue, tempo concordato"]
+
+Blocco 22 — Errore di Chiara: bella per gli occhi, muta per le dita
+graph TD
+    A["Chiara prepara una cartina splendida: colla colorata, brillantini sul mare, venti città, fiumi, monti, scritte"] -->|Sara ci passa le mani e dice che sente tutto uguale| B["A occhi chiusi Chiara capisce: il mare è colla, le città sono colla come i fiumi, i brillantini quasi non si sentono"]
+    C["L’errore di chi ha talento"] -->|ha lavorato per gli occhi: i suoi, quelli della maestra, quelli dei genitori| D["Tutto con lo stesso materiale, e tutto insieme: bella per gli occhi, muta per le dita"]
+    E["A dire per prima che la mappa non funzionava è stata Sara"] -->|la bravura di Chiara non si butta: la settimana dopo dà una mano alla mappa vera| F["Stessa cura, stessa precisione con le forbici; cambia l’inizio: prima di toccare la colla si parte dalla domanda"]
+    G["La sua idea buona: i bottoni cuciti invece che incollati, così non si staccano"] -->|e la prova con Sara arriva prima di finire, quando si può ancora cambiare| H["Aggiungere è facile: far distinguere alle dita le poche cose che restano è il lavoro difficile"]
+    I["Che cosa doveva restare lo ha detto la maestra, indicando lo scopo"] -->|domanda che Chiara usa ancora: per chi lo sto facendo bello?| J["La cura si sposta: dalla decorazione alla chiarezza, dagli occhi di chi passa alle dita di chi legge"]
+
+Blocco 23 — Errore della scheda di matematica: il compito cambiato
+graph TD
+    A["Scheda di dieci esercizi; ingrandita occupa quattro pagine; il collega ne tiene sei «tanto non fa in tempo»"] -->|la forma è perfetta, è il compito che non è più lo stesso| B["Dieci esercizi diventati sei e nessuno lo sa: non la docente, non Giulia"]
+    C["E quali sei? Li ha scelti una persona che non insegna matematica"] -->|magari fra i tolti c’era proprio il tipo di esercizio della verifica| D["E Giulia, che non vuole sembrare diversa, prima o poi lo scopre: «io sono all’otto»"]
+    E["La frase che lo ha tradito: «tanto non fa in tempo»"] -->|può darsi che sia vero: ma è un’informazione da portare alla docente, non una scelta da fare davanti al computer| F["Fatto bene: Davide rifà la scheda con tutti e dieci, quattro pagine numerate e fermate insieme"]
+    G["In programmazione dice il fatto: quattro pagine chiedono più tempo"] -->|la docente decide: in classe i primi sei per tutti, gli altri quattro per casa a tutta la classe| H["Stesso numero di esercizi, scelto dalla persona giusta: non è la stessa cosa"]
+    I["Davide ha tenuto intero il compito e portato un fatto"] -->|quanti esercizi e in quanto tempo spetta alla docente| J["Regola: tu cambi la forma, il compito no"]
+
+Blocco 24 — Arrivare prima: la linea del tempo
+graph TD
+    A["La maestra propone un cartellone lungo la parete con disegni e date"] -->|Davide ascolta fino in fondo e porta una domanda sola: «Come la usa Sara?»| B["Non dice che il cartellone non va bene e non arriva con un progetto suo"]
+    C["In programmazione, in tre: al posto del cartellone un cordino teso lungo la parete, ad altezza di bambino"] -->|un nodo per ogni periodo| D["A ogni nodo una molletta con un oggetto o una forma a rilievo che ricorda quel periodo"]
+    E["Accanto, un cartellino con il nome del periodo scritto grande e in Braille"] -->|il Braille lo scrivono il docente di sostegno e Sara| F["La maestra approva: la linea del tempo della quarta sarà quella"]
+    G["Che cosa ha fatto Davide e che cosa non ha fatto"] -->|l’attività è della maestra, i periodi e gli oggetti non li ha scelti lui| H["Ha portato in programmazione una cosa che aveva sempre presente: le mani di Sara"]
+    I["Domanda da tenere pronta quando nasce un’attività nuova"] -->|«Come la usa lei?»| J["Fine"]
+
+Blocco 25 — Il materiale che diventa di tutta la classe
+graph TD
+    A["La linea del tempo la usano tutti: i compagni attaccano le mollette, fanno a gara"] -->|Sara scorre il cordino, si ferma ai nodi, legge i cartellini| B["Un compagno le chiede che cosa c’è scritto in Braille, e lei glielo legge"]
+    C["Chi vede poco legge il cartellino scritto grande"] -->|un bambino che con le date fa fatica conta i nodi con le mani e capisce quale periodo viene prima| D["Nessuno aveva pensato a lui"]
+    E["L’alternativa era a un passo: cartellone per tutti e linea piccola sul banco di Sara"] -->|fatta bene, con tutte le regole, ma due lezioni separate| F["Il cordino invece non è il materiale di Sara: è il materiale della classe; e durante storia Davide può fare un passo indietro"]
+    G["Quando prepari qualcosa, chiediti dove finirà"] -->|solo sul banco di un’alunna: hai adattato un foglio| H["In mezzo alla classe: hai aiutato a costruire una lezione a cui partecipa anche lei"]
+
+Blocco 26 — Quiz: il grafico degli animali preferiti
+graph TD
+    A["Quattro colonne colorate, una per animale; più voti, più alta la colonna"] -->|lo scopo, da confermare con la maestra: confrontare quattro quantità, quale ha vinto e quale è ultimo| B["Che cosa serve: l’altezza delle colonne; il colore no, aiuta solo gli occhi"]
+    C["La via è tattile: qui la forma è il contenuto"] -->|terzo destino: l’immagine si trasforma| D["Indicazione del docente di sostegno: quattro colonne di cubetti impilati, un cubetto per ogni voto; oppure strisce di cartoncino ruvido di altezze diverse"]
+    E["Sotto ogni colonna un’etichetta con il nome dell’animale in Braille, scritta da Sara"] -->|base rigida, colonne ben staccate| F["Con i cubetti Sara può contare i voti uno per uno"]
+    G["Come capisci se funziona: lo provi con Sara prima della lezione"] -->|non le chiedi se le piace: «Qual è la colonna più alta?»| H["Se la trova da sola, funziona; se esita fra due, hai scoperto che cosa va rifatto, e lo riferisci"]
+
+Blocco 27 — Il confine: che cosa non fai
+graph TD
+    A["Non scegli che cosa si studia"] -->|non rendi un testo più facile o più corto di tua iniziativa| B["Sul lavoro dell’alunna non dai giudizi: se una risposta è giusta lo dice il docente"]
+    C["Il Braille non lo scrivi e non lo correggi a occhio"] -->|lo scrive chi lo conosce, e Sara per prima| D["Alla famiglia non prometti materiali che non dipendono da te"]
+    E["Il papà al cancello chiede un atlante tutto a rilievo per casa"] -->|Davide non dice «ci penso io»: dice che la domanda è buona e che la porta al docente di sostegno| F["È il docente, con la scuola e il centro di consulenza, a sapere che cosa si può chiedere e a chi"]
+    G["La tua parte: quattro verbi"] -->|chiedi scopo e tempi| H["Prepari su indicazione; provi con l’alunna; annoti che cosa ha funzionato"]
+    I["Nessuno di questi toglie qualcosa a un docente"] -->|tutti insieme fanno arrivare la lezione degli altri| J["Accanto all’alunna e accanto al foglio, non al posto di chi lo ha scritto"]
+
+Blocco 28 — Conservare: la scatola dei materiali riusciti
+graph TD
+    A["In tante scuole la mappa finisce sopra un armadio: a giugno piegata, a settembre non c’è più"] -->|l’anno dopo qualcuno ricomincia da zero con una cartina fotocopiata| B["Nell’aula di sostegno, d’accordo con il docente, una scatola per i materiali riusciti"]
+    C["Ogni materiale ha un’etichetta con quattro voci: argomento, classe, scopo, che cosa è cambiato dopo la prova"] -->|sulla mappa della Campania: cinque province e capoluoghi, quarta, base grande perché due bottoni erano troppo vicini| D["Quell’ultima riga vale oro: chi userà la mappa fra due anni non ripeterà lo stesso errore"]
+    E["Le stesse cose sul diario di bordo: fatti, non giudizi; che cosa ha funzionato, che cosa no, che cosa riferire e a chi"] -->|prima ragione: il tempo; un materiale conservato bene è pronto per domani davvero| F["Seconda: chi viene dopo trova un lavoro avviato e non riparte da capo"]
+    G["I materiali non sono tuoi: sono della scuola e dell’alunna"] -->|Sara, che vuole fare da sola, sa dov’è la scatola: la sua mappa va a prenderla lei| H["Un materiale non è finito quando è asciutto: è finito quando ha la sua etichetta, sta al suo posto e chi viene dopo lo trova"]
+
+Blocco 29 — Chiusura: cinque gesti
+graph TD
+    A["Primo gesto"] -->|chiedi che cosa l’alunna deve imparare da quel foglio| B["Prima di guardare la colla, prima di dire sì"]
+    C["Secondo gesto"] -->|guarda le immagini una per una e proponi un destino: togliere, descrivere, trasformare| D["Poi fai confermare la proposta"]
+    E["Terzo gesto"] -->|dici con onestà quanto tempo serve| F["Che cosa si può fare bene per domani, che cosa per la settimana prossima"]
+    G["Quarto gesto"] -->|provi il materiale con l’alunna prima della lezione| H["E si rifà ciò che le sue dita o i suoi occhi non distinguono"]
+    I["Quinto gesto"] -->|dopo la lezione scrivi sul diario che cosa cambieresti| J["E metti il materiale nella scatola con la sua etichetta"]
+    K["Ripensa alle tre domande dell’inizio"] -->|adattare = cambiare la forma, non il contenuto| L["Che cosa tenere lo dice la maestra; per domani una mappa no, una descrizione a voce sì"]
+    M["La risposta giusta alle dodici e cinquanta"] -->|non comincia con un sì e non comincia con un no| N["Comincia con una domanda alla maestra"]

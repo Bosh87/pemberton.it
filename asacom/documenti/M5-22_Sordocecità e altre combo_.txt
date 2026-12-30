@@ -1,0 +1,222 @@
+Blocco 1 — La scena: il ragazzo nuovo a «La Bottega»
+graph TD
+    A["Marta lavora ogni pomeriggio al centro «La Bottega»; ha visto Davide con Sara e sa come si fa: si descrive"] -->|al centro arriva un ragazzo nuovo: non vede e parla pochissimo| B["Marta gli descrive la stanza, il tavolo di legno, i compagni nominati uno per uno, il lavoro del giorno: tendere una tela su un telaio"]
+    B -->|frasi corte, voce calma, come ha visto fare| C["Il ragazzo gira appena la testa, poi resta fermo con le mani in grembo; non allunga un dito verso il tavolo"]
+    C -->|Marta ripete, più piano: niente; gli appoggia una mano sulla spalla| D["Lui sobbalza, si ritrae contro lo schienale, stringe le braccia al petto"]
+    D -->|la sera chiama Davide e fa una domanda sola| E["«Dove sbaglio?» Detta meglio: perché quello che funziona con Sara, qui non basta?"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Spiegare perché la sordocecità è una disabilità a sé e non due disabilità sommate, con le parole della legge"]
+    A -->|secondo| C["Davanti a una disabilità visiva più un’altra disabilità, farsi la domanda giusta: quale appoggio le manca e che cosa le arriva"]
+    A -->|terzo| D["Applicare cinque abitudini valide con chiunque: annunciarti, anticipare, tenere la routine, dare tempo, rispettare le mani; seguendo le indicazioni scritte dell’équipe"]
+    A -->|quarto| E["Osservare e annotare i segnali con cui quella persona dice sì, no, ancora, basta, e sapere a chi portarli"]
+    A -->|quinto| F["Prima di un incarico nuovo, sapere quali domande fare alla coordinatrice, ai docenti e agli specialisti"]
+
+Blocco 3 — Il buio e le cuffie: tre appoggi
+graph TD
+    A["Sera a casa, salta la luce: buio completo"] -->|primi dieci secondi, senza pensarci| B["Chiami qualcuno: «ci sei?»; allunghi le mani: bordo del tavolo, schienale, muro; ti muovi a piccoli passi verso il cassetto delle candele"]
+    B -->|voce, mani, passi: al buio ti reggi su questi tre appoggi| C["Ora cambia una cosa sola: è buio e hai le cuffie con la musica alta; oppure è buio e hai una gamba bloccata"]
+    C -->|non hai un problema più un altro problema: ti manca l’appoggio che usavi per cavartela| D["Limite del paragone: a te la luce torna dopo poco; per chi è cieco dalla nascita non c’è luce che torna né ricordo della stanza"]
+
+Blocco 4 — La telefonata: lo strumento giusto per un’altra persona
+graph TD
+    A["«Ho fatto come fai tu con Sara»"] -->|«Di tutte le parole che gli hai detto, quante pensi che siano arrivate?»| B["«Ha sentito, questo sì: quando ho parlato ha girato un poco la testa»"]
+    C["«Ha sentito la tua voce. Ma “tavolo di legno”, “tela”, “compagni seduti intorno»"] -->|«Sara, con una descrizione, si costruisce la stanza in testa, perché le parole le ha tutte. Lui forse no»| D["«Quindi gli ho parlato per un pomeriggio intero in una lingua che non gli serve»"]
+    E["Però la stanza non gliel’hai portata: non sapeva chi eri, né che eri lì vicino"] -->|«E allora da dove comincio?»| F["«Chiediti: che cosa gli arriva davvero, e per quale via? E non rispondere da sola: parlane con l’équipe e con la coordinatrice»"]
+    F -->|Davide non dà una tecnica nuova: dà una domanda| G["Quando una persona non reagisce, prima di ripetere più forte, chiediti per quale via le stai parlando"]
+
+Blocco 5 — I tre appoggi del lavoro con Sara
+graph TD
+    A["Udito e parole"] -->|Sara sente bene e ha tutte le parole che le servono: per questo le descrivi la pagina, chi è entrato, il cestino spostato| B["Studia con il computer e con la sintesi vocale; se togli le parole, tutto questo cade"]
+    C["Mani e tatto"] -->|Braille letto con le dita; riconosce oggetti, segue il bordo del banco, legge una mappa in rilievo| D["Le mani, per lei, fanno una parte del lavoro degli occhi"]
+    E["Movimento"] -->|si alza, va all’armadio, cerca il quaderno, torna al posto| F["Lavora con l’istruttrice di orientamento e mobilità per andare lei verso le cose"]
+    G["Esercizio: «lasciare ogni oggetto al suo posto» su quale appoggio si regge?"] -->|sul terzo e anche sul secondo| H["Tienili a mente tutti e tre: fra poco ne togliamo uno"]
+
+Blocco 6 — Togliamo un appoggio per volta
+graph TD
+    A["Le parole non bastano"] -->|la voce arriva, ma le parole non costruiscono niente: come leggere un elenco in una lingua sconosciuta| B["Lo strumento principale del lavoro con Sara, la descrizione, qui non funziona"]
+    C["Manca l’udito"] -->|non puoi avvisarla chiamandola per nome; non ti sente arrivare né andare via| D["Tutto ciò che per Sara passa dall’orecchio deve trovare un’altra strada: resta il tatto"]
+    E["Il corpo non si muove, o si muove poco"] -->|le mani ci sono, ma non raggiungono il mondo: un oggetto a mezzo metro non esiste| F["Il meccanismo: la seconda disabilità non si mette accanto alla prima, va a togliere proprio la via con cui la prima si compensava"]
+    G["Se fai l’elenco per la cecità e poi l’elenco per l’altra disabilità"] -->|ti ritrovi consigli che si contraddicono| H["Non si sommano gli elenchi: si riparte da una domanda"]
+    I["La domanda: «che cosa arriva a questa persona, e per quale via?»"] -->|sembra da filosofi, è la più pratica che ci sia| J["Fine"]
+
+Blocco 7 — Il conto rifatto: la prima sera di Marta
+graph TD
+    A["La luce della stanza"] -->|no| B["Le parole della descrizione: forse qualcuna, forse nessuna"]
+    C["Il suono della voce"] -->|sì: ha girato un poco la testa| D["Il tocco sulla spalla: è stata la cosa più forte della giornata"]
+    D -->|solo che è arrivata senza preavviso, e lo ha spaventato| E["Due vie aperte: il suono della voce e il tatto; e un’informazione preziosa: il tatto funziona, ma va annunciato"]
+    F["In pochi minuti di ragionamento Marta ha più strumenti di quanti ne avesse dopo un pomeriggio di descrizioni"] -->|a questo punto tocca a lei scegliere come comunicare con lui?| G["No: il sistema di comunicazione lo indicano i servizi specializzati, con la famiglia e l’équipe"]
+    G -->|lei fa due cose grandi: applica ciò che le viene indicato, sempre nello stesso modo; osserva e riferisce| H["Tre fatti: ha girato la testa alla voce, è sobbalzato al tocco, ha tenuto le mani in grembo"]
+
+Blocco 8 — La sordocecità: una disabilità a sé
+graph TD
+    A["Perché proprio questa ha una legge sua"] -->|vista e udito sono i due sensi con cui si conosce il mondo: chi non vede si appoggia all’udito, chi non sente alla vista| B["Se mancano tutti e due, viene meno lo scambio fra l’uno e l’altro"]
+    C["Legge 107/2010, modificata nel 2025"] -->|la sordocecità è una disabilità specifica unica, distinta dalla somma di sordità e cecità| D["Riguarda compromissioni durature, totali o parziali, della vista e dell’udito insieme; possono essere dalla nascita o acquisite"]
+    E["Ostacola quattro cose, da imparare in ordine"] -->|comunicazione: scambiare informazioni, esprimere bisogni| F["Orientamento e mobilità: spostarsi da un punto all’altro"]
+    F -->|informazione: sapere che cosa succede intorno a te| G["E la relazione: stare con gli altri"]
+    H["Fermati sull’informazione, la meno evidente"] -->|tu entrando in una stanza sai in un attimo quante persone ci sono, se qualcuno ride, se fuori piove: ti è arrivato senza chiederlo| I["A una persona sordocieca questo non arriva da solo: qualcuno deve portarglielo"]
+    J["Conseguenza"] -->|davanti a una persona sordocieca non ragioni «come con una persona cieca, più qualcosa»| K["Ragioni da capo, sui quattro ambiti"]
+
+Blocco 9 — Tre parole della definizione
+graph TD
+    A["Unica"] -->|le risposte vanno pensate apposta: chi segue una persona sordocieca ha bisogno di indicazioni scritte per lei| B["Hai il diritto, e il dovere, di chiederle"]
+    C["Totali o parziali"] -->|molti immaginano buio e silenzio completi; la legge dice che la compromissione può essere parziale| D["Una persona può vedere ancora le sagome contro una finestra: quel poco che resta è prezioso e si usa"]
+    E["Quanto vede e quanto sente non lo stabilisci tu"] -->|leggi i documenti, e intanto osservi che cosa la persona fa davvero| F["Due adulti tutti e due sordociechi: una nata sorda con la lingua dei segni, uno cresciuto vedendo poco e parlando, che l’udito l’ha perso da grande"]
+    F -->|lei pensa in segni e cercherà i segni anche al tatto; lui ha un’altra storia| G["Quando ti dicono «è una persona sordocieca», sai ancora pochissimo: le domande vere vengono dopo"]
+
+Blocco 10 — Il bastone bianco e rosso
+graph TD
+    A["Bastone tutto bianco"] -->|persona che non vede: i conducenti devono fermarsi davanti a chi attraversa| B["Bastone bianco e rosso"] -->|persona sordocieca: lo dice il Codice della strada, art. 191"]
+    C["Perché ti serve"] -->|un’auto arriva troppo veloce: con una persona cieca il tuo istinto è gridare| D["Il bastone a fasce rosse è lì apposta: avvisa chi guida, e avvisa te che la voce non è una via sicura"]
+    E["Secondo motivo, più vicino al tuo lavoro"] -->|può darsi che un giorno la persona che ti è affidata abbia quel bastone| F["Se usarlo, quale, e come, lo ha deciso lei con la famiglia e con gli specialisti: non è un oggetto che tu dai o togli"]
+    G["Il tuo compito"] -->|sapere dov’è, fare in modo che sia a portata della sua mano quando si sposta| H["E quel bastone non dice quanto la persona vede o sente: dice solo «vista e udito compromessi insieme»"]
+
+Blocco 11 — Come le si parla
+graph TD
+    A["La risposta onesta: dipende da lei, e non si impara ascoltando un audio"] -->|quattro cose certe| B["Prima: la legge. Dal 2021 la Repubblica riconosce, promuove e tutela la lingua dei segni italiana tattile (d.l. 41/2021, art. 34-ter)"]
+    C["Seconda"] -->|la stessa norma riconosce gli interpreti di queste due lingue come professionisti specializzati: tu non sei interprete e nessuno deve chiederti di farlo| D["Terza"] -->|esistono altri modi di comunicare con le mani e con gli oggetti; quale usare lo scelgono la persona, la famiglia e gli specialisti"]
+    E["Quarta è la tua riga: applichi ciò che ti è stato indicato, osservi, riferisci"] -->|nessun codice fatto in casa| F["Un tocco inventato per dire «andiamo», un altro per dire «brava»: la collega del mattino ne inventa uno diverso, quella del pomeriggio un altro"]
+    F -->|la persona si ritrova con tre codici e non ne capisce nessuno| G["Questi modi si imparano in presenza, da chi li conosce; fino a quel momento chiedi e segui ciò che ti viene indicato"]
+
+Blocco 12 — Le cinque abitudini (prime due)
+graph TD
+    A["Annunciarsi"] -->|per chi non vede, e magari non sente, una persona che compare è un urto| B["Ti annunci sempre nello stesso modo: una parola sempre quella, un tocco leggero sempre nello stesso punto, un oggetto personale che la persona riconosce come tuo"]
+    B -->|mai arrivando alle spalle| C["Seconda metà, quasi sempre dimenticata: far sapere che vai via"]
+    C -->|pensa a come ci si sente parlando con qualcuno che, senza dirlo, è uscito dalla stanza| D["E lasci la persona a contatto con un riferimento: mai in mezzo al vuoto"]
+    E["Anticipare"] -->|prima di spostarla, di darle da mangiare, di cambiare stanza, le fai sapere che cosa sta per succedere| F["E poi aspetti un suo segno di risposta"]
+    G["Sei seduto a occhi chiusi e all’improvviso la sedia si muove, o un cucchiaio ti tocca le labbra"] -->|ti irrigidisci, ti tiri indietro: non perché non vuoi mangiare, perché non lo sapevi| H["Lo stesso fa lei, e qualcuno dirà che «rifiuta il cibo»"]
+    I["Tre pezzi: faccio sapere chi sono, che cosa succede, e aspetto"] -->|il come, cioè il gesto preciso, te lo indica l’équipe e lo provi in presenza| J["Fine"]
+
+Blocco 13 — Le altre tre abitudini
+graph TD
+    A["Terza: tenere la routine"] -->|stesso ordine delle attività, stessi posti per le cose| B["Tu la giornata la vedi: l’orologio, i compagni che si alzano, la luce che cambia; chi non vede e ha poche parole la giornata la riconosce da una sequenza"]
+    B -->|se dopo il laboratorio c’è sempre il bagno, e dopo il bagno la merenda, quella sequenza diventa il suo orologio| C["Quarta: dare tempo"]
+    C -->|la risposta arriva, ma arriva dopo: essere toccato, riconosciuto, capito| D["Dopo aver proposto qualcosa conti in silenzio, prima di fare tu; quanto contare lo dicono l’équipe e la tua osservazione"]
+    E["Quinta: rispettare le mani"] -->|per una persona che non vede, le mani sono i suoi occhi| F["Tu ti lasceresti prendere la testa da qualcuno che te la gira dove vuole lui?"]
+    F -->|per questo le mani non si afferrano e non si porta l’oggetto vicino alla sua mano| G["Si lascia che sia lei a toccarlo; se ritira la mano ti sta dicendo qualcosa, e tu ne prendi nota"]
+    H["Come si fa di preciso lo impari in presenza, con un formatore"] -->|ricapitolo in una riga, nell’ordine in cui le usi| I["Annunciarsi, anticipare, routine, tempo, mani"]
+
+Blocco 14 — La scatola dei quattro oggetti
+graph TD
+    A["Riunione: l’équipe sceglie da dove cominciare"] -->|quattro oggetti: un pezzo di tela per il laboratorio, un asciugamano per il bagno, un cucchiaio per la merenda, una chiave per l’uscita| B["Ore 15: Marta e Stefano preparano la scatola nell’ordine del pomeriggio: sempre così"]
+    C["«Ieri la tela l’ha tenuta in mano fino al tavolo; aggiungerei subito altri tre oggetti»"] -->|«Questi quattro chi li ha scelti?» «La riunione, con la famiglia»| D["«Perché proprio quel cucchiaio e non una tazza?» «Lo conosce già»"]
+    E["«Dietro ogni oggetto c’è una cosa che noi due, da soli, non sappiamo: se domani ne aggiungi tre, lui si trova in mano sette cose e tre non le ha mai incontrate»"] -->|«Scrivi la proposta: la portiamo in riunione il primo lunedì del mese»| F["Tre cose imparate: gli oggetti sono pochi perché si imparano uno per volta; stanno sempre nello stesso ordine perché sono l’orario della giornata"]
+    G["E li sceglie l’équipe con la famiglia, mai l’assistente da sola"] -->|una buona idea si propone: non si improvvisa sul tavolo del laboratorio| H["Fine"]
+
+Blocco 15 — Quattro passi con l’oggetto che annuncia
+graph TD
+    A["Primo: si annuncia"] -->|arrivi di fronte, non alle spalle, e usi il modo indicato dall’équipe| B["Un oggetto che ti compare vicino alla mano, senza sapere chi lo porta, è un altro sobbalzo"]
+    C["Secondo: l’oggetto"] -->|uno solo, quello dell’attività che sta per cominciare; lo lasci lì e togli la tua mano| D["Terzo: dice la parola. Una, sempre la stessa: «laboratorio»"]
+    D -->|non «dai che andiamo a fare il laboratorio, sei contento?»: dieci parole diverse restano rumore| E["Quarto, il più difficile: aspetta che sia lui a prendere la tela"]
+    E -->|conta in silenzio; il primo giorno ci sono voluti parecchi secondi, e Marta ha dovuto tenersi le mani in tasca| F["Solo quando lui ha la tela fra le dita, si alzano e si va"]
+    G["Dopo, Marta scrive tre cose"] -->|quale oggetto, quanto ha aspettato, come ha reagito lui| H["Perché annotare il tempo di attesa: se in un mese l’attesa si accorcia, l’équipe ha un fatto su cui ragionare — forse la tela ha cominciato a voler dire laboratorio"]
+
+Blocco 16 — Tre errori con gli oggetti
+graph TD
+    A["Primo errore: cambiare oggetto"] -->|il cucchiaio solito è in lavastoviglie e ne prendi un altro, di plastica, più leggero: per te è sempre un cucchiaio, perché lo vedi| B["Il messaggio «merenda» non parte"]
+    C["Secondo errore: dare due oggetti insieme"] -->|vuoi essere chiara e gli avvicini asciugamano e cucchiaio: prima il bagno, poi la merenda| D["Quale viene adesso? Lui non può saperlo: un oggetto, un momento; il secondo arriva quando il primo è finito"]
+    E["Terzo errore, quello in cui si cade più spesso: saltare l’oggetto perché hai fretta"] -->|il pulmino è già fuori, gli altri hanno la giacca, «per una volta lo accompagno e basta»| F["Impara che la chiave non è affidabile; e un segnale che funziona a giorni alterni smette di essere un segnale"]
+    G["Nascono tutti dal fatto che tu la scena la vedi"] -->|vedi che è un cucchiaio, vedi che c’è il pulmino, vedi che si va| H["E ti dimentichi che a lui quell’informazione arriva da una via sola: meno tempo hai, più l’annuncio conta"]
+
+Blocco 17 — La torta del giovedì
+graph TD
+    A["Giovedì al centro è festa: una compagna compie gli anni e c’è una torta"] -->|Marta pensa: oggi niente laboratorio, lo porto subito alla torta| B["Gli dice «vieni, c’è una sorpresa», lo fa alzare, lo accompagna al tavolo della merenda senza tela né cucchiaio, fuori orario"]
+    C["Lui si siede rigido: voci alte, sedie che si spostano, un odore dolce che non conosce"] -->|quando il piatto gli tocca le mani lo respinge; qualcuno commenta «a questo ragazzo non gli va bene niente»| D["Mettiti al suo posto: era il momento della tela, e la tela non è arrivata; è stato spostato senza preavviso in una stanza rumorosa"]
+    E["Gli hanno messo davanti qualcosa senza il cucchiaio che lo annuncia"] -->|non è un rifiuto del dolce: è una giornata che ha perso il filo| F["Rifatta bene: il laboratorio si fa, magari più corto, d’accordo con l’educatore"]
+    F -->|poi il bagno con l’asciugamano; poi si annuncia, gli mette vicino il cucchiaio, dice «merenda» e aspetta più del solito| G["Lui prende il cucchiaio, si va; nel piatto c’è la torta: la assaggia"]
+    H["La sorpresa è arrivata lo stesso, dentro una sequenza che lui riconosce"] -->|Marta non ha sbagliato per indifferenza: per affetto, pensando da persona che vede| I["Fine"]
+
+Blocco 18 — La mappa della giornata
+graph TD
+    A["Tu la giornata la tieni in testa come una mappa: sai che dopo il lavoro viene il pranzo"] -->|se un collega dice «oggi si mangia fuori», ridisegni la mappa in un attimo| B["Per chi non vede e ha poche parole, la mappa della giornata non è un ricordo: è la routine"]
+    B -->|una sorpresa, per lui, è un pezzo di mappa che sparisce, e nessuno gli ha dato il pezzo nuovo| C["Conclusione sbagliata da evitare: «allora niente feste, niente uscite, teniamo tutto fermo»"]
+    D["Una vita senza cambiamenti non è una vita protetta"] -->|i cambiamenti non si evitano: si annunciano| E["Con Sara ti basta dirlo; qui il principio è identico e cambia la via: il cambiamento si annuncia con gli strumenti che a lui arrivano — un oggetto, la parola di sempre, più tempo"]
+    F["Un cambiamento grosso si prepara con l’équipe prima: non lo inventi tu la mattina stessa"] -->|e la routine deve reggere anche quando tu non ci sei| G["Se domani ti sostituisce una collega, lui deve ritrovare la stessa giornata"]
+
+Blocco 19 — Percorsi quando c’è più di una disabilità
+graph TD
+    A["Primo principio: percorsi pochi, brevi e sempre uguali, uno per volta"] -->|prima dal tavolo del laboratorio al bagno; quando quello è diventato suo, si aggiunge il secondo| B["Perché così pochi: lo impara solo rifacendolo, con il corpo, tante volte uguale"]
+    C["Secondo: punti di riferimento che si toccano, all’altezza della mano"] -->|e sulla porta di ogni stanza lo stesso oggetto che ne annuncia l’attività| D["Un cucchiaio accanto alla sala merenda, un pezzo di tela accanto al laboratorio: l’oggetto preso dal tavolo lo ritrova all’arrivo, e sa di essere nel posto giusto"]
+    E["Terzo: quando accompagni, offri il braccio e anticipi"] -->|«adesso c’è una porta»; e non lasci mai la persona in mezzo a uno spazio vuoto| F["Se devi allontanarti, prima la porti a un riferimento"]
+    G["Il percorso lo indicano l’équipe con l’istruttore di orientamento e mobilità"] -->|tu lo ripeti uguale, e riferisci dove esita| H["Il gesto dell’accompagnamento lo provi in laboratorio e in tirocinio"]
+    I["Il corridoio de «La Bottega»: tutto al piano terra"] -->|dove il corridoio gira, lo spigolo è il punto in cui la mano sente che si svolta| J["Accanto alla porta della merenda un cucchiaio uguale al suo, accanto al laboratorio un pezzo di tela, accanto all’uscita una chiave"]
+    K["Non li ha messi Marta di sua iniziativa: li ha indicati l’istruttore, in riunione; lei ha aiutato a sistemarli"] -->|il tuo compito di ogni giorno: prima che lui arrivi, fai il percorso tu, con gli occhi aperti| L["Corrimano libero? Pavimento sgombro? Gli oggetti accanto alle porte ci sono tutti?"]
+    M["Un carrello lasciato a metà corridoio"] -->|per lui è un urto, e subito dopo un dubbio: questo percorso non è più quello che conosco| N["Un percorso non è solo un tragitto: è una promessa che domani sarà uguale; tu sei la persona che la mantiene"]
+    O["Se qualcosa non torna, non cambi il percorso da solo: lo annoti e lo riferisci, perché l’istruttore possa rivedere quel tratto"] -->|P["Fine"]
+
+Blocco 20 — Altre combinazioni
+graph TD
+    A["Disabilità visiva e disabilità intellettiva"] -->|le parole da sole non bastano| B["Si parte da oggetti veri e da esperienze dirette, poche cose per volta, ripetute"]
+    C["Esempio: «la mela è tonda, liscia, grande come il tuo pugno»; e la mela vera, non di plastica: da tenere, annusare, sentire quando si taglia, assaggiare"] -->|oggi, domani e dopodomani, nello stesso modo; una cosa, non cinque| D["Disabilità visiva e disabilità motoria"]
+    E["Quale appoggio manca: il movimento; le mani non possono andare verso il mondo"] -->|allora il principio si rovescia: il mondo va portato alle mani| F["Gli oggetti si mettono dentro lo spazio che lei raggiunge, sul suo tavolino"]
+    G["Confine netto: quale sia lo spazio raggiungibile con le braccia non lo stabilisci tu: lo indica la fisioterapista"] -->|tu chiedi dov’è quello spazio, e lì dentro porti le cose| H["Disabilità visiva e autismo: solo un cenno, perché dell’autismo si occupa il modulo M7"]
+    I["Una fila di immagini che mostra che cosa succede nella giornata: per quale via arriva un’agenda visiva? Dagli occhi"] -->|e se il bambino non vede, quella via è chiusa| J["Il bisogno resta, ma lo strumento va cambiato: l’équipe con il neuropsichiatra infantile sceglie una sequenza che si tocca"]
+    K["Ti ricorda qualcosa? È parente stretta della scatola con i quattro oggetti"] -->|lo indicano loro; tu la usi uguale ogni giorno| L["Le tre combinazioni hanno in comune lo stesso ragionamento: quale appoggio manca, e per quale via far arrivare quello che serve"]
+    M["E in tutte e tre valgono le cinque abitudini: dai tempo, rispetti le mani"] -->|avvertenza: non sei tu a dire che una persona, oltre a non vedere, ha un’altra disabilità| N["Quello sta scritto nei documenti, e lo scrivono gli specialisti; tu puoi dire che cosa hai visto: «quando le parlo non si gira», «non allunga le mani»"]
+
+Blocco 21 — L’assaggio: Sara e il polso rotto
+graph TD
+    A["Lunedì Sara cade in cortile: ha il polso rotto, gesso per quattro settimane"] -->|prima di ascoltare, prova tu: Sara non vede e ora ha una mano sola: che cosa non funziona più come prima?"]
+    B["Lettura: con una mano sola perde il segno a ogni riga; va lentissima, torna indietro, sbuffa, spinge via il foglio"] -->|Scrittura: la tastiera la usa con due mani, con una sbaglia tasto di continuo"]
+    C["Corridoio: non può toccare niente; mensa: il vassoio si porta con due mani"] -->|non ha un problema in più da mettere nell’elenco: le è venuto a mancare un pezzo del secondo appoggio, le mani che esplorano"]
+    D["Una limitazione al polso ha cambiato tutta la giornata"] -->|la strada più corta: prendere la pagina e leggergliela lui; non lo fa| E["Non improvvisa: va dal docente di sostegno, che cosa Sara legge, come e con quale strumento sono scelte didattiche"]
+    F["Indicazione: per un mese i testi lunghi Sara li ascolta con la sintesi vocale; per gli spostamenti si sente l’istruttrice di orientamento e mobilità, per sapere quanto accompagnamento serve"] -->|Apre il diario e scrive ogni aiuto in più che sta dando: «porto io il vassoio», «la accompagno al braccio fino alla mensa»"]
+    G["Perché annotarli: un aiuto che non è scritto non viene più tolto; fra un mese il gesso va via e l’abitudine di portarle il vassoio rischia di restare"] -->|con la lista in mano, Davide toglie gli aiuti uno per uno: un passo indietro appena puoi| H["Limite del paragone: per Sara tutto questo dura quattro settimane; per una persona sordocieca l’appoggio che manca non torna il mese prossimo"]
+    I["L’assaggio serve a una cosa sola: farti sentire che una seconda limitazione non si somma"] -->|cambia tutto il resto| J["Fine"]
+
+Blocco 22 — La merenda: il bicchiere e il conteggio
+graph TD
+    A["Fatto male: «Vuoi l’acqua?»; aspetta due secondi; lui non si muove; prende il bicchiere e glielo mette in mano"] -->|lui beve: lo ha dissetato, ed è una cosa buona| B["Ma c’è di peggio: se ogni volta il bicchiere arriva comunque, lui impara che rispondere non serve; e smette di provarci"]
+    C["Marta ha fatto ciò che facciamo tutti davanti a un silenzio: lo ha riempito"] -->|Fatto bene: gli avvicina il bicchiere, così lui sente il vetro e sente il fresco| D["Dice una parola sola: «acqua?». Poi conta in silenzio fino a dieci"]
+    E["Contarli davanti a una persona che non si muove sono lunghissimi: al quinto hai già voglia di fare tu"] -->|Marta arriva a sette: all’ottavo lui allunga la mano e chiude le dita intorno al bicchiere| F["Non una parola, non un cenno della testa: una mano che va verso"]
+    G["Un altro giorno la mano si ritira e torna in grembo"] -->|il no va rispettato: Marta non insiste e non gli mette il bicchiere in mano lo stesso| H["Se nota che beve poco, lo riferisce all’educatore"]
+    I["Subito dopo, Marta scrive due righe sulla scheda del ragazzo: la data, la merenda, il bicchiere avvicinato, la parola «acqua?»"] -->|«dopo otto secondi ha allungato la mano e ha preso il bicchiere»; e il giorno dopo: «ha ritirato la mano e l’ha rimessa in grembo»"]
+    J["Previsione: domani Marta è assente, al suo posto una collega che non ha mai visto quella mano allungarsi"] -->|la collega chiede, aspetta due secondi, non vede niente, gli mette il bicchiere in mano: in buona fede| K["E il sì che lui aveva appena cominciato a usare cade nel vuoto: un segnale vive solo se tutti quelli che gli stanno accanto lo conoscono"]
+    L["Dentro questa scena c’è la frase di tutto il corso: accanto, non al posto"] -->|qui non vale solo per i gesti: non stabilisco io che ha sete, non riempio io il silenzio in cui potrebbe arrivare la sua risposta| M["Stare accanto, con una persona che ha pochi modi per dire, vuol dire proteggere quei pochi modi: se la sua mano dice no, quel no deve cambiare qualcosa"]
+    N["Alla prossima merenda, con chiunque tu sia: dopo la domanda, conta; le mani ferme, la bocca chiusa; e guarda che cosa succede nello spazio che hai lasciato"] -->|O["Fine"]
+
+Blocco 23 — Che cosa osservare: quattro domande
+graph TD
+    A["Lo specialista vede quella persona per un tempo breve, in una stanza che non è la sua giornata"] -->|tu la vedi quando lavora, si annoia, si diverte| B["Prima: la luce. Si gira verso una finestra?"]
+    C["Seconda: la voce. Reagisce quando qualcuno parla? A quale distanza: solo da vicino o anche dal fondo della stanza?"] -->|Terza: le mani. Con quale mano va a toccare per prima? Quali superfici cerca: il legno, la stoffa, il metallo freddo?"]
+    D["E che cosa rifiuta: la colla, la carta ruvida, il bagnato?"] -->|Quarta, la più importante: i suoi segnali. Come dice ancora? Come dice basta?"]
+    E["Una mano che si avvicina o che si ritira; il corpo che si tende in avanti o che si irrigidisce contro lo schienale"] -->|il ragazzo, quando un lavoro gli piace, dondola piano il busto: adesso sta scritto sulla scheda, e l’équipe lo legge come il suo «ancora»"]
+    F["Queste quattro domande sono la domanda di Davide spezzata in pezzi pratici: che cosa arriva, e per quale via"] -->|tieni un foglio a portata di mano: le osservazioni buone durano un attimo, e a fine giornata non le ricordi più| G["Fine"]
+
+Blocco 24 — Annotare: fatto, non interpretazione
+graph TD
+    A["Marta ha notato che a merenda il ragazzo gira spesso la testa a sinistra, dove c’è la finestra"] -->|primo modo: «secondo me da sinistra ci vede»| B["secondo modo: «martedì, a merenda, si è girato tre volte verso la finestra alla sua sinistra; c’era il sole»"]
+    C["Quale serve all’équipe: il secondo"] -->|il primo fa danni, anche se nasce da una buona intuizione: «ci vede» è una conclusione, e non spetta a te| D["Quanto vede e quanto sente lo dicono gli specialisti"]
+    E["Ma forse si gira verso il caldo del sole sulla guancia; o verso il rumore della strada che entra da quella finestra"] -->|se sulla scheda c’è scritto «da sinistra ci vede», la collega di domani gli parlerà da sinistra e non da destra"]
+    F["Il fatto, invece, resta vero comunque"] -->|e magari ti chiede: giovedì, che era nuvoloso, si è girato lo stesso? Ecco una domanda a cui solo tu puoi rispondere"]
+    G["Una nota buona ha tre pezzi"] -->|la data| H["La situazione: dove eravate, che cosa stava succedendo"]
+    H -->|il fatto: che cosa ha fatto, senza dire che cosa significa| I["Poi la riferisci: al centro all’educatore, a scuola al docente di sostegno, e sempre alla coordinatrice"]
+
+Blocco 25 — Le cinque domande prima di cominciare
+graph TD
+    A["Chiara: «A settembre arriva una bambina sordocieca: e se tocca a me? Io non saprei nemmeno come dirle buongiorno»"] -->|«Nemmeno io: conosco la lingua dei segni che si guarda, e quella bambina può non vederla»| B["«E di lei non so niente: che cosa le resta di vista e di udito, come comunica a casa»"]
+    C["«Nessuno comincia da solo: la formazione specifica per chi le starà accanto la organizza la cooperativa»"] -->|«Allora io che cosa posso fare adesso?» «Preparare le domande»| D["Davide è il collega esperto, e dice «nemmeno io»: non è debolezza, è sapere dove finisce quello che sa e a chi chiedere il resto"]
+    E["Le cinque domande sul foglio"] -->|prima: come comunica, e chi me lo insegna?| F["Il modo non lo impari guardando un video la sera: qualcuno deve mostrartelo, in presenza"]
+    G["Seconda: che cosa le resta di vista e di udito? Ricordi «totali o parziali»?"] -->|se le resta un po’ di vista da un lato, o sente una voce vicina, devi saperlo prima| H["Terza: come si annuncia che tu arrivi e che te ne vai? Deve trovarla uguale da tutti: da te, dalle maestre, dai collaboratori"]
+    I["Quarta: che cosa conosce già, che cosa cerca, che cosa la tranquillizza? A questa risponde soprattutto la famiglia, attraverso i docenti"] -->|se sai che cosa cerca e che cosa la fa irrigidire, il primo giorno parti dal lato giusto| J["Quinta: chi sono gli specialisti che la seguono, e come faccio a riferire? Le tue osservazioni valgono solo se arrivano a qualcuno"]
+    K["Il sistema di comunicazione e gli obiettivi li fissano i servizi specializzati e il gruppo di lavoro; la formazione la organizza la cooperativa"] -->|tu applichi, osservi, riferisci| L["Sei la persona che fa esistere quelle decisioni dentro la giornata della bambina; farle prima di cominciare non è insicurezza: è il tuo mestiere"]
+
+Blocco 26 — Quiz: la tela mancante, la stanza cambiata
+graph TD
+    A["Lunedì a «La Bottega»: il laboratorio è stato spostato in un’altra stanza e il pezzo di tela non c’è"] -->|sono le quindici, il gruppo aspetta, il ragazzo è seduto con le mani in grembo| B["Sul tavolo, a portata di mano, c’è uno strofinaccio che alla tela somiglia parecchio"]
+    C["Tentazione uno: saltare l’annuncio, «per oggi lo accompagno e basta»"] -->|oggi cambia anche la stanza: è il giorno in cui lui ha più bisogno di sapere che cosa succede| D["Tentazione due: prendere lo strofinaccio"]
+    E["Per te somiglia alla tela; per le sue dita è un’altra stoffa, con un altro spessore e un altro odore"] -->|può non dirgli niente, o dirgli una cosa diversa| F["E non si usa un altro oggetto che ha già un significato: il cucchiaio vuol dire merenda"]
+    G["Prima mossa: avvisi l’educatore, subito, prima di toccare qualunque cosa"] -->|due fatti: la tela non si trova, e la stanza è cambiata| H["Se l’équipe ha previsto un oggetto di riserva, usi quello, con i quattro passi di sempre; se la riserva non c’è, fai senza oggetto ma non senza annuncio"]
+    I["Seconda mossa: ti annunci nel modo solito, dici la parola di sempre «laboratorio», offri il braccio e lo accompagni con più tempo, anticipando ogni fermata e ogni porta"] -->|Terza: arrivati nella stanza nuova, gli lasci esplorare il bordo del tavolo, la sedia, la distanza dal muro"]
+    J["Aspetti che le sue mani abbiano fatto il giro, prima di cominciare il lavoro"] -->|Quarta: a fine pomeriggio annoti — si è irrigidito sulla porta? ha toccato il tavolo e si è seduto? — e alla riunione porti una proposta: tenere un doppione di ogni oggetto"]
+    K["Non hai risolto da sola e non sei rimasta ferma: hai tenuto l’annuncio, rispettato il significato degli oggetti, chiesto a chi decide"] -->|quando qualcosa manca, la domanda non è «che cosa metto al suo posto»| L["Ma «come gli faccio sapere lo stesso che cosa succede»"]
+
+Blocco 27 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|prima di toccarla, chiedi: ti annunci, dici che cosa sta per succedere, e aspetti un suo segno| B["Secondo gesto: nei primi giorni osserva prima di fare: guarda che cosa le arriva, per quale via"]
+    B -->|e annota come dice sì e come dice no, con la data e la situazione| C["Terzo gesto: porta le tue note a chi decide, e chiedi due cose: indicazioni scritte e formazione"]
+    D["Non vergognarti di chiederle: chiederle non vuol dire «non sono capace»"] -->|è un atto professionale: vuol dire «questa persona merita che io lavori nel modo giusto»| E["Torniamo alla telefonata di quella sera: Marta chiedeva «dove sbaglio?»"]
+    F["Non sbagliava nelle intenzioni: aveva cura, e l’aveva spesa tutta a descrivere"] -->|le mancava la via giusta: aveva lo strumento che funziona con Sara, e davanti un’altra situazione| G["Non era una somma: era un’altra situazione, e chiedeva un’altra domanda: che cosa gli arriva, e per quale via?"]
+    H["Sono passati due mesi: sono le quindici"] -->|Marta si annuncia, nel modo di sempre; dice una parola: «laboratorio»; e conta in silenzio| I["Poi spinge indietro la sedia, e si alza"]
+    I -->|eppure adesso lui sa dove sta andando| J["Fine"]

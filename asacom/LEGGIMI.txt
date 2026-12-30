@@ -1,0 +1,21 @@
+LIBRERIA MERMAID
+
+1. Carica la cartella "mermaid" sul tuo hosting, dentro public_html (o la cartella web principale).
+2. Apri https://tuodominio.it/mermaid/
+3. I file .txt vanno inseriti nella sottocartella "documenti".
+4. Ogni file deve contenere titoli nel formato:
+   Blocco 1 — Titolo dello schema
+   graph TD
+       A["Inizio"] --> B["Fine"]
+
+La pagina individua automaticamente i file .txt e gli schemi Mermaid.
+Non serve un database.
+
+NOTA PRIVACY:
+La pagina invia istruzioni noindex ai motori di ricerca e la cartella documenti è bloccata
+tramite .htaccess. Questo NON è un sistema di autenticazione: chi conosce l'indirizzo
+della pagina può comunque aprirla. Usa HTTPS. Se in futuro vuoi una vera area privata,
+aggiungeremo una password.
+
+La libreria carica Mermaid dalla CDN jsDelivr: il browser deve avere accesso a Internet
+per disegnare i diagrammi.

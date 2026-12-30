@@ -1,0 +1,313 @@
+Sezione M2-14 — LiquidI biologici e protezione di chi soccorre
+
+Blocco 1 — Cosa sono i liquidi biologici e perché contano
+graph TD
+    A[Liquidi biologici] -->|definizione| B[Liquidi che il corpo produce o perde]
+    A -->|prima voce| C[Sangue, anche una sola goccia]
+    A -->|seconda| D[Vomito]
+    A -->|terza| E[Urina]
+    A -->|quarta| F[Feci]
+    A -->|quinta| G[Saliva, quando dentro c'è del sangue]
+    A -->|perchè contano| H[Possono trasmettere infezioni]
+    H -->|e| I[Dall'aspetto di una persona non si capisce chi ne ha una]
+    I -->|non si vede in faccia| J[Non si vede in faccia]
+    J -->|non si capisce da come cammina, da come parla, dalla classe che frequenta| K[Non si capisce da come cammina, da come parla, dalla classe che frequenta]
+    A -->|dove li incontri| L[In cortile]
+    A -->|secondo| M[In mensa]
+    A -->|terzo| N[In classe, in laboratorio, in palestra]
+    A -->|principio| O[Non sono eventi rari: fanno parte del lavoro]
+
+Blocco 2 — La regola delle precauzioni standard
+graph TD
+    A[Regola] -->|ogni liquido biologico| B[Si tratta allo stesso modo, sempre, chiunque sia l'alunno]
+    A -->|perchè| C[Se usi precauzioni solo con alcuni, devi scegliere chi sì e chi no]
+    C -->|e puoi scegliere solo guardando| C1[Puoi scegliere solo guardando, cioè sulla base di niente]
+    C1 -->|se metti i guanti solo con certi alunni| C2[Tutta la classe lo capisce in un attimo]
+    C2 -->|e il bambino capisce di essere quello sporco| C3[Il bambino capisce di essere quello sporco]
+    A -->|cosa NON è| D[Non è diffidenza]
+    D -->|chi usa le stesse precauzioni con tutti| D1[Non sospetta di nessuno]
+    D1 -->|sta facendo il suo lavoro| D2[Sta facendo il suo lavoro]
+    A -->|chi proteggi| E[Tre persone insieme]
+    E -->|prima| E1[L'alunno]
+    E -->|seconda| E2[I compagni]
+    E -->|terza| E3[Te]
+    A -->|tre direzioni| F[Dall'adulto all'alunno: mani lavate e guanti proteggono l'alunno da te]
+    A -->|seconda| G[Dal liquido verso di te: guanti fra la tua pelle e il liquido]
+    A -->|terza| H[Verso i compagni: quello che resta sulle mani viaggia su banchi, porte, pennarelli]
+
+Blocco 3 — Quando lavarsi le mani
+graph TD
+    A[Primo momento] -->|appena arrivi| B[Vieni da casa, dall'autobus, dalla strada]
+    B -->|le lavi prima di toccare un alunno| C[Prima di toccare un alunno]
+    A -->|secondo| D[Prima di aiutare un alunno a mangiare o a fare merenda]
+    A -->|terzo| E[Dopo averlo accompagnato in bagno]
+    A -->|quarto| F[Dopo aver toccato fazzoletti usati o liquidi biologici]
+    A -->|quinto| G[Prima di indossare i guanti e dopo averli tolti]
+    A -->|sesto| H[Prima di uscire da scuola]
+    A -->|principio| I[Il lavandino diventa una tappa del tuo percorso, come un semaforo]
+
+Blocco 4 — Come si lavano le mani
+graph TD
+    A[Prima parte] -->|acqua e sapone su tutta la mano| B[Palmi, dorsi, fra le dita, pollici, polsi, sotto le unghie]
+    A -->|seconda| C[Il risciacquo: il sapone si toglie con l'acqua che scorre]
+    A -->|terza| D[L'asciugatura con carta monouso]
+    D -->|con la stessa carta chiudi anche il rubinetto| D1[Con la stessa carta chiudi anche il rubinetto]
+    D1 -->|perchè| D2[Il rubinetto lo hai aperto con le mani ancora sporche]
+    A -->|quarta| E[Il gel per le mani]
+    E -->|serve quando| E1[Non c'è un lavandino, per esempio in gita o in cortile]
+    E1 -->|e solo se| E2[Le mani non sono visibilmente sporche]
+    E2 -->|se c'è terra, sangue o qualsiasi traccia| E3[Serve il lavandino]
+    A -->|cosa non trovi in questo incontro| F[Né secondi di lavaggio, né un numero di passaggi]
+    F -->|il gesto completo lo provi in laboratorio| F1[Con un formatore che ti guarda mentre lo fai]
+
+Blocco 5 — Quando servono i guanti
+graph TD
+    A[Servono] -->|primo| B[Quando devi toccare sangue, vomito o altri liquidi biologici]
+    A -->|secondo| C[Quando devi toccare una ferita]
+    A -->|terzo| D[Quando devi maneggiare oggetti sporchi di questi liquidi]
+    A -->|in tutti questi casi| E[Prima mani lavate, poi guanti, poi tocchi]
+    A -->|non servono| F[Quando stai accanto a un alunno]
+    F -->|non per aiutarlo a scrivere| F1[Non per aiutarlo a scrivere]
+    F -->|non per spingere la carrozzina| F2[Non per spingere la carrozzina]
+    F -->|non per accompagnarlo per mano| F3[Non per accompagnarlo per mano]
+    A -->|perchè| G[Tenere i guanti sempre addosso dice all'alunno “sei sporco”]
+    G -->|e non protegge nessuno| G1[Non protegge nessuno: non c'è niente da cui proteggersi]
+    A -->|principio| H[I guanti sono un attrezzo: lo indossi per un compito, a compito finito lo togli]
+    H -->|il calore non sta nel guanto| H1[Sta nello sguardo e nella voce]
+
+Blocco 6 — Le cinque regole d'uso dei guanti
+graph TD
+    A[Prima regola] -->|mani lavate prima e dopo| B[Si mettono su mani pulite e si tolgono prima di lavare di nuovo le mani]
+    A -->|seconda| C[Un paio, una persona, un compito]
+    C -->|finito il compito| C1[Si buttano: non si tengono per dopo]
+    A -->|terza| D[Con i guanti sporchi non si tocca nient'altro]
+    D -->|né la maniglia| D1[Né la maniglia]
+    D -->|né il telefono| D2[Né il telefono]
+    D -->|né il tuo viso| D3[Né il tuo viso]
+    D -->|né l'alunno di cui ti occupi| D4[Né l'alunno di cui ti occupi]
+    A -->|quarta| E[I guanti si sfilano rovesciandoli, senza toccare l'esterno con la pelle]
+    E -->|come si fa con le dita e con i movimenti giusti| E1[Si prova in presenza, con un formatore, e si ripete finché viene naturale]
+    A -->|quinta, la più importante| F[I guanti non sostituiscono il lavaggio delle mani]
+    F -->|perchè| F1[Mentre li sfili, qualcosa può essere arrivato sulla pelle]
+    F1 -->|e| F2[I guanti ti fanno sentire a posto, e quella sensazione ti fa abbassare la guardia]
+    A -->|principio| G[Due lavaggi: uno prima, per non portare niente dall'esterno dentro il guanto]
+    G -->|l'altro dopo| G1[Per non portare via niente da quello che hai toccato]
+
+Blocco 7 — Sequenza pratica guanti
+graph TD
+    A[Primo] -->|fermo| B[Non tocco nulla]
+    B -->|se il telefono suona, aspetto| B1[Se il telefono suona, aspetto]
+    A -->|secondo| C[Tolgo i guanti con attenzione]
+    C -->|l'esterno è la parte sporca| C1[L'esterno è la parte sporca: la pelle non deve toccarlo]
+    A -->|terzo| D[Li butto dove indica la scuola]
+    A -->|quarto| E[Acqua e sapone]
+    A -->|principio| F[Quattro verbi: fermo, tolgo, butto, lavo]
+
+Blocco 8 — Cosa tenere a disposizione
+graph TD
+    A[Prima cosa] -->|una scatola di guanti| B[Su un ripiano dell'aula o in un armadietto]
+    A -->|seconda| C[Un marsupio o una tasca con un paio che sporge]
+    C -->|così li hai sempre sotto mano| C1[Così li hai sempre sotto mano]
+    A -->|terza| D[Un lavandino con sapone e carta, il più vicino possibile al posto dove lavori]
+    A -->|quarta| E[Un cestino dove buttarli, quello che indica la scuola]
+    A -->|quinta| F[La carta monouso, che serve anche a chiudere il rubinetto]
+    A -->|primo giorno in un plesso| G[Le cerchi tutte e cinque]
+    G -->|se ne manca una| G1[Non la sostituisci con un'altra a caso: lo segnali]
+
+Blocco 9 — La cassetta di primo soccorso
+graph TD
+    A[Decreto ministeriale 388/2003] -->|nei luoghi di lavoro| B[Servono una cassetta di primo soccorso e un mezzo per chiamare i soccorsi]
+    A -->|tre conoscenze che ti servono| C[Dove sta la cassetta, in ogni plesso in cui lavori]
+    C -->|non basta sapere che esiste| C1[La devi aver vista con i tuoi occhi, almeno una volta, quando non c'è emergenza]
+    A -->|seconda| D[Qual è il mezzo per chiamare i soccorsi e dove si trova]
+    A -->|terza| E[Chi sono gli addetti al primo soccorso del tuo piano]
+    A -->|cosa trovi nella cassetta| F[Di solito i guanti e il materiale per medicare]
+    F -->|il contenuto preciso cambia da luogo a luogo| F1[Non spetta a te controllarlo]
+    F1 -->|se vedi che manca qualcosa| F2[Lo segnali]
+    A -->|i farmaci degli alunni| G[Non si cercano nella cassetta: stanno dove dice il piano di ciascun alunno]
+
+Blocco 10 — Gli addetti al primo soccorso
+graph TD
+    A[Addetti al primo soccorso] -->|chi sono| B[Persone della scuola che hanno fatto un corso apposito]
+    B -->|il corso ha due numeri| C[Dodici o sedici ore, secondo il tipo di azienda]
+    A -->|secondo numero| D[La parte pratica si ripete ogni tre anni]
+    D -->|non è un attestato che si prende e si mette in un cassetto| D1[Non è un attestato che si prende e si mette in un cassetto]
+    D1 -->|il gesto va ripassato| D2[Il gesto va ripassato, perché le mani lo dimenticano]
+    A -->|il corso lo tiene| E[Personale medico, non un collega di buona volontà]
+    A -->|cosa significa per te| F[Se in cortile un alunno si sbuccia un ginocchio, a pulire e medicare è l'addetto]
+    F -->|tu hai fatto il primo gesto| F1[Tu hai fatto il primo gesto, e lasci il posto a chi ha il compito]
+    A -->|secondo| G[Non diventi addetto perché sei l'assistente]
+    A -->|terzo| H[Anche le manovre che conosci le impari e le ripassi con un corso pratico in presenza]
+    A -->|principio| I[Sapere chi sono gli addetti del tuo piano vale più di sapere che esistono]
+    I -->|perchè| I1[Quando serve, non hai il tempo di cercare]
+
+Blocco 11 — Le tre domande del primo giorno in un plesso
+graph TD
+    A[Prima domanda] -->|dov'è la cassetta di primo soccorso di questo piano| B[Se serve, sai dove andare]
+    A -->|seconda| C[Chi sono gli addetti al primo soccorso del piano]
+    C -->|se serve, sai chi chiamare| C1[Se serve, sai chi chiamare]
+    A -->|terza| D[Dove trovo i guanti più vicini all'aula]
+    D -->|sai dove sono| D1[Sai dove sono, e non cerchi nei cassetti con un alunno che sanguina]
+    A -->|i guanti di scorta| E[Si chiedono prima, non quando servono]
+    E -->|alla scuola| E1[Alla scuola]
+    E -->|e alla coordinatrice| E2[E alla coordinatrice]
+    A -->|nota| F[Il giro delle tre domande si ripete a ogni cambio di plesso]
+    F -->|perchè| F1[La risposta giusta a un plesso può essere sbagliata in un altro]
+
+Blocco 12 — Cosa fare se il liquido biologico ti tocca
+graph TD
+    A[Quattro modi in cui può succedere] -->|primo| B[Finisce su una ferita che hai, anche piccola]
+    A -->|secondo| C[Ti arriva negli occhi]
+    A -->|terzo| D[Ti arriva in bocca]
+    A -->|quarto| E[Ti graffi o ti tagli con qualcosa sporco di sangue]
+    A -->|cosa fare in ordine| F[Primo: lavi subito con acqua. Sulla pelle, acqua e sapone]
+    F -->|non aspetti di finire la lezione| F1[Non aspetti di finire la lezione]
+    A -->|secondo| G[Lo dici subito al docente]
+    G -->|il docente deve sapere che cosa è successo| G1[Il docente deve sapere che cosa è successo, e se serve prende il tuo posto accanto all'alunno]
+    A -->|terzo| H[Lo segnali lo stesso giorno, per iscritto, alla coordinatrice]
+    A -->|quarto| I[Che cosa fare dopo lo decide un medico]
+    I -->|non tu| I1[Non tu]
+    I -->|non un collega| I2[Non un collega]
+    I -->|non un'amica che ne sa| I3[Non un'amica che ne sa]
+    A -->|cosa non ti dico| J[Né un tempo, né farmaci, né esami, né malattie]
+    A -->|divieto| K[Non vai a chiedere alla famiglia dell'alunno se ha qualche problema di salute]
+    K -->|sono informazioni riservate| K1[Sono informazioni riservate: non spettano a te]
+    A -->|principio| L[Lavo, dico, scrivo]
+
+Blocco 13 — Non minimizzare
+graph TD
+    A[Quando il liquido biologico ti tocca] -->|prima strada| B[“È un graffio, non è niente”, e va avanti senza dirlo a nessuno]
+    B -->|perchè è tentante| B1[Minimizzare è la reazione più normale: nessuno vuole sembrare esagerato]
+    B1 -->|ma tu non sei in grado di valutare se è niente| B2[Ma tu non sei in grado di valutare se è niente]
+    A -->|seconda strada| C[Lo dice alla maestra e lo scrive alla coordinatrice lo stesso giorno]
+    C -->|è quella da professionista| C1[È quella da professionista]
+    A -->|principio| D[La segnalazione per iscritto lascia una traccia di che cosa è successo, quando e dove]
+
+Blocco 14 — Chi pulisce e chi medicare: i tre profili
+graph TD
+    A[Assistente] -->|cosa fa| B[Protegge sé stesso e l'alunno, e fa il primo gesto]
+    B -->|primo gesto| B1[I guanti, la garza, la pressione, l'avviso]
+    A -->|secondo| C[Addetto al primo soccorso]
+    C -->|cosa fa| C1[Pulisce la ferita e la medica]
+    C1 -->|ha fatto il corso| C2[Ha fatto il corso, e la parte pratica la ripassa]
+    A -->|terzo| D[Collaboratore scolastico]
+    D -->|cosa fa| D1[Pulisce gli ambienti]
+    D1 -->|e| D2[Presta agli alunni con disabilità un aiuto materiale non specialistico]
+    D2 -->|esempi| D3[Nell'uso dei servizi igienici]
+    D2 -->|esempi| D4[Nella cura dell'igiene personale]
+    A -->|principio| E[L'assistente collabora, non sostituisce]
+    E -->|se il collaboratore è occupato| E1[Non prendi il suo posto]
+    E1 -->|se l'addetto non è ancora arrivato| E2[Non ti metti a medicare al posto suo: tieni la pressione, resti con l'alunno, aspetti]
+    A -->|per il vomito in classe| F[Allontani gli alunni, ti occupi della persona, avvisi il collaboratore]
+
+Blocco 15 — Segnalare un materiale mancante
+graph TD
+    A[Se i guanti sono finiti] -->|prima strada| B[Arrangiarsi con fazzoletto, manica, mani nude]
+    A -->|seconda strada| C[Avvisare subito il docente, fare arrivare guanti dall'armadietto o da una collega, segnalare alla coordinatrice]
+    C -->|è quella giusta| C1[È quella giusta]
+    A -->|principio| D[Se mancano i guanti, non ti arrangi: lo segnali]
+    D -->|stesso vale per| D1[Il sapone]
+    D1 -->|la carta del lavandino| D2[La carta del lavandino]
+    D2 -->|la cassetta di primo soccorso se incompleta| D3[La cassetta di primo soccorso se incompleta]
+    A -->|segnalare non è lamentarsi| E[È una comunicazione di servizio]
+    E -->|fatti, non giudizi| E1[“I guanti sono finiti, il sapone manca, la cassetta è incompleta”]
+    A -->|principio| F[Si chiedono prima, non quando servono]
+
+Blocco 16 — Il fermo immagine del cortile: scena fatta male
+graph TD
+    A[Scena fatta male] -->|l'assistente tampona il ginocchio con il fazzoletto| B[Il sangue è sulle sue dita]
+    B -->|Elisa piange, e con la stessa mano le asciuga le lacrime| C[Con la stessa mano le asciuga le lacrime]
+    A -->|poi sistema il processore dell'impianto cocleare| D[Sempre con le stesse dita]
+    A -->|infine getta il fazzoletto nel cestino del cortile| E[Il fazzoletto sporco nel cestino del cortile]
+    A -->|errori| F[Primo: mani nude sul sangue]
+    A -->|secondo| G[Le dita sporche sul viso di Elisa, vicino agli occhi e alla bocca]
+    A -->|terzo| H[Le stesse dita sul processore, un apparecchio delicato]
+    A -->|quarto| I[Il fazzoletto sporco nel cestino sbagliato]
+    A -->|quinto| J[Nessuno è stato avvisato: la maestra non lo sa, l'addetto non lo sa]
+
+Blocco 17 — Il fermo immagine del cortile: scena fatta bene
+graph TD
+    A[Prima] -->|si abbassa davanti a Elisa, alla sua altezza, e la guarda in viso| B[Dice con calma: “Elisa, guardami, ti aiuto io”]
+    B -->|aspetta di vedere che Elisa ha capito| B1[Aspetta di vedere che Elisa ha capito]
+    A -->|secondo| C[Mette i guanti che tiene nel marsupio]
+    A -->|terzo| D[Appoggia una garza pulita sul ginocchio e preme]
+    A -->|quarto| E[Manda una compagna a chiamare la maestra]
+    E -->|la maestra fa arrivare l'addetto al primo soccorso| E1[La maestra fa arrivare l'addetto al primo soccorso]
+    A -->|quinto| F[Se la ferita è seria, si chiama il 118 o il 112, e intanto si preme]
+    A -->|sesto| G[Quando l'addetto prende il suo posto, toglie i guanti, li butta dove indica la scuola e va a lavarsi le mani]
+    A -->|settimo| H[Solo adesso, a mani pulite, guarda il processore di Elisa e controlla che sia al suo posto]
+    A -->|principio| I[Proteggersi non toglie niente alla relazione: una bambina che vede un adulto sicuro si calma prima]
+
+Blocco 18 — Il vomito in classe: tre mosse
+graph TD
+    A[Prima mossa] -->|allontana gli alunni dalla zona e impedisci che qualcuno ci passi sopra| B[Sposti i bambini e metti un ostacolo, anche semplice: una sedia, il tuo corpo]
+    A -->|seconda| C[Occupati della persona]
+    C -->|lo guardi, gli parli con calma, lo fai sedere, resti con lui| C1[Lo guardi, gli parli con calma, lo fai sedere, resti con lui]
+    C1 -->|e lo dici al docente| C2[E lo dici al docente: con la famiglia parla il docente]
+    A -->|terza| D[Avvisa il collaboratore scolastico]
+    D -->|sono loro che puliscono e disinfettano| D1[Sono loro che puliscono e disinfettano, con i prodotti e le procedure della scuola]
+    A -->|principio| E[Allontano, mi occupo della persona, avviso]
+    E -->|non prendi tu lo straccio| E1[Non prendi tu lo straccio]
+
+Blocco 19 — Perché non pulisci tu
+graph TD
+    A[Prima ragione] -->|non è il tuo compito| B[A pulire gli ambienti è il collaboratore scolastico, con i prodotti e le procedure che la scuola gli ha dato]
+    A -->|seconda| C[I prodotti]
+    C -->|non sai quale va su quale superficie| C1[Non sai quale va su quale superficie, né come si usa in sicurezza]
+    A -->|terza| D[Decreto legislativo 81/2008, articolo 20]
+    D -->|ogni lavoratore segue le istruzioni che riceve| D1[Ogni lavoratore segue le istruzioni che riceve]
+    D1 -->|e non compie di propria iniziativa operazioni che non gli competono| D2[E non compie di propria iniziativa operazioni che non gli competono]
+    A -->|principio| E[Non è una regola contro di te: ti protegge]
+    E -->|ognuno sa che cosa fa e che cosa no| E1[Ognuno sa che cosa fa e che cosa no]
+
+Blocco 20 — Alunno sordo e confusione
+graph TD
+    A[Alunno sordo] -->|vede la confusione| B[Vede i compagni che si alzano, il docente che si avvicina, le sedie che strisciano]
+    A -->|non sente| C[Non sente il docente che dice calma, i compagni che si parlano, perché ci si sta spostando]
+    A -->|cosa pensa| D[La mente riempie il vuoto, e di solito lo riempie male]
+    A -->|cosa fa l'assistente| E[Gli dice in lingua dei segni italiana che cosa è successo e che cosa si fa adesso]
+    E -->|una cosa breve e chiara| E1[Un compagno sta male, il professore se ne occupa, tu e i vicini vi spostate, poi ci si lava le mani]
+    A -->|nota| F[L'assistente che conosce i segni non è l'interprete: dà un'informazione breve e immediata]
+    A -->|principio| G[Non gli dice di non guardare: Samuele ha il diritto di capire]
+    A -->|domanda da farsi| H[Chi lo sta dicendo a chi non sente?]
+
+Blocco 21 — Guanti sporchi: la scena fatta male
+graph TD
+    A[Scena fatta male] -->|l'assistente ha tamponato il ginocchio con i guanti| B[Fin qui bene]
+    B -->|poi con quei guanti sporchi di sangue| C[Apre la porta a vetri dell'atrio]
+    C -->|prende il telefono per avvisare la segreteria| C1[Prende il telefono per avvisare la segreteria]
+    C1 -->|accarezza la testa di Elisa per consolarla| C2[Accarezza la testa di Elisa per consolarla]
+    C2 -->|soffia il naso a un altro bambino| C3[Soffia il naso a un altro bambino]
+    C3 -->|tiene i guanti addosso perché “tanto servono ancora”| C4[Tiene i guanti addosso perché “tanto servono ancora”]
+    A -->|cosa ha toccato con i guanti sporchi| D[La maniglia, il telefono, i capelli di Elisa, il viso di un altro bambino]
+    A -->|cosa trova la prossima persona che apre quella porta| E[Il sangue, anche se non lo vede]
+    A -->|principio| F[Il guanto non ha protetto nessuno: ha fatto da corriere]
+
+Blocco 22 — Guanti sporchi: la scena fatta bene
+graph TD
+    A[Regola] -->|un paio, una persona, un compito| B[Il compito è finito quando finisce]
+    A -->|primo passo| C[Guanti via, nel posto che indica la scuola]
+    A -->|secondo| D[Mani lavate]
+    A -->|terzo| E[Solo adesso apre la porta, prende il telefono, accarezza Elisa a mani pulite]
+    A -->|quarto| F[Per il bambino con il naso che cola: gli dà un fazzoletto pulito, o indossa un altro paio di guanti]
+    A -->|principio| G[Il tempo per sfilarlo e metterne un altro paio è pochissimo]
+    G -->|quello che costa davvero| G1[Una porta, un telefono, una carezza portati addosso senza saperlo]
+
+Blocco 23 — I gesti finali
+graph TD
+    A[Primo gesto] -->|la prossima volta che entri in un plesso| B[Il giro delle tre domande: dov'è la cassetta, chi sono gli addetti, dove trovo i guanti]
+    B -->|poi| B1[Chiedi i guanti di scorta alla scuola e alla coordinatrice]
+    B1 -->|e metti un paio in tasca| B2[E metti un paio in tasca]
+    A -->|secondo gesto| C[La prossima volta che vedi sangue o vomito: guanti, poi tocchi]
+    C -->|e quando il compito è finito| C1[Guanti via e mani lavate: un paio, una persona, un compito]
+    A -->|terzo gesto| D[La prossima volta che c'è da pulire per terra, o sul banco, o su un gioco]
+    D -->|non cerchi lo straccio| D1[Non cerchi lo straccio]
+    D1 -->|allontani gli alunni, ti occupi della persona, chiami il collaboratore scolastico| D2[Allontani gli alunni, ti occupi della persona, chiami il collaboratore scolastico]
+    A -->|principio| E[Non devi ricordare l'elenco: ricorda l'ordine]
+    E -->|proteggo| E1[Proteggo]
+    E1 -->|tocco| E2[Tocco]
+    E2 -->|tolgo| E3[Tolgo]
+    E3 -->|lavo| E4[Lavo]
+    A -->|cosa si impara solo in presenza| F[Il gesto vero, con le mani e con i guanti, si prova in laboratorio con un formatore]
+    F -->|qui hai imparato| F1[L'ordine]
+    F1 -->|ed è la parte che nessuno può darti in corsa| F2[Ed è la parte che nessuno può darti in corsa]

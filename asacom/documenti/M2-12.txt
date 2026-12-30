@@ -1,0 +1,281 @@
+M2-12 — Infortuni: colpi alla testa, ferite, ustioni
+
+Blocco 1 — Tre infortuni e ordine comune
+graph TD
+    A[Tre infortuni a scuola] -->|primo| B[Colpi e cadute]
+    A -->|secondo| C[Ferite che sanguinano]
+    A -->|terzo| D[Ustioni]
+    A -->|ordine comune del modulo| E[Prima al sicuro]
+    E -->|poi| F[La chiamata]
+    F -->|poi| G[I gesti]
+    G -->|le mani si muovono solo dopo occhi e voce| H[Le mani si muovono solo dopo occhi e voce]
+    A -->|differenza rispetto a casa| I[L'alunno non è tuo figlio]
+    I -->|decidi al posto di famiglia, docente e medico| J[Decidi al posto di famiglia, docente e medico]
+    A -->|con alcuni alunni il “non è niente” non regge| K[Con alcuni alunni il “non è niente” non regge]
+    K -->|esempi| K1[Chi non dice dove gli fa male]
+    K -->|esempi| K2[Chi non vede il sangue]
+    K -->|esempi| K3[Chi minimizza per tornare a lavorare]
+
+Blocco 2 — Tre principi generali
+graph TD
+    A[Primo principio] -->|verificare che la scena sia sicura| B[Prima di chinarti guardi intorno]
+    B -->|altalena in movimento| B1[Altalena in movimento]
+    B1 -->|vetri a terra| B2[Vetri a terra]
+    B2 -->|altri bambini che corrono| B3[Altri bambini che corrono]
+    B3 -->|se ti fai male tu, le persone da soccorrere diventano due| C[Se ti fai male tu, le persone da soccorrere diventano due]
+    A -->|secondo principio| D[Chiamare il sistema di emergenza il prima possibile]
+    D -->|non dopo aver provato tutto da solo| D1[Non dopo aver provato tutto da solo]
+    A -->|terzo principio| E[Usare solo attrezzature o medicinali per cui si è ricevuta formazione]
+    E -->|farmaci| E1[A scuola solo dentro il piano autorizzato da famiglia, medici e scuola]
+
+Blocco 3 — Cosa fai tu e cosa non fai
+graph TD
+    A[Cosa fai] -->|primo| B[Metti al sicuro te e l'alunno: fermi il gioco, ti sposti dal passaggio, allontani gli altri]
+    A -->|secondo| C[Avvisi subito il docente e gli addetti al primo soccorso]
+    C -->|gli addetti aprono la cassetta| C1[Gli addetti aprono la cassetta]
+    C -->|primo giorno in un plesso: chi sono gli addetti e dove sta la cassetta| C2[Primo giorno in un plesso: chi sono gli addetti e dove sta la cassetta]
+    A -->|terzo| D[Se la situazione è grave chiami o fai chiamare il 118 o il 112]
+    A -->|quarto| E[Non resti solo a decidere: un altro adulto lo deve sapere adesso]
+    A -->|due “non”| F[Non dai un nome all'infortunio]
+    F -->|non dici commozione, rotto, solo una botta| F1[Non dici commozione, rotto, solo una botta]
+    F1 -->|dici che cosa vedi: che cosa è successo, da quanto, come sta adesso| F2[Dici che cosa vedi: che cosa è successo, da quanto, come sta adesso]
+    A -->|secondo “non”| G[Non usi quello che non hai imparato a usare]
+    A -->|guanti| H[Prima di toccare sangue metti i guanti monouso]
+
+Blocco 4 — Colpo alla testa: cosa fare
+graph TD
+    A[Colpo alla testa] -->|regola delle fonti| B[Stop a ogni attività fisica]
+    B -->|non rallenta, non gioca piano, non stai attento| B1[Non rallenta, non gioca piano, non stai attento]
+    B1 -->|si siede accanto a un adulto e ci resta| B2[Si siede accanto a un adulto e ci resta]
+    A -->|seconda parte della regola| C[Valutazione di un medico]
+    C -->|chi stabilisce come sta non è l'assistente, né il docente| C1[Chi stabilisce come sta non è l'assistente, né il docente]
+    A -->|terzo compito| D[Tenere gli occhi su di lui e conoscere i segni che cambiano tutto]
+    D -->|se compare anche uno solo: pronto soccorso o chiamata| D1[Se compare anche uno solo: pronto soccorso o chiamata]
+
+Blocco 5 — I sette segni che cambiano tutto (colpo alla testa)
+graph TD
+    A[Segni principali] -->|primo| B[Vomito ripetuto]
+    A -->|secondo| C[Perdita di coscienza]
+    A -->|terzo| D[Mal di testa che peggiora]
+    A -->|quarto| E[Sonnolenza]
+    A -->|quinto| F[Confusione]
+    A -->|sesto| G[Convulsioni]
+    A -->|settimo| H[Sangue da naso o orecchie]
+    A -->|altri segni| I[Disturbi della vista]
+    I -->|difficoltà a parlare o a muoversi| I1[Difficoltà a parlare o a muoversi]
+    I1 -->|cambiamenti del comportamento| I2[Cambiamenti del comportamento]
+    I2 -->|nei bambini: pianto inconsolabile| I3[Nei bambini: pianto inconsolabile]
+    A -->|per chi parla poco o non parla| J[Confronto con il suo modo normale]
+    J -->|sonnolenza| J1[È più assonnato di come è a quest'ora negli altri giorni?]
+    J1 -->|confusione| J2[Riconosce l'agenda visiva, segue le immagini come sempre?]
+    J2 -->|cambiamento del comportamento| J3[Cerca le cose che cerca di solito?]
+    J3 -->|mal di testa| J4[Gesto che vedi: si porta la mano alla fronte e la tiene lì]
+    A -->|principio| K[Non devi capire che cosa significa il segno]
+    K -->|devi accorgerti che c'è e dirlo con parole semplici| K1[Devi accorgerti che c'è e dirlo con parole semplici]
+
+Blocco 6 — Perché “non è niente” non regge
+graph TD
+    A[“Non è niente”] -->|si regge su tre cose viste in due secondi| B[Si è rialzato subito]
+    B -->|non piange| C[Non piange]
+    C -->|vuole giocare| D[Vuole giocare]
+    A -->|nessuna delle tre risponde alla domanda| E[Nessuna delle tre risponde alla domanda]
+    E -->|rialzarsi subito non sta nell'elenco dei segni| E1[Rialzarsi subito non sta nell'elenco dei segni]
+    E1 -->|non piangere dice poco| E2[Non piangere dice poco]
+    E2 -->|voler tornare a giocare lo vuole chiunque| E3[Voler tornare a giocare lo vuole chiunque]
+    A -->|cosa succede se lo lasci andare| F[Spesso niente, ed è questo che rende l'errore facile da ripetere]
+    F -->|il giorno in cui compare un segno, è lontano dagli adulti| F1[Il giorno in cui compare un segno, è lontano dagli adulti]
+
+Blocco 7 — Riferire un colpo alla testa: tre frasi
+graph TD
+    A[Prima frase] -->|che cosa, dove, quando| B[La fronte, il bordo della panchina, le dieci e quaranta]
+    A -->|seconda frase| C[Una cosa che non è successa, ma che hai visto tu]
+    C -->|non ha perso coscienza| C1[Non ha perso coscienza]
+    A -->|terza frase| D[Che cosa è cambiato e da quando]
+    D -->|con le due parole che solo tu puoi dire| D1[Di solito]
+    A -->|esempio fatto bene| E[“Ha battuto la fronte sul bordo della panchina alle 10:40. Non ha perso coscienza. Da dieci minuti è assonnato e non chiede i treni, che di solito cerca sempre.”]
+    A -->|esempio fatto male| F[“Ha preso una botta. Mi sembra un po' strano. Secondo me ha una commozione.”]
+    F -->|mancano punto colpito e ora| F1[Mancano punto colpito e ora]
+    F1 -->|“strano” non dice niente| F2[“Strano” non dice niente]
+    F2 -->|“commozione” non spetta a te| F3[“Commozione” non spetta a te]
+
+Blocco 8 — Caduta importante: collo e schiena
+graph TD
+    A[Caduta importante] -->|dall'alto, da un attrezzo, dalle scale| B[Oltre alla testa c'è il collo]
+    A -->|regola delle linee guida| C[Dopo una caduta importante il collo si muove il meno possibile]
+    C -->|primo comportamento| D[Non si tira su, non si gira, non gli si chiede di alzarsi per vedere come sta]
+    C -->|secondo| E[Se è sveglio gli si lascia tenere la posizione più comoda, senza forzarlo]
+    C -->|terzo| F[Non si sposta, salvo pericolo]
+    F -->|quasi sempre è più semplice togliere il pericolo che spostare il bambino| F1[Quasi sempre è più semplice togliere il pericolo che spostare il bambino]
+    C -->|quarto| G[Con un trauma non si usa la posizione laterale di sicurezza]
+    A -->|cosa fai tu| H[Ti inginocchi vicino, gli dici di restare fermo, gli parli]
+    H -->|mandi a chiamare docente e addetto| H1[Mandi a chiamare docente e addetto]
+    H1 -->|se non risponde chiami subito il 118 o il 112| H2[Se non risponde chiami subito il 118 o il 112]
+    A -->|principio| I[Non è il bambino che va verso l'aiuto, è l'aiuto che va da lui]
+
+Blocco 9 — Sospetta frattura
+graph TD
+    A[Sospetta frattura] -->|principio| B[Non sei tu a dire se è rotto]
+    B -->|e non provi a scoprirlo| B1[E non provi a scoprirlo]
+    A -->|tre cose da evitare| C[Muovere la parte che fa male]
+    C -->|prova a piegarlo, fammi vedere se lo giri| C1[Prova a piegarlo, fammi vedere se lo giri]
+    A -->|seconda cosa da evitare| D[Rimetterla a posto: tirare, raddrizzare, massaggiare]
+    A -->|terza cosa da evitare| E[Far camminare l'alunno per provare]
+    A -->|cosa fai| F[Lasci l'alunno nella posizione che trova meno dolorosa]
+    F -->|resti con lui, gli parli, tieni lontani i compagni| F1[Resti con lui, gli parli, tieni lontani i compagni]
+    F1 -->|chiami docente e addetto| F2[Chiami docente e addetto]
+    F2 -->|la scuola decide con la famiglia o chiamando il 118 o il 112| F3[La scuola decide con la famiglia o chiamando il 118 o il 112]
+    A -->|cosa porti ai soccorritori| G[Com'è caduto, su che cosa, quale parte protegge, a che ora]
+
+Blocco 10 — Ferita che sanguina
+graph TD
+    A[Ferita che sanguina] -->|regola delle fonti| B[Pressione diretta sulla ferita con garza o panno pulito, finché si ferma]
+    B -->|diretta: la mano preme proprio sopra il punto che sanguina| B1[Diretta: la mano preme proprio sopra il punto che sanguina]
+    B -->|garza o panno pulito| B2[Garza o panno pulito]
+    B2 -->|finché si ferma: non un numero di minuti| B3[Finché si ferma: non un numero di minuti]
+    A -->|errore di casa| C[Sollevare la mano ogni momento per guardare]
+    C -->|ogni volta smetti di fare l'unica cosa che ti è chiesta| C1[Ogni volta smetti di fare l'unica cosa che ti è chiesta]
+    A -->|differenza di compito| D[Fermare il sangue: gesto di primo soccorso, tocca a chi è più vicino]
+    D -->|spesso sei tu| D1[Spesso sei tu]
+    A -->|seconda cosa| E[Pulire e medicare: lo fa l'addetto con la cassetta]
+    E -->|tu premi e chiami, il resto lo fa lui| E1[Tu premi e chiami, il resto lo fa lui]
+
+Blocco 11 — Quattro indicazioni sulla ferita
+graph TD
+    A[Prima indicazione] -->|pressione diretta con garza o panno pulito, finché si ferma| B[Pressione diretta con garza o panno pulito, finché si ferma]
+    A -->|seconda| C[Gli oggetti conficcati non si tolgono]
+    C -->|resta dov'è| C1[Resta dov'è]
+    A -->|terza| D[Coprire la persona con una giacca o una coperta]
+    A -->|quarta| E[Chiamare il soccorso]
+    E -->|quando basta l'addetto| F[Ginocchio sbucciato, taglietto che smette quasi da solo]
+    E -->|quando si chiama comunque| G[Il sangue non si ferma]
+    G -->|la persona sviene| G1[La persona sviene]
+    G1 -->|è confusa| G2[È confusa]
+    G2 -->|ha la pelle fredda e sudata| G3[Ha la pelle fredda e sudata]
+
+Blocco 12 — Cosa si fa e cosa non si fa con il sangue
+graph TD
+    A[Si fa] -->|guanti monouso| B[Guanti monouso]
+    A -->|garza o panno pulito| C[Garza o panno pulito]
+    A -->|la mano che preme e resta lì| D[La mano che preme e resta lì]
+    A -->|lasciare dov'è un oggetto conficcato| E[Lasciare dov'è un oggetto conficcato]
+    A -->|far sedere e coprire| F[Far sedere e coprire]
+    A2[Non si fa] -->|fazzoletto di carta sulla ferita| G[Fazzoletto di carta sulla ferita]
+    A2 -->|sollevare ogni momento per guardare| H[Sollevare ogni momento per guardare]
+    A2 -->|sfilarlo perché così non fa più male| I[Sfilarlo perché così non fa più male]
+    A2 -->|laccio emostatico improvvisato con cintura, foulard o cordino| J[Laccio emostatico improvvisato con cintura, foulard o cordino]
+    A2 -->|medicare da soli, anche una ferita piccola| K[Medicare da soli, anche una ferita piccola]
+    A2 -->|rimedi propri nella borsa| L[Rimedi propri nella borsa]
+
+Blocco 13 — Ustione: sequenza
+graph TD
+    A[Primo passo] -->|allontanare la persona dalla fonte di calore| B[Allontanare la persona dalla fonte di calore]
+    B -->|e guardare anche te: la teglia scotta anche le tue mani| B1[E guardare anche te: la teglia scotta anche le tue mani]
+    A -->|secondo passo, il gesto che conta| C[Acqua fresca, non ghiacciata, per almeno venti minuti]
+    C -->|fresca: quella del rubinetto| C1[Fresca: quella del rubinetto]
+    C -->|non ghiacciata: né acqua gelata né ghiaccio| C2[Non ghiacciata: né acqua gelata né ghiaccio]
+    C -->|almeno venti minuti: non circa, non finché passa il bruciore| C3[Almeno venti minuti: non circa, non finché passa il bruciore]
+    A -->|terzo passo| D[Medicazione sterile e asciutta: la applica l'addetto]
+    A -->|quarto passo| E[Assistenza medica: come e dove lo decide la scuola con la famiglia]
+    A -->|bambini piccoli| F[Attenzione a non raffreddare troppo il corpo]
+    F -->|acqua solo sulla parte ustionata| F1[Acqua solo sulla parte ustionata]
+    F1 -->|venti minuti restano venti| F2[Venti minuti restano venti]
+
+Blocco 14 — Cosa mettere e cosa non mettere sull'ustione
+graph TD
+    A[Si mette] -->|acqua fresca| B[Acqua fresca]
+    A -->|poi medicazione sterile e asciutta| C[Poi medicazione sterile e asciutta]
+    A2[Non si mette] -->|ghiaccio| D[Ghiaccio]
+    A2 -->|borsa del ghiaccio| D
+    A2 -->|acqua gelata| D
+    A2 -->|creme, pomate| E[Creme, pomate]
+    A2 -->|olio, burro, dentifricio| F[Olio, burro, dentifricio]
+    A2 -->|farmaci per il dolore di iniziativa propria| G[Farmaci per il dolore di iniziativa propria]
+    A -->|regola in positivo| H[Sull'ustione vanno l'acqua e poi la medicazione sterile e asciutta]
+    H -->|se una cosa non è una di queste due, non va| H1[Se una cosa non è una di queste due, non va]
+
+Blocco 15 — I venti minuti: come resistere
+graph TD
+    A[Perché si smette prima|B[Il bruciore cala e la persona dice “è passato”]
+    B -->|la classe aspetta| B1[La classe aspetta]
+    B1 -->|l'acqua bagna la manica| B2[L'acqua bagna la manica]
+    B2 -->|stare fermi sembra non fare niente| B3[Stare fermi sembra non fare niente]
+    A -->|primo accorgimento| C[Non ti fidi della tua sensazione del tempo]
+    C -->|conto sul telefono o orologio a muro con ora detta ad alta voce| C1[Conto sul telefono o orologio a muro con ora detta ad alta voce]
+    A -->|secondo| D[Lo dici subito alla persona: sono venti minuti, lo so che è lungo, io resto con te]
+    A -->|terzo| E[Usi quei minuti: fai chiamare docente e addetto, parli, racconti, fai contare]
+    A -->|chi decide se si può smettere prima| F[Non tu, e non chi si è scottato]
+    F -->|“almeno” non si accorcia| F1[“Almeno” non si accorcia]
+
+Blocco 16 — Alunni con disabilità sensoriali e comunicative
+graph TD
+    A[Alunno che non vede] -->|prima delle mani, la voce| B[Dici chi sei]
+    B -->|che cosa è successo, con parole vere| B1[Taglio, sangue, sopra l'occhio destro]
+    B1 -->|che cosa stai per fare, prima di toccarlo| B2[Che cosa stai per fare, prima di toccarlo]
+    B2 -->|continui a raccontare chi arriva, che cosa succede intorno, quanto manca| B3[Continui a raccontare chi arriva, che cosa succede intorno, quanto manca]
+    A -->|colpo alla testa insieme alla ferita| C[Valgono anche le regole del colpo alla testa]
+    A2[Alunno che parla poco] -->|per i segni che di solito dice la persona| D[Usi il confronto con il suo modo normale]
+    D -->|sonnolenza: è più assonnato del solito?| D1[Sonnolenza: è più assonnato del solito?]
+    D1 -->|confusione: riconosce l'agenda visiva come sempre?| D2[Confusione: riconosce l'agenda visiva come sempre?]
+    D2 -->|mal di testa: gesto che vedi, si porta la mano alla fronte| D3[Mal di testa: gesto che vedi, si porta la mano alla fronte]
+    A3[Alunno che minimizza] -->|esempio| E[Dice che è passato tutto per tornare al lavoro]
+    E -->|tu resti| E1[Tu resti]
+    E1 -->|gli dai un compito: tieni il telefono e dimmi quando arriviamo a dieci| E2[Gli dai un compito: tieni il telefono e dimmi quando arriviamo a dieci]
+
+Blocco 17 — Il tuo alunno durante l'emergenza di un altro
+graph TD
+    A[Emergenza che riguarda un altro] -->|regola| B[L'alunno che ti è affidato non si lascia mai solo]
+    B -->|lo affidi a voce a un adulto preciso| B1[Lo affidi a voce a un adulto preciso]
+    B1 -->|esempio| B2[“Rosa, Luca è con te” / “È con me”]
+    A -->|oppure gli dai un compito| C[Un compito adatto a lui]
+    C -->|esempio| C1[Tieni il telefono in vivavoce vicino alla compagna]
+    A -->|oppure lo tieni accanto a te| D[Lo tieni accanto a te, dalla parte opposta al bambino che urla]
+    D -->|gli mostri l'agenda, gli dici due parole sempre le stesse| D1[Gli mostri l'agenda, gli dici due parole sempre le stesse: “aspettiamo la maestra”]
+    A -->|passare il bambino ferito all'addetto| E[Non è lavarsene le mani]
+    E -->|è il momento in cui chi ha il compito prende il suo posto| E1[È il momento in cui chi ha il compito prende il suo posto, e tu riprendi il tuo]
+    A -->|domanda da farsi in anticipo| F[Se qui succede qualcosa a un altro, il mio alunno a chi lo affido?]
+
+Blocco 18 — Diario di bordo e riferire
+graph TD
+    A[Diario di bordo] -->|primo punto| B[L'ora e il luogo]
+    A -->|secondo| C[Che cosa stava facendo l'alunno]
+    A -->|terzo| D[Come è avvenuto]
+    A -->|quarto| E[Che cosa hai visto: dove ha battuto, se ha perso coscienza, quanto ha sanguinato, come si comportava rispetto al solito]
+    A -->|quinto| F[Che cosa è stato fatto, da chi e a che ora]
+    A -->|sesto| G[Chi è stato avvisato]
+    A -->|principio| H[Fatti, non giudizi]
+    A -->|prima dello scritto viene la voce| I[Subito, sul momento, i fatti li dici al docente, all'addetto e ai soccorritori]
+    I -->|poi, in giornata, alla coordinatrice| I1[Poi, in giornata, alla coordinatrice]
+    A -->|moduli ufficiali| J[Li compila la scuola]
+    J -->|se ti chiedono che cosa hai visto, lo racconti con i tuoi fatti| J1[Se ti chiedono che cosa hai visto, lo racconti con i tuoi fatti]
+
+Blocco 19 — Confine del ruolo
+graph TD
+    A[Cosa fai tu] -->|primo gesto| B[Fermare l'attività dopo un colpo alla testa]
+    A -->|secondo| C[Premere su una ferita che sanguina]
+    A -->|terzo| D[Mettere sotto l'acqua fresca un'ustione]
+    A -->|in tutti e tre i casi| E[Chiami aiuto]
+    A2[Cosa non fai] -->|non dici “non è niente”| F[Non dici “non è niente”]
+    F -->|non dici “è rotto”| F1[Non dici “è rotto”]
+    F1 -->|valuta un medico| F2[Valuta un medico]
+    A2 -->|non medichi al posto dell'addetto| G[Non medichi al posto dell'addetto]
+    A2 -->|non dai farmaci per il dolore| H[Non dai farmaci per il dolore]
+    A2 -->|non usi attrezzature per cui non sei formato| I[Non usi attrezzature per cui non sei formato]
+    A2 -->|con la famiglia parla la scuola| J[Con la famiglia parla la scuola]
+    A2 -->|non lasci solo il tuo alunno per occuparti di tutto il resto| K[Non lasci solo il tuo alunno per occuparti di tutto il resto]
+    A -->|principio| L[Accanto, non al posto]
+    L -->|accanto all'alunno, non al posto del medico| L1[Accanto all'alunno, non al posto del medico]
+    A -->|cosa si impara solo in presenza| M[I gesti veri: bendaggi, bloccare un braccio, manovre sul collo]
+    M -->|si provano e si ripassano in un corso pratico| M1[Si provano e si ripassano in un corso pratico]
+
+Blocco 20 — Tre impegni per domani
+graph TD
+    A[Primo impegno] -->|la prossima volta che un alunno batte la testa| B[Fermi il gioco, lo tieni accanto a te, lo confronti con com'è di solito e lo dici al docente con i fatti]
+    B -->|che cosa, dove, a che ora, che cosa è cambiato| B1[Che cosa, dove, a che ora, che cosa è cambiato]
+    A -->|secondo| C[La prossima volta che vedi sangue: guanti, garza, premi e non stacchi]
+    C -->|e con la voce chiami qualcuno per nome| C1[E con la voce chiami qualcuno per nome]
+    A -->|terzo| D[La prossima volta che qualcuno si scotta: acqua fresca e orologio, venti minuti veri]
+    A -->|due cose piccole prima di domani| E[Chiedi chi sono gli addetti al primo soccorso del tuo plesso e dove sta la cassetta]
+    E -->|metti in tasca un paio di guanti| E1[Metti in tasca un paio di guanti]
+    A -->|principio| F[Non lo sai se è niente, e non devi saperlo tu]
+    F -->|tu fermi, osservi, riferisci| F1[Tu fermi, osservi, riferisci]
+    F1 -->|a dire “non è niente” deve essere un medico| F2[A dire “non è niente” deve essere un medico]

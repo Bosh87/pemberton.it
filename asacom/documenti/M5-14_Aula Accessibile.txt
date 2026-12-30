@@ -1,0 +1,243 @@
+Blocco 1 — La scena: i banchi a isole
+graph TD
+    A["Durante il fine settimana i banchi vengono messi a isole per un lavoro di gruppo; nessuno lo dice a Sara"] -->|lunedì segue la parete come sempre e urta una sedia| B["Cerca il suo banco con le dita e trova un’altra forma: non è più dove l’ha lasciato venerdì"]
+    B -->|i compagni non si accorgono che è rimasta ferma vicino alla porta| C["Non è disattenzione: fino a venerdì quella strada era giusta, adesso non lo è più"]
+    C -->|due domande che aprono l’incontro| D["Chi doveva dirglielo? E soprattutto: quando?"]
+    D -->|il quando pesa più del chi| E["Per Sara un banco spostato è la propria casa cambiata, al buio, senza che nessuno l’abbia avvisata"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere che cosa ostacola un’alunna cieca e che cosa un’alunna ipovedente: non è la stessa cosa"]
+    A -->|secondo| C["Preparare per i docenti una proposta di posto in aula, costruita su ciò che hai osservato seduto in quel posto, in ore diverse"]
+    A -->|terzo| D["Preparare con l’alunna e il docente di sostegno etichette e riferimenti da toccare: pochi, semplici, sempre gli stessi"]
+    A -->|quarto| E["Ogni volta che qualcosa cambia, dirlo all’alunna prima che lo incontri e lasciarle il tempo di esplorare"]
+    A -->|quinto| F["Ogni mattina passare in rassegna una lista di cinque domande; ciò che va sistemato si riferisce a docenti e collaboratori scolastici"]
+
+Blocco 3 — Aula accessibile: la definizione di lavoro
+graph TD
+    A["Un’aula in cui l’alunna entra, raggiunge il suo posto, prende le sue cose, va alla cattedra e al cestino"] -->|da sola| B["Quel «da sola» è il traguardo"]
+    B -->|non vuol dire che nessuno l’aiuta mai| C["Vuol dire che l’aula non le chiede aiuto a ogni passo"]
+    D["Gioco da fare in classe"] -->|scegli un punto e chiediti| E["Un’alunna cieca arriverebbe qui senza chiedere? E una ipovedente?"]
+    F["Due appoggi di legge"] -->|legge 13/1989 e DM 236/1989| G["Una barriera non è solo il gradino: è anche la mancanza di segnalazioni per chi non vede"]
+    F -->|DPR 503/1996, art. 23| H["Arredi e sussidi devono essere adatti a ogni disabilità: la scelta di un banco è già questione di accessibilità"]
+    I["ICF: fattori ambientali"] -->|se migliorano il funzionamento sono facilitatori| J["Se lo ostacolano sono barriere: la stessa aula può essere l’una cosa o l’altra"]
+    J -->|anche tu sei un fattore ambientale| K["Un facilitatore, che sa quando togliersi di mezzo: non fa il lavoro dell’alunna, le toglie ciò che la blocca"]
+
+Blocco 4 — Due alunne, due modi di vivere la stessa stanza
+graph TD
+    A["Sara"] -->|sa dov’è ogni cosa perché ogni cosa resta dov’è: porta, banco, cattedra, armadio, cestino| B["Sono i suoi punti fissi: con quelli ha costruito nella testa una mappa dell’aula"]
+    B -->|quando una cosa si sposta, la mappa non è più vera| C["Per lei conta che le cose restino ferme"]
+    D["Giulia"] -->|da vicino vede bene, da lontano banchi, zaini e gradini si confondono| E["Peggio con poca luce o quando la luce arriva contro"]
+    E -->|per lei l’aula è un insieme di forme da riconoscere in fretta| F["Per lei conta che le cose si distinguano"]
+    G["Conseguenza per te"] -->|due modi diversi di sbagliare per chi le assiste| H["Per una: cose ferme; per l’altra: cose distinguibili"]
+
+Blocco 5 — Il posto di Sara: quattro criteri
+graph TD
+    A["Percorso semplice dalla porta al banco, meglio lungo una parete"] -->|una parete è un riferimento che Sara conosce e che non si sposta| B["Più sicuro di un percorso in mezzo all’aula"]
+    C["Vicino a chi spiega, lontano dai rumori continui"] -->|corridoio, finestra sul cortile, ventilatore| D["Per Sara la voce della maestra è la lavagna: se si perde nel rumore, perde la lezione"]
+    E["Un banco largo e una presa di corrente vicina"] -->|computer, materiale Braille, libri in Braille occupano molto spazio| F["Un cavo steso a terra è un ostacolo"]
+    G["Una compagna accanto e un posto stabile"] -->|non un banco isolato a fianco della cattedra: sembra comodo e la separa da tutti| H["Se la classe cambia i posti ogni mese, si decide prima e glielo si fa provare"]
+    I["Chi decide"] -->|i docenti| J["Tu porti ciò che hai osservato: dove cammina meglio, dove sente meglio, con chi sta bene"]
+    K["Il criterio che si dimentica più facilmente"] -->|la presa di corrente: si pensa al banco, non al cavo| L["I criteri non vanno quasi mai d’accordo: si pesa, e poi si prova"]
+
+Blocco 6 — La prova seduti al banco
+graph TD
+    A["Il posto vicino alla porta: percorso breve, ma il corridoio è rumoroso"] -->|un’ipotesi si verifica| B["Ti siedi in quel posto e ascolti: all’inizio della lezione e all’ora in cui passano più classi"]
+    B -->|annoti che cosa senti e che cosa non riesci a sentire| C["«Alla terza ora, in quel posto, la voce della maestra si sente a tratti quando passa un’altra classe»"]
+    C -->|questo è un fatto, e i docenti ci possono lavorare| D["Non «il posto vicino alla porta è rumoroso»"]
+    E["Poi lo fai provare a Sara"] -->|sa meglio di tutti come sta| F["Alla fine hai due o tre fatti da portare, non un’opinione"]
+    G["I docenti decidono"] -->|perché vedono tutta la classe: amicizie, lavori di gruppo, regole| H["Il tuo compito: metterli nelle condizioni di scegliere bene, con poche righe ma precise"]
+
+Blocco 7 — Il posto di Giulia: luce e vicinanza
+graph TD
+    A["Vicino alla lavagna"] -->|da vicino vede bene, da lontano le forme si confondono| B["Luce: non di fronte alla finestra; non dove la finestra si riflette sulla lavagna o sullo schermo"]
+    B -->|la luce giusta arriva di lato; su luce e riflessi non servono misure| C["Serve un posto dove lei, quel giorno, vede"]
+    D["Spazio per il videoingranditore e una presa vicina"] -->|senza presa lo strumento resta spento o attaccato a un cavo a terra| E["Fra le compagne"]
+    E -->|non vuole sembrare diversa: se la mettiamo da sola in prima fila per tutti diventa quella speciale| F["La prima fila va benissimo, se ci stanno anche le sue amiche"]
+    F -->|questo criterio non è in nessun documento: l’ha detto lei| G["Vale quanto gli altri tre"]
+    H["Confronto"] -->|Sara: suono e strada| I["Giulia: luce e vicinanza; e se hai un dubbio chiedi a lei, che sa come vede"]
+
+Blocco 8 — La tabella delle prove
+graph TD
+    A["Tre posti vicini alla lavagna, provati in tre momenti: prima, terza e quinta ora"] -->|durante la mattina il sole gira: un posto perfetto alle otto può essere rovinato alle undici| B["Primo passo: ti siedi al posto di Giulia, ma alla sua altezza, non come si siede un adulto"]
+    C["Secondo: guardi la lavagna, non la leggi: si vede tutta? qualcosa la copre? c’è un riflesso?"] -->|terzo: ci si siede Giulia, e tu le chiedi che cosa vede, se strizza gli occhi, se si stanca| D["Quarto: annoti il posto, l’ora, che cosa succede: un fatto, non un giudizio"]
+    E["La tabella di Davide"] -->|posto uno, prima ora: luce di lato, lavagna leggibile| F["Posto due, terza ora: riflesso sulla metà destra della lavagna"]
+    F -->|posto tre, quinta ora: sole da davanti, fatica| G["Posto uno, quinta ora: la luce è ancora di lato"]
+    H["Giulia dice quale preferisce"] -->|nessuno la contraddice con la tabella| I["La tabella serve a decidere, non a zittire; se Giulia dice che non vede, la tabella si corregge"]
+    J["Poi la tabella va alla docente di sostegno, che la porta ai docenti"] -->|Davide non sceglie e non sposta niente| K["Ha dato ai docenti ciò che serve per scegliere in fretta e bene"]
+    L["A dicembre, con il sole più basso"] -->|i riflessi si spostano: il posto si ricontrolla quando cambia la stagione| M["Non è ossessione: è lo stesso metodo, rifatto con la luce nuova"]
+
+Blocco 9 — I tre percorsi e che cosa li ingombra
+graph TD
+    A["Primo percorso: dalla porta al banco, ogni mattina"] -->|Secondo: dal banco alla cattedra e alla lavagna| B["Terzo: dal banco all’armadio, al cestino, all’attaccapanni"]
+    C["Se questi sono liberi, l’aula funziona"] -->|che cosa li ingombra: zaini a terra, sedie tirate fuori, ante e cassetti aperti, cavi sul pavimento| D["E la porta socchiusa: per chi non vede, una porta o è tutta aperta o è chiusa"]
+    D -->|a metà è un bordo che compare all’altezza della faccia| E["Per questo si lascia in uno stato netto"]
+    F["Per Giulia, un’attenzione in più"] -->|bordi e dislivelli ben visibili| G["A terra non si lasciano oggetti dello stesso colore del pavimento: una giacca grigia su pavimento grigio, per lei non esiste"]
+    H["Prova mentale"] -->|ripassa la tua classe: quale dei tre percorsi era il più ingombro?| I["Non c’è una risposta valida per tutte le aule: la risposta è nella tua"]
+
+Blocco 10 — Tre regole di classe, valide per tutti
+graph TD
+    A["Lo zaino si appende o si mette sotto il banco, mai a terra in mezzo al passaggio"] -->|Seconda: quando ci si alza, la sedia si accosta al banco| B["Terza: ante e cassetti si chiudono, la porta tutta aperta o chiusa"]
+    C["Perché devono valere per tutti"] -->|se la regola è per Sara diventa un favore, e i favori si dimenticano| D["Se è di tutti diventa un’abitudine, e le abitudini reggono"]
+    D -->|e non mette Sara in vetrina: non si dice «accosta la sedia per Sara», si dice «accostiamo le sedie»| E["Ragione più profonda: la sicurezza"]
+    F["Decreto 26 agosto 1992: le vie di uscita restano sempre sgombre"] -->|uno zaino a terra non è un problema di Sara, è di tutti il giorno in cui bisogna uscire in fretta| G["La regola la decide e la fa rispettare la maestra; tu la proponi e dai l’esempio"]
+    G -->|non dire «per Sara»| H["Di’: «per la sicurezza di tutta la classe». Così aiuta anche Sara"]
+
+Blocco 11 — Il carrello di Chiara: la parete è una guida
+graph TD
+    A["Chiara lascia il carrello dei colori accostato al muro davanti all’aula di Sara, «solo per due minuti»"] -->|Sara esce, segue la parete con la mano e dopo due passi trova il carrello| B["Barattoli che tintinnano, un pennello che cade: non si fa male, ma per qualche minuto non vuole più uscire da sola"]
+    C["Dove ha sbagliato Chiara"] -->|il carrello non è il problema: il problema è dove stava| D["Per chi non vede la parete non è il bordo della stanza: è una guida, il filo che la porta da un punto all’altro"]
+    D -->|chi lascia qualcosa lungo quel filo lo taglia, e non lo dice a nessuno| E["E Chiara non poteva sapere quale parete Sara usasse: in una scuola l’aula accessibile non finisce alla porta della classe"]
+    F["Il dialogo con Davide"] -->|non rimprovera: «capita, quando si ha fretta e si vuole bene»| G["«Per Sara quella parete è una guida; ci cammina vicino ogni giorno e sa che è libera perché lo è sempre stata»"]
+    H["Che cosa fare"] -->|chiedere scusa a Sara con una frase semplice, subito| I["E dirle dove sarà il carrello da adesso in poi"]
+    J["La regola"] -->|lungo quel muro niente; se una cosa deve restare, si mette in una rientranza e lo si dice a Sara e alla maestra| K["Meglio ancora: portarla subito dove va"]
+    L["E dove si lascia il carrello la prossima volta"] -->|decidiamolo insieme, adesso, e poi lo diciamo al docente di sostegno| M["Non vale solo per Chiara: vale per chiunque passi di qui con un carrello"]
+    N["Tre cose da notare"] -->|nessun rimprovero: si spiega, non si accusa| O["La correzione è piccola e si può fare subito"]
+    O -->|e la regola non resta fra due persone: va al docente di sostegno, perché serve a tutti gli adulti del plesso| P["Domanda da portare in corridoio: quale carrello, scatolone o scala vedi lasciati lungo un muro? Quel muro, per qualcuno, è una guida"]
+
+Blocco 12 — La regola arriva alla scuola, non al singolo
+graph TD
+    A["Chi passa in un corridoio: docenti, collaboratori con secchi e carrelli, chi porta materiale all’atelier, supplenti, genitori"] -->|l’aula accessibile comincia fuori dalla porta e riguarda ogni adulto del plesso| B["Davide non mette un cartello e non scrive una circolare: ne parla al docente di sostegno"]
+    C["Gli porta un fatto: è successo questo, con questo carrello, in questo punto"] -->|gli propone una regola semplice: lungo la parete che Sara segue non si lascia niente| D["Lascia che sia il docente a farla arrivare a chi serve"]
+    E["Perché"] -->|se la regola la dice l’assistente, rischia di sembrare una richiesta di favore| F["Se la dice un docente nella riunione, diventa una regola di scuola"]
+    G["Come la formula"] -->|non «per Sara», ma «per chiunque abbia bisogno di una parete libera, oggi e negli anni a venire»| H["Una regola buona dura più di un’alunna"]
+
+Blocco 13 — Il banco e l’armadio: l’ordine lo decide Sara
+graph TD
+    A["Il banco ha zone decise da lei: computer, libri in Braille, strumenti di scrittura"] -->|non le ha stabilite un adulto per comodità di chi guarda: le ha stabilite lei| B["Le cose piccole in una scatola con il bordo: una matita sul piano rotola e non si trova più"]
+    C["Nell’armadio ha un ripiano suo, con ogni cosa al suo posto"] -->|regola per tutti, adulti compresi| D["Rimetti dove hai preso, e dillo: «Sara, ho preso il righello, lo rimetto qui»"]
+    E["Perché dirlo"] -->|se lo rimette senza dire niente, Sara non sa se è tornato| F["Il giorno dopo lo cerca e non lo trova: «puoi fidarti di quello che trovi»"]
+    G["L’errore di gentilezza: un adulto riordina il banco a fine giornata"] -->|raccoglie i fogli, sistema i libri, rimette le matite in un altro modo| H["Il giorno dopo Sara allunga le mani e non trova niente: il banco è bellissimo, e per lei è in disordine"]
+    H -->|chiede a Davide per tutta la mattina| I["Una giornata di autonomia buttata per un gesto che voleva essere un regalo"]
+    J["Il modo giusto"] -->|l’ordine lo decide Sara; se va riordinato lo riordina lei| K["Tu la guidi a parole: «i fogli sono alla tua sinistra, la scatola è dietro il computer»"]
+    L["Frase da ricordare"] -->|un banco riordinato da un altro, per lei, è un banco in disordine| M["Vedi un banco che sembra disordinato? Chiediti: è disordinato per me o per lei?"]
+
+Blocco 14 — Etichette e riferimenti tattili
+graph TD
+    A["A che cosa servono: riconoscere una cosa fra tante senza guardarla"] -->|attaccapanni in una fila di ganci, il proprio ripiano, il quaderno di matematica fra gli altri, il verso giusto di un foglio| B["Due strade che si possono usare insieme"]
+    C["Prima: il Braille"] -->|la scrive chi lo conosce; la prima persona è Sara, con il docente di sostegno| D["Tu non scrivi un’etichetta Braille a occhio: se sbagli un punto la scritta dice un’altra cosa, e Sara si fida"]
+    E["Seconda: i segni semplici"] -->|bottone, pezzo di feltro, elastico, nastro ruvido, angolo tagliato| F["Per Giulia: etichette grandi, lettere scure su fondo chiaro, un colore forte per ogni materia"]
+    F -->|«il blu per la matematica», se sono i colori che sceglie lei| G["Anche qui conta chi sceglie: è Giulia che dovrà riconoscerli da lontano"]
+    H["Regola"] -->|le etichette si fanno con l’alunna, non per l’alunna| I["Il segno lo sceglie lei: è lei che lo troverà ogni giorno"]
+
+Blocco 15 — I segni semplici, uno per uno
+graph TD
+    A["Il bottone"] -->|si cuce accanto a un gancio o si attacca al bordo di una tasca: l’attaccapanni di Sara è quello con il bottone| B["Si trova senza guardare e non si confonde con gli altri"]
+    C["Il pezzo di feltro"] -->|spessore morbido, si incolla sul quaderno di una materia| D["Materie diverse, forme diverse"]
+    E["L’elastico o il nastro ruvido"] -->|attorno al raccoglitore o sul dorso: liscio per una materia, ruvido per l’altra| F["La mano sente la differenza prima di aprire"]
+    G["L’angolo tagliato"] -->|si taglia sempre lo stesso angolo del foglio| H["Così Sara sa qual è il verso giusto, senza leggere niente"]
+    I["Come si sceglie il segno giusto"] -->|chiudi gli occhi e tocca due segni con la punta delle dita| J["Se fai fatica a distinguerli, vanno cambiati"]
+    K["E poi si decide con lei"] -->|quale feltro per la matematica lo sceglie Sara, il docente la affianca, tu aiuti a procurare i materiali| L["I segni sono per Sara, non per i tuoi occhi: se a te sembrano strani, non importa, purché lei li riconosca"]
+    M["Materiali resistenti"] -->|un’etichetta che si stacca è peggio di nessuna etichetta| N["Quando la mano cerca il bottone e non c’è, Sara perde la fiducia nel proprio sistema, e torna a chiedere"]
+
+Blocco 16 — Le quattro regole delle etichette
+graph TD
+    A["Poche"] -->|si etichetta ciò che serve ogni giorno, non ogni oggetto dell’aula| B["Troppe etichette sono come troppi cartelli: non si distingue più niente"]
+    C["Sempre lo stesso segno per la stessa cosa"] -->|feltro per la matematica sul quaderno, sul raccoglitore, sul ripiano dell’armadio| D["Se in un posto il feltro vuol dire matematica e in un altro scienze, Sara non si fida di nessuno"]
+    E["Sempre nello stesso punto dell’oggetto"] -->|sempre in un angolo, per esempio, e sempre lo stesso| F["La mano impara dove cercare, e ci arriva senza esitare"]
+    G["Si controllano, perché si staccano"] -->|a scadenze fisse, e subito quando una si stacca| H["Quiz: feltro di storia e feltro di scienze uguali: la regola violata è la seconda; si cambia un segno, e lo sceglie Sara"]
+    I["La domanda che nessuno ti farà, ma che devi farti tu"] -->|chi ha scelto questo segno?| J["Se l’hai scelto tu, ricomincia: quando l’etichetta la sceglie l’alunna, la ricorda; quando la sceglie un adulto, la subisce"]
+
+Blocco 17 — L’esempio svolto: etichettare l’armadio
+graph TD
+    A["Il docente di sostegno, tu e Sara: tre ripiani e cinque raccoglitori"] -->|primo passo: chi sceglie il segno per ogni materia?| B["Sara: è lei che lo ritroverà ogni giorno, anche quando voi non ci siete"]
+    B -->|un feltro per la matematica, un nastro per l’italiano| C["Tu annoti le scelte in una tabella: se un feltro si stacca, tutti sanno che cosa ci andava"]
+    D["Secondo passo: chi scrive il Braille? Sara, con il docente di sostegno"] -->|lo sta imparando: è un’occasione vera per esercitarsi| E["Tu non scrivi nessuna etichetta in Braille a occhio"]
+    F["Terzo passo: chi attacca? Sara"] -->|tu la guidi a parole: «un po’ più in alto, un po’ più a sinistra, ecco, è dritta»| G["Non le prendi la mano e non attacchi il pezzo che lei trova difficile"]
+    H["In tre passi gli adulti hanno fatto poco"] -->|preparato i materiali, guidato a parole, controllato| I["Il lavoro vero lo ha fatto Sara, e il risultato non è solo un armadio etichettato: è un armadio che è suo"]
+
+Blocco 18 — La prova: da sola all’armadio
+graph TD
+    A["La maestra: «il raccoglitore di matematica»"] -->|prima avrebbe alzato la mano e chiesto a Davide| B["Si alza, la strada è libera, cerca il ripiano, sente il feltro, prende il raccoglitore, controlla il segno, torna al suo posto"]
+    C["Nessuno ha detto una parola; tu hai le mani in grembo, e per te è stato un minuto lunghissimo"] -->|che cosa scrivi sul diario: un fatto| D["«Oggi Sara ha preso da sola il raccoglitore di matematica dall’armadio, andata e ritorno, senza richieste»"]
+    E["Non «brava», non «finalmente»"] -->|hai scritto che cosa fa da sola da oggi| F["Perché da quel giorno quella cosa non va più fatta al posto suo"]
+    G["Conseguenza per te"] -->|hai una cosa in meno da fare: è il segno che il lavoro funziona| H["Un passo indietro appena puoi: ogni aiuto si dà per poterlo togliere"]
+    H -->|se un aiuto non ha una data in cui toglierlo| I["Forse non è un aiuto: è un’abitudine"]
+
+Blocco 19 — La regola dell’avviso: che cosa
+graph TD
+    A["Lo spazio che cambia"] -->|banchi spostati, un mobile nuovo, uno scatolone dove di solito non c’è niente, il cestino spostato per le pulizie| B["Lavori in corso: un operaio, una scala, un cavo"]
+    C["Le persone e l’orario"] -->|un’ora in un’altra aula, una supplente che non conosce la classe| D["Anche una persona in più in aula conta: cambia i suoni e le voci"]
+    E["I pericoli che non si sentono"] -->|un’anta di finestra aperta verso l’interno all’altezza della testa| F["Il pavimento bagnato con un cartello che per Sara non esiste"]
+    F -->|un addobbo appeso all’altezza del viso, che Sara scopre con la fronte| G["Per chi vede saltano all’occhio; per Sara no"]
+    H["Quale novità è la più facile da dimenticare"] -->|spesso quelle piccole: un’anta, un addobbo, il pavimento bagnato| I["Succedono in due minuti, e nessuno pensa che per Sara siano novità"]
+    J["La domanda da portare in aula"] -->|che cosa è diverso da ieri?| K["La risposta la dice qualcuno a Sara prima che lei la incontri"]
+
+Blocco 20 — La regola dell’avviso: come
+graph TD
+    A["Prima che l’alunna lo incontri"] -->|un avviso dato dopo è già una scoperta, e Sara la fa con le ginocchia| B["Se la novità è improvvisa, la dici sulla porta, prima che entri"]
+    C["Con parole precise: che cosa è cambiato, dove, e come cambia il suo percorso"] -->|non «attenta, c’è un cambiamento»| D["«Hanno messo un carrello di libri accanto all’armadio, dalla parte della finestra; per arrivare all’armadio passi dalla parte della porta»"]
+    E["Facendole esplorare la novità, una volta, con calma, senza la classe intorno"] -->|Sara tocca, chiede, prova a modo suo| F["«Ho capito» è il segnale che si può andare avanti"]
+    F -->|se la classe si accalca, la fai entrare qualche minuto dopo, e lo concordi con la maestra| G["Chi lo dà: tutti"]
+    G -->|docenti, collaboratori, compagni: chi sposta una cosa lo dice| H["Se tu sei in classe ricordi agli altri di dirlo, senza fare il vigile"]
+    I["Una cosa che non troverai scritta in nessun documento"] -->|Sara vuole fare da sola| J["L’avviso non la protegge: le dà il tempo di fare da sola, anche quando l’aula cambia"]
+
+Blocco 21 — Il lunedì rifatto bene
+graph TD
+    A["Venerdì la maestra decide i banchi a isole e lo dice subito, davanti a tutti, e in particolare a Sara, a te e al docente di sostegno"] -->|chi decide il cambiamento lo dice a chi ne sarà toccato| B["Venerdì stesso, negli ultimi cinque minuti, quando i compagni mettono a posto lo zaino, Sara esplora la nuova disposizione"]
+    C["Se il venerdì non si può, si fa lunedì prima che entri la classe"] -->|parte dalla porta, segue la parete, trova la sua isola, tocca i banchi vicini, va alla cattedra, torna al suo posto| D["Tu sei con lei e fai una cosa sola: dici a parole ciò che lei tocca"]
+    D -->|«questo è il banco di un compagno, qui c’è l’isola di una compagna, qui c’è il bordo del tuo»| E["Non la tiri e non le dici dove andare"]
+    F["Lunedì mattina Sara entra da sola"] -->|segue la parete e trova la sua isola: nessuna sedia fuori posto| G["Il costo è stato di cinque minuti"]
+    H["Chi doveva dirglielo: chi aveva deciso il cambiamento"] -->|e quando: prima, quando c’era ancora tempo per farle esplorare la classe| I["Fine"]
+
+Blocco 22 — Il nastro a terra e la signora Rosa
+graph TD
+    A["Un pezzetto di nastro segna dove stanno i piedi del banco di Sara"] -->|a fine giornata la collaboratrice scolastica sposta i banchi per lavare e poi li rimette «più o meno»| B["Tu le mostri il nastro: «segna il punto preciso dove deve stare il banco di Sara»"]
+    C["«Ma io lo rimetto sempre vicino»"] -->|«Lo so, e ti ringrazio: però vicino, per Sara, è un altro posto»| D["Con il nastro lo rimetti identico, senza pensarci"]
+    E["Se un giorno qualcosa deve restare spostato"] -->|si avvisa il docente di sostegno, che lo dice a Sara prima del mattino| F["La signora Rosa: «Il nastro lo rimetto lì, e se qualcosa deve restare spostato lo dico al docente»"]
+    G["Perché funziona"] -->|tu non rimproveri e non dai ordini: mostri, spieghi perché, chiedi un gesto piccolo e preciso| H["E la collaboratrice non è un’aiutante: partecipa all’aula accessibile allo stesso titolo dei docenti"]
+    I["Ogni cosa torna al suo posto; e se non può tornare"] -->|qualcuno lo dice| J["Fine"]
+
+Blocco 23 — Quiz: l’aula dopo l’assemblea
+graph TD
+    A["Tende tutte aperte, sole sulla lavagna; lavagna mobile davanti alla finestra; videoingranditore scollegato sul davanzale; zaini e sedie in mezzo"] -->|Giulia sta per entrare: vuole buona luce senza riflessi e non vuole sembrare diversa| B["Tre domande prima di rispondere: che cosa riguarda la sicurezza di tutti? Che cosa riguarda la luce di Giulia? Chi può fare ciascuna cosa?"]
+    C["Prima: i percorsi"] -->|sedie e zaini in mezzo sono un problema di sicurezza di chiunque| D["Si rimettono, e a farlo sono i compagni che hanno portato fuori quelle sedie"]
+    D -->|tu non le sposti da solo: lo chiedi alla classe, con una frase semplice, e guardi che sia fatto| E["Poi luce e lavagna: non decidi tu"]
+    E -->|chiedi al docente presente: «il sole batte sulla lavagna e la lavagna mobile è davanti alla finestra: possiamo sistemarle prima che Giulia si sieda?»| F["Terzo: lo strumento"]
+    F -->|si ricollega e si controlla insieme a Giulia: che si accenda e che lei lo trovi come lo usa di solito| G["Una prova che fai con lei, non per lei"]
+    H["E dopo: riferisci alla docente di sostegno, perché chi usa l’aula dopo un’assemblea conosca la regola"] -->|non è una lamentela: è un fatto| I["«L’aula è stata lasciata così, ecco che cosa è successo a Giulia, ecco che cosa si propone per la volta dopo»"]
+
+Blocco 24 — La catena di chi decide che cosa in un’aula
+graph TD
+    A["I docenti"] -->|la disposizione dell’aula e i posti li decidono loro, su proposta di chi ha osservato| B["La scuola con l’ente proprietario dell’edificio"]
+    B -->|arredi, tende, prese, lavori: la dirigente scolastica con l’ente proprietario| C["Una richiesta non va da te alla dirigente: passa dai docenti"]
+    D["L’assistente"] -->|la scheda regionale dice che assiste nell’allestimento di locali sicuri| E["Assistere vuol dire quattro verbi: propone, verifica, avvisa, segnala"]
+    E -->|non sposta i mobili e non cambia i posti di sua iniziativa| F["Perché questo confine: la responsabilità di un’aula è di chi la gestisce"]
+    F -->|un mobile spostato da una persona sola è esattamente il lunedì di Sara| G["E se l’assistente cambia l’aula da solo, quando lui non c’è l’aula torna com’era, e l’alunna perde tutto"]
+    H["Per l’organizzazione del tuo servizio ti rivolgi alla coordinatrice della cooperativa"] -->|il tuo mestiere non è spostare| I["È far sì che chi ha il compito di decidere abbia sotto gli occhi quello che hai visto tu"]
+
+Blocco 25 — La presa lontana: due strade
+graph TD
+    A["Prima strada: porti da casa una prolunga e la stendi sotto i banchi"] -->|funziona, e per qualche giorno tutti sono contenti| B["Ma hai messo un cavo a terra in uno dei tre percorsi che dovevano restare sgombri"]
+    B -->|hai deciso tu come si alimenta lo strumento; e se qualcuno ci inciampa, sei stato tu a metterlo lì| C["Seconda strada: scrivi che cosa hai osservato"]
+    C -->|«la presa è lontana, lo strumento non ci arriva, il cavo teso attraversa il passaggio»| D["Lo porti alla docente di sostegno, che lo dice ai docenti; la richiesta arriva alla dirigente e all’ente proprietario"]
+    E["Nel frattempo i docenti decidono con te dove stare e dove mettere lo strumento, senza cavi sul passaggio"] -->|più lenta, ma dura, e non mette in difficoltà nessuno| F["Il tuo compito non è risolvere subito: è far sì che chi può risolvere sappia che cosa serve, e perché"]
+    G["Domanda"] -->|in quale delle due strade Giulia continua a vedere anche fra un mese?| H["Fine"]
+
+Blocco 26 — La lista del mattino: cinque domande
+graph TD
+    A["Il posto è libero e al solito punto? Non un giubbotto sulla sedia, non uno zaino sul banco, il banco è dove ha il nastro"] -->|Seconda: la luce va bene? Tende, riflessi, lampade accese"]
+    B -->|terza: i tre percorsi sono sgombri? Porta-banco, banco-cattedra, banco-armadio| C["Quarta: le cose dell’alunna sono dove le ha lasciate? Non le tocchi, le guardi"]
+    D["Quinta: c’è una novità da dirle? Una supplente, un’ora cambiata, uno scatolone"] -->|che cosa fai quando una risposta è no| E["Posto occupato o spostato: non lo sistemi di tua iniziativa, lo dici al docente"]
+    E -->|luce sbagliata: lo chiedi al docente presente| F["Percorso ingombro per zaini o sedie: lo fai sistemare dai compagni, o lo dici al collaboratore scolastico"]
+    F -->|cose dell’alunna toccate: lo dici a lei e le descrivi ciò che è cambiato| G["Novità: la dici all’alunna prima che la incontri"]
+    H["Ogni novità che dura si scrive sul diario di bordo e si dice al docente di sostegno"] -->|dura vuol dire che non è di oggi soltanto| I["Una novità che non si scrive si dimentica, e il lunedì ricomincia"]
+
+Blocco 27 — Il diario di bordo: fatti, non giudizi
+graph TD
+    A["«L’aula era un disastro, nessuno rispetta le regole»"] -->|giudizio: non dice che cosa fare, e mette sulla difensiva chi la legge| B["«Dopo l’assemblea la lavagna mobile era davanti alla finestra dalla terza ora, e il videoingranditore era scollegato»"]
+    B -->|fatto: dice che cosa, dove e da quando| C["È il modo in cui lo chiede la cooperativa: fatti, non giudizi"]
+    D["A chi lo dici"] -->|per l’aula: alla docente di sostegno| E["Per l’organizzazione del tuo servizio, orari, difficoltà, segnalazioni: alla coordinatrice"]
+    E -->|in riunione di équipe, il primo lunedì del mese: le novità che durano| F["Che cosa Sara fa da sola da oggi, che cosa ha cambiato posto, che cosa si è staccato"]
+    G["Quello che porti in riunione è già scritto: non lo racconti a memoria, lo leggi"] -->|tre righe precise sono meglio di una pagina| H["Non scrivere per proteggerti: scrivi perché un’altra persona, un altro giorno, possa continuare il lavoro dal punto in cui l’hai lasciato"]
+
+Blocco 28 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|con gli occhi, fai i suoi tre percorsi: dalla porta al banco, dal banco alla cattedra e alla lavagna, dal banco all’armadio, al cestino, all’attaccapanni| B["Cammina con lo sguardo, come camminerebbe lei"]
+    C["Secondo gesto"] -->|guarda il suo banco senza toccarlo: il posto, le sue cose, la luce| D["Cerca che cosa è cambiato da ieri; se non è cambiato niente, bene: la lista serve proprio per i giorni in cui qualcosa è cambiato"]
+    E["Terzo gesto"] -->|se qualcosa è cambiato, diglielo sulla porta, prima che lo scopra con le ginocchia| F["Con parole precise: che cosa, dove, come cambia la sua strada; e poi falle esplorare la novità, con calma, senza la classe intorno"]
+    G["A fine ora, una cosa sola che vale per tutti"] -->|sedia accostata| H["Anta chiusa"]
+    H -->|niente lungo la parete che lei segue| I["Tre gesti di un secondo, e a lei risparmiano una mattina intera"]
+    J["Torna al lunedì mattina, i banchi a isole, Sara che entra seguendo la parete"] -->|quella scena non cambia perché qualcuno si ricorda di Sara| K["Cambia perché cinque minuti del venerdì sono stati spesi bene"]
+    L["L’aula accessibile non è tua"] -->|è di tutti, e tu ne sei il custode attento| M["Tu proponi, controlli, avvisi, segnali; gli altri decidono e la rendono vera"]
+    M -->|accanto, non al posto; e ogni volta che puoi, un passo indietro| N["Osservi, annoti, riferisci"]

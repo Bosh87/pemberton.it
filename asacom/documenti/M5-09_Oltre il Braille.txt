@@ -1,0 +1,153 @@
+Blocco 1 — La domanda di partenza
+graph TD
+    A["Sara (Braille, 9 anni) e Giulia (ipovedente, 12 anni) devono leggere testi lunghi"] -->|una via sola non basta| B["Ogni compito ha la sua via"]
+    B -->|prima domanda da farsi| C["Qual è il compito? Che cosa deve imparare? Che cosa è accessibile per lei?"]
+    C -->|nessuna via è un ripiego| D["Testo ingrandito, audiolibro, sintesi vocale, disegno a rilievo, Braille: ciascuna ha il suo scopo"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Distinguere testo ingrandito, audiolibro, sintesi vocale, disegno a rilievo: che cosa dà e non dà ciascuno"]
+    A -->|secondo| C["Indicare, dentro le indicazioni dei docenti, la via adatta a un compito preciso"]
+    A -->|terzo| D["Accorgerti di quando l’ascolto sostituisce la lettura invece di affiancarla, e segnalarlo"]
+    A -->|quarto| E["Osservare come lavora con ciascuna via e annotare tempo, fatica, errori: fatti, non giudizi"]
+    A -->|quinto| F["Riferire quei fatti al docente di sostegno; le decisioni restano a docenti, specialisti e famiglia"]
+
+Blocco 3 — La regola dello stile
+graph TD
+    A["Non esistono alunni «uditivi» o «visivi»"] -->|il canale si sceglie guardando due cose| B["Che cosa è accessibile a quell’alunna"]
+    B -->|seconda| C["Che cosa deve imparare con quel compito"]
+    C -->|esempi sulla stessa alunna| D["Sara: studiare un capitolo → ascolto; imparare l’apostrofo → Braille"]
+    D -->|la via adatta è anche quella che la lascia più padrona del compito| E["Vale per chi vuole fare da sola"]
+
+Blocco 4 — Le tre forme del testo ingrandito
+graph TD
+    A["Libro stampato a caratteri ingranditi"] -->|comodo: si sfoglia, non si scarica| B["Attenzione: va chiesto per tempo"]
+    C["Fotocopia ingrandita"] -->|immediata, vale per qualunque pagina| D["Ma ingrandisce anche i difetti: grigio, macchie; e produce fogli enormi che si notano"]
+    E["Testo digitale ingrandito (tablet)"] -->|si ingrandisce quanto serve, nessun foglio diverso| F["Ma richiede file e batteria carica"]
+    G["«Di quanto va ingrandito?»"] -->|nessun numero qui: lo indica lo specialista, si verifica con lei| H["Tu osservi e porti ciò che vedi"]
+
+Blocco 5 — Audiolibro
+graph TD
+    A["Che cosa dà"] -->|testi lunghi senza affaticare occhi o dita| B["Piacere del racconto; pronuncia di parole difficili"]
+    C["Che cosa non dà"] -->|non mostra come si scrivono le parole, né punteggiatura e a capo| D["Difficile ritrovare un punto preciso; non esiste per ogni testo"]
+    E["Regola"] -->|contenuto e testo lungo: aiuta| F["Parole scritte o punto preciso da ritrovare: da solo non basta"]
+
+Blocco 6 — Da dove arrivano i libri accessibili
+graph TD
+    A["Biblioteca Italiana per i Ciechi «Regina Margherita»"] -->|produce e distribuisce libri in Braille, ingranditi, audiolibri, testi scolastici| B["Quando senti «il libro non c’è», chiediti se qualcuno l’ha chiesto"]
+    C["La richiesta non la fa l’assistente"] -->|la fanno la scuola e la famiglia| D["Tu ricordi per tempo al docente che il libro servirà"]
+    D -->|differenza fra il lunedì e il giorno in cui il libro è ancora in programma| E["È memoria e tempestività, non bravura"]
+
+Blocco 7 — Audiolibro, sintesi vocale, lettore di schermo
+graph TD
+    A["Audiolibro"] -->|voce umana registrata, vale solo per quel libro| B["La voce è di chi ha letto"]
+    C["Sintesi vocale"] -->|voce artificiale che legge qualunque testo digitale| D["La velocità la sceglie chi ascolta: per chi vuole fare da sola non è un dettaglio"]
+    E["Lettore di schermo"] -->|programma che usa la sintesi vocale per dire tutto ciò che è sullo schermo| F["Qui nominato soltanto"]
+    G["«Sara oggi ascolta il testo»"] -->|non lo sai: può essere audiolibro o sintesi vocale| H["Non indovinare: chiedi, perché dalla risposta dipende che cosa prepari"]
+
+Blocco 8 — Il limite della sintesi vocale
+graph TD
+    A["Legge solo testo vero"] -->|non una pagina fotografata (per il computer è un disegno)| B["Non un grafico, non una cartina"]
+    C["Per la voce queste cose non esistono"] -->|passa oltre o resta muta, e Sara non si accorge di aver perso qualcosa| D["Se non sente niente, il problema non è lei né il computer: è il tipo di file"]
+    E["Che cosa fai"] -->|non tamponi leggendo tu| F["Ti accorgi che il file è una fotografia e lo riferisci al docente di sostegno"]
+
+Blocco 9 — Ascoltare è un lavoro
+graph TD
+    A["«Chi non vede sente meglio»"] -->|non è così: l’orecchio non diventa più fine| B["In chi è cieco dalla prima infanzia il cervello si riorganizza e in alcuni compiti uditivi rende di più"]
+    B -->|in alcuni, non in tutti; e l’ascolto si allena e va insegnato| C["Ascoltare stanca: una voce sempre uguale, per molto tempo"]
+    D["Tre gesti pratici"] -->|a tratti brevi, con una domanda alla fine| E["Le pause: ascolto e riposo insieme"]
+    E -->|terzo| F["Un modo concordato con il docente per ascoltare senza perdere la voce di chi spiega (esempio: un solo auricolare)"]
+    F -->|nessun tempo giusto né velocità giusta inventati| G["Si osserva e si decide con il docente"]
+
+Blocco 10 — Tre compiti per Giulia
+graph TD
+    A["Leggere il romanzo a casa"] -->|che cosa deve imparare: la storia| B["Accessibile: l’ascolto (audiolibro o sintesi vocale)"]
+    C["Analizzare una pagina riga per riga"] -->|deve imparare come è costruita la frase, dove cade la virgola, l’a capo| D["L’ascolto non mostra virgole e a capo: serve il testo ingrandito"]
+    E["Cercare una frase da citare"] -->|deve ritrovare un punto preciso| F["Serve il testo digitale, in cui si cerca una parola e la si trova"]
+    F -->|tre vie diverse per la stessa alunna nella stessa settimana| G["Nessuna è la migliore: ognuna è la più adatta a quel compito"]
+
+Blocco 11 — Chi decide: il dialogo in sala docenti
+graph TD
+    A["Davide porta fatti: dopo due pagine rallenta, avvicina il foglio, preferisce il tablet"] -->|la richiesta di Giulia riportata con le sue parole| B["La docente di sostegno decide con il docente di classe, dopo aver sentito Giulia"]
+    C["Scena rifatta male: «Il tablet va bene, usiamo quello»; «Ci penso io, le faccio ascoltare tutto»"] -->|ha deciso al posto di chi ne ha il compito| D["E Giulia avrebbe pagato il conto per mesi"]
+    E["Regola"] -->|l’assistente porta i fatti| F["Il docente sceglie; l’alunna viene ascoltata"]
+
+Blocco 12 — Tre vie nella stessa ora: Sara a scienze
+graph TD
+    A["Capitolo intero: radice, fusto, foglia"] -->|contenuto, testo lungo| B["Ascolto con la sintesi vocale, che comanda lei"]
+    C["Cinque parole nuove: radice, foglia, clorofilla"] -->|come sono scritte, lettera per lettera| D["Braille: le legge e le scrive"]
+    E["Il disegno della pianta"] -->|la sintesi vocale non lo legge| F["Disegno a rilievo preparato prima, più le parole di chi sta accanto: «questa è la radice, qui il fusto»"]
+    G["Tre vie, nessuna al posto dell’altra"] -->|Davide non ha letto, non ha scritto, non ha disegnato| H["Ha reso accessibile ogni passaggio, poi un passo indietro"]
+    I["Chi decide che cosa va in ascolto, Braille, rilievo"] -->|maestra, docente di sostegno, specialista, con Sara ascoltata| J["Il tuo ruolo: prepara, dice le parole accanto al disegno, osserva, riferisce"]
+
+Blocco 13 — Scrivere: le vie
+graph TD
+    A["Chi vede poco"] -->|a mano con tratto scuro, quaderni con righe marcate e distanziate; oppure tastiera con testo ingrandito| B["Nessuna misura da imparare a memoria: si provano e si guarda come scrive e rilegge"]
+    C["Chi non vede"] -->|Braille con tavoletta e punteruolo o macchina; oppure tastiera con voce che ripete| D["Si impara in presenza, con un formatore"]
+    E["Dettatura a voce"] -->|comoda, ma non insegna a scrivere le parole e sbaglia nomi e parole difficili| F["Va sempre riletta"]
+    G["Regola"] -->|nessuna via è la migliore; le vie si combinano| H["La scelta spetta a chi guida il piano; a te conoscere le vie e accorgerti quando una non funziona"]
+
+Blocco 14 — Il caso degli appunti di Giulia
+graph TD
+    A["A mano: il giorno dopo non rilegge la propria scrittura"] -->|lettere grandi, storte, che si toccano| B["Con la tastiera: li vede ingranditi e li rilegge senza fatica"]
+    C["Quale via è la migliore? Nessuna in assoluto"] -->|per questo compito una funziona, l’altra no| D["Davide non butta il quaderno, non dice «devi usare il tablet», non sceglie lui: porta le due pagine alla docente"]
+    E["La stessa Giulia nella stessa giornata"] -->|un promemoria brevissimo: la mano va benissimo| F["Appunti da ripassare: la tastiera"]
+    F -->|la regola è compito per compito, non alunna per alunna| G["Tu osservi quale funziona, annoti, riferisci"]
+
+Blocco 15 — Il disegno a rilievo
+graph TD
+    A["A che cosa serve"] -->|a tutto ciò in cui forma e posizione sono il contenuto: geometria, cartine, schemi, grafici| B["Dove le parole da sole non bastano e la sintesi vocale non arriva"]
+    C["Tre limiti"] -->|deve essere semplice: troppi particolari diventano confusione| D["Si esplora piano e con due mani: le dita vanno un pezzetto alla volta"]
+    D -->|senza le parole che lo accompagnano resta muto| E["Un disegno a rilievo consegnato in silenzio è come un libro in una lingua sconosciuta"]
+    F["Sara può anche disegnare"] -->|piani su cui la penna lascia una traccia in rilievo| G["Controlla con le dita ciò che ha tracciato"]
+    H["Da dove arriva: materiale tiflodidattico"] -->|lo producono enti specializzati; la richiesta la fanno scuola e famiglia con i docenti; lo specialista aiuta a scegliere| I["Tu non prepari di tua iniziativa: se ti sembra che serva, lo riferisci"]
+
+Blocco 16 — «Te lo leggo io»: fatto male e fatto bene
+graph TD
+    A["Chiara propone: «Leggo io il capitolo ad alta voce, si fa prima»"] -->|risolve il problema di oggi e lascia tutto com’era| B["La velocità l’hai scelta tu; per rileggere un punto deve chiamare te; domani serve di nuovo un adulto"]
+    C["Rifatta bene"] -->|Sara ascolta con la sintesi vocale e comanda lei la voce| D["Poi legge in Braille la parte stabilita dal docente: l’esercizio sulle dita è ciò che serve"]
+    E["E Davide"] -->|resta per ciò che la voce non dice: la figura, il disegno, una scena accennata| F["Accanto, non al posto; e un passo indietro appena puoi"]
+    G["Nel tempo"] -->|toglie a Sara la dipendenza da un adulto e le lascia in mano il leggere| H["Un aiuto così non si vede da fuori, e proprio per questo vale"]
+
+Blocco 17 — Quando l’ascolto prende il posto della lettura
+graph TD
+    A["Sara è lenta in Braille; qualcuno dice «tanto ascolta»"] -->|per settimane tutti la lasciano soltanto ascoltare| B["L’ascolto ha sostituito la lettura: non esercita le dita, non incontra le parole scritte"]
+    C["Tre segnali osservabili"] -->|primo| D["La parte prevista in Braille si fa sempre meno, e nessuno ha deciso di ridurla"]
+    C -->|secondo| E["I testi scritti non arrivano più, o in ritardo: tanto li ascolta"]
+    C -->|terzo| F["Sbaglia parole conosciute solo per averle sentite, come quelle con l’apostrofo"]
+    G["Che cosa fai"] -->|non rimproveri e non cambi da solo| H["Annoti con date e fatti che cosa è stato fatto in Braille e che cosa in ascolto, e lo segnali al docente di sostegno"]
+    I["Principio"] -->|l’ascolto si affianca alla lettura, non la sostituisce| J["Quanto e quando lo decidono i docenti con lo specialista; e la Convenzione ONU, art. 24, chiede di agevolare il Braille"]
+
+Blocco 18 — Quattro compiti, quattro vie
+graph TD
+    A["Sara: sei pagine di storia"] -->|contenuto, testo lungo| B["Ascolto con sintesi vocale (se il testo è digitale, non una fotografia)"]
+    C["Sara: dieci parole con l’apostrofo"] -->|come si scrivono, dove sta il segno| D["Braille: l’apostrofo all’orecchio non c’è"]
+    E["Giulia: leggere un grafico a colonne"] -->|confrontare le altezze: forma e posizione| F["Versione ingrandita e ben contrastata, da guardare da vicino; e attenzione al modo: non un foglio enorme davanti a tutti"]
+    G["Sara: un triangolo con due lati uguali"] -->|che cosa vuol dire due lati uguali, e dove stanno| H["Disegno a rilievo o modello da toccare, più le parole di chi sta accanto: tutti e due insieme"]
+    I["Il metodo per un quinto compito"] -->|sempre due domande| J["Che cosa deve imparare? Che cosa è accessibile per lei?"]
+
+Blocco 19 — Chi sceglie
+graph TD
+    A["Specialisti e famiglia"] -->|indicano la via principale di lettura e scrittura| B["Docenti con il gruppo di lavoro: scrivono la scelta nel PEI"]
+    C["Lo specialista del centro di consulenza"] -->|aiuta alunni, famiglie e insegnanti a scegliere sussidi e strategie| D["L’alunna dice la sua, e va ascoltata"]
+    E["Tu"] -->|stai accanto e sai cose che gli altri non vedono| F["Ma non sei nell’elenco di chi sceglie"]
+    G["Il papà al cancello: «Non sarebbe meglio lasciar perdere il Braille e far fare tutto al computer?»"] -->|non rispondi né sì né no| H["«È una domanda importante: la persona giusta è il docente di sostegno con il gruppo di lavoro»; e riferisci ciò che hai osservato"]
+
+Blocco 20 — Che cosa porta l’assistente: i fatti
+graph TD
+    A["Cinque cose da guardare, in tre gruppi"] -->|tempo| B["Quanto impiega con ciascuna via, nello stesso tipo di compito"]
+    A -->|fatica| C["Dopo quanto si stanca, e da che cosa lo vedi: si avvicina al foglio, si massaggia le dita"]
+    A -->|errori e comprensione| D["Quali errori fa con quella via, che cosa ha capito"]
+    D -->|e si chiede a lei| E["Che cosa preferisce: riportata con le sue parole"]
+    F["Dove si scrive"] -->|diario di bordo: data, attività, che cosa ha funzionato, che cosa riferire e a chi| G["Non è un esame e non è una pagella"]
+    H["Nota sbagliata: «Giulia non ce la fa con la carta»"] -->|opinione: non dice quando, quanto, rispetto a che cosa| I["Può fare danno"]
+    J["Nota giusta: «Martedì, terza ora, su carta ingrandita legge due pagine e si ferma; sul tablet ne legge quattro»"] -->|data, via, fatto preciso, confronto, nessun giudizio| K["Questa serve a chi decide"]
+
+Blocco 21 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|chiediti qual è il compito| B["Molte pagine da studiare? Come si scrive una parola? Capire una figura?"]
+    C["Secondo gesto"] -->|guarda quale via prevede il piano per quel compito| D["Se non lo sai, chiedilo al docente di sostegno"]
+    E["Terzo gesto"] -->|non scegliere la via più comoda per te| F["Se la più comoda è anche quella giusta, bene, ma non è questo il motivo per sceglierla"]
+    G["Quarto gesto"] -->|mentre lavora, osserva e scrivi una riga sul diario| H["Tempo, fatica, errori: fatti, non giudizi"]
+    I["Le due frasi che reggono tutto"] -->|accanto, non al posto| J["Un passo indietro appena puoi"]
+    K["L’onestà finale"] -->|Braille con le dita, sussidi, strumenti si provano in laboratorio e tirocinio, con un formatore| L["Qui hai imparato a ragionare"]

@@ -1,0 +1,227 @@
+Blocco 1 — Prima la persona, poi la condizione: il nome medico pesa
+graph TD
+    A["Conoscere qualcuno per sentito dire"] -->|prima di incontrarlo| B["Un nuovo collega, il nipote di un’amica, una vicina: l’immagine può non somigliare alla persona"]
+    C["Con una condizione di salute"] -->|succede ancora di più| D["Un nome medico pesa: sembra spiegare come sarà, che cosa saprà fare, che cosa no"]
+    D -->|rischio| E["Trattare il bambino come dice il nome; passaparola in corridoio: «è quello con» e una parola che chiude il discorso"]
+    F["Regola del corso, già in M1"] -->|prima la persona, poi la condizione| G["Lì era una regola sul modo di parlare; qui diventa un modo di lavorare"]
+    H["Il nome della condizione serve"] -->|dice dove guardare, di che cosa avere cura, quali domande fare| I["Ma non dice chi hai davanti: quello lo scopri stando accanto, giorno dopo giorno"]
+    J["Compito"] -->|studiare il nome con precisione| K["E poi metterlo da parte quando entri in classe"]
+
+Blocco 2 — Leggere il nome: paralisi cerebrale infantile, parola per parola
+graph TD
+    A["Errore di Chiara: tre parole, tre idee"] -->|paralisi| B["Un bambino che non si muove"]
+    A -->|cerebrale| C["Un bambino che non capisce, perché il problema sta nel cervello"]
+    A -->|infantile| D["Un bambino piccolo, da trattare come uno più piccolo della sua età"]
+    E["Confronto con Luca"] -->|realtà| F["Luca non è fermo: gira il capo, guarda, muove le mani; capisce e fa domande sensate; ha sette anni, è in seconda e scherza come a sette anni"]
+    F -->|resta in piedi| G["Solo una parte: Luca non cammina da solo; il resto lo aveva aggiunto Chiara"]
+    H["Paralisi"] -->|non vuol dire immobile| I["Vuol dire che il movimento è difficile da comandare: il braccio c’è, il muscolo c’è, la voglia c’è; è il comando che parte disturbato"]
+    J["Cerebrale"] -->|dice dove sta la lesione| K["Nel cervello; e si ferma lì. Non dice quanto la persona capisce, ricorda o ragiona"]
+    L["Infantile"] -->|non vuol dire cosa da bambini| M["Dice quando è avvenuta la lesione: in un cervello che si stava ancora formando; non sparisce da grandi"]
+    N["Rimetti insieme le tre parole"] -->|definizione minima| O["Un movimento difficile da comandare, per una lesione nel cervello, avvenuta mentre il cervello si formava"]
+    O -->|conseguenza| P["Sai con certezza una cosa sola: dovrai avere cura del movimento; tutto il resto lo impari da lui"]
+    Q["Nei documenti"] -->|spesso trovi le iniziali| R["PCI: paralisi cerebrale infantile; non restare a chiederti che cosa siano"]
+
+Blocco 3 — Prima la persona, poi la condizione: come si parla
+graph TD
+    A["In corridoio una supplente chiede chi segue"] -->|prima risposta possibile| B["«Seguo un bambino con paralisi cerebrale, quello in carrozzina»"]
+    A -->|seconda risposta possibile| C["«Seguo Luca, della seconda. Ha sette anni, gli piace scegliere, parla lentamente e capisce tutto. Ha una paralisi cerebrale infantile»"]
+    B -->|che cosa passa| D["Una carrozzina e una diagnosi"]
+    C -->|che cosa passa| E["Un bambino; e due informazioni utili: dargli tempo e non semplificare"]
+    F["Verbo da usare"] -->|si dice| G["«Ha una paralisi cerebrale infantile»"]
+    H["Espressioni superate"] -->|non usare| I["«Affetto da», «soffre di», «costretto in carrozzina»: raccontano una vittima, non una persona"]
+    J["La carrozzina, per Luca"] -->|non è una condanna| K["È ciò che gli permette di stare in classe con gli altri"]
+    L["Il fascicolo"] -->|dà un nome e va letto bene| M["Ma Luca lo conosci guardandolo fare: che cosa sceglie, come chiede, quando ride, quando si stanca"]
+
+Blocco 4 — Definizione ISS: primi tre pezzi
+graph TD
+    A["Definizione dell’Istituto superiore di sanità"] -->|primo pezzo| B["Un gruppo di disturbi: non è una malattia sola, con un solo aspetto"]
+    B -->|conseguenza pratica| C["Se hai già seguito un altro bambino con la stessa condizione, di Luca non sai ancora niente: si ricomincia a guardare"]
+    D["Secondo pezzo"] -->|lesione permanente| E["Non guarisce"]
+    E -->|frase da non dire mai| F["«Vedrai che passerà»: è una gentilezza che fa male, perché promette una cosa che nessuno può mantenere"]
+    G["Terzo pezzo"] -->|lesione non progressiva| H["La lesione non peggiora: è quella, e resta quella"]
+    H -->|corregge due paure opposte| I["Chi pensa «allora guarirà» sbaglia; chi pensa «allora andrà sempre peggio» sbaglia anche lui"]
+    J["Se in corridoio chiedono se Luca guarirà o peggiorerà"] -->|risposta| K["Entrambe le domande partono da un’idea sbagliata; e la risposta non tocca all’assistente: tocca ai medici"]
+
+Blocco 5 — Definizione ISS: restanti tre pezzi
+graph TD
+    A["Quarto pezzo"] -->|del cervello in via di sviluppo| B["La lesione è avvenuta in un cervello che si stava ancora formando: prima della nascita, durante la nascita, oppure dopo"]
+    B -->|cause precise| C["Stanno nei documenti dei medici e sono un fatto della famiglia"]
+    C -->|in corridoio| D["Se chiedono «ma com’è successo?», la risposta è che non lo sai e che non è cosa da corridoio"]
+    E["Quinto pezzo"] -->|riguarda prima di tutto postura e movimento| F["Postura: come il corpo sta, seduto, in piedi, sdraiato. Movimento: come il corpo fa, prendere, spingere, girarsi, parlare"]
+    F -->|anche parlare è un movimento| G["Di labbra, lingua e respiro"]
+    G -->|«prima di tutto»| H["Questo è il centro; non dice che ci sia sempre altro, e non dice che non ci sia mai"]
+    I["Sesto pezzo"] -->|le conseguenze cambiano con la crescita| J["La lesione sta ferma, ma il corpo cresce: ossa, peso, richieste della scuola"]
+    J -->|conseguenza| K["Lo stesso comando disturbato lavora su un corpo diverso; ciò che vedi a sette anni non è ciò che si vedrà più avanti"]
+    K -->|per l’assistente| L["Le indicazioni di oggi valgono oggi; fra un anno qualcuno le avrà riviste, e tu chiederai quelle nuove"]
+
+Blocco 6 — Tre domande per leggere una condizione motoria
+graph TD
+    A["Prima domanda: dove nasce la difficoltà?"] -->|il movimento come una strada| B["Cervello, midollo spinale, nervi, muscolo"]
+    B -->|nella paralisi cerebrale infantile| C["Nasce alla partenza, nel cervello: i nervi funzionano, muscoli e ossa ci sono, ma ricevono un comando disturbato"]
+    C -->|paragone| D["Una radio con le casse buone e il segnale sporco: le casse fanno il loro lavoro, ma quello che esce è distorto"]
+    E["Seconda domanda: cambia nel tempo?"] -->|per la PCI| F["La lesione no, le conseguenze sì"]
+    F -->|in altre condizioni| G["La risposta è diversa, ed è proprio questo che le distingue"]
+    H["Terza domanda: che cosa coinvolge, oltre al movimento?"] -->|possono associarsi| I["Problemi sensoriali, soprattutto della vista; intellettivi; di comunicazione; di deglutizione"]
+    I -->|parola importante| J["«Possono», non «ci sono»: in alcune persone c’è, in altre più di uno, in altre nessuno"]
+    J -->|regola| K["Non attribuire ciò che la scheda non riporta; e se osservi qualcosa di nuovo, non concludere: annota e riferisci al docente di sostegno"]
+    L["Perché servono queste tre domande"] -->|non fai diagnosi| M["Ti fanno leggere bene i documenti e ascoltare bene i colleghi: dove nasce, come va nel tempo, che cosa tocca oltre al movimento"]
+
+Blocco 7 — Variabilità dentro la PCI: tre modi e tre estensioni
+graph TD
+    A["Da persona a persona possono cambiare tre cose"] -->|prima| B["Il tono è troppo alto: muscoli rigidi, il gesto fa resistenza; nei documenti «ipertono» e «spasticità»"]
+    B -->|attenzione| C["Descrivono il muscolo, non si usano come aggettivo per la persona"]
+    A -->|seconda| D["Ci sono movimenti involontari: braccio, capo o viso si muovono senza volerlo, spesso mentre si cerca un gesto preciso"]
+    A -->|terza| E["Equilibrio e coordinazione sono incerti: il gesto parte, ma non è preciso"]
+    F["Le tre descrizioni servono"] -->|non per dare un nome| G["Servono per osservare meglio: «Oggi Luca era strano» diventa «Oggi, dopo la mensa, Luca era più rigido del solito e ha faticato a tenere la matita»"]
+    H["Seconda cosa che cambia"] -->|quanta parte del corpo è coinvolta| I["Un lato solo; soprattutto le gambe; oppure tutto il corpo, incluso il capo e i muscoli per parlare"]
+    I -->|combinazioni| J["Tante: dietro lo stesso nome puoi trovare un ragazzo che cammina, una bambina che usa bene una mano sola, e Luca che non cammina da solo"]
+    K["Davide e il secondo alunno con lo stesso nome"] -->|regola imparata| L["Il nome della condizione ti dice in quale capitolo sei, non in quale pagina"]
+    M["Quando ti affidano un alunno con PCI"] -->|prime domande| N["Al docente di sostegno: che cosa fa da solo? Alla fisioterapista: come deve stare seduto? A lui: come vuoi essere aiutato?"]
+
+Blocco 8 — Parlare a Luca: tre errori e la correzione
+graph TD
+    A["Errore 1"] -->|voce alta e sillabe staccate| B["Luca ci sente benissimo: alzare la voce non aiuta e offende un po’"]
+    C["Errore 2"] -->|parole da bambino piccolo| D["«Quadernino», «bravissimo» per aver preso un quaderno: Luca ha sette anni e capisce tutto"]
+    E["Errore 3, il più pesante"] -->|rispondere al posto suo| F["La signora Rosa chiede «che cosa vuole il bambino?» e Chiara risponde «no, ha bevuto prima»: Luca stava cominciando a dire qualcosa e si ferma"]
+    F -->|che cosa impara Luca| G["Che le sue parole arrivano tardi e che tanto qualcuno parla per lui: smette di provarci"]
+    H["Correzione"] -->|mettersi di fianco, alla sua altezza| I["Voce di tutti i giorni: «Luca, fra poco c’è scienze. Ti serve il quaderno verde o quello blu?»"]
+    I -->|poi| J["Aspettare: Luca ci pensa e dice lentamente che vuole il verde"]
+    K["In corridoio, alla stessa domanda"] -->|risposta di Chiara| L["«Chiedilo a lui»; poi si resta lì e si aspetta insieme"]
+    L -->|risultato| M["La signora Rosa si abbassa, chiede a Luca e aspetta; la risposta arriva lenta e precisa"]
+    N["Frase da tenere stretta"] -->|regola| O["Muoversi e parlare con fatica non dice nulla su quanto una persona capisce"]
+    O -->|domanda prima di parlare| P["Lo direi così a un altro bambino di sette anni?"]
+
+Blocco 9 — Primo bisogno: la postura
+graph TD
+    A["Prova: scivolare in avanti sulla sedia, bacino sul bordo, schiena curva"] -->|che cosa succede| B["Guardare lontano, respirare profondo, parlare forte, scrivere: tutto diventa più difficile"]
+    B -->|idea in una riga| C["Stare seduti bene è la base per guardare, respirare, parlare e usare le mani"]
+    C -->|con Luca| D["Seduto bene vede la lavagna, ha fiato per una frase intera e arriva alla matita; seduto male perde tutte e quattro le cose e sembra svogliato"]
+    E["Tre cose di Luca"] -->|carrozzina manuale| F["Spinta da un adulto"]
+    E -->|tavolino| G["Dà un piano dove appoggiare braccia e materiali"]
+    E -->|sistema di postura| H["Sostegni che aiutano a tenere il corpo allineato"]
+    H -->|principio| I["Non servono a tenerlo fermo: servono a lasciarlo libero di fare"]
+    J["La postura non si guarda una volta sola"] -->|momenti fissi| K["All’arrivo a scuola e dopo ogni spostamento: bagno, mensa, cortile; e ogni volta che sembra cambiato qualcosa"]
+    L["Quattro punti, sempre nello stesso ordine"] -->|primo| M["Il bacino è in fondo al sedile?"]
+    L -->|secondo| N["Tronco e capo sono dritti e in mezzo, oppure pende da una parte o cade in avanti?"]
+    L -->|terzo| O["I piedi sono appoggiati tutti e due sulle pedane?"]
+    L -->|quarto| P["Il tavolino è montato al suo posto e i materiali sono dove Luca arriva?"]
+    Q["Si fa con gli occhi e parlando con lui"] -->|domanda| R["«Luca, sei comodo? Senti i piedi appoggiati?»; lui lo sa meglio di chiunque"]
+    S["Se qualcosa non va"] -->|confine netto| T["Si dice e si seguono le indicazioni ricevute; non si mette mano a cinture e sostegni di iniziativa"]
+    T -->|compito dell’assistente| U["Vedere presto e dire subito; il gesto si prova in presenza con formatore e indicazioni della fisioterapista"]
+
+Blocco 10 — Secondo bisogno: i tempi
+graph TD
+    A["Nella PCI il comando parte disturbato"] -->|conseguenza| B["Arriva lento"]
+    C["Che cosa c’è dentro una risposta"] -->|quattro passaggi| D["Sente, capisce, trova la parola, la dice"]
+    D -->|per Luca| E["I primi tre vanno alla velocità dei compagni; è il quarto che è lento"]
+    E -->|esempio| F["La parola «gialle» ce l’ha pronta quando ce l’hanno gli altri, ma per farla uscire deve organizzare respiro, labbra, lingua"]
+    G["In classe"] -->|fra una domanda e la prima mano alzata passa pochissimo| H["Se Luca non ha ancora cominciato a parlare, la domanda è già di un altro"]
+    H -->|dopo un mese| I["Conclude che rispondere non fa per lui e smette di preparare la risposta; da fuori sembrerà disattento, ed era solo lento a dirla"]
+    J["Che cosa funziona, nella sua scheda"] -->|due cose| K["Dargli tempo per rispondere e farlo scegliere"]
+    K -->|dargli tempo| L["Dopo la domanda, stare zitti: non riempire il silenzio, non ripetere, non suggerire"]
+    L -->|quel silenzio| M["Non è un vuoto: è Luca che sta lavorando; conta dentro di te, senza muovere le labbra, con lo sguardo tranquillo su di lui"]
+    N["Esempio: scelta del libro"] -->|primo passo| O["Appoggiare i due libri sul tavolino, davanti a lui, ben distanti"]
+    N -->|secondo passo| P["Fare la domanda una volta sola: «Luca, quale leggiamo questa settimana?»"]
+    N -->|terzo passo| Q["Silenzio: non suggerire, non indicare al posto suo, non ripetere"]
+    N -->|quarto passo| R["La scelta è vera: si legge quel libro; se l’adulto dice «no, prendiamo l’altro», la domanda era finta"]
+    S["Confine"] -->|tempi e modi delle verifiche| T["Li decidono i docenti; tu riferisci quanto tempo gli è servito"]
+
+Blocco 11 — Terzo bisogno: la comunicazione
+graph TD
+    A["Luca parla lentamente ma capisce tutto"] -->|quando è stanco| B["Si capisce meno: le parole escono meno chiare e chi ascolta deve metterci del suo"]
+    C["Prima regola"] -->|guardalo mentre parla| D["Il viso, la direzione dello sguardo, un gesto della mano dicono metà di quello che le parole faticano a dire; e se lo guardi, lui sa che lo stai aspettando"]
+    E["Seconda regola"] -->|non finirgli le frasi| F["Potresti sbagliare, e gli togli l’ultima parola, che era sua"]
+    G["Terza regola, la più difficile"] -->|non fingere di aver capito| H["Annuire a vuoto sembra gentilezza, ma gli dice che tanto è uguale; chiedere «me lo ridici?» gli dice che le sue parole valgono lo sforzo"]
+    I["Scena del «sì, sì»"] -->|Luca dice qualcosa a voce bassa| J["Chiara coglie una parola sola, sorride, annuisce e dice «sì, sì, Luca, dopo»"]
+    J -->|un’ora dopo| K["Un piede di Luca è storto contro la pedana: stava dicendo proprio quello, ed è rimasto così per un’ora"]
+    L["La scena rifatta"] -->|Chiara posa i pennarelli, si gira e lo guarda| M["«Luca, ho capito la parola piede. Ti fa male?»; poi aspetta"]
+    M -->|Luca fa sì con il capo e prova ad aggiungere altro| N["Chiara passa alle domande chiuse, una alla volta: «Il destro?» No. «Il sinistro?» Sì. «Ti fa male anche adesso?» Sì"]
+    N -->|poi| O["Avvisa subito la maestra, si fa come ha mostrato Federica, annota ora, piede sinistro, dolore contro la pedana, e lo riferisce il giovedì"]
+    P["Tre punti fermi"] -->|regola| Q["Mai fingere di aver capito; mai rispondere al posto suo; quando le parole non bastano, domande chiuse, una alla volta"]
+    R["Strumenti di comunicazione"] -->|comunicazione aumentativa alternativa| S["Si incontrano nel modulo M7; se servono e quali, lo indicano gli specialisti"]
+
+Blocco 12 — Quarto bisogno: la fatica
+graph TD
+    A["Ogni gesto, per Luca, costa di più"] -->|perché| B["Deve comandarlo con uno sforzo che gli altri non fanno"]
+    B -->|moltiplica per tutti i gesti di una mattina| C["Le sue energie finiscono prima di quelle dei compagni: non è pigro, ha speso di più"]
+    D["La scheda lo dice"] -->|da sapere a memoria| E["Attenzione alla fatica del pomeriggio"]
+    F["La fatica non si annuncia"] -->|Luca spesso non se ne accorge| G["Lo dice il suo corpo, con cinque segnali"]
+    G -->|primo| H["Scivola sul sedile: il bacino viene avanti e la postura cede"]
+    G -->|secondo| I["Il capo cade, in avanti o di lato"]
+    G -->|terzo| J["Parla meno chiaro e le frasi diventano una parola sola"]
+    G -->|quarto| K["Si irrigidisce di più: braccia e gambe fanno più resistenza del solito"]
+    G -->|quinto| L["Rinuncia: davanti a una cosa che al mattino faceva volentieri dice di no, o non ci prova nemmeno"]
+    L -->|inganna| M["Un adulto che non conosce i primi quattro pensa a un capriccio: «stamattina lo faceva, adesso non vuole»"]
+    N["Compito dell’assistente"] -->|sentinella dei primi segnali| O["Chi vede il primo o il secondo fa in tempo a dirlo alla maestra; chi aspetta il quinto arriva tardi"]
+    P["Esempio: due settimane di diario"] -->|che cosa scrive Chiara| Q["Ora, segnale, attività; niente commenti"]
+    Q -->|che cosa emerge| R["Al mattino quasi mai; dopo la mensa quasi ogni giorno verso le due e mezza scivola, poco dopo parla meno chiaro; il giovedì è peggio"]
+    S["Il maestro Paolo collega i fatti"] -->|il giovedì al mattino c’è Federica e al pomeriggio il dettato| T["Chiara non ha portato un’opinione, ma ore e fatti; l’orario lo decidono i docenti"]
+    U["Alla riunione GLO"] -->|Chiara riferisce ore e fatti| V["Il gruppo decide: attività che costano di più al mattino, pomeriggio con ascolto, scelte, giochi al tavolo; pausa dopo la mensa"]
+    V -->|ruolo di Chiara| W["Non decide nessuna di quelle scelte; senza la sua pagina nessuno avrebbe saputo a che ora e dopo che cosa"]
+
+Blocco 13 — Mensa e deglutizione
+graph TD
+    A["«Possono associarsi»"] -->|non vuol dire che ci siano| B["La scheda di Luca non riporta difficoltà di deglutizione e non gliene attribuisci"]
+    C["A mensa valgono per tutti, a maggior ragione con chi fatica a comandare i movimenti"] -->|quattro regole| D["Seduto bene: il controllo della postura si fa anche qui, prima che arrivi il piatto"]
+    C -->|seconda| E["Con calma: il pasto ha il suo tempo, e il tempo di Luca è più lungo"]
+    C -->|terza| F["Senza fretta: se la classe deve rientrare ci si organizza prima, non si accelera il boccone"]
+    C -->|quarta| G["Nessuna domanda mentre deglutisce: si parla fra un boccone e l’altro"]
+    H["Frase delle linee di indirizzo del Ministero della Salute 2017"] -->|riassume tutto| I["Si mangia seduti, con calma, mai da soli"]
+    I -->|«mai da soli»| J["Un adulto c’è e guarda, non vuol dire che fa tutto lui"]
+    K["Aiuto materiale di base"] -->|è dei collaboratori scolastici| L["L’assistente è lì per l’autonomia di Luca e per vedere: siediti dove lo vedi in viso e lascia che il pasto sia suo"]
+    M["Primo caso: indicazioni scritte sul pasto"] -->|cosa fare| N["Seguire quelle, e solo quelle; non alleggerire perché «oggi sembra andare bene», non aggiungere altro"]
+    N -->|se non capisci| O["Chiedi al docente di sostegno prima del pasto, non durante"]
+    P["Secondo caso: nessuna indicazione scritta, ma vedi tosse o fatica a mandare giù"] -->|prima| Q["Mantieni la calma e resti lì: se tossisce lo incoraggi a tossire e non gli fai domande"]
+    Q -->|a pasto finito, tre mosse| R["Osservi: quando, con quale cibo, quante volte; annoti ora e fatti; riferisci in giornata alla maestra e al maestro Paolo"]
+    S["Tu non concludi"] -->|non dici| T["«Ha un problema a deglutire»; può essere un boccone troppo grande, e capirlo non tocca all’assistente"]
+    U["Emergenza"] -->|M2| V["Prima al sicuro, poi la chiamata, poi i gesti; qui il primo strumento sono gli occhi e subito dopo il diario"]
+
+Blocco 14 — Partecipazione e compagni
+graph TD
+    A["Essere in classe non è ancora partecipare"] -->|prova con gli occhi| B["Entra durante un lavoro a gruppi e guarda Luca per qualche minuto"]
+    B -->|conta| C["Quante volte un compagno gli parla; quante volte lui parla a un compagno; quante volte una sua idea finisce nel lavoro"]
+    C -->|se la risposta è zero, zero e zero| D["Luca è presente ma non partecipa: è un ospite al tavolo"]
+    E["Spesso la ragione degli zeri"] -->|è l’adulto seduto accanto| F["Chiara stava sempre fra Luca e i compagni: passava fogli, ripeteva consegne, rispondeva alle domande dei bambini"]
+    F -->|che cosa vedono i compagni| G["Che per arrivare a Luca bisogna passare da un adulto; e con un adulto di mezzo lasciano perdere"]
+    G -->|frase dura da imparare| H["L’adulto sempre in mezzo diventa l’unico compagno dell’alunno"]
+    I["Un bambino di sette anni ha bisogno di compagni di sette anni"] -->|per ridere, litigare, essere scelto in una squadra| J["Un passo indietro appena puoi: qui si fa con i piedi, spostandosi di lato"]
+    K["Esempio: cartellone sulle stagioni"] -->|primo passo| L["La maestra assegna i ruoli: a Luca tocca scegliere le immagini e dire dove vanno"]
+    K -->|secondo passo| M["Chiara prepara: dispone le immagini ritagliate sul tavolino di Luca, a portata di mano, ben separate"]
+    K -->|terzo passo| N["Chiara si sposta di lato, un passo fuori dal cerchio dei bambini: vede tutto, ma non è più in mezzo"]
+    N -->|un compagno chiede| O["«Maestra, quale vuole Luca?»; Chiara risponde: «Chiedilo a lui»"]
+    O -->|il compagno chiede e aspetta| P["Luca indica la foglia rossa e dice lentamente che va in alto; il compagno la incolla lì e chiede ancora da solo"]
+    Q["Misura il tuo lavoro"] -->|non da quanto fai tu| R["Da quante volte i compagni parlano con lui"]
+
+Blocco 15 — Confini e cinque righe
+graph TD
+    A["Prima riga: il quadro clinico"] -->|che cos’ha Luca, come va, che cosa aspettarsi| B["È del neuropsichiatra infantile, il dottor Bassi"]
+    C["Seconda riga: movimento e ausili"] -->|come sta seduto, come si sposta, carrozzina, sistema di postura, deambulatore, esercizi| D["Sono di Federica, la fisioterapista"]
+    E["Terza riga: gli obiettivi"] -->|li decide il gruppo di lavoro operativo| F["E li scrive nel piano educativo individualizzato, il PEI"]
+    G["Quarta riga: la famiglia"] -->|con la signora Anna parla| H["La maestra Lucia"]
+    I["Quinta riga: che cosa resta all’assistente"] -->|una cosa che nessuno degli altri ha| J["Sapere come va davvero la giornata di Luca: a che ora cede, quale gioco lo accende, con quale compagno parla di più"]
+    J -->|compito| K["Osservare, annotare, riferire: è il materiale su cui lavorano tutti gli altri"]
+    L["Se l’assistente invade una delle prime quattro righe"] -->|esempio al cancello| M["La signora Anna chiede come va Luca e Chiara parla di come cambierà la condizione con cose sentite a metà"]
+    M -->|regola al cancello| N["Salutare, raccontare volentieri una cosa bella della giornata, e per il resto: «Di questo parli con la maestra Lucia»"]
+    O["Quattro cose che non si fanno"] -->|prima| P["Non usare il deambulatore da soli, nemmeno per un tratto brevissimo: è un rischio di caduta, non un allenamento"]
+    O -->|seconda| Q["Non rifare allungamenti ed esercizi per conto proprio: vale solo ciò che Federica ha lasciato scritto e mostrato"]
+    O -->|terza| R["Non fare previsioni: «vedrai che camminerà», «con il tempo migliorerà»"]
+    O -->|quarta| S["Non riportare terapie lette in rete, né alla famiglia né ai colleghi"]
+    T["Che cosa hanno in comune le quattro tentazioni"] -->|vengono dal desiderio di fare di più| U["Fare di più non vuol dire prendere pezzi del lavoro degli altri: vuol dire fare benissimo il proprio"]
+    U -->|quando senti la spinta a fare un passo oltre| V["Chiediti a chi tocca quel passo, e vai a dirglielo"]
+
+Blocco 16 — Quiz finale, tre gesti e chiusura
+graph TD
+    A["Scena: giovedì, tre del pomeriggio"] -->|al mattino Luca ha lavorato con Federica; dopo la mensa foto di classe e pausa saltata| B["In aula ogni bambino legge una frase ad alta voce; la maestra sta per chiamare Luca"]
+    B -->|che cosa vedi| C["Luca è scivolato sul sedile: bacino avanti, capo che pende; da un po’ risponde con una parola sola"]
+    D["Prima domanda: quali bisogni vedi?"] -->|risposta| E["Postura, fatica e comunicazione; se aggiungi i tempi non sbagli, perché leggere ad alta voce chiede tempo"]
+    F["Seconda domanda: che cosa fai subito?"] -->|Chiara fa due cose, in quest’ordine| G["Si avvicina alla cattedra e dice alla maestra, a bassa voce, che cosa vede: «Lucia, Luca è scivolato, e da un po’ risponde con una parola sola»"]
+    G -->|poi| H["Torna da Luca, gli chiede come sta e aspetta la risposta"]
+    H -->|che cosa non fa| I["Non tace: lascerebbe la maestra senza un’informazione che aveva solo lei; e non legge al posto suo: la frase è di Luca"]
+    J["La maestra decide"] -->|la lezione è sua| K["Quel giovedì dice a Luca che la sua frase la leggerà domattina, per primo; con l’adulto previsto Luca viene sistemato come ha mostrato Federica"]
+    L["Terza domanda: che cosa annoti e a chi lo dici?"] -->|risposta| M["Ora, i due segnali e il fatto che la pausa dopo la mensa era saltata; lo riferisce al maestro Paolo"]
+    N["Tre gesti finali"] -->|primo| O["Quando leggi «paralisi cerebrale infantile» su un fascicolo, non immaginare: chiudi il fascicolo e vai a conoscere la persona con quattro domande in tasca"]
+    O -->|le quattro domande| P["Come sta seduto? Quanto tempo gli serve? Come si fa capire? Quando si stanca?"]
+    N -->|secondo| Q["Quando non capisci una sua parola, dillo: niente «sì, sì»; ripeti il pezzo che hai capito e chiedi il resto"]
+    N -->|terzo| R["Quando qualcuno chiede a te che cosa vuole lui, collaboratrice, compagno o genitore, hai già la risposta: «Chiedilo a lui»; poi resti lì e aspettate insieme"]
+    S["Maglietta al contrario"] -->|primo giorno di settembre| T["Nessuno se ne accorge; la vede solo Luca"]
+    T -->|lezione| U["Le tre parole dicono dove guardare; chi è seduto su quella carrozzina glielo dice lui, lentamente e con precisione: dagli il tempo di dirtelo"]

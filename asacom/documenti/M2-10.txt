@@ -1,0 +1,78 @@
+Sezione M2-10 — Farmaci a scuola: percorso e ruolo dell'assistente
+
+Blocco 1 — Il percorso in quattro passi
+graph TD
+    A[Primo passo: richiesta scritta dei genitori] -->|non detta al cancello, non via messaggio| B[Senza richiesta della famiglia, tutto il resto non parte]
+    A -->|secondo passo: certificato medico e prescrizione| C[La prescrizione indica dose, tempi e conservazione]
+    C -->|quelle tre cose sono scritte dal medico| C1[Non le stabilisce la scuola]
+    A -->|terzo passo: il dirigente scolastico organizza| D[Trova il luogo adatto]
+    D -->|può autorizzare il genitore a entrare a scuola per dare il farmaco| D1[Verifica chi è disponibile fra docenti e personale ATA formato]
+    A -->|quarto passo: addestramento| E[Chi è indicato viene addestrato a quel gesto preciso per quell'alunno]
+    E -->|tutto finisce scritto in un piano| E1[Che cosa si fa, chi lo fa, dove sta il farmaco]
+    A -->|quattro parole da ricordare| F[Richiesta, prescrizione, organizzazione, addestramento]
+
+Blocco 2 — La regola per l'assistente
+graph TD
+    A[L'assistente dà un farmaco] -->|solo se| B[Il piano scritto lo prevede per lui]
+    B -->|e solo dopo| C[Addestramento]
+    C -->|mai| D[Di propria iniziativa]
+    A -->|quattro domande: tutti i sì devono esserci| E[Il piano scritto indica il tuo nome e cognome?]
+    E -->|secondo sì| F[C'è la prescrizione del medico con dose, tempi e conservazione?]
+    F -->|terzo sì| G[Hai dato tu la disponibilità e la cooperativa è d'accordo?]
+    G -->|quarto sì| H[Sei stato addestrato a quel gesto preciso?]
+    H -->|se manca anche un solo sì| I[La risposta è no]
+    I -->|ma un no da solo non aiuta il bambino| I1[Avvisi chi è incaricato]
+    I1 -->|e se è un'emergenza, chiami il soccorso| I2[No, avviso, chiamata]
+    A -->|cosa non dice la regola| J[Non dice che l'assistente resta sempre fuori]
+    J -->|non dice che il compito è suo| J1[Dipende dal piano scritto e dall'addestramento]
+
+Blocco 3 — Quattro tentazioni da riconoscere
+graph TD
+    A[Prima tentazione] -->|“Fai a occhio”| B[Nessuna quantità si stabilisce a occhio]
+    B -->|la quantità la scrive il medico| B1[La quantità la scrive il medico]
+    A -->|seconda| C[“Dagli quest'altro, tanto è uguale”]
+    C -->|un farmaco diverso da quello scritto è un altro farmaco| C1[Un farmaco diverso da quello scritto è un altro farmaco]
+    A -->|terza| D[“Oggi un po' prima, un po' dopo, un po' di più”]
+    D -->|dose e orario non si spostano| D1[Dose e orario non si spostano, nemmeno quando la persona indicata nel piano sei tu]
+    A -->|quarta, la più dolce| E[“La mamma me l'ha detto a voce”]
+    E -->|una richiesta a voce non è una richiesta scritta| E1[Non apre nessuno dei quattro passaggi]
+
+Blocco 4 — Farmaci salvavita: cosa sono e cosa non cambiano
+graph TD
+    A[Farmaci salvavita] -->|sono| B[I farmaci di emergenza previsti da un piano per una situazione grave improvvisa]
+    B -->|esempi| C[Adrenalina autoiniettabile per reazione allergica grave]
+    C -->|inalatore personale per asma| C1[Inalatore personale per asma]
+    C1 -->|farmaco di emergenza per crisi epilettica che non finisce| C2[Farmaco di emergenza per crisi epilettica che non finisce]
+    A -->|chi li usa| D[La persona stessa oppure chi è addestrato secondo il piano]
+    A -->|la regola non cambia| E[L'assistente dà un farmaco solo se il piano scritto lo prevede per lui e dopo addestramento]
+    E -->|mai di propria iniziativa| E1[Mai di propria iniziativa]
+    A -->|equivoco da sfatare| F[“C'è il farmaco di emergenza, quindi non serve chiamare”]
+    F -->|falso| G[Nelle emergenze si chiama comunque soccorso]
+    G -->|il piano per i farmaci non sostituisce la chiamata al 118 o al 112| G1[Il piano per i farmaci non sostituisce la chiamata al 118 o al 112]
+    A -->|perché| H[Chi a scuola ha seguito il piano ha fatto un gesto solo, quello per cui è addestrato]
+    H -->|non è un sanitario, non può sapere se basta né che cosa serve dopo| H1[Non è un sanitario, non può sapere se basta né che cosa serve dopo]
+    A -->|principio del modulo| I[Prima al sicuro, poi la chiamata, poi i gesti]
+    I -->|il farmaco di emergenza sta nella terza parte| I1[Non viene prima della chiamata e non la cancella]
+
+Blocco 5 — Errori tipici con i farmaci a scuola
+graph TD
+    A[Primo errore] -->|tenere in borsa il farmaco di un alunno per fare un favore alla famiglia| B[Salta tre passaggi: piano, addestramento, cooperativa]
+    A -->|secondo errore| C[Accettare che un alunno tenga il proprio farmaco nello zaino senza che la scuola lo sappia]
+    C -->|se la scuola non lo sa, nessuno può intervenire in caso di bisogno| C1[Se la scuola non lo sa, nessuno può intervenire in caso di bisogno]
+    A -->|terzo errore| D[Ricordare all'alunno l'orario del farmaco “per aiutarlo”]
+    D -->|diventi la persona che stabilisce l'orario| D1[Se un giorno sei assente, l'alunno non lo prende e nessuno sa perché]
+    A -->|quarto errore| E[Dare un farmaco da banco (antidolorifico) a un alunno che lo chiede]
+    E -->|un farmaco che si compra senza ricetta resta un farmaco| E1[Non sai che cosa ha già preso, né a che cosa è allergico]
+    A -->|quinto errore| F[Fidarsi di una richiesta verbale della famiglia]
+    F -->|una richiesta verbale non apre nessuno dei quattro passaggi| F1[Una richiesta verbale non apre nessuno dei quattro passaggi]
+
+Blocco 6 — Cosa fare se un alunno chiede un farmaco
+graph TD
+    A[Un alunno chiede un farmaco] -->|primo passo| B[Chiedi come si sente e da quanto]
+    B -->|secondo| C[Non dare farmaci tuoi, nemmeno da banco]
+    C -->|terzo| D[Vai dal docente o dal docente di sostegno e riferisci]
+    D -->|esempio| D1[“L'alunno mi ha chiesto una pastiglia per il mal di testa. Non gliel'ho data. Dice che gli fa male da un'ora.”]
+    A -->|se l'alunno ha un farmaco proprio nello zaino e chiede aiuto per gestirlo| E[Non tenerglielo e non ricordargli l'orario]
+    E -->|rispondi| E1[“Hai fatto bene a dirmelo. Io non posso tenerlo né farti da sveglia. Ne parliamo insieme al tuo docente di sostegno, così troviamo un modo che funzioni anche quando non ci sono.”]
+    E1 -->|la scuola deve sapere che quel ragazzo ha un farmaco| E2[La scuola deve sapere che quel ragazzo ha un farmaco]
+    A -->|principio| F[Anche un favore piccolo, se riguarda un farmaco, passa dal docente e dal piano]

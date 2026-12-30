@@ -1,0 +1,199 @@
+Blocco 1 — La scena: la panchina
+graph TD
+    A["Ricreazione: la classe si disperde nel cortile e gioca a «ce l’hai»"] -->|Sara è sulla panchina vicino al muro e chiacchiera con Davide del libro che sta ascoltando| B["Ridono tutti e due; da fuori sembra una scena serena"]
+    B -->|domanda che apre l’incontro| C["Con chi sta giocando Sara?"]
+    C -->|con nessuno: il suo unico compagno di ricreazione è un adulto di quarantun anni| D["Davide se ne accorge proprio ora, guardando i bambini che corrono, e non sa dove mettersi"]
+    D -->|due problemi, uno dentro l’altro| E["Il gioco chiede la vista: per sapere chi sta sotto, dove sono gli altri, da che parte scappare"]
+    E -->|secondo problema| F["Un adulto seduto accanto a un bambino tiene lontani gli altri, senza volerlo"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere in un gioco o sport i momenti in cui serve la vista e che lasciano fuori un’alunna cieca o ipovedente"]
+    A -->|secondo| C["Cambiare un gioco mettendo al posto della vista un suono, il tatto, una parola o una posizione, senza togliere il divertimento agli altri"]
+    A -->|terzo| D["Preparare con i docenti una scheda di attività per tutta la classe: materiali, spazi, regole, ruoli"]
+    A -->|quarto| E["Spiegare a una collega, con le idee di pedagogia, perché un gioco di classe vale più di un gioco a parte"]
+    A -->|quinto| F["Scegliere dove metterti durante la ricreazione e quando allontanarti; annotare con chi e a che cosa ha giocato l’alunna"]
+
+Blocco 3 — Perché il gioco è una cosa seria
+graph TD
+    A["Giocando si imparano le regole: aspettare il turno, perdere senza litigare, accettare di stare sotto"] -->|si impara il proprio corpo: quanto corro, fin dove arrivo, che cosa succede se mi fermo di colpo| B["Si imparano gli altri: chi mi lascia giocare, chi mi imbroglia, chi mi aspetta"]
+    C["Per un bambino che vede c’è un ostacolo in meno: sta un po’ a guardare, capisce come funziona, poi entra"] -->|una bambina cieca non può farlo| D["Non può vedere che a pochi metri è cominciato un gioco, né chi c’è: se nessuno glielo dice, per lei quel gioco non esiste"]
+    E["Descrivere: che gioco stanno facendo, chi c’è, dove si gioca"] -->|tre cose ogni volta, con voce normale, senza enfasi e senza fretta| F["Poi lasciare che sia lei a decidere se vuole avvicinarsi: se dice che le interessa, c’è un compagno che può accompagnarla"]
+
+Blocco 4 — Due idee di pedagogia
+graph TD
+    A["Montessori: il bambino impara nell’ambiente preparato"] -->|oggetti alla sua altezza, in ordine, ognuno al suo posto, che può toccare| B["Per Sara toccare è il modo di guardare: una scatola di giochi in cui ogni cosa ha un posto fisso, sì"]
+    C["Vygotskij: la zona di sviluppo prossimale"] -->|ciò che oggi un bambino fa con l’aiuto di un compagno, domani lo farà da solo| D["L’aiuto più prezioso non è sempre quello dell’adulto: è quello di un compagno appena un po’ più avanti"]
+    E["Se oggi Sara impara «ce l’hai» con una compagna, fra un mese ci giocherà da sola"] -->|se impara con te accanto, fra un mese avrà ancora bisogno di te| F["Mettile insieme: dalla prima viene che il gioco si prepara (materiali, spazi, posti fissi); dalla seconda che chi aiuta sta dentro il gioco"]
+    G["Domanda da farsi a ricreazione"] -->|non «quanto aiuto?»| H["Quanti compagni hanno imparato a giocare con lei grazie a ciò che hai preparato?"]
+
+Blocco 5 — Le tre domande da fare a qualsiasi gioco
+graph TD
+    A["Prima domanda: in quale momento preciso gli occhi sono necessari?"] -->|non «il gioco è adatto a Sara?»| B["Per trovare i compagni, per seguire la palla, per capire di chi è il turno: di solito sono pochi momenti, non tutto il gioco"]
+    C["Seconda: con che cosa la sostituisco?"] -->|la parola, una posizione fissa, un compagno, il suono| D["Per ogni momento in cui serve la vista, ne scegli uno"]
+    E["Terza, la più importante: il gioco resta divertente per tutti?"] -->|se no, l’adattamento è sbagliato anche se Sara riesce a giocare| F["Un gioco noioso o lento è un gioco che i compagni sopportano; e alla lunga sopportano anche lei"]
+    G["Chi fa che cosa"] -->|le domande sono tue, le risposte le porti ai docenti| H["Tu guardi il gioco, loro decidono come si gioca"]
+
+Blocco 6 — I momenti in cui serve la vista e le sostituzioni
+graph TD
+    A["Trovare i compagni"] -->|si sostituisce con il suono: ognuno è in un punto fisso e fa un suono suo| B["Seguire la palla: una palla con i sonagli dentro dice dove va; passarla a terra, facendola rotolare"]
+    C["Leggere le carte"] -->|tatto: un segno in rilievo su ogni carta, oppure poche parole in Braille| D["Riconoscere i colori: si sostituisce con la forma o con la superficie"]
+    E["Capire di chi è il turno"] -->|parola: prima di muovere, ognuno dice il proprio nome| F["Errore tipico: la sostituzione più comoda sei tu"]
+    F -->|Davide che sussurra tutto, mossa per mossa| G["Così diventi la vista di Sara e lei non gioca: ascolta una radiocronaca"]
+    G -->|le sostituzioni giuste stanno negli oggetti e nelle regole, non nella tua voce| H["Domanda: serve una persona accanto o c’è un oggetto o una regola che lo fa meglio?"]
+
+Blocco 7 — Progettare per tutti: l’eccezione e la regola
+graph TD
+    A["Prima strada, l’eccezione"] -->|avvisi Sara con un tocco sulla spalla, solo a lei, un attimo prima degli altri: funziona| B["Ma da quel momento Sara è quella che riceve un trattamento a parte; i compagni lo notano e lei lo sente"]
+    C["Seconda strada, la regola"] -->|il via si dà a voce: Sara parte con gli altri, senza un adulto accanto| D["E parte con gli altri anche il compagno che era girato dall’altra parte: lo cambi una volta sola e vale per ogni partita"]
+    E["Quale è più facile da mantenere"] -->|la seconda: una regola si ricorda, un’eccezione si dimentica| F["Basta un giorno in cui sei assente e l’eccezione sparisce con te; la regola resta alla classe"]
+    G["Principio"] -->|ogni modifica che proponi ai docenti deve poter diventare una regola della classe| H["Se non ci riesci, stai cambiando il gioco solo per lei: riprova pensando a tutti gli altri bambini"]
+
+Blocco 8 — La prova su «ce l’hai»
+graph TD
+    A["Dove serve la vista"] -->|per sapere chi sta sotto, per sapere dove sono gli altri, da che parte scappare| B["Con che cosa la sostituisco: chi sta sotto porta un sonaglio al polso"]
+    C["Per sapere dove sono gli altri e da che parte scappare: due cose insieme"] -->|si gioca a coppie, e ogni coppia si tiene per mano| D["E lo spazio di gioco ha dei confini chiari: da un lato il muro, dall’altro gli alberi"]
+    E["Guarda che cosa è successo: nessuna di queste sostituzioni è per Sara"] -->|sono regole per tutti: il sonaglio lo porta chiunque stia sotto; le coppie sono per tutti| F["Anche Sara è in coppia, e la sua compagna corre, sbaglia, ride e decide con lei da che parte andare"]
+    G["Terza domanda: resta divertente per tutti?"] -->|scappare in due è più difficile; chi sta sotto ha un sonaglio che lo tradisce e deve avvicinarsi piano, con astuzia| H["In un gioco così la vista non è più un vantaggio, e conta l’intesa: se la risposta è sì, la parte di Davide è finita"]
+
+Blocco 9 — Davide in cortile: il passo indietro
+graph TD
+    A["Prima della campanella cerca la maestra che ha il turno di sorveglianza e le propone il gioco e lo spazio"] -->|la maestra ascolta, chiede se i bambini la capiranno, e dice di sì: è il suo cortile e la sua classe| B["Suona la campanella: Davide spiega il gioco a sei compagni di Sara; qualcuno ha già il sonaglio al polso e lo agita"]
+    C["Il gioco parte: ora la parte difficile"] -->|Davide si sposta, va a qualche metro, in piedi, con le mani in tasca, vicino al muro| D["Abbastanza lontano per non essere dentro il gioco, abbastanza vicino per accorgersi se qualcosa non va"]
+    E["Sara ride e il sonaglio le viene messo al polso: Davide non fa niente, resta dov’è e guarda"] -->|A fine ricreazione scrive tre righe: con chi ha giocato Sara, a che cosa, per quanto tempo| F["È la stessa scena della panchina, rifatta: un passo indietro appena puoi"]
+    F -->|per fare questo passo, Davide ha dovuto prima preparare tutto con una buona regola| G["L’autonomia si prepara"]
+
+Blocco 10 — I giochi di suono
+graph TD
+    A["La palla con i sonagli dentro: rotola e si sente, per tutti"] -->|«Che voce è?»: un compagno dice una frase, gli altri indovinano di chi è la voce| B["«Che rumore è?»: un oggetto nascosto — una chiave, un foglio accartocciato, un bicchiere con dentro dei bottoni — e si indovina"]
+    C["Hanno un vantaggio grande: non servono materiali costosi e funzionano per tutti, anche per chi vede"] -->|terzo tipo: il gioco in cui si trova chi fa un suono; uno resta fermo e agita un sonaglio, gli altri lo raggiungono seguendo il suono"]
+    D["Due attenzioni"] -->|prima: il rumore. Un cortile pieno di grida è una stanza in cui tutti parlano insieme: si sceglie un angolo più tranquillo o un altro momento"]
+    E["Se c’è troppo rumore, chi decide dove spostarsi? I docenti, che organizzano la ricreazione"] -->|Davide propone: «maestra, possiamo usare l’angolo vicino al muro?»; e poi osserva se funziona| F["Seconda: il luogo comune «tanto lei sente meglio»"]
+    F -->|l’orecchio non diventa più fine: in chi è cieco dalla prima infanzia il cervello si riorganizza e in alcuni compiti uditivi rende di più; l’ascolto si allena e va insegnato| G["Sara ascolta con attenzione perché ha imparato a farlo, non perché sia nata con un dono"]
+    H["La frase «tanto lei sente meglio» ha tre effetti sbagliati"] -->|smetti di preparare il gioco| I["Se le sfugge qualcosa, è colpa sua"]
+    I -->|Sara diventa «la brava a sentire», un’etichetta che non ha scelto| J["Regola: si gioca alla pari, non con un vantaggio; e si dice «ascoltiamo insieme, dove ti sembra che sia il suono?»"]
+
+Blocco 11 — I giochi da tavolo: materiali
+graph TD
+    A["Il tabellone"] -->|fatto in modo che resti fermo mentre Sara tocca per leggere dove sono i pezzi| B["Le carte: un segno in rilievo su ogni carta, oppure poche parole in Braille"]
+    B -->|Sara sta ancora imparando il Braille: per ora bastano pochi segni| C["Il domino: superfici diverse sulle tessere — liscia, a righe, ruvida; non serve altro"]
+    D["Dove si trovano questi materiali"] -->|materiale tiflodidattico e libri tattili: Federazione Nazionale delle Istituzioni Pro Ciechi| E["Per scegliere i sussidi: il centro di consulenza del dottor Serra"]
+    F["Molti sussidi si costruiscono in classe: cartoncino, spago, colla, stoffa di tre trame diverse"] -->|così ognuno ha contribuito a un gioco che adesso è anche suo| G["Gli acquisti e le richieste di materiale li fa la scuola, con la cooperativa: tu non ordini niente per conto tuo"]
+    G -->|se serve un tabellone con le caselle in rilievo: proponi, poi se si può lo costruite insieme| H["Fine"]
+
+Blocco 12 — Le quattro regole di tavolo
+graph TD
+    A["Prima: ognuno dice a voce la propria mossa"] -->|«Sposto la pedina rotonda di due caselle»: chi non vede il tabellone sa che cosa è successo, e anche chi lo vede"]
+    B["Seconda: chi tocca il tabellone o prende una carta dice il proprio nome"] -->|Sara sa chi sta toccando che cosa e capisce da chi viene il rumore sul tavolo"]
+    C["Terza: Sara può toccare il tabellone quando vuole"] -->|per lei toccare è il modo di guardare: come tieni una figura davanti agli occhi e nessuno la ritocca mentre la guardi"]
+    D["Quarta: nessuno muove i pezzi al posto suo"] -->|né un compagno gentile, né tu| E["Se un pezzo cade, lo rimette dove stava, o gli altri lo rimettono mentre lei lo sente"]
+    F["Se applichi queste regole solo a Sara"] -->|il gioco diventa una lezione per lei, con tutti che la controllano| G["Se le applichi a tutto il tavolo: il gioco diventa più chiaro per tutti, più lento al punto giusto, e meno litigioso"]
+    G -->|quando proponi un gioco da tavolo ai docenti, porta anche le quattro regole scritte su un cartoncino| H["Meglio se le scrive la classe"]
+
+Blocco 13 — Il domino: fatto male e fatto bene
+graph TD
+    A["Fatto male: la classe gioca a palla prigioniera e Davide pensa «è impossibile da adattare»; gioca a domino tattile con Sara, loro due soli"] -->|Sara ride, il domino è un bel gioco, il materiale è fatto bene: l’intenzione è ottima| B["L’errore è nel dove e nel con chi: quella ricreazione lascia Sara fuori dalla classe"]
+    C["I compagni vedono Sara che gioca con l’assistente a un gioco tutto suo e pensano: lei ha il suo gioco"] -->|il domino tattile è uno strumento ottimo e può diventare strumento di esclusione se lo usi nel posto sbagliato| D["Fatto bene, prima versione: lo stesso domino, ma il tavolo sta nel cortile, vicino al gioco"]
+    E["Davide invita tre compagni: «venite a provare un domino che si gioca con le dita?»"] -->|scoprono di essere più lenti di Sara; lei riconosce le tessere al tatto in un attimo, loro devono provare e riprovare| F["Per una volta è Sara che spiega, e gli altri che imparano"]
+    G["Fatto bene, seconda versione, la più ambiziosa"] -->|Davide cerca una modifica del gioco della classe e la porta alla maestra; la maestra decide che la classe prova| H["Quel gioco non è più il gioco di Sara: è un gioco della classe, e Sara ha un posto come tutti"]
+    I["Cosa hanno in comune le due versioni"] -->|nel primo caso il domino si sposta in cortile; nel secondo la palla si riempie di sonagli| J["Nessuno spiega ai compagni che cosa devono fare con lei: lo scoprono giocando"]
+    K["Frase di controllo"] -->|se stai portando Sara in un altro posto, fermati e chiediti:| L["Posso portare il gioco da lei, invece di portare lei in un altro gioco?"]
+    M["Precisazione"] -->|il gioco a due non è vietato: se Sara lo sceglie, o se viene dopo che ha già giocato con gli altri, può essere un riposo piacevole| N["L’errore è quando diventa l’unica scelta"]
+
+Blocco 14 — Giulia in palestra
+graph TD
+    A["La professoressa: «Se cambiamo le regole per far giocare Giulia, tutta la classe guarda lei. Non rischiamo di metterla al centro?»"] -->|Davide ha parlato con Giulia in privato: è d’accordo| B["«Cambiamo il gioco per tutti»"]
+    C["Prima di passare la palla, chi passa chiama il nome di chi la riceve: «Giulia, tua!»"] -->|vale per ogni giocatore; così Giulia sente il passaggio e vede la palla| D["E gli altri? Gli altri si accorgono quando un compagno non è pronto, e il gioco migliora"]
+    E["Cosa è successo in due minuti"] -->|primo: Giulia è stata sentita prima, la regola nasce da lei, non su di lei| F["secondo: la professoressa teme che l’attenzione cada su Giulia; la risposta non è rinunciare a cambiare il gioco"]
+    G["Chi fa che cosa"] -->|Davide propone e prepara i materiali| H["La professoressa e il docente decidono"]
+    H -->|supportare la progettazione senza prenderne il posto| I["Prima chiedi a Giulia che cosa ne pensa, poi portala a chi decide"]
+    J["Le tre domande applicate alla palestra"] -->|dove serve la vista: seguire una palla veloce, che per Giulia già a pochi passi si confonde; riconoscere i compagni| K["Con che cosa: casacche con colori molto contrastati; e la regola del nome chiamato prima di passare"]
+    K -->|la voce prende il posto dello sguardo e il gioco resta lo stesso| L["Resta divertente per tutti? Sì: campo più piccolo, passaggi più frequenti; e nessuno passa la palla a caso"]
+    M["Le sostituzioni le hanno scelte il docente di educazione fisica con la professoressa Conti"] -->|Davide ha portato le domande e ciò che sa di Giulia; durante il gioco resta a bordo campo e osserva| N["Il movimento e la sorveglianza in palestra li hai già visti nel modulo M4"]
+
+Blocco 15 — Sport e tempo libero fuori dalla scuola
+graph TD
+    A["Giochi di squadra con la palla sonora: il goalball"] -->|se tutti hanno gli occhi coperti, nessuno ha un vantaggio| B["Attenzione: coprire gli occhi va bene solo come regola di un gioco in cui giocano tutti alla pari; mai come esercizio per provare a essere ciechi"]
+    C["La corsa in coppia con una guida che corre accanto"] -->|quattro sport diversi già pensati così: nessuno richiede che tu inventi qualcosa| D["Chi decide se Sara prova uno di questi sport? Non tu e non il docente"]
+    E["Segnali ai docenti ciò che a Sara piace: se va dritta verso i giochi di corsa, se chiede come funzionano le gare, se ascolta volentieri una radiocronaca"] -->|tu non prendi accordi con i genitori| F["Osservi e riferisci"]
+    G["Tempo libero: dove nascono amicizie e abitudini che durano"] -->|lettura: audiolibri, Braille; Biblioteca Italiana per i Ciechi Regina Margherita| H["Musica: suonare insieme, in classe o altrove, dove ognuno ha il suo posto"]
+    I["Feste: compleanni, uscite con gli amici"] -->|prima si descrivono il luogo, chi c’è e che cosa si farà; poi si lascia che siano gli amici a invitare| J["Dove può informarsi una famiglia: centro di consulenza e Unione Italiana dei Ciechi e degli Ipovedenti"]
+    K["La tua parte: dire alla maestra che cosa piace a Sara"] -->|non prendi accordi con i genitori e non organizzi pomeriggi| L["Ma quello che hai osservato in cortile può dare a chi decide un’idea in più"]
+
+Blocco 16 — Le quattro mosse a ricreazione
+graph TD
+    A["Prima: descrivi"] -->|a Sara dici chi c’è e a che cosa si gioca, in due frasi, con voce normale| B["Seconda: avvia il gioco con due o tre compagni, non con tutta la classe"]
+    C["Bastano pochi, e gli altri arrivano da soli"] -->|Terza: allontanati a una distanza da cui vedi senza essere dentro il gioco: in piedi, a qualche metro, magari vicino a una porta o a un albero| D["Se stai in piedi e ti muovi un po’, sembri uno che passa"]
+    E["Quarta: tieni in classe una scatola di giochi adatti a tutti"] -->|la palla con i sonagli, il domino, le scatole dei rumori| F["Se diventa la scatola di Sara, torna a essere un gioco a parte"]
+    G["Chi decide"] -->|la ricreazione la organizzano i docenti e i turni di sorveglianza sono loro| H["Tu proponi, aiuti a far partire, osservi da lontano"]
+    H -->|non ordini ai bambini di giocare con Sara: un invito ordinato non è un invito| I["Se dopo la seconda mossa Sara resta da sola: non rincorrere i compagni; torna a descriverle che cosa succede e lasciale scegliere"]
+    J["Un passo indietro appena puoi"] -->|e anche un passo di lato| K["Fine"]
+
+Blocco 17 — La ricreazione di Giulia
+graph TD
+    A["A dodici anni la ricreazione è fatta di chiacchiere in cerchio e immagini mostrate da lontano"] -->|Giulia vede bene solo da molto vicino: a lei arriva soltanto la risata degli altri| B["Dove serve la vista: in quelle immagini mostrate da lontano"]
+    C["La seconda domanda ha una difficoltà nuova: Giulia non vuole sembrare diversa"] -->|una regola per tutti, che sembrerebbe un divieto, non funziona| D["Qui la sostituzione la sceglie Giulia: se dire qualcosa alle compagne, e che cosa, lo decide lei"]
+    E["Potrebbe dire a un’amica: «se mi passi il telefono vicino lo vedo»"] -->|Davide ascolta e le chiede solo in privato: «ti serve qualcosa da me?»| F["Se la risposta è no, resta in disparte; a fine ricreazione annota con chi era Giulia"]
+    G["Il rischio, a quell’età, è che si metta ai margini per non sembrare diversa"] -->|è un segnale da osservare e da riferire ai docenti| H["Regola: davanti a un’adolescente, prima di aiutare chiedi; e non dare per scontato che ciò che funziona a nove anni funzioni a dodici"]
+
+Blocco 18 — Due errori tipici: il ruolo e la protezione
+graph TD
+    A["Primo errore: dare un ruolo a Sara per farla stare dentro"] -->|fatto male: la classe gioca una partita dietro l’altra e Sara tiene il punteggio, sempre, per tutta la ricreazione| B["Ha un compito importante e la classe le dice grazie, ma non corre, non sbaglia, non ride con chi perde: è presente e non gioca"]
+    C["Esserci non è partecipare: come l’invitato a una festa messo a distribuire i bicchieri"] -->|l’analogia finisce qui: a una festa l’invitato può cambiare compito da solo; Sara, se nessuno cambia il suo ruolo, resta lì"]
+    D["Fatto bene: Sara gioca con un ruolo vero, e il ruolo cambia a turno, come per tutti"] -->|una partita porta il sonaglio, la successiva è in coppia, la successiva tiene il punteggio perché è il suo turno| E["Il punteggio è un ruolo vero quando passa di mano; è un ruolo finto se resta sempre alla stessa persona"]
+    F["Chi decide i turni: i docenti, oppure i bambini con un sistema semplice"] -->|tu proponi: facciamo una lista dei ruoli, e a turno ognuno ne ha uno| G["Secondo errore: la protezione"]
+    H["Fatto male: Sara corre, e Davide le dice «vai piano, attenta, non correre»"] -->|dice due cose che non voleva dire: «non mi fido di quello che sai fare» e «la bambina con l’assistente è fragile, meglio non correrle vicino»| I["In un gesto solo ha tolto a Sara il gioco e la fiducia: proteggere troppo esclude"]
+    J["Fatto bene: la protezione vera si fa prima, non durante"] -->|prima della ricreazione il cortile viene controllato; la zona di gioco è libera da buche, oggetti, ostacoli; Sara la conosce perché l’ha percorsa con l’istruttrice| K["Durante il gioco Davide sta a qualche metro, in piedi, e vede"]
+    L["Allontanarsi non è abbandonare"] -->|se Sara cade? Un ginocchio sbucciato fa parte della ricreazione di ogni bambino: si guarda, si pulisce se serve, si torna a giocare| M["Un pericolo vero — un cancello aperto, un oggetto sulla strada — è un’altra cosa: lì Davide interviene subito"]
+
+Blocco 19 — Il memory dei rumori
+graph TD
+    A["Prima fase: il laboratorio"] -->|ogni squadra di quattro bambini costruisce coppie di scatole di cartone uguali fuori, diverse dentro: riso, sabbia, bottoni, pasta| B["Mentre le costruiscono, i bambini scuotono, ascoltano, confrontano: «questa suona come quella?»"]
+    C["Idea dei sensi e dell’ambiente preparato"] -->|tutti imparano ad ascoltare, perché tutti fanno le scatole| D["Sara è una fra gli altri che costruiscono, non quella che deve ascoltare meglio"]
+    E["Attenzione ai materiali: oggetti piccoli; le scatole vanno ben chiuse con il nastro, senza possibilità di aprirsi"] -->|nastro in abbondanza, scatole controllate, e a fine lavoro un giro di verifica| F["Ognuna ha il suo segno: nessuno è partito da spettatore"]
+    G["Seconda fase: il gioco"] -->|le scatole stanno nelle celle di un vassoio a scomparti: un posto fisso per ogni cosa| H["La posizione di ogni scatola si ritrova con le mani: Sara non deve chiedere dove sia"]
+    I["A turno si scelgono due scatole e si scuotono; se i rumori sono uguali, coppia trovata"] -->|regola più importante: «Scuoto la scatola in alto a sinistra e quella in basso a destra»| J["Perché lo si dice: chi aspetta il suo turno sa che cosa è successo, per Sara e anche per chi vede"]
+    K["La vista dà vantaggio a qualcuno? No: le scatole sono uguali fuori, guardare non serve"] -->|Resta divertente per tutti? Per una volta i bambini che vedono devono fidarsi dell’orecchio, e scoprono che è difficile| L["Nessuno ha il vantaggio dell’occhio, nessuno ha quello dell’orecchio: si impara ad ascoltare insieme"]
+    M["Regola di sicurezza: le scatole restano chiuse, il vassoio non si porta in giro"] -->|se una scatola si apre, si chiama la maestra| N["Fine"]
+
+Blocco 20 — In programmazione: supportare senza prendere il posto
+graph TD
+    A["La maestra: «Per Sara, un gioco in un angolo mentre gli altri giocano a palla: così non si agita e non rischia»"] -->|Davide: «Capisco il motivo, ma se facciamo un gioco suo i compagni imparano che Sara gioca a parte»| B["«Posso farle tre domande? Dove serve la vista, con che cosa la sostituiamo, resta divertente per tutti?»"]
+    C["«Provaci. Ho pensato al memory dei rumori, ma per tutta la classe»"] -->|prima le squadre costruiscono le scatole, poi si gioca con un vassoio a scomparti; nessuno vince con la vista| D["«Mi piace»"]
+    E["Chi fa che cosa: i nomi delle squadre in Braille li scrive Sara con il docente di sostegno"] -->|Davide cerca dove serve la vista e prepara le scatole; la maestra decide| F["Durante il gioco osservo da lontano"]
+    G["Davide non ha preso il posto della maestra: è questo, supportare la progettazione"] -->|se un docente pensa a un gioco a parte per l’alunna, non dirgli che sbaglia| H["Portagli un’altra strada, con le tre domande, e lascia che scelga lui"]
+
+Blocco 21 — Quiz: «un, due, tre, stella»
+graph TD
+    A["La stella sta voltata contro il muro e dice la filastrocca; gli altri avanzano; quando finisce si gira di scatto"] -->|chi viene sorpreso a muoversi torna alla partenza; vince chi tocca la stella| B["Applica le tre domande in due tempi: prima da giocatrice, poi da stella"]
+    C["Da giocatrice"] -->|dove serve la vista? Quasi da nessuna parte: basta camminare verso la voce| D["Quando la stella si gira non serve vedere: serve fermarsi, e il momento lo si capisce dalla fine della filastrocca"]
+    E["Con che cosa la sostituisco? Con niente: il gioco funziona già"] -->|serve solo uno spazio libero e conosciuto, senza ostacoli, che Davide controlla prima| F["Resta divertente? Non cambia nulla, quindi sì"]
+    G["Da stella"] -->|qui sì, la vista serve: per scoprire chi si muove quando ci si gira di scatto| H["Con che cosa la sostituisco? Con il suono: ogni giocatore tiene un sonaglio in mano o alla caviglia; quando la stella si gira, chi si è mosso ha fatto rumore"]
+    I["Resta divertente per tutti? Sì, anzi di più: i compagni devono avanzare piano, tenendo ferme le mani"] -->|chiunque faccia la stella, anche un compagno che vede, ascolta i sonagli| J["Morale: a volte non c’è niente da cambiare; l’attività migliore è quella che fai senza un solo materiale in più"]
+
+Blocco 22 — Il confine del ruolo
+graph TD
+    A["L’attività la decidono i docenti"] -->|gli obiettivi di ogni alunno li decide il gruppo di lavoro operativo per l’inclusione| B["Tu supporti la progettazione e la preparazione dei materiali: proponi, prepari, osservi, riferisci"]
+    C["Quattro verbi, da contare sulle dita"] -->|non fai un’attività parallela: se giochi con Sara mentre la classe fa un’altra cosa, stai togliendo a lei la classe"]
+    D["Non esoneri l’alunna dall’educazione fisica"] -->|se una proposta del genere nasce, è del gruppo di lavoro e della famiglia, con i medici| E["Tu porti ciò che osservi"]
+    F["Non ordini materiali per conto tuo: acquisti e richieste passano da scuola e cooperativa"] -->|se manca qualcosa lo dici; con i genitori parla la maestra o la coordinatrice| G["Tu riferisci a loro"]
+    H["Sulla sorveglianza: la classe la sorvegliano i docenti"] -->|ma la regola del corso resta: l’alunno che ti è affidato non si lascia mai solo| I["Non è la stessa cosa che sederti accanto"]
+    J["Quando hai un’idea per un gioco, ripeti i quattro verbi"] -->|e chiedi con chi deve decidere| K["Fine"]
+
+Blocco 23 — Il diario di bordo a ricreazione
+graph TD
+    A["Tre righe alla fine di ogni ricreazione"] -->|con chi ha giocato l’alunna| B["A che cosa, e per quanto tempo"]
+    C["«Sara oggi non ha partecipato, è molto isolata»"] -->|è un giudizio, quasi una diagnosi: chi lo legge non sa che cosa è successo| D["«Sara ha giocato in coppia con una compagna per dieci minuti; due compagni l’hanno invitata al gioco dopo»"]
+    E["Si può contare, si può confrontare con la settimana dopo"] -->|fatti, non giudizi| F["A chi lo riferisci: alla maestra di classe per Sara, alla docente di sostegno per Giulia"]
+    G["Il diario contiene dati su bambini"] -->|lo custodisci come ti ha detto la cooperativa, e ci scrivi solo ciò che serve| H["Per i compagni basta «una compagna», se il nome non è necessario"]
+    I["A che cosa servono queste tre righe"] -->|alle verifiche del PEI| J["E servono a te: dopo un mese rileggi e vedi se Sara gioca di più con gli altri, o se sta tornando a stare da sola"]
+    J -->|è un’informazione, e va riferita presto| K["Fine"]
+
+Blocco 24 — Chiusura: tre gesti e la panchina vuota
+graph TD
+    A["Primo gesto"] -->|le descrivi che gioco è e chi c’è: poche parole, con voce normale, prima di pensare a cambiare qualcosa| B["Secondo gesto: fai le tre domande e porti al docente una sola modifica che valga per tutti"]
+    B -->|una sola: se ne porti cinque, non ne farà nessuna| C["Dove serve la vista, con che cosa la sostituisco, resta divertente per tutti"]
+    D["Terzo gesto"] -->|fai partire il gioco con due o tre compagni, e poi ti allontani| E["A fine ricreazione annoti con chi ha giocato"]
+    F["Torniamo alla panchina, un giovedì di qualche settimana dopo"] -->|suona la campanella, la classe si disperde nel cortile; si sente un sonaglio, qualche risata, i passi sulla ghiaia| G["Sulla panchina vicino al muro non c’è nessuno"]
+    H["Sara è in mezzo al gioco: si capisce, perché ride"] -->|Davide è in piedi, a qualche metro: guarda, ma non partecipa| I["Rifai la domanda del caso della panchina: con chi sta giocando Sara? Con una compagna, e con altri bambini"]
+    J["Fra poco annoterà tre righe"] -->|la panchina è vuota| K["Se sei tu l’unico compagno di gioco della tua alunna, qualcosa va cambiato"]

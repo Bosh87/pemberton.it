@@ -1,0 +1,204 @@
+Blocco 1 — La scena: il bicchiere in mensa
+graph TD
+    A["In mensa il bicchiere di Elisa è dall’altra parte del tavolo; Chiara arriva alle sue spalle e le dice di prenderlo"] -->|nessuna risposta; lo ripete più forte: Elisa non si gira| B["La signora Rosa sorride: «Oggi è sulle nuvole». Chiara annuisce e pensa la stessa cosa"]
+    B -->|ma la mensa è uno dei posti più rumorosi della scuola| C["Tre domande diverse: non ha sentito? ha sentito ma non distinto le parole? ha distinto ma non capito la consegna?"]
+    C -->|tre cose diverse, ognuna richiede un gesto diverso| D["Patto: non risponderemo con un’impressione, ma guardando i fatti: rumore, distanza, viso"]
+    D -->|domanda che regge l’incontro| E["Sentire poco non è la stessa cosa che essere distratti: fra un suono che parte e una parola che si capisce c’è un viaggio dall’orecchio al cervello"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Raccontare con parole semplici il viaggio del suono e la differenza fra sentire, distinguere e capire"]
+    A -->|secondo| C["Riconoscere in aula, in mensa, in palestra, in cortile i tre ostacoli all’ascolto — rumore, distanza, eco — e dire quale pesa in quel momento"]
+    A -->|terzo| D["Riconoscere i segnali di un ascolto faticoso e non scambiarli per disattenzione: chi annuisce senza aver capito, chi imita i compagni, chi a fine mattinata si spegne"]
+    A -->|quarto| E["Osservare come sente un alunno e scriverlo nel diario di bordo: dove si trovava, con chi, a che distanza, con quale rumore, se vedeva il viso di chi parlava"]
+    A -->|quinto| F["Riferire al docente di sostegno e alla logopedista, senza misurare l’udito di nessuno e senza trasformarlo in percentuali"]
+
+Blocco 3 — Il ricordo della cena rumorosa
+graph TD
+    A["Cena con molte persone, locale con tavoli vicini, musica, camerieri che passano: senti un pezzo della storia, un altro lo perdi, sorridi, dici «eh sì, certo»"] -->|che cosa ricordi di quella sera? La stanchezza| B["A fine cena eri più stanco che dopo una giornata di lavoro, e non per le chiacchiere: per lo sforzo di seguire"]
+    C["Se qualcuno ti avesse detto «ieri eri distratto», ti saresti offeso: avevi riascoltato con tutte le forze"] -->|punto di partenza| D["Per un alunno sordo, quel locale può essere l’aula, la mensa, il corridoio per tutta la mattina"]
+    E["La frase del corso, osservi, annoti, riferisci"] -->|qui serve a un compito preciso| F["Scoprire in quali condizioni un alunno ascolta bene e in quali no, senza giudicare, senza indovinare, senza misurare"]
+    G["Quanto sarebbe stato diverso con un amico che si fosse messo di fronte e avesse ripetuto la frase con calma"] -->|tieni a portata di mano quel ricordo| H["Ogni volta che una collega dirà «non ascolta», ti chiederai: dove, con quanto rumore, vedendo che cosa"]
+
+Blocco 4 — «Oggi è sulle nuvole»: al giudizio si sostituiscono tre domande
+graph TD
+    A["«È sulle nuvole» è una frase comoda: si dice in un attimo, spiega tutto e non costa niente"] -->|difetto: non dice a nessuno che cosa fare| B["Se Elisa è sulle nuvole, che cosa cambia lunedì? Niente"]
+    C["Prima domanda: ha sentito? Si accorge che c’era una voce che la chiamava?"] -->|se no, il guaio sta nel suono che non è arrivato, magari perché era troppo coperto| D["Seconda: ha distinto? Ha separato la voce di Chiara dal resto e riconosciuto le parole?"]
+    E["Si può accorgersi che qualcuno parla e non riuscire a capire che cosa dice, perché la voce si mescola ai piatti e alle risate"] -->|Terza: ha capito? Ha dato un significato alle parole e preso la consegna?"]
+    F["Da fuori le tre storie sono identiche: Elisa non si gira, non prende il bicchiere"] -->|sotto sono tre cose diverse e per ognuna si fa una cosa diversa| G["Se non le distingui rischi di fare quella sbagliata con le migliori intenzioni: alzi la voce con chi aveva già sentito, ripeti la stessa frase a chi non l’aveva capita"]
+
+Blocco 5 — Il viaggio del suono: quattro tappe
+graph TD
+    A["Orecchio esterno"] -->|raccoglie il suono nell’aria e lo accompagna dentro fino al timpano| B["Orecchio medio: il timpano vibra, l’orecchio medio trasmette la vibrazione più avanti; il suono non cambia natura, viene passato di mano in mano"]
+    C["Orecchio interno: la coclea (la chiocciola)"] -->|è il punto in cui la vibrazione si trasforma in un segnale: il suono diventa qualcosa che il corpo sa trasportare| D["Nervo acustico: porta il segnale fino al cervello, e il cervello gli dà un significato — questa è una voce, questa è la voce di Chiara, questa parola è bicchiere"]
+    E["Prova: ripeti le quattro tappe con una parola ciascuna"] -->|raccoglie, trasmette, trasforma, porta| F["Dove e perché un suono arriva incompleto lo dicono gli specialisti con i loro esami: a te interessa che cosa succede a chi ascolta quando il segnale arriva a pezzi"]
+    G["Immagine: microfono, cavo, computer"] -->|microfono = orecchio esterno; cavo = orecchio medio e nervo; computer = cervello| H["Dove finisce l’immagine: un computer registra quello che entra e quello che esce; il cervello no: interpreta, e per interpretare usa ciò che già sa"]
+    I["Prova: «Passami il…» e il rumore copre l’ultima parola"] -->|se sei a tavola davanti alla pasta, la parola è «sale»: il cervello usa la scena, le abitudini, le parole che si dicono lì| J["Ha completato il pezzo mancante e tu non ti sei accorto di nulla"]
+    K["Un bambino di sei anni ha meno esperienza di che cosa si dice in mensa, in cerchio, in un gioco di gruppo"] -->|se il segnale arriva incompleto ha meno materiale per completarlo| L["Quindi quando un alunno non risponde, chiediti anche con quanto materiale doveva indovinare: più l’ascolto è difficile, più il cervello deve ricostruire, e più è facile che sbagli senza nessuna colpa"]
+
+Blocco 6 — I tre gradini: sentire, distinguere, capire
+graph TD
+    A["Sentire"] -->|accorgersi che c’è un suono: dalla stanza accanto arriva una voce e non capisci che cosa dice| B["Distinguere: due separazioni — separare una voce dal rumore (quella della maestra dal brusio dei compagni)"]
+    B -->|e separare una parola da un’altra che le somiglia: pane e cane, palla e balla, in mezzo al rumore possono arrivare uguali| C["Capire: dare un significato — sapere che quella frase vuol dire «prendi il quaderno rosso»"]
+    D["Sono gradini uno sopra l’altro: per capire devi aver distinto, per distinguere devi aver sentito"] -->|illusione: chi si ferma al primo gradino può sembrare al terzo| E["Sorride, annuisce, resta seduto composto: noi pensiamo che abbia capito"]
+    F["Per chi ha l’udito ridotto questa può essere la condizione di tutta la giornata di scuola"] -->|davanti a un alunno che non risponde la domanda non è una sola| G["E la risposta cambia secondo il gradino in cui si è fermato"]
+
+Blocco 7 — I buchi nelle parole: telefono con poco campo e altoparlante
+graph TD
+    A["Telefono con poco campo: la voce c’è, la senti, ma ogni tanto manca un pezzo"] -->|se la conversazione è prevedibile ce la fai; se è una cosa nuova chiedi di ripetere| B["Altoparlante della stazione: senti «treno», «binario», «ritardo», e del resto ti rimane un’impressione; se devi ripetere con precisione non ci riesci"]
+    C["In tutte e due la voce si sente, il primo gradino è salito"] -->|ma mancano pezzi e il cervello deve riempirli: lo fa in fretta, spesso senza che tu te ne accorga| D["Per te dura qualche minuto; per un alunno che sente poco può essere tutta una giornata di scuola"]
+    E["Precisazione onesta: gli alunni sordi non sentono tutti allo stesso modo, e chi guarda dall’esterno non può saperlo"] -->|come sente quell’alunno lo dicono i documenti e gli specialisti| F["Il tuo compito: vedere in quali condizioni quei buchi si allargano e in quali si restringono"]
+
+Blocco 8 — La fatica dell’ascolto: la mattina di Elisa
+graph TD
+    A["8:30 — Elisa è vicina alla maestra che racconta una storia: voce nota, davanti, aula silenziosa"] -->|segue e risponde, ride al momento giusto: il lavoro dell’ascolto c’è, ma è leggero| B["11:30 — ricreazione, poi lavoro di gruppo: voci che si sovrappongono, sedie, fogli; ha ascoltato per tre ore in condizioni diverse"]
+    B -->|adesso le consegne le perde; la maestra dice che cosa fare e lei guarda gli altri| C["12:40 — in mensa non regge più: non è cambiata Elisa, sono cambiate le condizioni e si è accumulata la fatica dell’ascolto"]
+    D["Davanti a una bambina che non risponde penseresti per prima all’ultima ora, perché è quella che vedi"] -->|invece ti serve guardare anche le ore prima| E["Chi alle otto e mezza ti segue e alle dodici e quaranta no, non è distratta a mezzogiorno: ha ascoltato di più"]
+    F["Quando annoti qualcosa, scrivi sempre l’ora"] -->|l’ora è un’informazione, anzi è già un pezzo di spiegazione| G["Non è un dato di ricerca: è il principio, e lo vedrai con i tuoi occhi in ogni classe"]
+
+Blocco 9 — I segnali della fatica
+graph TD
+    A["Non si riconosce dal numero di errori né dal fatto che la bambina se ne lamenti: spesso non lo dice, perché per lei è normale"] -->|primo segnale: lo sguardo si stacca — guarda la finestra, il soffitto, le proprie mani; la testa si appoggia sul braccio, la schiena si piega| B["Secondo: il «non lo so» detto subito, prima ancora di aver provato"]
+    B -->|se una bambina che al mattino si impegnava risponde subito «non lo so», forse non è pigra: forse non ha più la forza di cercare le parole che le mancano| C["Terzo: l’irritazione — basta una cosa da poco, un compagno che le passa davanti, una frase ripetuta, e si arrabbia o piange"]
+    D["Davanti a Elisa con la testa sul braccio: non la rimproveri e non le ripeti le frasi più forti"] -->|guardi che ora è, ti guardi intorno, vedi che rumore c’è, e lo annoti| E["Poi lo riferisci a chi decide che cosa fare dell’orario, delle pause, della classe"]
+    F["Leggere il segnale non vuol dire stabilire che Elisa sente poco o che oggi sente meno di ieri"] -->|questo non lo puoi sapere e non spetta a te dirlo| G["Vuol dire notare che in quel momento, in quel posto, ascoltare le costa di più"]
+    H["Prima di scrivere «svogliata», scrivi l’ora e il luogo"] -->|I["Fine"]
+
+Blocco 10 — Fatica o disattenzione: quattro scene, due letture
+graph TD
+    A["Non si gira quando la chiami"] -->|giudizio frettoloso: non vuole ascoltare| B["Altra lettura: da lì, con quel rumore, non ti ha sentito"]
+    C["Annuisce e poi sbaglia"] -->|giudizio: non sta attenta| D["Altra lettura: ha riempito il buco con un sì, perché un sì a un adulto che parla è la risposta che sembra più rassicurante"]
+    E["Fa quello che fanno i compagni"] -->|giudizio: copia per pigrizia| F["Altra lettura: ricostruisce dai gesti degli altri ciò che non ha preso dalle parole"]
+    G["A fine mattinata cala"] -->|giudizio: si stanca di studiare| H["Altra lettura: ha ascoltato per ore con le parole a pezzi"]
+    I["Il modo semplice di scegliere fra le due letture: provare a cambiare le condizioni"] -->|ti sposti, ti fai vedere, dici una frase breve, aspetti| J["Se la risposta cambia non era disattenzione; se non cambia non hai perso niente e hai un fatto in più da scrivere"]
+    K["In nessuno dei due casi hai fatto una diagnosi, e non devi farla: hai fatto una prova e annotato come è andata"] -->|L["Fine"]
+
+Blocco 11 — Primo ostacolo: il rumore
+graph TD
+    A["Il rumore è tutto ciò che arriva insieme alla voce e la copre"] -->|il punto non è che disturba: voce e rumore arrivano allo stesso orecchio nello stesso istante, e chi sente poco fatica a separarli| B["Pensa alla cena: il tuo amico parlava e dietro di lui il cameriere sbatteva i piatti: dovevi capire quale dei due suoni era la voce, e intanto la voce continuava"]
+    C["Se già in condizioni buone separare una voce dal resto richiede un po’ di lavoro, in un locale rumoroso quel lavoro aumenta"] -->|per un alunno che sente poco richiede ancora più attenzione, e a fine mattinata non ne resta molta| D["La domanda da farsi ogni volta che entri in un posto: che cosa sta coprendo la voce che l’alunno deve seguire?"]
+    E["Non «c’è rumore sì o no», ma che cosa esattamente: le sedie che strisciano, una finestra aperta sul cortile, un compagno che parla vicino, un gruppo di bambini che lavorano insieme"] -->|se riesci a nominare la fonte, la puoi scrivere nel diario| F["E chi decide saprà dove intervenire"]
+    G["Anche gli ausili, gli apparecchi acustici e l’impianto cocleare portano dentro i rumori insieme alla voce: il rumore non sparisce perché c’è un ausilio"] -->|H["Fine"]
+
+Blocco 12 — Tre luoghi della scuola, stessa domanda
+graph TD
+    A["L’aula, la mattina"] -->|mentre la maestra spiega: una sedia trascinata, un astuccio che cade, un compagno che cerca la gomma, la finestra aperta sul cortile con le voci di un’altra classe| B["Nessuno di questi suoni è un problema per i compagni; per Elisa ogni suono è un pezzo di voce che le si mescola"]
+    C["La mensa, a mezzogiorno"] -->|non c’è una sola fonte: ci sono tutte insieme — stoviglie, posate sui piatti, il carrello, le voci di tutti i bambini e degli adulti che dicono piano| D["Chi sente poco deve seguire una frase dentro una massa di suono che non si ferma mai"]
+    E["Il corridoio al passaggio da un’attività all’altra"] -->|il rumore cambia natura: non è costante, arriva a ondate — una classe che esce, passi, porte, qualcuno che chiama da lontano| F["Se una consegna viene detta proprio in quel momento può andare persa senza che nessuno se ne accorga"]
+    G["In quale dei tre posti Elisa ha più bisogno di una mano? Non c’è una risposta unica: dipende dall’ora e da che cosa sta facendo"] -->|il rumore non è una caratteristica del luogo, è una caratteristica del momento| H["Per questo lo annoti con l’ora: l’aula alle 8:30 e l’aula alle 11:30 sono due luoghi diversi"]
+
+Blocco 13 — Secondo ostacolo: la distanza
+graph TD
+    A["Più chi parla è lontano, più la voce arriva debole e mescolata al resto"] -->|la distanza non fa male soltanto alla voce: fa male anche al viso| B["Quando sei vicino vedi la bocca, l’espressione, i gesti; quando sei lontano tutto questo diventa piccolo"]
+    C["Se chi parla si gira di spalle o parla mentre scrive alla lavagna, il viso sparisce del tutto"] -->|«Per domani leggete la pagina» detto voltandosi verso la lavagna: la voce arriva ai compagni un po’ attutita; per Elisa due cose insieme — voce più debole e nessun viso a dare indizi"]
+    D["Se Elisa è seduta in fondo, le due cose si sommano"] -->|che cosa può fare Chiara lì? Guardare: dov’è Elisa? dov’è la maestra? che cosa sta facendo la maestra mentre parla?"]
+    E["Puoi annotare, puoi riferire"] -->|non «Elisa deve stare in prima fila»: un posto in aula si decide con la maestra, il docente di sostegno e la famiglia| F["Chiara porta il dato: «Alle 11 la maestra parlava di spalle, ed Elisa a metà aula non ha preso la consegna»"]
+    G["Non servono misure: le distanze si descrivono come le vede una persona — vicino, a metà aula, in fondo"] -->|H["Fine"]
+
+Blocco 14 — Terzo ostacolo: l’eco
+graph TD
+    A["L’eco si trova nelle stanze grandi e spoglie: la palestra, l’atrio, la mensa"] -->|lì il suono rimbalza: ogni parola torna indietro dopo un istante e si mescola con quella che segue| B["Le parole si accavallano come se chi parla avesse sempre qualcuno che ripete subito dopo di lui"]
+    C["Se hai parlato in una chiesa vuota o in una palestra sai di che cosa parlo"] -->|per chi sente poco l’eco si somma a tutto il resto| D["Rumore, distanza, eco: i tre ostacoli, sempre in questo ordine"]
+    E["Un effetto in più: quando si ascolta con un ausilio può essere più difficile capire da dove arriva una voce"] -->|il cerchio del mattino: un compagno parla, Elisa si gira verso la bambina sbagliata| F["Non è distrazione: ha sentito che qualcuno parlava, ha cercato chi, e ha indovinato male"]
+    G["Attenzione a ciò che non devi fare: non dedurre da quale lato Elisa senta meglio, né se l’ausilio funzioni diversamente da un lato all’altro"] -->|quello lo dicono la famiglia e gli specialisti| H["Tu osservi: chi parlava, dove era seduta Elisa, verso chi si è girata, che cosa ha fatto dopo — quattro fatti in una riga"]
+
+Blocco 15 — L’esempio svolto: il cortile dopo la mensa
+graph TD
+    A["Elisa gioca vicino alla rete con due compagne; all’altro capo del cortile una terza agita il braccio e la chiama"] -->|Elisa non risponde; Chiara pensa: «ecco, non vuole giocare con lei»| B["Poi si ferma e usa la domanda guida"]
+    C["Primo passo: dove siamo, e che ora è? Cortile dopo la mensa, a fine mattinata; Elisa ha già ascoltato a lungo — lo scrivo, perché la fatica conta"] -->|Secondo: che cosa sta coprendo la voce? Palloni, urla, corse: il rumore è alto e la voce di quella bambina è una fettina"]
+    D["Terzo: quanto è lontana chi chiama? Dall’altra parte del cortile"] -->|Quarto: l’eco? Qui no: è uno spazio aperto, non una stanza grande e spoglia. Lo scrivo lo stesso, perché non c’era, è un fatto| E["Quinto: Elisa vede il viso di chi chiama? No: quella bambina è lontana ed Elisa è voltata di spalle"]
+    F["Conclusione sul carattere di Elisa? Nessuna"] -->|c’è una riga di diario: «In cortile dopo la mensa, rumore alto, chiamata da lontano, senza viso, Elisa non risponde»| G["Cinque domande per ogni scena: dove e quando, rumore e distanza, eco, viso"]
+
+Blocco 16 — Samuele: «mi vede» viene prima di «mi sente»
+graph TD
+    A["Cambio d’ora, corridoio pieno: Samuele ha 11 anni, prima media, sordo profondo dalla nascita, cammina con lo zaino in spalla"] -->|non ha sentito la campanella né i passi che arrivano dietro| B["Un compagno lo raggiunge di corsa e gli tocca la spalla: Samuele sobbalza e si irrigidisce"]
+    C["Davide non rimprovera il compagno e non consola Samuele: si mette davanti a lui, a una certa distanza, dove lo possa vedere bene, e aspetta"] -->|aspetta finché Samuele alza lo sguardo e lo guarda: solo allora comunica, nella sua lingua"]
+    D["Per chi non sente, tutto ciò che agli altri arriva dall’orecchio deve arrivare agli occhi"] -->|l’avviso viene prima del contatto, e prima di comunicare si entra nel campo visivo, senza sbucare da dietro| E["«Non sente proprio niente»: frase detta in buona fede e sbagliata in due modi — dice troppo, e porta l’attenzione su ciò che manca"]
+    F["Il lavoro è su ciò che arriva, e soprattutto da dove: dagli occhi"] -->|Davide non ha dato un ordine, ha dato un criterio: un ordine si dimentica appena cambia la situazione, un criterio lo porti ovunque| G["La regola del mestiere: mi vede viene prima di mi sente"]
+
+Blocco 17 — Gli occhi aiutano le orecchie
+graph TD
+    A["Ci sono indizi che il suono non porta e che un viso porta: le labbra che si muovono, l’espressione, i gesti, quello che è scritto alla lavagna"] -->|quando una parola arriva a pezzi, il viso aiuta a completarla; quando una frase arriva nel rumore, il gesto dice di che cosa si parla| B["Prima ti chiedi se sei in una posizione in cui l’alunno può vederti in viso, poi se può sentirti"]
+    C["«Dalle labbra si capisce tutto»: non è vero — se ne riconosce una piccola parte, e riconoscerla costa molta fatica"] -->|non esiste un numero affidabile da citare, e quindi non lo cito| D["Le labbra aiutano, ma non sostituiscono il suono: un alunno che guarda il tuo viso sta lavorando e si stanca anche lui"]
+    E["La prova del telegiornale: abbassa il volume quasi a zero; prima chiudi gli occhi e ascolta, poi riapri gli occhi e guarda il viso di chi parla"] -->|cambia molto: capisci l’argomento, capisci quando la notizia è seria, qualche parola ti torna| F["Poi prova a guardare soltanto la bocca: le labbra da sole dicono molto meno di quello che pensavi"]
+    G["Quando ti metti di fianco a un alunno e gli parli guardando il quaderno, che cosa sta guardando lui?"] -->|se si volta verso di te per capire meglio, che cosa trova? Una nuca, un profilo, un viso?"]
+
+Blocco 18 — La mensa rifatta: fatto male e fatto bene
+graph TD
+    A["Fatto male: Chiara arriva alle spalle, chiama, richiama più forte, poi le tocca la spalla di scatto"] -->|Elisa si volta spaventata, con gli occhi spalancati; Chiara dice alla signora Rosa «oggi non ascolta» e Rosa risponde «lo so, oggi è sulle nuvole»| B["Due adulti d’accordo su un giudizio, e nessuno che sappia che cosa fare"]
+    C["Fatto bene: Chiara si ferma, fa il giro del tavolo, va di fronte a Elisa, si abbassa alla sua altezza"] -->|aspetta che Elisa alzi lo sguardo; quando gli occhi si incontrano dice una sola frase con voce normale| D["Elisa prende il bicchiere"]
+    E["Il tempo perso: pochissimo; il tempo guadagnato: una bambina che non si è spaventata, e una riga di diario in più"] -->|Le due scene: stessi Elisa, Chiara, bicchiere, mensa; cambiano tre cose: la posizione, il viso, la prima parola dopo lo sguardo| F["L’errore non è nel carattere di nessuno: è nelle condizioni, e le condizioni si possono cambiare"]
+
+Blocco 19 — I quattro gesti in mensa
+graph TD
+    A["Primo: fai il giro e vai di fronte"] -->|non si chiama da dietro, perché da dietro non c’è il viso| B["Secondo: ti abbassi alla sua altezza — il tuo viso vicino al suo è più facile da guardare"]
+    C["Terzo: aspetti il suo sguardo"] -->|è il gesto più difficile, perché aspettare a mezzogiorno in mensa sembra tempo perso; ma finché non ti guarda non ha ancora cominciato ad ascoltare| D["Quarto: una frase breve, a voce normale, e poi guardi che cosa fa"]
+    E["Non chiedi «hai capito?»: guardi"] -->|F["Perché non conviene alzare la voce: il viso si deforma, la voce si deforma, e spaventa"]
+    G["Gridare non aiuta chi sente poco: lo disturba"] -->|una voce alta e un viso teso sembrano rabbia anche quando non lo sono| H["Dopo quello spavento, ascoltare le cose è ancora più difficile"]
+
+Blocco 20 — La trappola del «sì»
+graph TD
+    A["La maestra: «Prendete il quaderno rosso e disegnate tre mele»"] -->|Elisa guarda la compagna: quaderno rosso, matita, disegna — e disegna una casa| B["Dove si è fermata? Ha sentito la voce, forse ha distinto qualche parola, ma non ha preso la consegna"]
+    C["E sa che per non farsi scoprire c’è un sistema che funziona: guardare gli altri"] -->|da fuori sembra che abbia capito; anzi, sembra un alunno modello| D["Chiara non chiede «hai capito?»: a quella domanda la risposta è sempre sì"]
+    E["È la domanda più sbagliata di tutte, perché fa dire sì a chi non ha capito"] -->|Chiara chiede di fare o di ridire: «Che cosa dobbiamo disegnare?»"]
+    F["Le domande giuste sono due e hanno una cosa in comune: richiedono un’azione"] -->|prima: chiedere di fare — «inizia tu e io guardo»| G["seconda: chiedere di ridire con parole sue — «raccontamelo come lo racconteresti a un amico»"]
+    H["Non si risponde sì o no: si risponde con una cosa che si vede o si sente"] -->|la risposta, giusta o sbagliata, dice in quale gradino si è fermata Elisa| I["Chiara non rifà il disegno al posto di Elisa e non lo corregge: la didattica e le verifiche sono dei docenti"]
+    J["Un passo indietro appena puoi: se un giorno sarà Elisa a dire «puoi ripetere», quello sarà un passo indietro per Chiara e un passo avanti per lei"] -->|come arrivarci lo decide il gruppo di lavoro: tu porti i fatti| K["E se Elisa risponde bene, lo annoti lo stesso: anche questo è un fatto"]
+
+Blocco 21 — La griglia: come sente questo alunno
+graph TD
+    A["Si compila in una settimana, una riga per situazione"] -->|dove sei e a che ora| B["Chi parla: una voce che l’alunno conosce o una nuova, un adulto o un compagno"]
+    C["A che distanza: vicino, a metà aula, in fondo"] -->|Quanto rumore: silenzio, brusio, forte| D["Se l’alunno vede il viso di chi parla: sì o no"]
+    E["E che cosa fa: risponde, chiede di ripetere, annuisce e sbaglia, imita i compagni, si ritira"] -->|Esempio su tre momenti della mattina: il racconto delle 8:30 (voce nota, vicino, silenzio, viso visibile: risponde); il lavoro a coppie delle 11:30 (compagna, vicino, brusio, viso a tratti: annuisce e sbaglia); la mensa delle 12:40 (Chiara da dietro, a tre passi, rumore forte, nessun viso: non si gira)"]
+    F["Che cosa cambia da una riga all’altra? Più cose insieme: il rumore sale, il viso scompare, la risposta peggiora"] -->|la griglia non ti dice quanto sente Elisa, non misura niente: dice in quali condizioni una bambina che ha ascoltato per ore riesce a seguire e in quali no| G["Questa informazione per chi decide vale più di un giudizio: dice dove guardare e che cosa provare, senza accusare nessuno"]
+
+Blocco 22 — Leggere la griglia
+graph TD
+    A["Primo: guarda le righe in cui l’alunno funziona"] -->|dov’era? con chi? c’era silenzio, c’era il viso, la distanza era poca? Una riga buona dice quali condizioni funzionano, e non è meno importante di una riga cattiva| B["Secondo: guarda le righe in cui si perde — rumore, distanza, eco, niente viso; spesso non si perde per una cosa sola, ma per due o tre insieme"]
+    C["Terzo: guarda che cosa cambia da una riga all’altra"] -->|ogni riga insegna qualcosa, se la confronti con quella accanto| D["Prova su Elisa: nel lavoro a coppie vicinanza e viso a tratti, ma il brusio è più alto che al mattino — la differenza con il racconto delle 8:30 è il rumore e il viso"]
+    E["Non scrivi «Elisa ha bisogno di un posto in prima fila»: non è una conclusione, è una proposta e non spetta a te prenderla da sola"] -->|la griglia serve ad avere in mano fatti ordinati da portare alle persone che decidono| F["Ti permette di dire: ho guardato per una settimana in tutte queste situazioni, e questo è quello che ho visto"]
+    G["I fatti servono anche per le cose che vanno bene: dicono che cosa conviene tenere così com’è, e a Elisa che qualcuno ha visto le cose che le riescono"] -->|H["Fine"]
+
+Blocco 23 — Osservi, annoti, riferisci
+graph TD
+    A["Osservi: guardi che cosa succede, senza interpretarlo"] -->|non «Elisa è stanca», ma «Elisa ha appoggiato la testa sul braccio»| B["Dove, quando, con chi, a quale distanza, con quanto rumore, vedendo o no il viso"]
+    C["Annoti: scrivi nel diario di bordo quello che hai visto, con l’ora"] -->|una riga, fatti, nessun aggettivo; e quando sei in dubbio fra scrivere e non scrivere, scrivi| D["Un fatto che non scrivi stasera, domani non te lo ricordi"]
+    E["Riferisci: lo porti alla persona giusta, nel momento giusto"] -->|per le osservazioni sul lavoro in classe: il docente di sostegno e i docenti di classe| F["Per l’organizzazione del servizio (orari, assenze, difficoltà): la coordinatrice della cooperativa"]
+    G["Con la famiglia di Elisa parla la maestra, tu riferisci a lei"] -->|un fatto in una riga dice a chi legge che cosa è successo e che cosa ha funzionato; un giudizio dice soltanto che cosa pensi tu| H["È la differenza che separa un assistente che lavora accanto da uno che decide da solo: chi osserva bene non ha bisogno di decidere, perché i fatti portati alle persone giuste fanno già la loro parte"]
+
+Blocco 24 — Il confine: chi fa che cosa
+graph TD
+    A["Chi misura l’udito di Elisa: il medico specialista, con gli esami che fa lui; chi legge quegli esami: lo stesso medico"] -->|Il lavoro sull’ascolto e sul linguaggio, con esercizi, tempo e metodo: la logopedista| B["Chi decide dove Elisa si siede, quali regole è utile avere in classe, che cosa si adatta: il gruppo di lavoro (docenti, logopedista, famiglia, dirigente)"]
+    C["Per le questioni di servizio — orari, assenze, difficoltà: la coordinatrice della cooperativa"] -->|tu osservi, annoti, riferisci e proponi: un lavoro vero che nessun altro può fare al posto tuo| D["Ma ha un limite netto: frasi come «Elisa sente la metà», «sente meglio da un lato» non sono tue; non le dici e non le scrivi"]
+    E["Se la famiglia chiede come sente sua figlia: «Questo lo dicono gli specialisti; l’assistente può raccontare in quali situazioni ha visto funzionare le cose e in quali no»"] -->|meglio ancora: indirizzi alla maestra, che parla con la famiglia| F["Sembra un limite stretto, ma è una protezione: per Elisa, perché le decisioni stanno nelle mani di chi può prenderle bene; e per te, perché nessuno potrà dirti «hai deciso tu senza averne il compito»"]
+
+Blocco 25 — Che cosa fa Chiara con la griglia
+graph TD
+    A["Primo: porta i fatti al docente di sostegno e alla maestra di classe"] -->|non «ho scoperto che», ma «questo ho visto, voi che cosa ne pensate?»| B["E alla logopedista, nei modi concordati dal gruppo di lavoro: quei fatti le interessano più di tutti"]
+    C["Secondo: propone, non sposta"] -->|dalla griglia emerge che Elisa risponde meglio quando vede il viso e il rumore è basso: «potremo provare a dare le consegne con Elisa vicina e di fronte»| D["Il banco non lo sposta lei e le regole della classe non le cambia di sua iniziativa: saranno la maestra, il docente di sostegno, la logopedista e la famiglia a decidere"]
+    E["Terzo: per le questioni di servizio va alla coordinatrice"] -->|se per fare quello che si decide servono ore diverse, un cambio di orario o una sostituzione da coprire, non lo discute con la scuola: lo porta alla coordinatrice| F["È bello proporre, ma è importante non promettere: non «vedrete, da lunedì sarà in prima fila»"]
+    G["Tutti e tre i gesti hanno un destinatario: è questo che trasforma un’osservazione in un contributo"] -->|e quando la risposta tarda, continui a scrivere le tue righe ogni giorno senza sentirti in colpa| H["Fine"]
+
+Blocco 26 — Quiz: la palestra
+graph TD
+    A["Palestra, ora di educazione motoria: i bambini palleggiano, il maestro dal centro spiega il nuovo gioco; una squadra corre a sinistra, l’altra a destra; i palloni battono sul pavimento"] -->|Elisa è sulla linea di fondo, a una bella distanza; quando il gioco parte corre dalla parte sbagliata e qualche compagno ride| B["Elisa si ferma, con la faccia rossa; Chiara pensa «oggi non ha ascoltato», poi si ricorda della griglia"]
+    C["Prima domanda: quali ostacoli ci sono? Tutti e tre"] -->|il rumore (i palloni, tutti i bambini), la distanza (linea di fondo, maestro al centro), l’eco (palestra grande e spoglia)| D["E manca un aiuto: il viso — il maestro spiegava dal centro, lontano, con i bambini che palleggiavano"]
+    E["Seconda domanda: che cosa scrivi nel diario? Fatti — palestra, educazione motoria, palloni, movimento, maestro al centro, Elisa sulla linea di fondo, spiegazione del gioco senza viso visibile, Elisa corre dalla parte sbagliata e si ferma"] -->|nessun giudizio sui compagni che ridono e nessuna conclusione sul suo impegno| F["Terza domanda: a chi lo porti? Al docente di sostegno, che ne parlerà con il collega di educazione motoria"]
+    G["Che cosa proponi? Una cosa sola: spiegare il gioco a palloni fermi, con il gruppo vicino e con Elisa di fronte a chi parla"] -->|attenzione alla parola «proponi»: non vai dal docente a dirgli come condurre la lezione| H["Un singolo episodio non è un problema di Elisa: è un’informazione sull’ambiente, e sull’ambiente si può lavorare insieme alle persone che ne hanno il compito"]
+
+Blocco 27 — La mensa rifatta, e il compito per te
+graph TD
+    A["Sono le 12:40, Chiara dietro Elisa con il bicchiere da portare"] -->|si ferma e si fa tre domande: «Mi vedeva? No, ero dietro, c’era rumore. Ero lontano? Tre passi e in mezzo i vassoi»| B["Si fa il giro del tavolo, si abbassa, aspetta lo sguardo, dice «Elisa, prendi il bicchiere»: Elisa lo prende"]
+    C["Elisa non era distratta: stava ascoltando nel posto più difficile della scuola, a fine mattinata, dopo ore di lavoro"] -->|e ci riusciva, il che è una cosa da riconoscerle| D["La prossima volta che un alunno non ti risponde, prima di pensare «non ascolta»: mi vedeva? c’era rumore? ero lontano?"]
+    E["Poi cambi le condizioni: ti sposti, ti fai vedere, ridici la frase breve"] -->|poi annoti che cos’è cambiato, con l’ora, il luogo, il rumore| F["E lo porti a chi decide: il docente di sostegno, la logopedista, la maestra"]
+    G["Non servono strumenti né esami: servono occhi e orologio"] -->|e la pazienza di aspettare lo sguardo: quella la costruisci in classe, un alunno alla volta| H["Il lavoro con un alunno che sente poco comincia sempre così: non pensando a che cosa non fa, ma chiedendosi in quali condizioni ci riesce"]
+
+Blocco 28 — La seconda parte: leggere le parole dei documenti
+graph TD
+    A["Grado, tipo, momento di insorgenza"] -->|tre informazioni che stanno dietro una riga sulla sordità di un alunno| B["A te servono per capire che cosa quelle parole dicono davvero e che cosa non dicono"]
+    C["Elisa: 6 anni, prima primaria, parla e ascolta con il suo impianto, a casa ha una famiglia udente"] -->|Samuele: 11 anni, prima media, figlio di genitori sordi, la sua prima lingua è la lingua dei segni italiana, l’italiano lo legge e lo scrive con fatica| D["Due alunni molto diversi e sulla carta quasi le stesse parole"]
+    E["Impari a leggere le informazioni una alla volta, poi impari una cosa che vale ancora di più: a non chiedere a quelle parole ciò che non possono darti"] -->|come funziona un alunno, in aula, in mensa, in cortile, non sta scritto in nessuna riga: si scopre guardandolo| F["Davanti a una riga come quelle di Samuele e di Elisa, fra 50 minuti ti muovi in un altro modo"]
+    G["Senti nominare un grado di perdita uditiva o un numero in decibel: sai metterlo nella fascia giusta della tabella che vale oggi (le fasce sono 7, da meno di 20 a 95 decibel o più)"] -->|Leggi trasmissiva, neurosensoriale, mista: sai dire dove sta il problema| H["Leggi che la sordità è cominciata prima o dopo che il bambino ha imparato a parlare: sai dire che cosa cambia nelle tue giornate accanto a lui"]
+    I["Una collega chiede come mai due alunni con lo stesso grado sono così diversi: glielo spieghi in due frasi"] -->|Senti dire «sente al 50%», «è grave quindi non capisce»: sai correggere con garbo e riconoscere una tabella che non vale più| J["E quando in classe noti qualcosa, lo porti al docente di sostegno senza commentare la diagnosi e senza collegarla"]
+    K["La strada: cos’è la soglia e chi la misura; la tabella con un appiglio per tenerla a mente; il punto che regge tutto — il grado dice quanto si sente, non misura la disabilità"] -->|poi i tre tipi di perdita uditiva e il momento in cui è cominciata, con tre storie a confronto| L["Nell’ultima parte: due scene sbagliate e rifatte, tre righe di documento da tradurre, il confine fra il tuo compito e quello degli specialisti"]
+    M["Avvertenza: i numeri di oggi sono pochi, sei in tutto, non te ne servono altri"] -->|quando ti faccio una domanda e resto in silenzio, rispondi tu a voce alta| N["Parti da quello che conosci: qualcuno ti dice «nella mia classe c’è un bambino sordo»"]

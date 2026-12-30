@@ -1,0 +1,225 @@
+Blocco 1 — La scena: la finestra di avviso e il mouse
+graph TD
+    A["Sara scrive il riassunto con l’auricolare; sullo schermo compare una finestra di avviso e la voce tace"] -->|Sara non la vede: sente solo che il computer non risponde| B["Preme due tasti, aspetta: niente"]
+    B -->|Davide la finestra la vede, e vede il pulsante: il mouse è a dieci centimetri| C["Un clic, un secondo, e Sara riprenderebbe a scrivere"]
+    C -->|domanda che apre l’incontro| D["Il mouse lo prendi?"]
+    D -->|il mouse resta dov’è| E["La parte interessante è tutto ciò che Davide fa con la sola voce, al posto di quel clic"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Spiegare a un collega la differenza fra sintesi vocale, lettore di schermo, ingrandimento dello schermo"]
+    A -->|secondo| C["Seduto accanto a chi usa il lettore di schermo, aiutare con le parole e non con le mani: una scala di cinque gradini"]
+    A -->|terzo| D["Quando la voce non legge un documento, riconoscere il motivo e dirlo al docente"]
+    A -->|quarto| E["Su indicazione del docente, preparare un documento che il lettore legge bene, e provarlo con l’alunna prima della lezione"]
+    A -->|quinto| F["Quando il computer tace, distinguere un intoppo da un guasto: che cosa annotare e a chi segnalarlo, senza toccare programmi e impostazioni"]
+
+Blocco 3 — Tre parole da non confondere
+graph TD
+    A["Sintesi vocale"] -->|la voce artificiale che pronuncia un testo scritto| B["Da sola non sa niente dello schermo: legge quello che le viene passato"]
+    C["Lettore di schermo"] -->|un programma che usa quella voce per dire tutto ciò che c’è sullo schermo e tutto ciò che la persona sta facendo| D["Titolo della finestra, voci di un menu, nome di un pulsante, la lettera appena scritta"]
+    D -->|e permette di comandare il computer solo dalla tastiera, senza mouse| E["La sintesi vocale è la voce; il lettore di schermo è chi decide che cosa farle dire"]
+    F["Ingrandimento dello schermo"] -->|serve a chi vede poco, non a chi non vede| G["È lo strumento di un’alunna ipovedente, come Giulia: qui solo nominato"]
+    H["Perché servono parole precise"] -->|un collega scrive «il programma che parla non andava»: chi legge non capisce che cosa si è fermato| I["Scrivi la parola giusta: chi interviene parte già a metà strada"]
+    J["Regola del corso"] -->|si dice la funzione, mai il nome del programma| K["I nomi cambiano da computer a computer: se te ne spiegassi uno, domani avresti in testa i comandi sbagliati"]
+    L["Chi lo sa, quale programma usa Sara"] -->|Sara, la famiglia (il papà ha partecipato alla scelta), la persona formata che le spiega l’uso| M["Il tuo compito: imparare il suo, in presenza, sul suo computer, con lei"]
+    N["La prima domanda in una classe nuova"] -->|«Da chi impara, questa alunna, a usare il suo computer?»| O["E chiedi di poter stare a guardare: è quello che ha fatto Davide il primo anno"]
+
+Blocco 4 — Lo schermo ascoltato: prima e dopo
+graph TD
+    A["Per te: colpo d’occhio, salti al punto che ti interessa"] -->|per Sara il colpo d’occhio non esiste| B["Il lettore le dice un elemento per volta, in fila"]
+    B -->|come una pagina messa su una riga lunghissima e percorsa con un dito| C["Per Sara lo schermo non ha un sopra e un sotto: ha un prima e un dopo"]
+    D["Che cosa cambia per te, seduto di fianco"] -->|il tempo: trovare un paragrafo può richiedere quasi un minuto| E["Davide in quel minuto non ha detto niente: Sara stava leggendo"]
+    E -->|due silenzi da distinguere| F["Il silenzio di chi è fermo e non sa che fare"]
+    F -->|e il silenzio di chi sta ascoltando| G["Prima di intervenire, chiediti quale dei due hai davanti"]
+
+Blocco 5 — Le scorciatoie: il paragone del giornale al telefono
+graph TD
+    A["«Dimmi soltanto i titoli»: poi «leggimi questo»"] -->|è quello che fa Sara con le scorciatoie| B["Prima: saltare da un titolo al successivo"]
+    B -->|seconda| C["Saltare da un collegamento all’altro"]
+    C -->|terza| D["Andare di colpo all’inizio o alla fine di una riga"]
+    E["Dove finisce il paragone"] -->|al telefono dipendi dall’amica che ha il giornale in mano| F["Qui il giornale lo tiene Sara: decide lei che cosa farsi leggere, in che ordine, quante volte"]
+    G["I comandi non si elencano qui"] -->|cambiano da un programma all’altro; sappi che esistono| H["Così puoi chiederle: «Come fai, di solito, per sentire soltanto i titoli?»: non le dai il comando, glielo fai tornare in mente"]
+    I["La pagina fatta male per chi ascolta"] -->|menu lungo, pubblicità, finestra che si apre: la voce legge tutto, uno per uno| J["Sara arriva al riccio quando gli altri hanno già risposto, ed è stanca: non è lenta, è la pagina che è fatta male"]
+    K["Che cosa fai"] -->|osservi dove perde tempo e scrivilo con i minuti| L["Sono i tuoi appunti a far scegliere, la volta dopo, una pagina migliore: la scelta è dei docenti"]
+
+Blocco 6 — La tastiera al posto del mouse
+graph TD
+    A["Il mouse è uno strumento per gli occhi"] -->|senza vedere la freccia è un oggetto che scivola sul banco| B["Sara fa tutto con la tastiera"]
+    C["Quattro famiglie di tasti, senza comandi"] -->|le frecce: su e giù fra le righe, destra e sinistra fra le lettere| D["La tabulazione: da un elemento al successivo"]
+    D -->|l’invio: conferma, apre, sceglie, va a capo: quello che per te è il clic| E["Le combinazioni: due o tre tasti insieme, per salvare, cercare, farsi rileggere la riga"]
+    F["Non te le elenco"] -->|cambiano da programma a programma: per molte alunne sarebbero sbagliate| G["A Sara le spiega chi è formato, una per volta"]
+    H["Quanto è veloce"] -->|ha creato un documento e cominciato a scrivere in pochi secondi senza staccare le mani| I["Un compagno con il mouse ci ha messo di più: la tastiera non è un ripiego, è la strada più corta"]
+    J["Come trova i tasti"] -->|due tasti hanno un piccolo rilievo: gli indici si appoggiano lì e ogni dito sa dove andare| K["Scrive con dieci dita; stacca, riappoggia, cerca i rilievi e riparte"]
+    L["Come sa che cosa ha scritto"] -->|il lettore ripete la lettera appena battuta o la parola appena finita| M["Se sbaglia tasto lo sente subito e torna indietro: un controllo continuo fatto con le orecchie"]
+    N["A che cosa ti servono quelle poche combinazioni"] -->|non a premerle al posto suo| O["A ricordargliele a parole, quando una le sfugge"]
+
+Blocco 7 — La velocità è di Sara
+graph TD
+    A["La prima volta che Davide ascolta la voce: un suono rapidissimo, senza respiro"] -->|pensa quello che pensano tutti: «così non si capisce niente, bisogna rallentarla»| B["È l’errore da evitare"]
+    B -->|chi usa la sintesi ogni giorno la tiene veloce: tu leggi una riga in un attimo, lei con una voce lenta ci metterebbe molto di più| C["La voce veloce è il suo modo di non restare indietro"]
+    D["Regola"] -->|la velocità è di Sara: non la rallenti «per capire anche tu»| E["Sarebbe come chiedere a una compagna di tenere il libro a un metro dal viso perché lo vedi anche tu"]
+    E -->|se ti serve sapere che cosa ha detto la voce| F["Lo chiedi a lei: «Che cosa ti ha letto?»"]
+    G["L’auricolare"] -->|una voce che esce dal computer disturberebbe tutti: un auricolare o una cuffia| H["Ma deve sentire anche la maestra: per Sara un auricolare in un orecchio solo, l’altro libero"]
+    H -->|quando la maestra spiega, Sara mette in pausa la voce| I["Non l’ha deciso Davide né Sara da sola: è un accordo con i docenti"]
+    J["Mai parlare sopra la voce"] -->|due voci insieme, una per orecchio: nessuna delle due arriva intera| K["Prima chiedi «Metti in pausa?», aspetti che fermi la lettura, poi parli"]
+    K -->|e fermare la voce è un gesto suo: decide lei quando ascoltarti| L["Il segnale concordato: due colpetti leggeri sul bordo del banco"]
+    M["Il luogo comune: «chi è cieco ha un udito superiore»"] -->|non è così: l’orecchio non è più fine| N["In chi è cieco dalla prima infanzia il cervello si riorganizza e in alcuni compiti uditivi rende di più: in alcuni, non in tutti"]
+    N -->|l’ascolto si allena e va insegnato| O["Se pensi a un dono naturale smetti di proteggere il suo ascolto: abbassi la voce, chiedi la pausa, chiudi la porta quando in corridoio c’è rumore"]
+
+Blocco 8 — Sara scrive il riassunto: i passi
+graph TD
+    A["Primo passo: apre il programma dalla tastiera"] -->|la voce le dice i nomi, lei si ferma su quello che serve| B["Davide l’icona la vede: potrebbe dirle «più giù, ancora due». Non lo fa: quella strada Sara la conosce, e percorrerla da sola la accorcia"]
+    C["Secondo: scrive il titolo «Le piante e la luce»"] -->|la voce ripete ogni parola appena finita; sente il titolo intero e va a capo| D["Non ha chiesto a nessuno «ho scritto giusto?»: lo ha chiesto al computer"]
+    E["Terzo: scrive tre frasi"] -->|alla fine di ogni frase fa rileggere la riga| F["È il suo modo di rileggere, come fai tu con gli occhi prima di andare a capo"]
+    G["Davide, in tutto questo"] -->|seduto di fianco, un po’ arretrato, in silenzio, mani sulle ginocchia, non sul banco| H["Ogni volta che Davide tace, Sara fa un pezzo da sola"]
+    I["La terza frase: la voce dice una parola strana, «clorofilla» sbagliata"] -->|non si gira: torna sulla parola e la fa leggere lettera per lettera| J["Sente una lettera di troppo: cancella, fa rileggere, poi la riga intera"]
+    J -->|ha fatto quattro cose in venti secondi: accorgersi, scegliere lo strumento, correggere, controllare| K["Davide l’errore lo aveva visto prima: se glielo avesse detto, le avrebbe tolto tutti e quattro i passaggi"]
+    L["Ultimo passo: salvare"] -->|la voce chiede un nome, scrive «riassunto scienze piante», controlla la cartella, conferma| M["Fra una settimana quel file lo ritrova da sola"]
+    N["Il lavoro di Davide, che c’è stato anche se non si è visto"] -->|ha osservato: quali comandi usa sicura, dove esita, quanto tempo le serve| O["Sul diario di bordo: fatti, non giudizi; chi segue Sara sa da dove ripartire"]
+
+Blocco 9 — La finestra di avviso: fatto male
+graph TD
+    A["Davide allunga la mano, prende il mouse e clicca su «chiudi»"] -->|la finestra sparisce, la voce riprende, Sara ricomincia a scrivere| B["Dal punto di vista di chi vede: tutto risolto"]
+    C["Mettiti dalla parte di Sara"] -->|stava scrivendo, la voce si è fermata, ha provato due tasti, poi è tornata senza che lei facesse nulla| D["Primo danno: il computer ha fatto una cosa che lei non ha comandato"]
+    D -->|per chi lavora ascoltando, il computer deve essere prevedibile| E["Se le cose accadono da sole, non può fidarsi di quello che sente"]
+    F["Secondo danno"] -->|non ha imparato come si chiude una finestra di avviso| G["E le finestre torneranno, domani a scuola, stasera a casa: ogni volta ferma allo stesso punto"]
+    H["Terzo danno, il più silenzioso"] -->|ha imparato che quando il computer si blocca la cosa giusta è aspettare| I["È il contrario di quello che vuole lei, che ripete sempre di voler fare da sola"]
+    J["L’adulto di questa scena"] -->|non è distratto e non è uno che non ci tiene: vuole bene a Sara e non vuole lasciarla indietro| K["L’errore nasce dalla fretta e dall’affetto insieme"]
+    K -->|quando un clic ti sembra un regalo, fai il conto| L["Un secondo guadagnato, tre cose tolte"]
+
+Blocco 10 — La scena della finestra rifatta bene
+graph TD
+    A["Prima mossa: aspetta"] -->|ha premuto due tasti e sta ascoltando: finché lei prova qualcosa, lui non parla| B["Sara si ferma e gira appena la testa: ha finito le sue idee"]
+    C["Seconda mossa: una domanda"] -->|«Che cosa ti ha detto la voce per ultimo?»| D["La riporta a quello che sa: era l’annuncio della finestra, coperto dal rumore dei tasti"]
+    E["Terza mossa: le dice dove si trova, e le fa un’altra domanda"] -->|«Si è aperta una finestra di avviso. Con quale tasto esci da una finestra?»| F["Non le dice il tasto: le dice che cosa ha davanti, con il suo nome, e le chiede la strada"]
+    F -->|Sara sorride: lo sa. Preme il tasto, la voce riprende dal punto in cui era fermata| G["Quaranta secondi invece di uno, ma adesso Sara sa che cosa era successo"]
+    G -->|sa che una finestra di avviso si riconosce da quella frase corta| H["Sa che ne esce da sola"]
+    I["La forma di questo aiuto"] -->|dai il nome della cosa, chiedi la strada| J["Il nome lo metti tu, perché tu vedi; la strada la mette lei, perché la tastiera è sua"]
+
+Blocco 11 — La scala dei cinque gradini
+graph TD
+    A["Primo gradino: aspetta"] -->|in silenzio, mani ferme: finché lei prova qualcosa, non intervieni| B["Il più difficile, perché sembra di non fare niente"]
+    C["Secondo: fai una domanda"] -->|«Che cosa hai sentito?»: non dai informazioni nuove, la aiuti a usare quelle che ha| D["Terzo: dai un indizio a parole"]
+    D -->|«Sei dentro un menu», «Si è aperta una finestra»: le dici dove si trova, non che cosa premere| E["Quarto: descrivi ciò che c’è sullo schermo"]
+    E -->|«La finestra chiede se vuoi salvare; ha due pulsanti, sì e no»: le presti i tuoi occhi, la mossa resta sua| F["Quinto: metti mano tu, solo se serve e con il suo permesso"]
+    F -->|«Vuoi che la chiuda io?»; e subito dopo le dici che cosa hai fatto| G["Senza quella frase il computer torna a fare cose da solo: è il primo danno"]
+    H["Fino a che gradino è salito Davide con la finestra"] -->|ha aspettato, ha fatto una domanda, le ha detto dove si trovava: terzo gradino| I["Quarto e quinto non sono serviti"]
+    J["Abituati a nominare dentro di te il gradino su cui stai"] -->|chi sa dove si trova non salta al quinto per sbaglio| K["Fine"]
+
+Blocco 12 — Le due regole della scala e il diario
+graph TD
+    A["Prima regola: si sale di un gradino per volta"] -->|dall’attesa non si salta al mouse| B["A ogni gradino ti fermi e lasci a Sara il tempo di provare"]
+    B -->|quando la campanella sta per suonare, la voglia di saltare tre gradini è forte: resisti| C["Seconda regola: la volta dopo si riparte dal primo"]
+    C -->|sempre, anche se ieri sei arrivato al quinto| D["Se riparti dal gradino di ieri, non saprai mai se oggi sa farlo"]
+    E["La frase che tiene insieme le due regole"] -->|un passo indietro appena puoi| F["Al computer vuol dire: ogni aiuto che dai, lo dai per poterlo togliere"]
+    F -->|la scala non serve a salire: serve a sapere di quanto puoi scendere| G["Fine"]
+    H["Sul diario di bordo annoti due dati"] -->|a quale gradino sei arrivato| I["E per quale comando"]
+    I -->|«Giovedì. Finestra di avviso. Terzo gradino: le ho detto che cosa si era aperto. Ha chiuso da sola»| J["«Martedì. Salvare con un nome nuovo. Quinto gradino: ho confermato io, con il suo permesso»"]
+    J -->|non scrivere «oggi ha avuto difficoltà al computer»| K["Scrivi il comando e il gradino: chi legge sa su che cosa lavorare"]
+
+Blocco 13 — I sei controlli sui documenti
+graph TD
+    A["Primo: è testo vero o la fotografia di una pagina?"] -->|selezionare una parola: se ci riesci è testo, se si seleziona la pagina in blocco è fotografia| B["La voce dice «immagine» e basta: tutto l’esercizio per Sara è una parola sola"]
+    C["Secondo: i titoli sono segnati come titoli"] -->|il lettore il grande e il grassetto non li vede| D["Riconosce un titolo solo se nel programma quella riga è stata indicata come titolo: è ciò che fa funzionare la scorciatoia"]
+    E["Terzo: elenchi veri e tabelle semplici"] -->|un elenco fatto con la funzione viene annunciato («quanti punti ha»); i trattini messi a mano no| F["Tabelle: poche righe, poche colonne, nessuna casella unita"]
+    G["Quarto: ogni immagine che serve ha una descrizione scritta"] -->|senza descrizione è di nuovo la parola «immagine»| H["Che cosa scrivere lo decide il docente; tu controlli una cosa sola: la descrizione c’è o non c’è?"]
+    I["Quinto: nessuna informazione data solo con il colore o con la posizione"] -->|«Correggi la parola in rosso», «Completa il riquadro a destra»: per Sara niente| J["Fatta bene: «Correggi la parola sbagliata nella seconda frase»; «Completa l’esercizio numero tre»"]
+    K["Sesto: il nome del file dice che cosa contiene"] -->|una sigla con dei numeri: deve aprirlo per sapere che cos’è| L["«Italiano scheda verbi»: lo riconosce ascoltando l’elenco"]
+    M["Il tuo posto"] -->|le schede dei docenti non le riscrivi di tua iniziativa| N["I controlli ti servono per guardare un documento prima che arrivi a Sara e per dire al docente che cosa lo rende illeggibile"]
+
+Blocco 14 — Il caso della scheda: provare prima, con lei
+graph TD
+    A["Davide arriva un quarto d’ora prima e prova la scheda sul computer di Sara, con Sara"] -->|non sul telefono: sul suo computer, perché è lì che conta| B["La voce dice «immagine», poi silenzio: Sara prova le frecce, niente"]
+    C["Primo controllo fallito: è una fotografia, non un testo"] -->|Davide ha trovato il problema prima della campanella, non a metà mattina davanti a tutta la classe| D["Non riscrive lui la scheda di corsa e non decide un altro esercizio: va dal docente di sostegno"]
+    D -->|tre cose: che cosa ha provato, che cosa è successo, che cosa serve| E["«La scheda di italiano di oggi; la voce dice soltanto immagine; serve il documento di testo da cui la maestra è partita»"]
+    E -->|il docente propone di chiederlo insieme alla maestra, subito, prima che entrino i bambini| F["Ordine: provi prima, con lei, e porti al docente il fatto e la richiesta"]
+
+Blocco 15 — Come si segnala a una docente: far sentire il fatto
+graph TD
+    A["«Maestra, hai un minuto per la scheda di italiano di oggi? L’abbiamo provata adesso con Sara»"] -->|«Ti faccio sentire che cosa ne dice il computer: tieni l’auricolare, ci vogliono dieci secondi»| B["Sara riapre: «Ha detto immagine»; «E poi?» «E poi niente»"]
+    C["«Ma io sullo schermo la leggo benissimo»"] -->|«La scheda l’hai scritta al computer, prima di stamparla? Se hai ancora quel documento, a Sara basta quello»| D["«Sì, ce l’ho: la mando subito»; «La proviamo con lei prima della lezione e ti dico se va»"]
+    E["Che cosa Davide non ha detto"] -->|non «la scheda è sbagliata»| F["Non «le fotografie non vanno bene»; non ha spiegato alla maestra come si prepara una lezione"]
+    G["Che cosa ha fatto invece"] -->|le ha fatto ascoltare quello che sente Sara| H["E ha chiesto una cosa precisa e possibile: il documento di testo originale"]
+    I["Regola"] -->|porta il fatto, fallo sentire, chiedi una cosa sola| J["Fine"]
+
+Blocco 16 — Quando il documento originale non c’è
+graph TD
+    A["Una funzione che riconosce il testo dentro un’immagine"] -->|le dai la fotografia e lei ricava le parole| B["Il risultato è un documento che la voce può leggere"]
+    C["Dove sta il rischio"] -->|sbaglia, e sbaglia in silenzio| D["Tre errori tipici: gli accenti (una «è» diventa una «e»)"]
+    D -->|i numeri: un uno letto come una elle, uno zero come una o| E["Le parole spezzate: quelle che andavano a capo restano tagliate in due"]
+    F["Secondo passaggio: su indicazione del docente, Davide ricontrolla"] -->|mette accanto la scheda di carta e il documento, confronta riga per riga| G["Corregge accenti, numeri, parole spezzate"]
+    H["Confine netto"] -->|il contenuto non cambia di una virgola| I["Non semplifica frasi, non toglie esercizi: sono scelte didattiche"]
+    J["Prova finale"] -->|Sara apre la scheda, la voce legge la consegna, lei comincia il primo esercizio, da sola, insieme ai compagni| K["Il tuo lavoro sui documenti: cambi la forma, mai il contenuto"]
+
+Blocco 17 — Aiutare con le parole sbagliate
+graph TD
+    A["«Clicca sull’icona blu, in alto a destra», «È lì. Più giù. No, troppo»"] -->|Sara preme le frecce a caso, e a ogni tasto lui corregge| B["«Blu»: il colore non si sente"]
+    B -->|«In alto a destra»: lo schermo per lei ha un prima e un dopo, non un sopra e un sotto| C["«Lì»: lì dove? «Più giù»: rispetto a che cosa?"]
+    D["In quattro frasi non c’è una sola informazione che lei possa usare: ha descritto quello che vede lui"] -->|fatta bene: «Apri il menu File. Scendi fino alla voce Salva con nome»| E["Prima il nome dell’oggetto: è il nome che la voce pronuncia"]
+    E -->|poi la strada, detta come si percorre con la tastiera: apri, scendi fino a| F["Sara apre il menu, ascolta le voci scorrere, sente «Salva con nome» e preme l’invio: il conto lo fa lei, ascoltando"]
+    G["Allena l’orecchio su di te"] -->|ogni volta che stai per dire «qui», «là», «questo», sostituiscilo con un nome| H["Ti accorgerai che parli più chiaro anche con chi vede"]
+
+Blocco 18 — «Non lo so» e il tasto premuto a caso
+graph TD
+    A["Sara chiede come si fa una cosa e tu non lo sai: vedi dove si dovrebbe arrivare, ma la strada con la tastiera non la conosci"] -->|prima tentazione: prendi il mouse e ci arrivi tu| B["Seconda, più sottile: improvvisi («Prova con questo tasto. No? Allora quest’altro»)"]
+    B -->|sembra un aiuto a parole, è tirare a indovinare a voce alta| C["Sara preme tasti che non conosce, finisce in un punto da cui non sa uscire, e si porta via un comando sbagliato detto da un adulto di cui si fida"]
+    D["La mossa giusta, con un po’ di coraggio"] -->|«Non lo so. Lo chiediamo a chi te lo insegna»| E["Intanto il compito va avanti per un’altra via, quella che Sara conosce già, anche se più lunga"]
+    F["La parte che rende utile quel «non lo so»"] -->|annoti sul diario: il comando che manca, e lo riferisci al docente di sostegno| G["Chi glielo insegna deciderà se e quando quel comando entra nel lavoro con Sara"]
+    H["Un comando indovinato resta un caso"] -->|un «non lo so» annotato diventa una cosa che Sara imparerà bene, dalla persona giusta| I["Tieniti alla larga dal tasto premuto a caso"]
+
+Blocco 19 — Intoppo o guasto
+graph TD
+    A["La voce non parte: prima mossa, sempre la stessa"] -->|chiederle che cosa ha sentito per ultimo: il suono dell’accensione, poi più nulla| B["È un’informazione: il computer è acceso"]
+    C["Quattro controlli, e li fa Sara, guidata a parole"] -->|primo: l’auricolare è inserito? Segue il filo con le dita| D["Secondo: il volume (Sara conosce il tasto che lo alza)"]
+    D -->|terzo: il computer è collegato alla corrente? Trova il cavo con la mano| E["Quarto: c’è una finestra di avviso aperta? Qui servono gli occhi di Davide: «No, nessuna finestra»"]
+    F["Quel martedì la risposta era al primo controllo"] -->|lo spinotto dell’auricolare penzolava: si era staccato nello zaino; lo ha infilato e la voce è tornata| G["Questo si chiama intoppo: un problema piccolo che si risolve con un controllo semplice e che l’alunna può risolvere da sé"]
+    H["Che cosa ha guadagnato Sara facendo lei i controlli"] -->|ha in testa una lista: la prossima volta sa da dove partire, anche senza nessuno accanto| I["I quattro controlli non tenerli per te: dilli a voce, nello stesso ordine, ogni volta"]
+    J["Se i quattro controlli non bastano: è un guasto"] -->|la differenza è tutta qui: un intoppo si risolve con un controllo semplice, un guasto no| K["Davanti a un guasto la tentazione cambia faccia: non è più il mouse, è il «provo a vedere io»"]
+
+Blocco 20 — Davanti a un guasto: quattro «non»
+graph TD
+    A["Perché non devi farlo"] -->|quel computer è regolato per Sara, e non da te| B["Velocità della voce, che cosa viene letto, comandi: scelti dagli specialisti con famiglia e scuola"]
+    C["Se sposti una regolazione, anche in buona fede"] -->|domani Sara trova un computer che si comporta in un altro modo| D["Per lei è come trovare i mobili di casa spostati durante la notte"]
+    E["Quattro «non»"] -->|non installi| F["Non aggiorni"]
+    F -->|non cambi le impostazioni| G["Non provi con programmi tuoi"]
+    H["Che cosa fai invece"] -->|annoti che cosa succede e da quando («Martedì, prima ora. Il computer si accende, la voce non parte. Controlli fatti: auricolare, volume, corrente, finestre»)"]
+    I["Avvisi il docente di sostegno, subito, non a fine mattina"] -->|E passi al piano di riserva concordato: come Sara segue la lezione senza il computer| J["A te basta il primo anello: fatti precisi, alla persona giusta, in fretta"]
+
+Blocco 21 — Quiz: il file che non si trova
+graph TD
+    A["Sara riapre la sua cartella: il compito non c’è; si agita, dice di averlo salvato"] -->|Davide guarda: il file esiste ma è fuori dalla sua cartella, con un nome che non dice niente| B["Strada A: lo apri tu con il mouse (tre secondi)"]
+    B -->|Strada B: le dici dov’è e come si chiama| C["Strada C: le chiedi dove salva di solito e con quale comando cerca un file; la guidi a parole"]
+    D["Pensa alla scala: quale strada scegli, e in quale ordine useresti le altre"] -->|«Che cosa impara Sara in ciascuna delle tre?»| E["La strada da cui partire è la C"]
+    F["Davide chiede: «Dove salvi di solito? E oggi, quando hai salvato, hai scelto la cartella?»"] -->|No: ha scritto in fretta e ha premuto l’invio: ha già capito da sola| G["«Con quale comando cerchi un file?»: lo conosce, ma che nome cerca se il file non ha il nome che gli avrebbe dato lei?"]
+    H["Qui la C non basta: sale di un gradino, usa la B come indizio"] -->|«Il file non ha il nome che pensi: ha quello che il programma mette da solo»| I["Sara lo cerca con quel nome, lo trova, lo apre, lo salva nella sua cartella con un nome chiaro"]
+    J["La A? È il quinto gradino: oggi non è servita"] -->|Con la A, un file aperto; con la B, un file aperto e la notizia di dove era; con la C, capisce l’errore e ritrova il file con le sue mani| K["Regola concordata: ogni file prende il nome della materia e dell’argomento; prima di confermare si ascolta in quale cartella si è"]
+    L["Sul diario: «Salva senza scegliere la cartella. Ritrovato il file con il comando di ricerca, dopo un indizio»"] -->|Anche un file perso, trattato così, diventa un passo avanti di Sara| M["Fine"]
+
+Blocco 22 — Chi decide che cosa
+graph TD
+    A["Il programma e le sue impostazioni"] -->|li scelgono gli specialisti, insieme alla famiglia (il papà) e alla scuola| B["Non un docente da solo, e non tu"]
+    C["L’uso del lettore di schermo"] -->|lo insegna chi è formato per farlo, secondo il PEI| D["Lo specialista del centro di consulenza indica come e chi; i comandi nuovi arrivano da lì"]
+    E["Il compito"] -->|lo decide il docente e lo valuta il docente| F["Se il riassunto è fatto bene o male, lo dice la maestra"]
+    G["Davide, in quattro verbi"] -->|sostiene l’uso di ogni giorno: è lì quando la voce tace, con la scala di aiuti| H["Prepara i documenti, su indicazione del docente"]
+    H -->|osserva: quali comandi sono sicuri, dove Sara esita| I["Riferisce al docente di sostegno"]
+    J["Due cose che Davide non è"] -->|non è il tecnico: non ripara e non regola| K["Non è l’insegnante di informatica: i comandi nuovi non li introduce lui"]
+    L["Con la famiglia parla il docente"] -->|se il papà chiede se convenga cambiare programma, Davide risponde che ne parlerà con il docente di sostegno| M["Quando non sai se una cosa tocca a te, torna ai quattro verbi: se non è sostenere, preparare, osservare o riferire, è di qualcun altro"]
+
+Blocco 23 — La qualifica e il confine dell’incontro
+graph TD
+    A["La scheda regionale: «supportare l’assistito nell’uso di tecnologie informatiche»"] -->|il verbo scelto è supportare: non «usare al posto di», non «riparare»| B["Supportare vuol dire reggere da sotto qualcosa che sta in piedi da solo: accanto, non al posto"]
+    C["All’esame: che cosa fai accanto a chi usa il lettore di schermo"] -->|lo sostengo con le parole, preparo i documenti su indicazione del docente, osservo e riferisco| D["La stessa scheda chiede anche come funzionano gli ausili per chi non vede e per chi vede poco"]
+    E["Da questo incontro non esci sapendo usare un lettore di schermo"] -->|esci sapendo come lavora chi lo usa, che cosa lo ostacola e come si sta seduti di fianco| F["I comandi veri si imparano in presenza"]
+    F -->|in laboratorio: chiedi di muoverti in un documento con la sola voce, senza guardare lo schermo| G["In tirocinio: i comandi dell’alunna che ti viene affidata, sul suo computer"]
+    H["Arriva in laboratorio con una richiesta pronta"] -->|«Fatemi provare a scrivere tre righe senza guardare»| I["Fine"]
+
+Blocco 24 — Chiusura: cinque gesti
+graph TD
+    A["Primo gesto"] -->|allontana il mouse dalla tua mano: spostalo in fondo al banco| B["È più facile non usare una cosa che non hai sotto le dita"]
+    C["Secondo gesto"] -->|prima di parlare, aspetta; e non parlare sopra la voce| D["Chiedi «metti in pausa?»"]
+    E["Terzo gesto"] -->|se devi aiutare, parti dal gradino più basso| F["Aspetta, domanda, indizio: e fermati al gradino che basta"]
+    G["Quarto gesto"] -->|prima di consegnare un documento, fai i sei controlli con lei, sul suo computer| H["E prova il documento con Sara prima della lezione"]
+    I["Quinto gesto"] -->|se qualcosa non va, scrivi il comando su cui si è fermata, con il gradino a cui sei arrivato| J["Una riga sola, che dice agli altri adulti da dove ripartire"]
+    K["E la finestra di avviso"] -->|la chiude Sara: Davide aspetta, le chiede che cosa ha sentito, le dice che cosa si è aperto| L["Lei preme un tasto, e la voce riprende a leggere il riassunto"]
+    M["Quaranta secondi invece di uno"] -->|un giorno, a casa o alle medie, un’altra finestra si aprirà e accanto non ci sarà nessuno| N["Quei quaranta secondi le serviranno tutti"]
+    O["È questo il mestiere"] -->|un passo indietro appena puoi| P["Quindi domani, appena ti siedi, sposta il mouse"]

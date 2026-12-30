@@ -1,0 +1,187 @@
+Blocco 1 — La scena: il foglio di Giulia
+graph TD
+    A["Verifica di storia: due pagine fitte, dieci domande; a Giulia arriva lo stesso foglio, righe piccole e strette"] -->|nessuno ha chiesto la copia ingrandita| B["Giulia avvicina il foglio al videoingranditore: poche parole per volta, legge, sposta, ritrova il punto, rilegge"]
+    C["Davide è qualche banco più indietro: sa che il tempo corre e che quella prova non è sua"] -->|alla campanella Giulia è alla domanda cinque| D["Domanda che apre l’incontro: quel foglio, col voto che prenderà, ha misurato la storia o la vista?"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Separare ciò che decide il docente da ciò che prepari tu: contenuti, forma, tempi e voto da una parte; copia accessibile, postazione, strumenti pronti dall’altra"]
+    A -->|secondo| C["Preparare con l’anticipo concordato una prova accessibile per un’alunna ipovedente e per una cieca, seguendo le indicazioni dei docenti e dello specialista"]
+    A -->|terzo| D["Durante la prova: leggere solo ciò che è previsto, non suggerire, non spiegare, restare un passo indietro"]
+    A -->|quarto| E["Osservare e annotare tempi, intralci e segni di fatica, e riferirli con fatti precisi, senza giudizi"]
+    A -->|quinto| F["Se una consegna non è accessibile o un libro adattato non corrisponde al lavoro della classe, dirlo per tempo e preparare ciò che i docenti indicano"]
+
+Blocco 3 — La regola che regge tutto: misurare ciò che si sa
+graph TD
+    A["Una verifica ha uno scopo: misurare che cosa un alunno sa"] -->|e ha uno strumento: il foglio, la domanda, il modo di rispondere| B["Se lo strumento non è adatto alla persona, il risultato è preciso e non dice niente di ciò che volevamo sapere"]
+    C["La regola non dice che per Giulia la prova diventa più facile"] -->|domande, ragionamento richiesto, livello: restano gli stessi| D["Cambia solo la strada con cui la prova arriva e la strada con cui lei risponde"]
+    E["Domanda da evitare: «questa prova è troppo difficile per lei?»"] -->|perché il livello non è affare tuo| F["Domanda da fare: «questa prova arriva a lei nella forma in cui può mostrare ciò che sa?»"]
+    F -->|se no, non lo risolvi da solo: lo porti ai docenti| G["Differenza fra alleggerire una prova e renderla accessibile"]
+
+Blocco 4 — Che cosa può cambiare (e solo questo)
+graph TD
+    A["Forma"] -->|Giulia: foglio ingrandito ad alto contrasto; Sara: Braille o file letto dalla sintesi vocale; in certi casi la prova è orale| B["Tempo: più minuti; oppure meno esercizi dello stesso tipo; oppure prova divisa in due momenti con una pausa"]
+    C["Strumenti"] -->|videoingranditore, tablet, leggio, computer, cuffie| D["Forma, tempo e strumenti vanno pensati insieme: un foglio ingrandito che costa più tempo, con lo stesso tempo, non basta"]
+    E["Chi decide"] -->|i docenti, dentro il PEI, con le indicazioni dello specialista| F["Tu le conosci, le prepari e le provi; non le scegli"]
+    G["Che cosa non cambia"] -->|quando il PEI prevede lo stesso programma della classe: contenuti e livello| H["Stessa prova in forma diversa: se le risposte sono le stesse, lo stesso voto"]
+
+Blocco 5 — Chi decide, chi prepara, chi fa la prova
+graph TD
+    A["Chi decide"] -->|contenuti, forma, tempi, criteri di valutazione, voto: i docenti di classe e di sostegno| B["Indicazioni tecniche: carattere, contrasto, sussidi: lo specialista del centro di consulenza"]
+    C["Chi prepara"] -->|la copia accessibile secondo le indicazioni ricevute| D["La postazione: posto, luce, tavolo; strumenti carichi e provati"]
+    E["Chi fa la prova"] -->|l’alunna, da sola, dall’inizio alla fine| F["La tua riga sta nel mezzo: non scegli niente e non fai niente al posto di nessuno, ma senza di te la scelta dei docenti non arriva sul banco"]
+    G["Regola"] -->|quando senti che stai per spostarti in un’altra colonna, fermati e chiediti di chi è quel compito| H["Accanto, non al posto"]
+
+Blocco 6 — Due richieste a cui dire no con garbo
+graph TD
+    A["«Falle tu la verifica in corridoio»"] -->|se la fai tu, la prova non è più sua: le risposte sarebbero tue, il voto direbbe quanto sei bravo tu| B["Risposta: «capisco che c’è fretta, ma la verifica la fa Giulia. Posso preparare ciò che serve, e restare accanto»"]
+    C["Se la richiesta si ripete"] -->|non si discute nel corridoio: se ne parla alla coordinatrice della cooperativa, che chiarisce con la scuola che cosa spetta all’assistente| D["«Secondo te, quanto merita?»"]
+    E["Rispondi con i fatti che hai visto"] -->|«ha lavorato senza fermarsi, ha perso il segno più volte, negli ultimi minuti si è avvicinata di più allo schermo»| F["Nessun aggettivo; poi aggiungi che il voto spetta ai docenti"]
+    F -->|protegge l’alunna (il voto resta suo) e te (non rispondi di un voto non dato)| G["Fine"]
+
+Blocco 7 — Il testo in anticipo: la fiducia si guadagna con le procedure
+graph TD
+    A["Lunedì chiedi il testo per giovedì, attraverso il docente di sostegno"] -->|il docente teme che il testo giri prima della prova| B["Tu ascolti quel timore e garantisci la riservatezza"]
+    C["Non «tranquillo, non lo faccio vedere»: dici dove andrà il testo e quando tornerà"] -->|«il testo passa da te, non da lui: io lo ingrandisco, non lo mostro a nessuno, te lo riporto mercoledì»| D["Fiducia guadagnata con le procedure, non con le promesse"]
+    E["Il testo ricevuto è riservato: non lo vede nessuno, nemmeno l’alunna"] -->|se lo vedesse prima, i compagni avrebbero ragione di protestare| F["Se il testo non arriva per tempo: dillo subito al docente; niente copie improvvisate la mattina stessa"]
+
+Blocco 8 — La verifica di Giulia: quattro tempi
+graph TD
+    A["Lunedì"] -->|chiedi il testo attraverso il docente di sostegno| B["Mercoledì: prepari la copia ingrandita secondo le indicazioni"]
+    B -->|cura in più per una prova: domande numerate e ben staccate| C["Mostri la copia al docente di sostegno; se qualcosa non va, è lui a dirlo"]
+    D["Giovedì mattina: prepari il posto vicino alla lavagna, luce senza riflessi, videoingranditore acceso e provato, tablet carico"] -->|tutto pronto prima dell’inizio| E["Dopo: annoti che cosa è successo e lo riferisci ai docenti"]
+
+Blocco 9 — Durante la prova: fatto male e fatto bene
+graph TD
+    A["Fatto male: sussurri «rileggi bene la data», oppure calcando la voce sulla parola importante, oppure spiegando la consegna con parole tue"] -->|stesso effetto: la verifica non dice più che cosa sa Giulia| B["Dice che cosa sa Giulia insieme a quello che tu le hai lasciato capire"]
+    C["Fatto bene"] -->|leggi solo se la lettura è prevista dal docente, con voce neutra, parola per parola| D["Non spieghi la consegna: se non è chiara, è il docente a chiarirla"]
+    E["Se chiede «è giusto?»: sempre la stessa frase, «questo lo puoi chiedere al professore»"] -->|sempre la stessa, sia che la risposta sia giusta sia sbagliata| F["Altrimenti la tua frase sarebbe già un suggerimento"]
+    G["Ti siedi un passo indietro, non accanto al foglio"] -->|vedi se lo schermo è a posto, se la luce cambia, se si stanca| H["Ma non leggi che cosa ha scritto"]
+
+Blocco 10 — La verifica di Sara: tre strade, e la scelta non è tua
+graph TD
+    A["Testo e risposte in Braille"] -->|seconda: testo ascoltato con la sintesi vocale, risposte al computer| B["Terza: prova orale, domande e risposte a voce"]
+    C["A scegliere sono la maestra di classe e il docente di sostegno"] -->|nessuna delle tre è la migliore in assoluto: dipende da che cosa si vuole verificare| D["In scienze si vuole sapere se ha capito i fenomeni, non quanto è veloce a leggere il Braille che sta imparando: scelgono il computer"]
+    E["La scelta non è di Davide, ma lui la capisce: sa che cosa preparare"] -->|e la persona a cui è destinata va ascoltata: che cosa le è più comodo, che cosa usa ogni giorno| F["Sara il computer lo usa già: non si troverà davanti uno strumento strano"]
+
+Blocco 11 — Che cosa prepara Davide: quattro passi
+graph TD
+    A["Il file"] -->|preparato il giorno prima, non la mattina: un file preparato in fretta si sbaglia| B["Le cuffie: che ci siano, che funzionino, che siano al loro posto"]
+    C["La prova con lei: dieci minuti prima, insieme; lei ascolta, sistema, controlla che si apra dove deve"] -->|due scopi: scoprire un guasto prima che conti, e far arrivare Sara alla prova tranquilla| D["Le regolazioni le fa lei: accanto, non al posto"]
+    E["La domanda quattro chiede di osservare un disegno"] -->|non la togli e non la riscrivi: la segnali il giorno prima alla maestra| F["La maestra sceglie come renderla: se un’immagine si toglie, si descrive o si trasforma lo stabilisce il docente"]
+    G["Il giorno della prova Sara lavora da sola"] -->|il lavoro vero di Davide è finito la sera prima| H["Se tutto è andato bene, durante la prova non c’è quasi niente da fare: è un buon segno, non una noia"]
+
+Blocco 12 — «Ti vedo lì da un bel po’»
+graph TD
+    A["Chiara: «Non faresti prima a leggere tu le domande e a scrivere tu le risposte?»"] -->|«Posso farti una domanda sola? Alla fine, di chi sarebbe quel voto?»| B["«Lo dà la maestra, ma sarebbe il voto di Sara. Con le risposte di chi? Con le mie, a dire il vero»"]
+    C["Aiutarla vuol dire far arrivare la prova nella forma che lei può usare"] -->|file, cuffie, prova fatta insieme: rendono la prova accessibile| D["Leggere e scrivere al posto suo, invece, la fa"]
+    E["Cambiare il canale è un conto, cambiare chi pensa è un altro"] -->|domanda-test da portare con te: alla fine, di chi sarebbe quel voto?| F["Se la risposta è «di un’altra persona», stai facendo al posto suo"]
+    G["Chiara non ha sbagliato per pigrizia: per affetto e per fretta"] -->|Davide non le fa la predica: le fa una domanda sola| H["Buon modo di insegnare a una collega, e buon modo di imparare"]
+
+Blocco 13 — Durante la prova di Sara: la stessa frase, sempre
+graph TD
+    A["Sara: «La risposta tre va bene?»"] -->|«Questo lo puoi chiedere alla maestra»| B["Resta dov’è: non si china, non fa una faccia, non dice mah"]
+    C["La stessa frase in ogni caso, con lo stesso tono"] -->|altrimenti Sara capirebbe dal suono della voce, e la prova tornerebbe di Sara e di Davide insieme| D["Sara chiede perché è una domanda naturale, e perché si fida di lui: la frase si dice con calma, quasi con leggerezza"]
+    E["La maestra risponderà come crede: andare avanti, o rivederla con lei"] -->|non è affare di Davide| F["Fine"]
+
+Blocco 14 — Dopo la prova: la nota
+graph TD
+    A["Annoti: ora di inizio e di fine, dove si è fermata più a lungo, se qualcosa l’ha intralciata"] -->|fatti, non giudizi| B["La nota va alla maestra e al docente di sostegno: serve a capire se la forma ha funzionato"]
+    C["Esempio: «dieci domande; in cinquanta minuti ne ha completate sette; ha perso il segno quattro volte; negli ultimi dieci minuti si è avvicinata di più allo schermo e si è strofinata gli occhi»"] -->|numeri di una singola prova, non una regola| D["Che cosa non c’è: nessun aggettivo, nessun perché"]
+    E["«Era svogliata»"] -->|non è un fatto, è un’interpretazione; magari nelle ultime righe vedeva male| F["Il docente leggendo i fatti può chiedersi: se in cinquanta minuti ne ha fatte sette, che cosa serve per farne dieci?"]
+    G["Rileggi le note e togli ogni parola che non potresti filmare"] -->|se una cosa non si può filmare, non è un fatto: è un’opinione| H["L’assistente porta i dati, il docente decide"]
+
+Blocco 15 — Il tempo: fatto male e fatto bene
+graph TD
+    A["Fatto male: suona la campanella, Giulia è alla domanda otto; Davide le dice «continua, ci penso io a dirlo alla professoressa»"] -->|qualche minuto dopo Giulia entra nell’ora seguente davanti a tutta la classe; la professoressa la guarda sorpresa| B["Tre cose andate storte: ha stabilito da solo quanto dura la prova"]
+    B -->|seconda: si è preso un pezzo dell’ora di un’altra docente, che non ne sapeva niente| C["terza: ha messo Giulia in vetrina, proprio lei che non vuole sembrare diversa"]
+    D["Fatto bene, prima possibilità"] -->|i docenti hanno già fissato quanto tempo in più ha Giulia e dove si recupera: tu sai già come si procede| E["Suona la campanella, Giulia continua perché ha deciso chi doveva decidere; la professoressa dell’ora dopo lo sapeva da giorni"]
+    F["Fatto bene, seconda possibilità: non è stato fissato niente"] -->|ti fermi; dici a Giulia che si farà come stabilisce il professore; annoti a che punto è arrivata| G["Lo riferisci ai docenti: sarà il docente a dire se la prova si completa, e quando"]
+    H["Dopo, dici ai docenti che l’accordo mancava: non è un rimprovero, è un’osservazione utile"] -->|una prova non si allunga dall’interno con la buona volontà: si allunga con un accordo| I["Chi decide decide prima; l’assistente prepara; se qualcosa non era stato deciso, osserva, annota, riferisce"]
+
+Blocco 16 — Perché serve più tempo: fatti, non numeri
+graph TD
+    A["Giulia legge col videoingranditore: poche parole per volta; a ogni riga deve ritrovare il punto"] -->|ogni volta sono pochi secondi, ma si sommano: non è lenta, è il modo di leggere che richiede più passaggi| B["Sara sta ancora imparando il Braille: ogni parola va costruita con le dita; non è poco brava, sta imparando"]
+    C["Con la sintesi vocale, per rileggere una frase devi tornare indietro e riascoltarla"] -->|a un compagno basta un’occhiata, per lei è una frase intera| D["La fatica degli occhi di Giulia cresce durante la prova: nelle ultime righe vede meno bene"]
+    E["Quanto tempo serve in più? Non lo dice il corso: le norme non danno un numero di minuti"] -->|lo decide il docente, dentro il PEI, guardando l’alunna vera| F["E che cosa gli dà gli elementi per decidere: i tuoi dati"]
+
+Blocco 17 — La legge, in parole semplici
+graph TD
+    A["Legge 104/1992, art. 16"] -->|la valutazione si fa sulla base del PEI| B["Le prove si sostengono con gli ausili necessari"]
+    C["Sulla base del PEI: il riferimento è il piano di quell’alunno"] -->|per questo il PEI conta due volte: dice che cosa si lavora e con quale metro si guarda il risultato| D["Gli ausili necessari: gli strumenti di cui un alunno ha bisogno per mostrare ciò che sa"]
+    D -->|non sono favori: sono gli strumenti con cui la prova può dire qualcosa di vero| E["Risposta a «ma così gli altri sono svantaggiati?»: gli altri alunni usano già, senza accorgersene, ciò che serve a loro"]
+    F["Secondaria di secondo grado: legge 104/1992, art. 16, comma 3, e d.lgs 62/2017"] -->|prove equipollenti, tempi più lunghi, presenza di assistenti per l’autonomia e la comunicazione| G["Agli esami la commissione tiene conto dell’assistenza prevista"]
+    H["Equipollente: stesso valore, forma diversa; non è una prova più facile"] -->|attenzione alla parola: è quella che la legge usa per le superiori| I["Con Sara e Giulia dirai «forma accessibile» o «prova nella forma prevista dal PEI»"]
+
+Blocco 18 — Fare in modo che la verifica non si noti
+graph TD
+    A["Per Giulia un’ora di storia con tutti gli occhi addosso costa più fatica delle domande"] -->|tre accorgimenti da proporre, e i docenti decidono| B["Primo: il foglio ingrandito sta nella pila con gli altri; arriva nello stesso momento e dalla stessa mano"]
+    C["Secondo: il tempo in più si organizza prima e in privato, mai annunciato davanti alla classe"] -->|Giulia lo sa dal giorno prima, dai docenti o da te con il loro permesso| D["Terzo: non ti siedi attaccato al suo banco; un adulto accanto al foglio dice a tutti «lei ha bisogno di me»"]
+    E["Ma prima di tutti: chiedi a lei"] -->|«Come preferisce che sia il foglio? Dove preferisce stare?»| F["Una ragazza di dodici anni ha idee precise sulle cose che la fanno sentire in vetrina"]
+    G["Chiedi, ascolta, porta quello che hai sentito ai docenti"] -->|sono loro a decidere, ma decideranno meglio con la voce di Giulia dentro il discorso| H["Se lei vuole una cosa diversa da quella che avevi immaginato, non cambi nulla da solo: riferisci"]
+
+Blocco 19 — Lo stesso aiuto, due modi di darlo
+graph TD
+    A["Primo modo: il docente dice in classe, a voce alta: «Giulia, tu hai più tempo»"] -->|frase gentile, ma tutta la classe la sente| B["Alla ricreazione due compagne chiedono «perché tu hai più tempo?»; un ragazzo dice «che fortuna»"]
+    C["Secondo modo: il giorno prima, in un momento tranquillo, i docenti la avvisano; il foglio è nella pila; il tempo in più si organizza in silenzio; tu stai un passo indietro"] -->|per la classe non è successo niente di notevole| D["Per Giulia è successo che ha fatto una verifica, e basta"]
+    E["Obiettivo: che l’aiuto funzioni senza fare rumore"] -->|non è un trucco e non è una bugia: è rispetto| F["A dodici anni anche una frase gentile può pesare"]
+
+Blocco 20 — I compiti: prenderli, prima di farli
+graph TD
+    A["Un compito si può fare soltanto se esce da scuola in forma accessibile"] -->|il primo passaggio non è fare il compito: è prenderlo| B["Giulia lo annota sul tablet con i suoi tempi, oppure fotografa la lavagna, se i docenti lo consentono"]
+    C["Sara lo scrive con lo strumento che usa in classe"] -->|tu controlli che il compito sia stato preso| D["Ti accorgi che il docente ha dettato, guardi se Giulia ha il tablet in mano, se Sara sta scrivendo"]
+    E["Se qualcosa non va, lo dici con calma prima che suoni la campanella"] -->|non lo scrivi al posto loro: se lo scrivi tu, il compito è tuo prima ancora di cominciare| F["Se nessuno controlla: «non so che compito c’era, non lo vedevo»; il giorno dopo non è pigra, è senza compito"]
+    G["Problema di accesso, non di impegno"] -->|i problemi dei compiti si risolvono in classe, entro l’ultimo minuto, e quasi mai a casa| H["Fine"]
+
+Blocco 21 — Il materiale del compito: una fotocopia non serve
+graph TD
+    A["Fotocopia consegnata all’ultima ora: per Sara sotto le dita non c’è niente che possa leggere"] -->|una fotocopia consegnata all’ultimo minuto non serve a Sara| B["Prima strada: chiedi il file al docente con anticipo; Sara lo ascolta con la sintesi vocale"]
+    C["Seconda: se il file non esiste, prepari la versione accessibile prima dell’uscita, secondo le indicazioni"] -->|in entrambi i casi il materiale è pronto prima dell’ultima campanella| D["Quanto compito dare e per quando lo decide il docente"]
+    E["Quanta parte ne faccia Sara a casa è della scuola e della famiglia"] -->|a casa aiuta il papà; tu non vai a casa a fare i compiti e non li correggi| F["Il tuo compito: che la strada fra scuola e casa sia aperta"]
+    G["Se il file non arriva o non si apre: non rimedi inventando"] -->|lo dici alla maestra, che ne parla con la famiglia| H["Riferisci con i fatti: che cosa è arrivato, in che forma, che cosa non si è potuto usare"]
+
+Blocco 22 — I libri: quattro forme, e non sono un libro diverso
+graph TD
+    A["Braille"] -->|per Sara, che lo sta imparando: leggerlo fa parte di ciò che deve imparare| B["Caratteri ingranditi: per chi vede solo da molto vicino"]
+    C["Formato digitale: un file che la sintesi vocale legge e che si può ingrandire"] -->|quarta forma: audiolibro, letto da una voce| D["Quale forma per ogni materia? Nessuna regola dice sempre questa"]
+    E["Dipende dall’alunna, dalla materia, dal momento, e può cambiare nel tempo"] -->|la scelta si fa con l’alunna, con i docenti e con lo specialista, e si rivede quando serve| F["Non è tua: devi riconoscerle, usarle, e avvisare i docenti se una forma non funziona"]
+    G["Il libro adattato non è un libro diverso"] -->|è lo stesso libro, nella forma in cui l’alunna può leggerlo| H["Se in classe si lavora a una certa pagina, Sara e Giulia devono poter lavorare allo stesso punto"]
+
+Blocco 23 — Chi produce i libri
+graph TD
+    A["Biblioteca Italiana per i Ciechi «Regina Margherita»"] -->|libri in Braille, a caratteri ingranditi, audiolibri, testi scolastici| B["Centri di consulenza tiflodidattica: in Italia sono diciannove"]
+    C["Tiflodidattica: la didattica pensata per alunni ciechi e ipovedenti"] -->|i centri aiutano alunni, famiglie e insegnanti a scegliere sussidi e strategie| D["Non decidono per la scuola: aiutano a orientarsi"]
+    E["Se hai un dubbio su uno strumento: ne parli con i docenti e la coordinatrice, e saranno loro a rivolgersi al centro"] -->|non troverai procedure, tempi di consegna o costi: un dato incerto è peggio di nessun dato| F["Quando un libro non arriva: la catena di chi si muove è nel modulo sulla rete dei servizi"]
+
+Blocco 24 — Il libro in azione: Sara e Giulia
+graph TD
+    A["Sara, libro in Braille: un volume è molto più ingombrante"] -->|giorno prima: chiedi alla maestra quale capitolo si fa e metti sul ripiano di Sara il volume giusto| B["In classe: «aprite a pagina cinquantadue»; il numero del libro dei compagni può non coincidere"]
+    B -->|hai controllato con il docente come il libro adattato indica le pagine del libro dei compagni| C["Se non le indica: preparate una piccola tabella di corrispondenza"]
+    D["A casa: nello zaino va soltanto il volume che serve, concordato con i docenti"] -->|i volumi sono grossi, e un volume rimasto a scuola quando serve a casa vuol dire un compito non fatto| E["Prima si chiede e si controlla, poi si usa, solo alla fine si porta via"]
+    F["Giulia: il libro ingrandito è grosso e si nota; la versione sul tablet no"] -->|non è Davide a scegliere: si fa con lei, con i docenti e con lo specialista; e non è una scelta per sempre| G["Il tuo contributo: ascolti Giulia e porti le sue parole a chi decide; provi con lei l’una e l’altra forma; annoti e riferisci"]
+    H["Se il tablet si scarica a metà lezione, o se il libro ingrandito è così pesante che lei lo evita: sono fatti da scrivere"] -->|una scelta fatta con lei vale più di una scelta perfetta fatta senza di lei| I["Fine"]
+
+Blocco 25 — Quiz: la verifica a crocette
+graph TD
+    A["Venerdì, ultima ora: «lunedì verifica di storia, dieci frasi, vero o falso»"] -->|Sara è in classe con il computer e le cuffie; tu la segui| B["Quattro frasi da tenere in mano: la prova la decidono i docenti; si parla prima; la forma non la scegli tu; Sara deve poter fare la prova da sola"]
+    C["Ti torna in mente un problema? Pensa a come Sara scrive, e a che cosa vuol dire mettere una crocetta"] -->|domanda: che cosa fai oggi, venerdì, prima di andare via?| D["Tre tentazioni: preparare tu le risposte, rimandare a lunedì, scegliere da solo come Sara dovrà rispondere"]
+    E["Prima mossa: lo dici subito alla maestra e al docente di sostegno, oggi, prima di uscire"] -->|una cosa precisa: «le caselle da crocettare, così come sono, Sara non le può usare»| F["Lo dici di venerdì perché nel fine settimana i docenti hanno il tempo di pensarci"]
+    G["Seconda mossa: chiedi a loro come Sara deve rispondere"] -->|per esempio scrivendo al computer il numero della frase e la parola vero o falso| H["La forma non la scegli tu; e la risposta di Sara resta sua: tu non scrivi una parola per lei"]
+    I["Terza mossa: prepari il file come ti indicano e lo provi con la sintesi vocale"] -->|ascoltarlo come lo ascolterà Sara: che la voce legga le frasi una alla volta, che il numero si capisca| J["Poi annoti nel diario che cosa è stato deciso: la prossima verifica a crocette avrà la domanda già risolta"]
+
+Blocco 26 — Chiusura: tre gesti
+graph TD
+    A["Primo gesto"] -->|chiedi il testo con l’anticipo concordato, attraverso il docente di sostegno, e garantisci che resta riservato| B["Dici dove andrà il testo e quando tornerà"]
+    C["Secondo gesto"] -->|il giorno prima prepari forma, postazione e strumenti, e li provi| D["La forma come l’hanno indicata i docenti e lo specialista; il posto, la luce, il tavolo; gli strumenti carichi e provati davvero"]
+    E["Una cosa che non si prova non è pronta"] -->|F["Terzo gesto: durante la prova stai un passo indietro e annoti tempi e intralci; dopo, riferisci con i fatti"]
+    G["Un passo indietro vuol dire non suggerire, non spiegare, non commentare, nemmeno con la faccia"] -->|e dopo, la nota: osservi, annoti, riferisci| H["È un unico gesto in tre tempi: prima, durante e dopo"]
+    I["Vale anche per un compito che esce da scuola e per un libro che cambia forma"] -->|cambia il nome della cosa, non il modo di muoversi| J["Se ti accorgi che stai per fare qualcosa al posto dell’alunna, ricordati della domanda: alla fine, di chi sarebbe quel voto?"]
+    K["Ogni aiuto si dà per poterlo togliere"] -->|un passo indietro appena puoi| L["Fine"]
+
+Blocco 27 — La verifica rifatta bene, e la risposta alla domanda iniziale
+graph TD
+    A["C’è stato un lunedì: il testo è passato da una sola persona, la copia ingrandita è stata controllata e approvata"] -->|giovedì mattina: posto vicino alla lavagna, luce senza riflessi, videoingranditore acceso e provato, tablet carico| B["Il foglio ingrandito è nella pila con gli altri: arriva nello stesso momento delle compagne, dalla stessa mano"]
+    C["Nessuno si volta: per la classe è una mattina come un’altra; per Giulia la differenza è enorme"] -->|tu sei seduto un passo indietro; a metà prova Giulia alza gli occhi verso il professore, non verso di te| D["Suona la campanella: il tempo in più era già stato fissato; Giulia arriva alla domanda dieci"]
+    E["Dopo: annoti i fatti, il tempo, i punti in cui ha perso il segno, il momento in cui si è avvicinata allo schermo, e lo riferisci"] -->|nessuno ha fatto al posto di nessuno| F["Giulia ha fatto la sua prova, con i suoi strumenti, davanti agli stessi compagni"]
+    G["Torna la domanda iniziale: che cosa misura quel voto?"] -->|La storia che Giulia ha studiato| H["Una verifica misura quello che sai, non quanto vedi"]
+    I["La frase che regge tutto l’incontro"] -->|accanto, non al posto| J["Fine"]

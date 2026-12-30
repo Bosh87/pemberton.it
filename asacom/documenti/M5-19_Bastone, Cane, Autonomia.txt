@@ -1,0 +1,176 @@
+Blocco 1 — La scena della mensa: l'aiuto che toglie
+graph TD
+    A["A mensa la signora Rosa taglia la carne, versa l’acqua, mette la forchetta fra le dita di Sara"] -->|Sara a casa mangia da sola; all’inizio protesta, poi smette e aspetta con le mani sul tavolo| B["Davide vede tutto, non si alza e non dice niente: pensa"]
+    B -->|domanda che apre l’incontro| C["Che cosa ha imparato Sara, in mensa?"]
+    C -->|non a tagliare la carne né a versare l’acqua| D["Ha imparato che, se aspetta, qualcuno fa al posto suo: una lezione che nessuno voleva darle, data da chi le vuole bene"]
+    D -->|idea che regge tutto| E["L’aiuto che fa al posto toglie un’abilità; l’aiuto che descrive e aspetta la costruisce"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Spiegare a che cosa servono il bastone bianco e il cane guida, e che cosa non si fa quando li si incontra"]
+    A -->|secondo| C["Applicare a scuola l’indicazione scritta dell’istruttrice sull’uso del bastone; la tecnica resta sua"]
+    A -->|terzo| D["A mensa, in bagno, all’attaccapanni scegliere l’aiuto più piccolo che serve, salendo un gradino per volta"]
+    A -->|quarto| E["Distinguere l’educazione all’autonomia (compito tuo) dall’assistenza igienica e di base (dei collaboratori scolastici)"]
+    A -->|quinto| F["Osservare e annotare che cosa l’alunna fa da sola, e riferirlo ai docenti, che lo comunicano all’istruttrice e alla famiglia"]
+
+Blocco 3 — Il bastone bianco: due funzioni
+graph TD
+    A["Esplorare"] -->|tocca il terreno davanti e dice se c’è un ostacolo, un gradino, un cambio di pavimento| B["Una mano più lunga, che arriva prima dei piedi"]
+    C["Segnalare"] -->|dice agli altri che quella persona non vede| D["Un passante si sposta; un compagno, se gliel’hanno spiegato, lascia libero il passaggio"]
+    E["Se lo togli, anche per gentilezza, anche per un momento"] -->|perde le informazioni sul terreno e perde il segnale che la rende visibile| F["Per chi le sta accanto non è un oggetto fra gli altri"]
+    G["Tre cose da ricordare"] -->|esplora| H["Segnala"]
+    H -->|e la tecnica con cui si usa non è tua: è dell’istruttrice, si impara in presenza| I["Fine"]
+
+Blocco 4 — Il bastone e la legge
+graph TD
+    A["Il bastone bianco è un segnale riconosciuto dalla legge"] -->|per il cane guida e per chi attraversa con il bastone: i conducenti devono fermarsi| B["Non è una cortesia, è un obbligo"]
+    C["Paragone del semaforo rosso"] -->|ti fermi, e non perché te lo chieda qualcuno| D["Dove finisce: il semaforo lo vedono tutti; il bastone no"]
+    E["Per questo nella vita vera non si conta mai sul fatto che le auto si fermino"] -->|sulle strisce ci si va con calma, tutti insieme| F["Bastone bianco e rosso: indica la sordocecità (vista e udito compromessi insieme)"]
+
+Blocco 5 — Che cosa non si fa davanti a un bastone bianco
+graph TD
+    A["Non si sposta il bastone e non lo si tocca"] -->|non si grida «attenzione!»| B["Ci si presenta con la voce, si chiede se serve qualcosa e si accetta la risposta"]
+    C["Frase da dire anche a un compagno di classe"] -->|il bastone non è un gioco: è la strada di chi lo porta| D["Fine"]
+
+Blocco 6 — Il bastone a scuola: quattro «no» e quattro «sì»
+graph TD
+    A["Il bastone ha un posto fisso: sempre quello, sempre alla stessa altezza"] -->|se sta sempre sul gancio vicino alla porta, lo trovi anche con la testa altrove| B["Trovare il bastone senza chiedere è già un pezzo di autonomia"]
+    C["Nessuno lo sposta senza dirlo a Sara"] -->|se la signora Rosa deve passare lo straccio, avvisa; se lo vede caduto, lo dice prima di raccoglierlo| D["Dove sta il bastone, per Sara, è un’informazione"]
+    E["All’ora del cortile non dice «prendi il bastone»: aspetta"] -->|aspettare è il primo gradino della scala| F["Fuori dalla tecnica ci sei tu; dentro la tecnica c’è l’istruttrice"]
+    G["Che cosa non fai"] -->|non lo impugni, non lo tiri per farlo andare dove vuoi tu| H["Altrimenti chi dice a Sara che cosa c’è davanti non è più il bastone: sei tu"]
+    G -->|non correggi il movimento: annoti dove, quando, che cosa è successo| I["Non glielo porti: chiedi «hai tutto quello che ti serve per il cortile?»; a volte basta quella domanda"]
+    J["Sotto ogni no c’è un sì"] -->|un passo indietro appena puoi| K["Fine"]
+
+Blocco 7 — La classe e il bastone
+graph TD
+    A["Per bambini di nove anni è la cosa più interessante della mattina"] -->|se nessuno spiega niente, il bastone diventa un mistero; e i misteri si toccano| B["La spiegazione la dà la maestra, con l’istruttrice: conosce la classe e ha le parole giuste"]
+    C["Sara può spiegarlo lei stessa, se lo desidera"] -->|e se non lo desidera, non deve| D["Tre regole semplici, con il perché"]
+    E["Prima: non si tocca"] -->|perché è lo strumento con cui Sara va in cortile| F["Seconda: non si scavalca; perché si inciampa e ci si fa male, tutti e due"]
+    G["Terza: non si sposta"] -->|perché serve a Sara per sapere che cosa c’è davanti| H["Alla classe parla la maestra; tu ripeti le tre regole con il perché quando serve"]
+
+Blocco 8 — Giulia e il bastone: ascoltare senza spingere
+graph TD
+    A["Giulia racconta di aver visto un bastone pieghevole al centro di consulenza"] -->|e dice che non le piacerebbe: tutti la guarderebbero| B["Non rispondere con un incoraggiamento: spingerebbe Giulia dove ha appena detto di non voler andare"]
+    C["Che cosa fa Davide"] -->|ascolta, non discute, non promette: «Ti ho sentita, grazie di avermelo detto»| D["Più tardi riferisce alla docente di sostegno solo ciò che serve, con la voce di Giulia"]
+    E["Non riferisce ogni parola confidata"] -->|la fiducia di una ragazza di dodici anni è una cosa seria| F["Il bastone è anche un segno che si vede: chi lo porta decide quando e come mostrarlo"]
+    G["Se pensa che un bastone un giorno potrebbe servire a Giulia"] -->|due strade: portare esempi e insistere con gentilezza, oppure aspettare e restare disponibile| H["La seconda: se insisti, smette di confidarsi; se prometti, prometti ciò che non dipende da te"]
+    I["La decisione non è tua"] -->|se e quando parlarne: Giulia e la famiglia| J["Se un bastone servirà e quando: gli specialisti; come si usa: l’istruttrice"]
+    K["A te: ascoltare, annotare, riferire"] -->|tre domande per capire se stai superando il confine| L["Sto proponendo o sto decidendo? Sto parlando al posto della persona? Se sì a una sola, fermati e torna a chi decide"]
+
+Blocco 9 — Il cane guida: quattro regole
+graph TD
+    A["Quando il cane porta l’imbragatura, sta lavorando"] -->|non lo saluti con una pacca, non gli chiedi di guardarti, non gli tocchi il volante| B["Il paragone del veicolo finisce presto: il cane è un animale vivo che lavora con la persona e per la persona"]
+    C["Prima regola: non si distrae, mentre lavora"] -->|ogni carezza e ogni richiamo tolgono attenzione al lavoro| D["Seconda: si parla alla persona, non al cane"]
+    E["Terza: se si vuole aiutare, lo si chiede alla persona"] -->|e si accetta la risposta: chi cammina con il cane conosce la strada| F["Quarta: non si prende in mano il guinzaglio o l’imbragatura"]
+    G["Trucco per ricordarle"] -->|la persona è la tua interlocutrice, il cane è il suo collega| H["Non si distrae un collega mentre lavora, non si parla al suo posto, non si prende la sua attrezzatura; se vuoi una mano, bussi e chiedi"]
+
+Blocco 10 — La legge sul cane guida
+graph TD
+    A["Legge 37 del 1974"] -->|la persona cieca può portare il cane guida in trasporti e esercizi aperti al pubblico| B["Il rifiuto è una violazione, non una scortesia"]
+    C["Codice della strada"] -->|i conducenti devono fermarsi davanti a chi attraversa con il bastone bianco o con il cane guida| D["La riga che conta per te: la scuola"]
+    D -->|quella norma non nomina la scuola: parla di trasporti e esercizi aperti al pubblico| E["Non puoi dire a un genitore «per legge a scuola si può»: prometteresti ciò che non dipende da te"]
+    F["Se un giorno un alunno avesse un cane guida"] -->|se ne parlerebbe fra scuola, famiglia e specialisti, caso per caso| G["Tu riferisci alla coordinatrice e al docente di sostegno, e aspetti indicazioni"]
+    H["Regola"] -->|quando una norma non nomina il luogo dove lavori, non la usi per quel luogo| I["Dici quello che sai e dici chi decide"]
+
+Blocco 11 — Uscita a piedi: la fermata del cane
+graph TD
+    A["Quattro bambini escono dalla fila e corrono incontro al cane"] -->|tre errori tipici: gridare «fermi!»; trattenerli per le braccia; non fare niente sperando che se ne accorga la maestra| B["Che cosa fa Davide: si china alla loro altezza, a distanza, e dice con voce tranquilla: «Il cane sta lavorando, adesso non si tocca»"]
+    C["Breve: dice che cosa succede e quando. Non rimprovera e non dice «vi ho detto mille volte»"] -->|«Ma poi possiamo?» «Lo chiediamo alla maestra»| D["Regola pratica: davanti a un cane che lavora, una frase in tre parti, con una voce tranquilla"]
+    E["Seconda mossa: alla fermata c’è Sara, che non vede il cane e non vede il motivo"] -->|sente solo l’agitazione, e l’agitazione senza spiegazione mette a disagio chiunque| F["Le dici a voce bassa: «Alla fermata c’è un signore con un cane guida; i bambini volevano accarezzarlo e ora si sono fermati»"]
+    G["Terza mossa: non decidi tu se andare dal signore"] -->|lo decide la maestra; magari chiede se ha voglia di dire due parole alla classe| H["Il signore può dire sì e può dire no; tu stai accanto alla classe e fai sentire Sara dentro la conversazione"]
+    I["Le tre mosse, in ordine"] -->|una frase che ferma| J["Una descrizione che include"]
+    J -->|Una decisione che resta alla maestra| K["Funzionano anche altrove: un bastone bianco sul pullman, una persona cieca al bar"]
+
+Blocco 12 — Quattro posti, una regola sola
+graph TD
+    A["La fermata dell’autobus"] -->|non guardi il cane, non lo chiami, non gli offri niente| B["Il bar: la persona con il cane ha diritto di entrare"]
+    C["Le strisce pedonali"] -->|i conducenti devono fermarsi; tu attraversi con calma, tutti insieme, senza contare sul fatto che le auto si fermino| D["Il corridoio della scuola: un bastone appoggiato a una sedia non si sposta, non si scavalca, non si usa per giocare"]
+    E["Se proprio è d’intralcio"] -->|prima di toccarlo, avvisi chi lo usa| F["La regola sola: parli alla persona, chiedi, non tocchi"]
+
+Blocco 13 — La divisione dei compiti
+graph TD
+    A["Gli obiettivi"] -->|li fissa il gruppo di lavoro, nel PEI| B["Il modo: come si arriva a versare l’acqua da sola lo indicano i docenti con l’istruttrice"]
+    C["L’aiuto materiale di base: igiene, spostamenti, mensa"] -->|spetta ai collaboratori scolastici (contratto nazionale scuola 18 gennaio 2024; d.lgs 66/2017, art. 3: ausilio materiale non specialistico)| D["Tu: l’educazione all’autonomia, la cura di sé e la mensa come occasioni per imparare"]
+    E["Nello stesso momento, a mensa, due compiti diversi"] -->|fare in modo che il pasto sia fatto, e fare in modo che Sara impari a mangiare da sola| F["Se li confondi: o prendi il posto dei collaboratori, o lasci che qualcuno prenda il posto di Sara"]
+    G["Con i collaboratori: non fai il loro lavoro, lo chiedi e resti accanto a Sara"] -->|non perché sia un lavoro da evitare: è un altro profilo| H["Non fai al posto di Sara: due strade sbagliate, una giusta in mezzo e stretta"]
+    I["Accompagni e riferisci"] -->|accompagni dentro le situazioni, stai accanto, annoti che cosa ha funzionato e che cosa serve cambiare| J["Non rimproveri: un’osservazione detta da collega, partendo da un fatto, è un invito a lavorare meglio insieme"]
+
+Blocco 14 — La scala degli aiuti: cinque gradini
+graph TD
+    A["Primo: aspetti"] -->|non dici niente, non fai niente; il gradino che funziona più spesso| B["Secondo: fai una domanda: «Che cosa stai cercando?»"]
+    C["Terzo: dai un indizio a parole: «Il bicchiere è a destra del piatto»"] -->|Quarto: descrivi: «Davanti a te il piatto, a destra il bicchiere, in alto il pane»| D["Quinto: solo se serve e con il suo permesso, fai tu; e subito dopo dici che cosa hai fatto"]
+    E["Tre regole d’uso"] -->|si sale di un gradino per volta, mai di due| F["Se oggi sei arrivato al quarto, domani riparti dal primo"]
+    G["Il quinto gradino non è un fallimento"] -->|se parti sempre dal quinto, Sara impara ad aspettare e tu impari a essere indispensabile| H["L’esatto contrario di quello che serve"]
+
+Blocco 15 — Le rotelle della bicicletta
+graph TD
+    A["Le rotelle si mettono per poterle togliere"] -->|nessuno le monta pensando che resteranno per sempre| B["Ogni aiuto si dà per poterlo togliere: un passo indietro appena puoi"]
+    C["Limite dell’analogia"] -->|le rotelle si tolgono una volta e sono tolte; l’aiuto dell’assistente non funziona a una data| D["Dipende dal compito: oggi Sara versa l’acqua da sola; domani, con un vassoio e la fretta, può darsi che le serva"]
+    E["Per questo la scala riparte ogni volta dal primo gradino"] -->|non perché si pensi che non ce la faccia, ma perché potrebbe farcela e non lo scopri se parti dal quarto| F["La differenza fra due assistenti: il primo è indispensabile, il secondo a fine anno è quasi inutile in certe ore"]
+    G["Chi dei due ha lavorato meglio"] -->|la bravura si misura da quanto l’alunna riesce a fare senza di te| H["Fine"]
+
+Blocco 16 — Esempio svolto: la mensa
+graph TD
+    A["Passaggio uno: l’arrivo"] -->|non tocchi niente, descrivi: «Sara, davanti a te c’è il vassoio; il piatto è davanti a te, il bicchiere in alto a destra, il pane in alto a sinistra»| B["Stesso ordine ogni giorno: domani trova le cose nello stesso posto"]
+    C["Passaggio due: durante il pasto"] -->|resti al primo gradino: aspetti; Sara trova bicchiere e posate, si versa l’acqua, taglia come ha imparato a casa| D["Se chiede, rispondi; se dice che il tavolo è bagnato, le dici dov’è la spugna; se non chiede, resti zitto"]
+    E["Passaggio tre: la fine del pasto"] -->|Sara riporta il vassoio con un compagno| F["Ha parlato pochissimo e ha fatto quasi niente: ha detto le cose giuste nell’ordine giusto e ha resistito per tutta la durata del pasto"]
+    G["Le parole del vassoio sono cinque, quelle che Sara conosce da sempre"] -->|attenzione alla destra: se sei di fronte a lei, le destre sono opposte| H["Per questo ti metti di fianco a lei, e ogni indicazione è riferita al suo corpo"]
+    I["Coerenza"] -->|il bicchiere in alto a destra oggi e domani; se le cose cambiano posto, lo dici prima, non dopo| J["Il mondo di Sara si regge su ciò che resta dov’è"]
+    K["Altre convenzioni (per esempio il quadrante dell’orologio)"] -->|si usano solo se Sara le conosce già e se le usano anche l’istruttrice e la famiglia| L["Chi decide quale convenzione si usa: l’istruttrice, con la famiglia e con Sara"]
+
+Blocco 17 — La mensa rifatta: fatto male e fatto bene
+graph TD
+    A["Fatto male: la signora Rosa fa al posto di Sara"] -->|secondo errore, da buon sentimento: rimproverarla davanti ai bambini, «non deve fare così»| B["Nessuno impara da un rimprovero davanti agli altri: i bambini vedono due adulti che discutono per Sara"]
+    C["Fatto bene: a tavola non dici niente, aspetti la fine del pranzo e parli da collega, partendo da un fatto"] -->|«A casa Sara si versa l’acqua da sola, lo ha detto il papà»| D["Poi una proposta piccola e provabile: «Domani metti il piatto davanti a Sara e dille che cosa c’è»"]
+    E["Poi porti la questione al docente di sostegno, perché la stessa linea valga per tutti"] -->|se solo la signora Rosa cambiasse, Sara non saprebbe più che cosa aspettarsi| F["Il giorno dopo: piatto davanti a Sara e le dice che cosa c’è; nient’altro"]
+    G["Non è cambiato il bene che le vogliono: è cambiato che cosa fanno con quel bene"] -->|Il dialogo: «Ti capisco, Rosa; posso dirti una cosa che ho saputo dai maestri?»| H["Quattro cose fatte bene: riconosci il sentimento, parti da un fatto, proponi una prova piccola, porti la linea al docente di sostegno"]
+    I["A fine pranzo la signora Rosa: «Hai visto? Ce l’ha fatta da sola»"] -->|quella pena, a guardarla bene, era un modo di voler bene senza ancora averla vista fare da sola| J["Fine"]
+
+Blocco 18 — Il bagno
+graph TD
+    A["Sara non ha bisogno di aiuto materiale: ha bisogno di conoscere il posto"] -->|«Il sapone è a destra del lavandino, la carta è a sinistra; per asciugarti, il distributore è più in là, a destra»| B["Le stesse parole del vassoio, sempre le stesse"]
+    C["Come lo scopre: non lo guidi e non lo descrivi: lasci esplorare"] -->|Passo tre: aspetti fuori, a portata di voce| D["Per una ragione che vale per tutti: il pudore"]
+    E["A nove anni come a quaranta, ci sono cose che si fanno senza nessuno accanto"] -->|se chiama rispondi; se non chiama non entri| F["Descrivere una volta, lasciare esplorare, aspettare fuori"]
+    G["E se un giorno servisse un aiuto per l’igiene"] -->|non lo dà l’assistente: spetta ai collaboratori scolastici; tu li chiami| H["Il bagno funziona a una condizione sola: che gli oggetti stiano dove sono"]
+
+Blocco 19 — Il dosatore spostato
+graph TD
+    A["Sara entra, cerca il sapone, tasta la parete, lo trova; ma il rubinetto è dall’altra parte"] -->|per chi guarda da fuori è quasi buffo; per lei no| B["Prima cosa: non rimproveri nessuno"]
+    C["Lo segnali al signor Gino, con una frase da collega: «Il dosatore è stato spostato e Sara non lo ha trovato; se si può, lo rimettiamo dov’era»"] -->|Seconda cosa: avvisi Sara: «Il dosatore adesso è a sinistra del lavandino»| D["Il posto, nuovo o vecchio, è un’informazione che a Sara spetta"]
+    E["Chi sposta un oggetto cambia la stanza di una persona che non la vede"] -->|regola: se sposti qualcosa lo dici; se non hai potuto dirlo prima, lo dici dopo, subito| F["La regola si rispetta se qualcuno la dice a tutti gli adulti della scuola: di solito la maestra; tu glielo proponi"]
+
+Blocco 20 — L’attaccapanni e la campanella
+graph TD
+    A["Fatto male: alla campanella fai tu la cerniera, hai fatto prima"] -->|domani sarà uguale: stessa fretta, stessa soluzione| B["Fatto bene: non cambi che cosa fai alla campanella, cambi quando cominci: chiedi alla maestra di far partire Sara qualche minuto prima"]
+    C["E sistemi due cose: il gancio sempre lo stesso, riconoscibile al tatto"] -->|e un segno sulla giacca, cucito dalla famiglia, che Sara riconosce con le dita| D["Se il tempo manca alla campanella, lo si cerca prima della campanella"]
+    E["Mentre si prepara, aspetti"] -->|se si blocca, sali di un gradino: «Che cosa senti sotto le dita?»; un indizio, non una soluzione| F["Poi esce in fila con gli altri, al suo posto: l’anticipo serve a lei per prepararsi, non per uscire a parte"]
+    G["Alla fine annoti: «Oggi Sara si è vestita da sola»"] -->|gancio fisso, segno suo, tempo prima| H["Fine"]
+
+Blocco 21 — Il vassoio e la minestra bollente
+graph TD
+    A["Sara vuole portare da sola il vassoio con la minestra bollente"] -->|due risposte d’istinto, tutte e due sbagliate: «No, non è per te» e «Va bene, vai»| B["La prima le dice che a lei e solo a lei il vassoio non si affida: il suo «faccio da sola» diventa una cosa da correggere"]
+    C["La regola giusta è quella che i docenti hanno già fissato per tutti i bambini della mensa"] -->|«I piatti caldi li porta al tavolo un adulto, il resto ciascuno da sé»| D["«Il pane, le posate e il bicchiere li porti tu; la minestra arriva con la signora Rosa»"]
+    E["Sara non ha ricevuto un divieto personale: ha ricevuto una regola uguale per tutti"] -->|e una regola uguale per tutti non la fa sentire diversa| F["Se la regola non c’è: si previene e si interrompe un comportamento rischioso (altro incontro del modulo)"]
+
+Blocco 22 — Quiz: il bastone preso per giocare
+graph TD
+    A["All’intervallo il bastone di Sara non è sul gancio: un compagno ci gioca in fondo all’aula; Sara ha la mano sul gancio vuoto e non sa che cosa è successo"] -->|quattro nomi da mettere in fila: Sara, il bastone, il compagno, la maestra| B["Passo uno: parli a Sara. La prima persona è lei, non il compagno"]
+    C["Passo due: fai riportare il bastone al suo posto dal compagno stesso, con una frase tranquilla: «L’hai preso tu, riportalo al gancio»"] -->|senza scenate, senza prediche, senza chiedergli perché| D["Se si sente umiliato davanti a tutti, il bastone gli diventerà ancora più interessante"]
+    E["Passo tre: lasci a Sara, se lo desidera, il compito di spiegare al compagno"] -->|è una scelta sua; a volte preferisce di no, e va bene lo stesso| F["Passo quattro: lo riferisci alla maestra, fatti non giudizi; sarà lei a valutare se parlarne con la classe"]
+    G["Che cosa non fai in nessuno dei quattro passi"] -->|non gridi, non punisci, non strappi il bastone di mano al compagno| H["Ti avvicini, ti metti alla sua altezza, parli piano"]
+    I["Se avevi messo Sara per prima"] -->|hai già capito la cosa più importante: prima viene la persona che ha perso qualcosa, poi tutto il resto| J["Fine"]
+
+Blocco 23 — Il diario di bordo: osservi, annoti, riferisci
+graph TD
+    A["«Oggi Sara è stata bravissima, ha mangiato tutto da sola»"] -->|è un voto, e il voto non è tuo| B["«Ha versato l’acqua, ha rovesciato un po’, ha usato il tovagliolo; io ero al primo gradino»"]
+    C["La seconda serve a qualcuno: dice che cosa ha fatto, a quale gradino eri, che cosa ha fatto da sola"] -->|è un dato che la famiglia può confrontare con ciò che succede a casa| D["Riferisci ai docenti: sono loro che lo comunicano all’istruttrice e alla famiglia"]
+    E["Con la famiglia non parli tu al posto della scuola"] -->|alla coordinatrice dici gli stessi fatti| F["Perché quella riga conta: nessuno vede Sara a mensa quanto te; se non la scrivi, non esiste"]
+    G["È il modo in cui la giornata di Sara arriva a chi può farne qualcosa"] -->|Fine"]
+
+Blocco 24 — Chiusura: quattro gesti
+graph TD
+    A["Primo gesto"] -->|chiediti a quale gradino della scala siete, e parti dal più basso| B["Il resto viene dopo, solo se serve"]
+    C["Secondo gesto"] -->|se manca il tempo, chiedi al docente di metterlo prima, invece di fare tu| D["Il tempo non si improvvisa: si programma"]
+    E["Terzo gesto"] -->|a fine giornata annota una cosa che l’alunna ha fatto da sola, e falla arrivare ai docenti, che la diranno alla famiglia| F["Quarto gesto: quando incontri un bastone bianco o un cane guida, parli alla persona, chiedi, non tocchi"]
+    G["Se è un bambino a farti domande"] -->|rispondi con una frase: il bastone serve a chi lo porta per sapere dove va e per farsi vedere dagli altri| H["Per tutto il resto: la tecnica all’istruttrice, la casa alla famiglia, la classe alla maestra"]
+    I["Torna al tavolo di Sara: la signora Rosa mette il piatto e le dice che cosa c’è; Sara trova la brocca e versa; tu non ti alzi"] -->|«Oggi Sara si è versata l’acqua»| J["Un passo indietro appena puoi"]

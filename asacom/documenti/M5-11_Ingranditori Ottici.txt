@@ -1,0 +1,182 @@
+Blocco 1 — Il lunedì con il carrello
+graph TD
+    A["Lunedì, 9 minuti alla verifica di matematica: il banco di Giulia è vuoto"] -->|il videoingranditore è in fondo all’aula, su un carrello, cavo arrotolato| B["Venerdì qualcuno lo ha spostato per fare spazio e non lo ha rimesso a posto"]
+    B -->|nessuno ha sbagliato per cattiveria| C["Giulia guarda il carrello, poi guarda Davide: la domanda sta nello sguardo"]
+    C -->|due domande| D["Che cosa fai adesso nei prossimi 9 minuti? E che cosa andava fatto venerdì?"]
+    D -->|le risposte arrivano in fondo, dopo aver capito lo strumento| E["Il lunedì giusto comincia il venerdì"]
+
+Blocco 2 — Cinque traguardi
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Riconoscere lente, videoingranditore da tavolo, portatile, tablet: per quale compito serve ciascuno"]
+    A -->|secondo| C["Preparare la postazione: spazio, corrente, posizione dello schermo, posto fra i compagni"]
+    A -->|terzo| D["Stare accanto mentre legge e scrive: mani lontane dai comandi, parola solo se serve"]
+    A -->|quarto| E["Fare insieme a lei, non al posto suo, la cura dello strumento: pochi controlli a inizio e fine giornata"]
+    A -->|quinto| F["Quando qualcosa non va: annotare, a chi dirlo, e che cosa si fa nel frattempo grazie al piano di riserva"]
+
+Blocco 3 — Due famiglie di ingranditori
+graph TD
+    A["Ingranditori ottici: le lenti"] -->|quattro tipi| B["A mano; d’appoggio (scorre sul foglio); con luce incorporata; strumenti per vedere lontano"]
+    B -->|forza: piccoli, discreti, ovunque| C["Limite: poche lettere per volta; distanza precisa fra occhio, lente e pagina; stancano"]
+    C -->|per letture brevi: etichetta, orario, riga di un menù| D["Non per un’ora di studio"]
+    E["Ingranditori elettronici: gli schermi"] -->|tre strumenti| F["Videoingranditore da tavolo (non si sposta); portatile (va nello zaino); tablet usato come lente"]
+    F -->|forza: ingrandiscono molto, il contrasto si adatta a chi legge| G["Limite: ingombrano, vanno alimentati, possono guastarsi"]
+    G -->|conseguenza| H["L’ingranditore è il suo strumento, ma il posto dove vive è dell’aula: dove sta, da dove prende la corrente, chi lo controlla"]
+    I["Nessuna scelta spetta a te"] -->|lo strumento lo indica lo specialista| J["I docenti decidono quando e per quali compiti si usa in classe; tu riconosci e, se non torna, annoti e riferisci"]
+
+Blocco 4 — Per quale compito
+graph TD
+    A["Compito piccolo e rapido"] -->|orario in corridoio, cartellino, etichetta| B["Lente a mano o portatile"]
+    C["Compito lungo e preciso"] -->|capitolo di storia da leggere e riassumere| D["Videoingranditore da tavolo: regge la lettura lunga, cambia contrasto e colori"]
+    E["Il tablet sta a metà strada"] -->|per tanti ragazzi è anche il più accettato| F["Regola: ottici per i compiti brevi, elettronici per i lunghi; il tablet per entrambi"]
+
+Blocco 5 — Il videoingranditore da tavolo: le parti
+graph TD
+    A["Telecamera"] -->|su un braccio, sopra il banco, guarda in basso| B["Schermo: mostra ingrandito quello che la telecamera riprende"]
+    C["Piano"] -->|superficie per il foglio; in molti modelli scorre in avanti, indietro, a destra e a sinistra| D["Il foglio si sposta senza toccare la carta"]
+    E["Comandi"] -->|pochi: ingrandimento; messa a fuoco; contrasto e colori| F["Per qualcuno le lettere chiare su fondo scuro stancano meno: lo decide chi legge, non chi guarda"]
+    G["Alcuni modelli"] -->|telecamera girevole verso la lavagna| H["Non tutti: si guarda come è fatto quello della classe"]
+    I["Come si usa"] -->|si impara con le mani, in presenza, con un formatore| J["Qui impari come si chiamano le parti e perché contano"]
+
+Blocco 6 — Tre verbi: leggere, scrivere, guardare
+graph TD
+    A["Leggere"] -->|libro sul piano, pagina sullo schermo, si fa scorrere il piano| B["Vale per libri, fogli, schede"]
+    C["Scrivere"] -->|quaderno sotto la telecamera, si scrive guardando lo schermo: mano e penna ingrandite| D["Come scrivere il proprio nome guardando solo lo specchietto: la vista arriva da un’altra parte"]
+    D -->|con l’abitudine sguardo e mano si accordano| E["Richiede tempo: tu non sei lì per accelerare"]
+    F["Guardare"] -->|sotto la telecamera anche un oggetto, una foglia, la tacca di un righello| G["Sullo schermo: dettagli che a occhio nudo non ci sono"]
+    H["Stessa macchina, tre compiti"] -->|leggere, scrivere, guardare| I["Quando ti chiedi se uno strumento va bene per un compito, parti da questi tre verbi"]
+
+Blocco 7 — Effetto finestra
+graph TD
+    A["Più ingrandisci, meno testo entra nello schermo"] -->|come leggere attraverso un tubo di cartone: una parola o due alla volta| B["A fine riga devi tornare indietro e ritrovare la riga sotto"]
+    C["Dove finisce l’analogia"] -->|Giulia con la pratica impara a muoversi veloce; il tubo resta un tubo| D["Tre conseguenze: lettura più lenta; righe saltate o rilette; fatica di occhi e collo"]
+    E["Due regole in tasca"] -->|l’ingrandimento giusto è il minimo con cui legge comoda, non il massimo che lo strumento permette| F["Le impostazioni le sceglie Giulia con chi le ha insegnato lo strumento"]
+    G["Effetto sui docenti"] -->|lettura più lenta = verifica con più tempo| H["I tempi li decidono i docenti; tu vedi l’effetto e lo riferisci"]
+
+Blocco 8 — Il diario di bordo: fatti, non giudizi
+graph TD
+    A["Giovedì, geografia, dopo la terza pagina: Giulia salta due righe e si strofina gli occhi"] -->|fatto con data e attività| B["Non «oggi era svogliata», non «forse vede peggio»"]
+    C["A chi lo riferisci"] -->|alla docente di sostegno e alla docente di materia| D["Sono loro che possono chiedere di rivedere strumento o impostazioni"]
+    E["Perché una disciplina"] -->|quaderno a portata di mano, si scrive subito, non a fine giornata| F["Cinque righe in un mese: alla docente arriva un quadro, non una sensazione"]
+    G["Tu non cambi le impostazioni e non decidi pause"] -->|hai gli occhi liberi e li usi| H["Questo è il tuo modo di aiutare l’alunna"]
+
+Blocco 9 — Esempio svolto: gli esponenti
+graph TD
+    A["Espressione di matematica: gli esponenti sono piccoli e in alto"] -->|Giulia legge un 3 dove c’è un 8| B["Davide non dice «hai sbagliato», non detta i numeri: la correzione è della docente"]
+    C["Scrive subito sul diario"] -->|«negli esponenti legge 3 al posto di 8; nella scheda vanno scritti più grandi»| D["Non giudica la matematica di Giulia: ha scoperto un difetto della scheda e lo porta a chi può cambiarla"]
+    E["Tre verbi: osserva, nota, riferisce"] -->|nessuna mano sui comandi| F["Giulia intanto ha lavorato da sola"]
+
+Blocco 10 — La posizione di Davide
+graph TD
+    A["Di lato, fuori dall’inquadratura, alla distanza di una parola"] -->|non davanti allo schermo (ombra e sguardo)| B["Non dietro la spalla (sembra controllo)"]
+    C["Tre cose che fa da lì"] -->|tiene pronto il foglio successivo| D["Toglie ciò che ingombra: astuccio sul piano, zaino, cavo: sullo schermo ingrandito diventano montagne"]
+    D -->|osserva e annota| E["Gli esponenti: il lavoro dell’osservatore"]
+    F["Che cosa non fa"] -->|non detta i numeri, non commenta ogni passaggio, non corregge| G["Non tocca i comandi, salvo due eccezioni (lei lo chiede, oppure guasto)"]
+    H["Perché questa distanza"] -->|un adulto addosso la espone più dello strumento; uno di lato le prepara il terreno e la protegge| I["Sei lì per lasciarla leggere, scrivere e riprovare da sola"]
+
+Blocco 11 — La regola delle mani ferme
+graph TD
+    A["Prima parte: le mani sui comandi sono sue"] -->|se allunghi la mano e sposti il piano, lei perde il segno| B["E capisce che il piano si muove da solo quando c’è lui"]
+    C["Cosa fa invece Davide"] -->|aspetta, conta fino a dieci senza muoversi| D["Giulia ritrova il segno e va avanti"]
+    E["Seconda parte: intervieni a parole, e solo in due casi"] -->|quando lei lo chiede| F["Oppure quando c’è un guasto: si spegne, l’immagine si sfoca, compare una macchia"]
+    G["In caso di guasto"] -->|non cerchi di riparare: annoti e avvisi| H["Fine"]
+    I["Fatto male vs fatto bene"] -->|fatto male: un aiuto che toglie qualcosa| J["Fatto bene: un aiuto che lascia qualcosa; risultato: quando l’assistente non c’è, Giulia usa lo strumento da sola"]
+    J -->|sei bravo in questo lavoro| K["Non quando l’alunno ha bisogno di te, ma quando appena puoi ne ha un po’ meno"]
+
+Blocco 12 — Il tablet: tre usi
+graph TD
+    A["Allargare un documento digitale"] -->|scheda già in formato digitale: la allarga con le dita| B["Fotografare e poi ingrandire"]
+    B -->|testo su carta o alla lavagna: fotografa e allarga sul banco| C["La lavagna da lontano diventa una pagina da leggere vicino"]
+    C -->|terzo uso: fotocamera come lente, dal vivo| D["Punta su una foglia, un barattolo, una scritta e vede ingrandito mentre guarda"]
+    E["Tre situazioni, tre usi"] -->|cartellino di una pianta: dal vivo| F["Schema alla lavagna: fotografa e allarga; scheda digitale: allarga"]
+    G["Il tablet non è un solo strumento: sono tre"] -->|si scelgono secondo il compito| H["Le funzioni di accessibilità per chi vede poco: più avanti nel modulo"]
+
+Blocco 13 — Tre regole del tablet
+graph TD
+    A["Quando si può fotografare la lavagna"] -->|un docente può non volerlo in certi momenti| B["Non lo decide Giulia di testa sua e non lo decidi tu: si concorda una volta"]
+    C["Nella fotografia non entrano i compagni"] -->|volti e dati degli altri non sono materiale da portare in giro| D["Una foto della lavagna si inquadra in modo che si veda lo schema e non le persone"]
+    D -->|Giulia lo sa fare, ma ha dodici anni e ogni tanto si distrae| E["Se succede, tu le ricordi la regola con una parola"]
+    F["In classe il tablet è uno strumento di lavoro"] -->|le regole d’uso le decide la scuola| G["Se la scuola dice no a giochi e messaggi, vale anche per lei: essere come gli altri passa anche da qui"]
+
+Blocco 14 — Esempio: lo schema alla lavagna
+graph TD
+    A["Schema lungo alla lavagna: Giulia dal banco non lo legge"] -->|strada A: si alza e legge da vicino| B["Funziona, ma interrompe la lezione e la mette in vista davanti a tutti"]
+    C["Strada B: a schema finito lo fotografa con il tablet"] -->|funziona a una condizione: consenso concordato con i docenti| D["Limite: lo legge dopo, mentre il professore ha già cominciato a spiegare"]
+    E["Strada C: il professore le dà lo schema digitale prima della lezione"] -->|segue mentre lui spiega, senza interrompere e senza esporsi| F["È la migliore, ma non dipende da te: dipende da come il professore prepara la lezione"]
+    G["Che cosa fa Davide"] -->|porta alla docente di sostegno il fatto e le due alternative| H["Non copia lui lo schema sul quaderno: sarebbe ancora una volta fare al posto suo"]
+    I["Come lo dice: fatti, poi proposta, poi lascia decidere"] -->|«Lo schema era lungo, Giulia si è alzata, la classe l’ha guardata, non le è piaciuto»| J["«Due proposte, ma sono vostre; la seconda la chiedo io al professore»"]
+
+Blocco 15 — La postazione di lavoro
+graph TD
+    A["Un piano largo"] -->|lo strumento occupa molto; servono anche libro, quaderno, foglio| B["Un banco più grande o due banchi affiancati"]
+    C["Una presa vicina, con il cavo che non attraversa il passaggio"] -->|d.lgs 81/2008, art. 20: ogni lavoratore segnala subito i pericoli| D["Il cavo ordinato corre lungo il muro"]
+    E["Lo schermo non di fronte alla finestra"] -->|se la luce batte sullo schermo, riflessi invece di lettere| F["Lo schermo di lato rispetto alla finestra: luce senza riflessi"]
+    G["Spazio per quaderno e libro"] -->|lo strumento non deve prendersi tutto il piano| H["Il banco e la presa si chiedono alla scuola; tu guardi e dici che cosa manca"]
+    I["Fatto male: lo strumento dove c’è la presa libera, in fondo all’aula"] -->|Giulia lontana dalla lavagna e dalle compagne| J["Non ci va: stare lontana da tutti, a dodici anni, è una punizione; lo strumento resta acceso e inutilizzato"]
+    K["Fatto bene: lo strumento sta dove sta Giulia"] -->|banco vicino alla lavagna, con una compagna accanto| L["Prima si guarda dove sta l’alunna, poi si porta la corrente fin lì: non viceversa"]
+
+Blocco 16 — La cura quotidiana: cinque voci con Giulia
+graph TD
+    A["Perché con lei e non al posto suo"] -->|Davide è con lei sei ore a settimana: se la cura dipendesse da lui, per il resto della settimana nessuno la farebbe| B["È un’abitudine di Giulia, Davide ci sta accanto"]
+    C["A inizio giornata"] -->|1. Al suo posto e collegato| D["2. Si accende e l’immagine è nitida (lo dice lei, guardando)"]
+    D -->|3. Schermo e vetro puliti con panno morbido e asciutto| E["4. Tablet e portatili carichi"]
+    F["A fine giornata, voce 5"] -->|spento e coperto; tablet in carica o in custodia| G["Il videoingranditore da tavolo non si sposta di corsa e non si sposta da solo: lo organizza la scuola"]
+    H["La differenza fra una lista che fai tu e una che fate insieme"] -->|con la prima Giulia aspetta| I["Con la seconda impara, e un giorno dice da sola: «Ho dimenticato di caricarlo, posso farlo adesso?»"]
+    I -->|in quel momento un passo indietro lo hai già fatto| J["Non chiederti se la lista è completa: chiediti chi oggi l’ha letta ad alta voce"]
+
+Blocco 17 — Il venerdì pomeriggio: collaborare con chi pulisce
+graph TD
+    A["Il signor Gino deve pulire l’aula; il videoingranditore sul banco di Giulia è d’intralcio; spostarlo significa scollegarlo, trascinarlo, ricordarsi dove rimetterlo"] -->|Davide non dà ordini: Gino non è un suo subordinato e le pulizie sono il mestiere di Gino| B["Gli mostra: come pulire intorno senza scollegare, quali parti non toccare, dove corre il cavo da non tirare"]
+    C["E gli dice che cosa fare se proprio va spostato"] -->|rimetterlo sul banco di Giulia, ricollegarlo, controllare che si accenda| D["Gino fa una domanda sul cavo e capisce subito"]
+    E["E poi non lascia l’accordo a voce fra due persone"] -->|ne parla alla docente di sostegno perché la regola valga per tutti quelli che usano e puliscono quell’aula| F["Così non dipende da Davide, che non c’è tutti i giorni: dipende dalla scuola"]
+    G["Che cosa insegna la scena"] -->|la cura dello strumento riguarda tutti gli adulti che passano da quell’aula| H["Collaborare con rispetto, senza prendere il posto di nessuno, evita il lunedì della prima scena"]
+
+Blocco 18 — Il lunedì risolto
+graph TD
+    A["Davide avvisa subito la docente: «Il videoingranditore è sul carrello; rimetterlo e controllare mi servono cinque minuti; Giulia può cominciare dalla copia ingrandita su carta»"] -->|la verifica è della docente: decide lei se aspettare o partire dalla copia| B["Quella copia esisteva già: il piano di riserva concordato prima, tenuto pronto"]
+    C["Poi rimette lo strumento al suo posto, lo ricollega, controlla che si accenda e l’immagine sia nitida"] -->|nel pomeriggio ne parla alla docente di sostegno| D["Perché la regola arrivi a chi pulisce e a chi usa l’aula"]
+    E["Che cosa andava fatto venerdì"] -->|esattamente questo, ma prima: regola chiara e piano di riserva già pronto| F["Il lunedì giusto comincia il venerdì"]
+
+Blocco 19 — Il guasto: tre segni, tre mosse
+graph TD
+    A["Tre segni"] -->|non si accende; l’immagine è sfocata e non si mette a fuoco| B["Una macchia fissa sullo schermo che non va via"]
+    C["Prima mossa: non lo apri e non provi a ripararlo"] -->|un colpetto, una prova a caso possono peggiorare il guasto o farti male| D["Riparare non è compito dell’assistente"]
+    E["Seconda mossa: annota che cosa succede e da quando"] -->|una riga sul diario: giorno, ora, che cosa non funziona, quando è comparso| F["Il «da quando» serve a chi ripara: dopo un urto, uno spostamento o una pulizia"]
+    G["Terza mossa: avvisa la docente di sostegno"] -->|se lo strumento è della scuola, provvede la scuola; se è personale, il docente informa la famiglia| H["Tu non chiami la famiglia e non ordini riparazioni"]
+    I["Nel frattempo, per Giulia"] -->|il piano di riserva (copia ingrandita su carta) e il tablet, se concordato| J["Il piano di riserva viene prima del guasto, non dopo: il guasto arriva sempre nel momento peggiore"]
+
+Blocco 20 — Il percorso degli ausili (solo per orientarti)
+graph TD
+    A["DPCM 12 gennaio 2017 (LEA): protesi, ortesi e ausili garantiti dal Servizio sanitario"] -->|quattro tappe| B["Prescrizione del medico specialista"]
+    B -->|seconda| C["Autorizzazione dell’azienda sanitaria locale di residenza"]
+    C -->|terza| D["Fornitura: l’ausilio arriva alla persona"]
+    D -->|quarta| E["Collaudo: si controlla che funzioni e sia adatto"]
+    F["Che cosa non ti dico"] -->|se un certo strumento sia compreso nell’elenco| G["Nessuna cifra: non servono"]
+    H["A che cosa ti serve"] -->|a orientarti: se un genitore chiede di uno strumento nuovo| I["Non consigli e non prometti: lo indirizzi alla docente di sostegno e puoi dire che l’ausilio lo indica il medico specialista"]
+
+Blocco 21 — Quiz: laboratorio di scienze
+graph TD
+    A["Laboratorio su un altro piano; videoingranditore da tavolo rimasto in aula"] -->|per le foglie serve qualcosa che mostri l’oggetto da vicino; per le etichette qualcosa che ingrandisca senza esporre| B["Il giorno prima: chiedi alla docente che cosa si farà, quanto tempo, quali materiali"]
+    C["E lo dici alla docente di sostegno"] -->|che il videoingranditore resta in aula| D["In laboratorio: il tablet come lente, dal vivo"]
+    D -->|punta la fotocamera sulla foglia e vede le nervature; sull’etichetta e legge la scritta| E["Non fotografa e non rilegge dopo: guarda mentre la classe guarda"]
+    F["Nessun compagno nota niente: in laboratorio tutti hanno qualcosa in mano"] -->|Davide controlla con lei che il tablet sia carico, prima di scendere| G["E soprattutto non legge lui l’etichetta"]
+    H["L’errore da riconoscere: «Te lo leggo io, tanto è una parola»"] -->|la parola di oggi è la prima di una serie| I["Giulia impara che davanti alla difficoltà l’adulto legge e che lo strumento è opzionale"]
+    I -->|e c’è la fiducia: una dodicenne sa che cosa significa essere letta al posto suo| J["Vale più un po’ di tempo in più con lo strumento e la soddisfazione di aver letto da sé"]
+
+Blocco 22 — Chi decide e i quattro verbi
+graph TD
+    A["Lo specialista della vista"] -->|prescrive o consiglia lo strumento| B["L’esperto del centro di consulenza: aiuta scuola e famiglia a scegliere e usare sussidi e strategie"]
+    C["I docenti"] -->|decidono quando lo strumento si usa in classe e per quali compiti| D["La scuola: decide dove si custodisce e come si organizza lo spazio"]
+    E["Davide"] -->|non sceglie lo strumento, non insegna a usarlo, non ne cambia le impostazioni, non lo ripara| F["Quattro verbi: prepara, sta accanto, osserva, segnala"]
+    G["Ingranditore vs facilitatore"] -->|l’ingranditore ingrandisce; il facilitatore è tutto ciò che nell’ambiente aiuta a vedere meglio (luce senza riflessi, posto vicino alla lavagna, banco largo)| H["L’ingranditore è di Giulia, il facilitatore è dell’aula: se confondi le parole, confondi anche chi decide che cosa"]
+    I["Nessuno dei quattro verbi tocca i comandi"] -->|nessuno è leggere al posto suo, nessuno è scegliere o riparare| J["Eppure togli Davide dalla scena del lunedì: Giulia comincia la verifica in ritardo, o con lo strumento sul carrello e nessuno avvisa la docente"]
+    K["Accanto, non al posto"] -->|lo strumento è di Giulia, le impostazioni sono sue, la lettura è sua, la correzione è della docente, la scelta è dello specialista| L["A Davide resta quello che nessun altro vede: il posto dove lo strumento vive, il momento in cui qualcosa cambia, il fatto che serve a chi decide"]
+    M["La frase che misura se lavori bene"] -->|un passo indietro appena puoi| N["Se fra un anno Giulia sistema da sola il banco, ricorda i controlli, dice da sola alla docente che lo strumento non va, Davide ha lavorato bene: non perché è stato indispensabile, ma perché non lo è più"]
+
+Blocco 23 — Chiusura: cinque gesti
+graph TD
+    A["Primo gesto"] -->|passa le cinque voci della cura insieme a lei, non al posto suo| B["Al suo posto e collegato; si accende e l’immagine è nitida; schermo e vetro puliti; tablet e portatili carichi; a fine giornata spento, coperto, in custodia"]
+    C["Secondo gesto"] -->|guarda la postazione: luce, cavo, spazio, compagni| D["Che cosa ingombra e che cosa manca"]
+    E["Terzo gesto"] -->|mettiti di lato e tieni le mani lontane dai comandi| F["Se serve, intervieni a parole; se lei non lo chiede e non c’è un guasto, stai in silenzio"]
+    G["Quarto gesto"] -->|chiediti dov’è il piano di riserva per questa ora| H["Se la risposta è «non lo so», è il momento di chiederlo, non fra un’ora"]
+    I["Quinto gesto"] -->|se qualcosa non va, scrivilo e dillo alla docente di sostegno lo stesso giorno| J["Che cosa succede e da quando, senza giudizi"]
+    K["Cinque gesti, nessuno spettacolare"] -->|fanno una cosa sola: tolgono da lunedì mattina di Giulia l’ansia di chi aspetta| L["L’uso dello strumento lo provi in presenza, con un formatore: poi in aula ti ricordi cinque gesti e un passo indietro appena puoi"]

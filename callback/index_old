@@ -1,0 +1,12 @@
+<?php
+// Display the authorization code and state from Etsy
+if (isset($_GET['code'])) {
+    echo "Authorization Code: " . htmlspecialchars($_GET['code']) . "<br>";
+} else {
+    echo "No authorization code found.";
+}
+
+if (isset($_GET['state'])) {
+    echo "State: " . htmlspecialchars($_GET['state']);
+}
+?>

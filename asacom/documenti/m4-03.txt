@@ -1,0 +1,421 @@
+Blocco 1 — Ordine e passo: la domanda sull’età
+graph TD
+    A["Domanda: esiste un’età giusta per ogni cosa?"] -->|analogia della scala| B["I gradini hanno un ordine preciso: non puoi salire il quinto senza essere passato dal quarto"]
+    B -->|ma| C["Ciascuno sale con il suo passo: chi veloce, chi con una sosta a ogni gradino, chi si ferma a guardare fuori dalla finestra"]
+    C -->|principio| D["L’ordine è della scala; il passo è di chi sale"]
+    E["Un calendario, invece"] -->|direbbe che a quel gradino bisogna essere arrivati per una certa data| F["E con quel metodo chi sale con un altro passo risulterebbe sempre sbagliato, anche se sta salendo benissimo"]
+    G["Dove finisce l’analogia"] -->|le scale sono tutte uguali| H["E i bambini no: per alcuni la sequenza prende un’altra strada"]
+    I["Conseguenza pratica"] -->|quando un bambino non fa una cosa che un altro fa| J["Non ti chiedere a che età; chiediti che cosa viene prima di quel gesto, e a che punto è lui"]
+
+Blocco 2 — Le due parole del vocabolario: motricità globale e motricità fine
+graph TD
+    A["Motricità globale"] -->|definizione| B["I grandi movimenti del corpo: stare seduti, camminare, correre, saltare, lanciare una palla con due mani"]
+    B -->|quali parti coinvolge| C["Braccia, gambe, busto"]
+    D["Motricità fine"] -->|definizione| E["I movimenti delle mani e delle dita: prendere una cosa piccola, infilare, tagliare, scrivere"]
+    F["Come usarle"] -->|quando in un documento leggi motricità globale| G["Pensa ai grandi movimenti"]
+    F -->|quando leggi motricità fine| H["Pensa alle mani e alle dita"]
+    I["Prova"] -->|saltare la corda| J["Globale"]
+    I -->|chiudere un bottone| K["Fine"]
+    I -->|spingere una porta con la spalla| L["Globale"]
+    I -->|chiudere la cerniera di un astuccio| M["Ci vuole un momento: una mano tiene fermo l’astuccio (braccio e tronco, motricità globale) e l’altra tira (dita, motricità fine)"]
+    N["Principio pratico"] -->|quasi ogni gesto della scuola le usa tutte e due insieme| O["Se una mano fa fatica, il problema può stare nelle dita, ma può anche stare più su, nel braccio o nel busto che non reggono"]
+    P["Dove trovi queste parole"] -->|nei documenti| Q["Nel PEI, nelle relazioni dei terapisti, nel profilo di funzionamento"]
+    Q -->|tu non devi scrivere nessuna di queste relazioni| R["Devi capire che cosa dicono, per vedere meglio il bambino che hai davanti"]
+
+Blocco 3 — Lo sviluppo del movimento: due ingredienti
+graph TD
+    A["Sviluppo del movimento"] -->|nasce dall’incontro di due cose| B["Il sistema nervoso che matura: col tempo diventa capace di comandi sempre più precisi"]
+    A -->|secondo ingrediente| C["Il bambino che prova, sbaglia e riprova"]
+    C -->|se manca uno dei due| D["La cosa non funziona: un sistema nervoso che matura, senza occasioni per provare, impara meno"]
+    E["Paragone con l’adulto che impara un gesto nuovo"] -->|usare un attrezzo che non conoscevi, scrivere con l’altra mano| F["Ti bastava capire come si fa? No: ti serviva provare, sbagliare, riprovare"]
+    F -->|principio| G["Il corpo impara facendo"]
+    G -->|con un bambino c’è una differenza grande| H["Lui non ha ancora niente da cui partire: ogni gesto che a te sembra ovvio, per lui è una scoperta"]
+    I["Conseguenza"] -->|chi sta accanto a un bambino decide, con mille piccole scelte al giorno| J["Quante occasioni di provare gli arrivano"]
+    K["Principio del corso applicato al movimento"] -->|un bambino non impara a muoversi guardando qualcuno che si muove al posto suo| L["Un bambino non impara a muoversi guardando qualcuno che si muove al posto suo"]
+
+Blocco 4 — Le tappe del movimento: l’ordine, senza età
+graph TD
+    A["Prima tappa"] -->|controllo del capo| B["Il bambino impara a tenerlo su, da solo, anche quando il corpo si muove"]
+    C["Seconda tappa"] -->|rotolare| D["Cambiare posizione girando sul fianco"]
+    E["Terza tappa"] -->|stare seduto| F["All’inizio con un sostegno, un cuscino o la mano di un adulto; poi da solo"]
+    G["Quarta tappa"] -->|spostarsi a terra| H["Strisciando o gattonando"]
+    I["Quinta tappa"] -->|tirarsi in piedi con un appoggio| J["Un mobile, il bordo di un tavolo"]
+    K["Sesta tappa"] -->|camminare| L["Prima con un appoggio e poi da solo"]
+    M["Settima tappa"] -->|correre e salire le scale| N["Correre e salire le scale"]
+    O["Ottava tappa"] -->|saltare| P["E anche pedalare"]
+    Q["Come è fatta la lista"] -->|ogni tappa poggia su quella prima| R["Per stare seduto il bambino deve già avere il controllo del capo; per tirarsi in piedi gli servono un tronco che regge e due braccia che tirano; per correre deve già camminare con sicurezza"]
+    R -->|conseguenza| S["Non si può saltare un gradino e sistemare la cosa dopo: se quello sotto manca, quello sopra traballa"]
+    T["Domanda pratica"] -->|se un bambino fatica a stare seduto da solo a un tavolo| U["Quale tappa vai a guardare? Quella sotto: il capo è sicuro? Il tronco ha un sostegno?"]
+    U -->|cosa fare| V["Riferisci quello che hai visto ai docenti e al fisioterapista, come un fatto e non come un giudizio"]
+    V -->|tu non misuri e non decidi che cosa fare con quella tappa| W["Guardi, annoti, riferisci"]
+
+Blocco 5 — Tre cose da tenere dopo la lista delle tappe
+graph TD
+    A["Prima cosa"] -->|ogni tappa poggia su quella prima| B["Ogni tappa poggia su quella prima"]
+    C["Seconda cosa"] -->|non tutti i bambini passano da tutte le tappe| D["Prendi il gattonare: lo fanno molti, ma non tutti"]
+    D -->|esempi| E["C’è chi striscia a lungo, chi si sposta stando seduto, chi passa presto a stare in piedi con un appoggio"]
+    E -->|principio| F["La tappa dello spostarsi a terra c’è sempre, il modo è suo"]
+    G["Terza cosa"] -->|le tabelle con le età non sono tue| H["Le tabelle con le età le usano il pediatra e gli specialisti, per valutare"]
+    H -->|tu non valuti| I["A te serve l’ordine"]
+    J["Domanda: e l’età non mi serve?"] -->|risposta| K["Ti dice dove si colloca un bambino rispetto ad altri, e basta; l’ordine ti dice che cosa viene dopo, e quello lo usi già lunedì mattina"]
+    L["Per i neonati"] -->|movimenti automatici che poi lasciano il posto a quelli volontari| M["Li valuta il pediatra, e all’assistente non serve altro"]
+    N["Regola da ricordare"] -->|l’ordine è tuo, le età sono di chi valuta| O["L’ordine è tuo, le età sono di chi valuta"]
+    P["Se una mamma al cancello chiede a che età un bambino debba fare una cosa"] -->|risposta onesta| Q["“So che cosa viene dopo e lo guardo con attenzione; per l’età chieda al pediatra”"]
+
+Blocco 6 — Le tre direzioni dello sviluppo del movimento
+graph TD
+    A["Prima direzione"] -->|dalla testa ai piedi| B["Prima si controlla il capo, poi il tronco, poi le gambe"]
+    B -->|conseguenza| C["Se un bambino non tiene ancora su il capo con sicurezza, non ha senso chiedergli di stare seduto da solo"]
+    D["Seconda direzione"] -->|dal centro del corpo verso le estremità| E["Prima si governa la spalla, poi il braccio, poi la mano, poi le dita"]
+    E -->|le dita sono la parte più lontana dal centro| F["Arrivano per ultime"]
+    F -->|esempio| G["Chi è molto piccolo prende un oggetto muovendo tutto il braccio come uno spazzaneve; più avanti la mano si chiude sull’oggetto; più avanti ancora lo prendono due dita"]
+    H["Terza direzione"] -->|dal gesto grande al gesto fine| I["Prima si muove tutto il braccio, poi solo le dita: prima la motricità globale, poi la motricità fine"]
+    J["Previsione: se il tronco di un bambino si regge con fatica"] -->|cosa succede alla spalla e alla mano| K["Il tronco fatica, allora la spalla non può stare ferma: lavora anche lei per tenere su il corpo; se la spalla non è ferma, il braccio non ha un punto fermo da cui partire; se il braccio non ha un punto fermo, la mano non è libera di fare le cose fini"]
+    L["Conseguenza"] -->|quando una mano fa fatica| M["Non guardi la mano per prima: guardi più su, verso il centro"]
+
+Blocco 7 — Esempio: scrivere, e la catena letta al contrario
+graph TD
+    A["Primo passo: che cosa fa la mano per scrivere"] -->|tiene la matita con alcune dita e la muove con precisione| B["È motricità fine, quindi arriva per ultima"]
+    C["Secondo passo: da dove parte quel movimento"] -->|dalla spalla e dall’avambraccio, che devono stare fermi su un appoggio| D["Perché le dita possano muoversi senza che si sposti tutto il braccio"]
+    E["Terzo passo: la spalla, su che cosa si regge"] -->|sul tronco| F["Se il tronco è stabile, la spalla è ferma; se il tronco va tenuto con fatica, tutta l’energia del bambino va lì, e per le dita non ne resta"]
+    G["La catena, letta al contrario"] -->|prima| H["La mano è libera perché la spalla è ferma"]
+    H -->|seconda| I["La spalla è ferma perché il tronco è stabile"]
+    I -->|conseguenza| J["Se vuoi che la mano scriva, parti dal tronco"]
+    K["Applicazione a un alunno con sistema di postura e tavolino"] -->|non sono comodità| L["Sono il modo in cui il suo tronco diventa stabile, e perciò la sua mano diventa libera"]
+    M["Prima di ogni lavoro al tavolo, tre cose da guardare"] -->|prima| N["Il tronco è sostenuto?"]
+    M -->|seconda| O["L’avambraccio ha un appoggio?"]
+    M -->|terza| P["Il tavolino è dove deve essere?"]
+    Q["Confine"] -->|il sistema di postura lo hanno scelto e lo regolano il fisioterapista e gli specialisti| R["L’assistente non lo cambia: se vede che qualcosa non va, lo dice al fisioterapista"]
+    S["Principio"] -->|prima di chiedere un lavoro di mani| T["Chiediti sempre: la mano ha un punto da cui partire?"]
+
+Blocco 8 — Fatto male e fatto bene: colorare dentro il contorno
+graph TD
+    A["Fatto male"] -->|situazione| B["L’alunno ha il suo tavolino, ma si è spostato di lato e il tronco ha cominciato a cedere"]
+    B -->|cosa fa l’assistente| C["Non se ne accorge: guarda il foglio; gli dice “dai, un po’ più dentro, sei quasi arrivato”"]
+    C -->|conseguenza| D["L’alunno prova, il colore esce dal contorno, prova ancora, esce di nuovo; alla terza volta smette di guardare il foglio e guarda altrove, con il colore fermo in mano"]
+    D -->|cosa ha imparato| E["Che colorare è difficile e che lui non ci riesce"]
+    E -->|ma non è vero| F["Gli mancava un tronco sostenuto, non una mano capace"]
+    G["Fatto bene"] -->|cosa fa l’assistente prima di consegnare i colori| H["Guarda tronco, appoggio, tavolino; vede che l’alunno si è spostato"]
+    H -->|conseguenza| I["Ferma il lavoro, lo aiuta a riprendere la posizione che il fisioterapista le ha mostrato nelle ore di laboratorio, e solo dopo mette i colori sul tavolino"]
+    I -->|se la posizione non regge| J["Lo dice al fisioterapista"]
+    J -->|risultato| K["Il tratto dell’alunno è lo stesso di prima, ma stavolta resta dentro il contorno"]
+    L["Regola"] -->|quando una mano fa fatica| M["Guarda prima più in alto"]
+    M -->|non è una regola per fare fisioterapia| N["È una regola per guardare nel posto giusto prima di concludere che una mano non ce la fa"]
+    O["Il gesto di riprendere la posizione"] -->|si impara in presenza con un formatore e con le indicazioni del fisioterapista| P["Qui serve capire perché serve, e quando"]
+
+Blocco 9 — Lo sviluppo della motricità fine: la sequenza
+graph TD
+    A["Primo passo"] -->|afferrare con tutta la mano| B["Il bambino chiude le dita attorno a un oggetto grosso, come una palla di stoffa o un giocattolo facile da stringere"]
+    C["Secondo passo"] -->|passare l’oggetto da una mano all’altra| D["Qui le due mani cominciano a lavorare insieme"]
+    E["Terzo passo"] -->|prendere una cosa piccola fra il pollice e l’indice| F["Si chiama presa a pinza, e la parola la trovi spesso nei documenti; è il gesto di chi prende una pasta piccola da un piatto"]
+    G["Quarto passo"] -->|impilare, infilare, scarabocchiare| H["Impilare dei blocchi, infilare perle grosse su una cordicella, lasciare una traccia su un foglio"]
+    I["Quinto passo"] -->|usare uno strumento| J["Il cucchiaio, il pennarello, le forbici: lo strumento è come un prolungamento della mano, e la mano deve dirigerlo"]
+    K["Sesto passo"] -->|scrivere| L["Si parte da una mano che stringe tutto, e si arriva a poche dita che dirigono uno strumento con precisione"]
+    M["Dentro c’è la terza direzione"] -->|dal gesto grande al gesto fine| N["Ogni passo si appoggia su quello prima"]
+    O["Domanda pratica"] -->|se un bambino fatica a infilare delle perle| P["Quale passo viene prima di quello, e quindi quale vai a guardare? La presa a pinza, e prima ancora la mano che stringe e le due mani che lavorano insieme"]
+    Q["Cosa non fare"] -->|non gli chiedi di fare meglio la stessa cosa| R["Guardi che cosa sta sotto, lo annoti e lo dici a chi decide"]
+
+Blocco 10 — Le autonomie come catene di piccoli gesti
+graph TD
+    A["A scuola ogni autonomia è una catena di piccoli gesti"] -->|non esiste “il gesto aprire l’astuccio”| B["Esiste una serie di gesti attaccati uno all’altro"]
+    C["Primo esempio: aprire l’astuccio"] -->|primo gesto| D["Una mano tiene fermo l’astuccio sul banco"]
+    C -->|secondo gesto| E["L’altra pizzica la linguetta della cerniera, con la presa a pinza"]
+    C -->|terzo gesto| F["Poi la tira lungo la striscia, con un movimento continuo"]
+    G["Secondo esempio: girare la pagina del libro di lettura"] -->|primo gesto| H["La mano solleva l’angolo con il pollice e l’indice, di nuovo la pinza"]
+    G -->|secondo gesto| I["Poi spinge la pagina sopra il libro, con tutta la mano"]
+    G -->|terzo gesto| J["Infine la lascia cadere, e la pagina si posa"]
+    K["Terzo esempio: chiudere la cerniera dello zaino"] -->|primo gesto| L["Una mano tiene fermo il bordo"]
+    K -->|secondo gesto| M["L’altra inserisce la linguetta e tira"]
+    M -->|nota| N["Due mani insieme, e ciascuna fa una cosa diversa"]
+    O["Cosa fa una catena"] -->|si interrompe nel punto più debole| P["Se in tutta la catena c’è un solo anello difficile, per esempio il pizzicare, il bambino non apre l’astuccio, anche se tutti gli altri gesti li sa fare"]
+    P -->|da fuori sembra| Q["Che non sappia aprire l’astuccio"]
+    Q -->|in realtà| R["Non sa ancora fare un pezzo"]
+    S["Chi conosce l’ordine dei passi sa anche dove cercare"] -->|differenza fra due frasi| T["“Non ce la fa” e “il passo che gli manca è il pizzicare”"]
+    T -->|la seconda frase la puoi riferire| U["La prima è un giudizio"]
+    V["Quando un bambino non riesce a fare una cosa di tutti i giorni"] -->|non la guardi per intero| W["La guardi in tre o quattro gesti, e cerchi il punto in cui la catena si interrompe; poi lo riferisci"]
+
+Blocco 11 — Variabilità e cambiamento: due cose diverse
+graph TD
+    A["Variabilità"] -->|definizione| B["La stessa tappa viene raggiunta con tempi e con modi diversi da bambino a bambino"]
+    B -->|non è una scusa e non è un difetto| C["È il modo in cui funziona lo sviluppo"]
+    C -->|esempi| D["C’è chi salta il gattonare e si sposta in un’altra maniera; chi parla presto e cammina più tardi, e chi fa il contrario; chi è agile nei salti e con le forbici è impacciato"]
+    E["Se confronti questi bambini fra loro"] -->|ti sembrerà che qualcuno sia sbagliato| F["Se guardi ciascuno rispetto a sé stesso, vedi un bambino che va avanti con il suo passo"]
+    F -->|principio| G["In questo lavoro, i bambini non si confrontano fra loro"]
+    H["Errore opposto da evitare"] -->|variabilità non significa che qualunque cosa vada bene| I["C’è una differenza da tenere ben chiara"]
+    I -->|primo caso| J["Un bambino che fa una cosa più tardi di un altro è un caso di variabilità"]
+    I -->|secondo caso| K["Un bambino che faceva una cosa e adesso non la fa più è un’altra faccenda: è un cambiamento, e va riferito subito"]
+    L["La sola misura che conta"] -->|metti a confronto la stessa persona con sé stessa| M["Com’era ieri e com’è oggi"]
+    N["Chiediti, davanti a un bambino"] -->|domanda| O["È diverso dai compagni, oppure è diverso da com’era?"]
+    O -->|primo caso| P["Guardi la variabilità: osservi e annoti, senza confrontare"]
+    O -->|secondo caso| Q["Hai qualcosa da riferire subito, senza aspettare la riunione"]
+    R["Frase da ricordare"] -->|il confronto giusto non è con il banco accanto| S["Ma con il giorno prima"]
+
+Blocco 12 — Fatto male e fatto bene: parole di confronto e parole di fatto
+graph TD
+    A["Fatto male"] -->|prima frase| B["“Secondo me è indietro di anni rispetto ai compagni”"]
+    A -->|seconda frase, alla mamma all’uscita| C["“Per la sua età dovrebbe già fare certe cose”"]
+    D["Quattro difetti"] -->|primo| E["Sono un confronto: il bambino messo contro gli altri"]
+    D -->|secondo| F["Sono un giudizio, e nessuno ha chiesto all’assistente di giudicare"]
+    D -->|terzo| G["Non è compito suo: lo sviluppo lo valutano il pediatra e gli specialisti"]
+    D -->|quarto| H["Fanno male, soprattutto a chi le ascolta"]
+    I["Fatto bene"] -->|stessa preoccupazione, trasformata in informazione| J["Non dice nulla sul confronto con i compagni"]
+    J -->|dice al docente un fatto| K["“Oggi ha tenuto il pennarello con tre dita per tutto il disegno”"]
+    K -->|ci sono| L["Un’azione, una quantità e una durata: si può verificare"]
+    M["E con la famiglia"] -->|con la famiglia parla il docente| N["L’assistente riferisce a lui; se la mamma le chiede come va, risponde: “Chieda alla maestra, io scrivo quello che vedo”"]
+    O["Principio"] -->|prima di parlare, chiediti| P["È un fatto o un paragone?"]
+    P -->|togli il paragone, togli il giudizio| Q["Tieni il fatto"]
+    R["Nota sul linguaggio"] -->|non dire “ha tenuto il pennarello meglio”| S["“Meglio” è già un confronto: meglio di che cosa?"]
+    S -->|tre dita è un fatto| T["E il gruppo di lavoro ci può costruire sopra"]
+    U["Quando riferisci qualcosa a un docente"] -->|controlla le parole| V["Se puoi sostituirle con un numero, un verbo o una durata, falle"]
+
+Blocco 13 — Quando la strada è un’altra: il caso di una condizione motoria
+graph TD
+    A["Paralisi cerebrale infantile"] -->|definizione| B["Gruppo di disturbi dovuti a una lesione permanente e non progressiva del cervello in via di sviluppo, che riguarda prima di tutto la postura e il movimento"]
+    B -->|nota| C["Le conseguenze cambiano con la crescita"]
+    D["Per un bambino con una condizione così"] -->|l’ordine delle tappe può essere diverso| E["Alcune tappe si raggiungono con un ausilio, altre no"]
+    E -->|esempio| F["Non cammina da solo: si sposta con la carrozzina manuale, spinta da un adulto; a scuola c’è anche un deambulatore, che usa per brevi tratti, con il fisioterapista o con l’adulto a cui lui lo ha mostrato"]
+    G["La lista delle tappe vale ancora?"] -->|sì, in un altro modo| H["Resta una bussola per capire che cosa viene prima di che cosa, ma non è un percorso obbligato"]
+    H -->|alcune tappe si raggiungono con un aiuto| I["La carrozzina, che per tanti bambini è la strada per spostarsi insieme agli altri"]
+    H -->|altre non si raggiungono| J["E il bambino partecipa lo stesso"]
+    K["Che cosa farà in futuro"] -->|nessuno lo può dire| L["Non è compito dell’assistente dirlo"]
+    L -->|compito dell’assistente| M["Guardare che cosa fa oggi, e che cosa serve oggi perché partecipi"]
+    N["Quando la strada è un’altra"] -->|la domanda non cambia| O["Qual è il passo dopo, per questo bambino, nel modo suo?"]
+    P["Il traguardo non cambia"] -->|è| Q["Partecipare"]
+
+Blocco 14 — Tre idee per una strada diversa
+graph TD
+    A["Prima idea"] -->|il traguardo non è rifare le tappe| B["È partecipare"]
+    B -->|esempio| C["Un bambino in carrozzina lancia la palla e decide a chi: sta facendo quello che fanno gli altri, gioca con i compagni, sceglie, aspetta il suo turno"]
+    C -->|nota| D["Non importa che la palla parta da una carrozzina: importa che il gioco sia anche suo"]
+    D -->|domanda utile quando si organizza un’attività| E["Come fa a starci dentro anche lui?"]
+    F["Seconda idea"] -->|un ausilio è una strada, non un ripiego| G["La carrozzina e il deambulatore sono suoi"]
+    G -->|chi li sceglie e li regola| H["Gli specialisti, con il fisioterapista per il movimento"]
+    H -->|cosa fa l’assistente| I["Non li sceglie e non li cambia: li conosce, li rispetta, e dice al fisioterapista quando qualcosa non torna"]
+    J["Terza idea"] -->|il corpo cresce| K["Ciò che andava bene l’anno scorso va ricontrollato"]
+    K -->|domanda| L["Che cosa succede se il tavolino e il sistema di postura restano uguali mentre il bambino cresce?"]
+    L -->|risposta| M["Piano piano il banco gli sta stretto, o alto, o basso; magari non se ne accorge nemmeno lui, e comincia a stancarsi prima"]
+    M -->|cosa fare| N["Tu non sai perché, ma sai vedere che qualcosa è cambiato, e annotarlo; poi lo dici al fisioterapista, perché è lui che stabilisce se serve rivedere qualcosa"]
+    O["Davanti a una strada diversa, tre cose"] -->|prima| P["Guardi che cosa fa oggi"]
+    O -->|seconda| Q["Ti ricordi che gli ausili sono suoi"]
+    O -->|terza| R["Ricontrolli ogni tanto, con gli occhi di chi sa che i bambini crescono"]
+
+Blocco 15 — Piaget: si impara muovendosi
+graph TD
+    A["Idea di Piaget"] -->|nei primi anni il bambino conosce il mondo con i sensi e con il movimento| B["Tocca, afferra, scuote, lancia, fa cadere"]
+    B -->|così scopre| C["Com’è fatta una cosa e che cosa succede se la lasci"]
+    D["Conseguenza pratica"] -->|se un bambino si muove poco| E["Ha meno occasioni di toccare, di raggiungere, di provare, di scegliere"]
+    E -->|non perché non voglia| F["Perché il mondo, da dove sta, è più lontano"]
+    G["Esempio"] -->|bambino al banco, in carrozzina: i colori sono in fondo all’aula, su un ripiano| H["Se vuole un colore, deve chiedere a qualcuno; e allora qualcuno glielo porta"]
+    H -->|conseguenza| I["Quante occasioni di scegliere, di raggiungere, di provare ha perso in quei pochi secondi? Una per ogni colore; moltiplicata per ogni giorno, è molto"]
+    J["Compito dell’adulto"] -->|non è fare al posto suo| K["È portare le cose alla sua portata, e lasciargli la sua parte"]
+    K -->|esempio| L["Tre colori sul tavolino, alla distanza di un braccio, e sceglie lui"]
+    M["Principio"] -->|chi si muove poco ha bisogno che l’ambiente venga a lui| N["Chi si muove poco ha bisogno che l’ambiente venga a lui"]
+    N -->|e l’assistente è una delle persone che possono aiutare a prepararlo| O["Insieme ai docenti"]
+
+Blocco 16 — Tre mosse per un bambino che si muove poco
+graph TD
+    A["Prima mossa"] -->|porta le cose alla sua portata| B["Non in fondo all’aula, non in alto sullo scaffale, ma sul tavolino, a un braccio di distanza"]
+    B -->|esempi| C["Se deve scegliere un quaderno, i quaderni stanno dove li raggiunge; se deve prendere un pennarello, il pennarello è lì"]
+    C -->|nota| D["Quando si tratta di sistemare l’aula, la decisione è dei docenti; l’assistente propone, e se c’è un posto più comodo per un oggetto, lo dice"]
+    E["Seconda mossa"] -->|offri una scelta| F["Non una sola, e non dieci: due o tre colori, due figure, due attività"]
+    F -->|cosa fa il bambino| G["Indica, prende o spinge, e quella scelta è sua"]
+    G -->|con un alunno che parla lentamente| H["Funziona bene dargli tempo per rispondere, e farlo scegliere"]
+    I["Terza mossa"] -->|lascia la sua parte del gesto| J["Aspetta, e aiuta solo dove serve"]
+    J -->|principio del corso| K["Accanto, non al posto"]
+    K -->|come si fa a sapere qual è la sua parte| L["Non lo sai in anticipo: lo scopri guardando che cosa fa da solo, che cosa fa con un piccolo aiuto, e che cosa non fa ancora"]
+    M["Sintesi"] -->|porta, offri, lascia| N["Mosse da fare con calma e in silenzio, senza far sentire a nessuno che stai facendo un favore"]
+
+Blocco 17 — Le tre colonne
+graph TD
+    A["Le tre colonne"] -->|prima| B["Fa da solo"]
+    A -->|seconda| C["Con un piccolo aiuto"]
+    A -->|terza| D["Non ancora"]
+    E["Come si compilano"] -->|su una sola attività, mai su tutta la giornata| F["Su una sola attività, mai su tutta la giornata"]
+    G["Esempio: preparare il banco al mattino"] -->|primo passo| H["Guardare, senza intervenire: l’assistente si siede e osserva l’alunno per tutta la preparazione"]
+    G -->|secondo passo| I["Mettere ogni gesto nella colonna giusta"]
+    I -->|esempio| J["Sceglie il quaderno giusto e lo indica: prima colonna, da solo; apre l’astuccio, se la cerniera è già avviata: anche questo da solo, ma si scrive la condizione; tira fuori il quaderno, se l’assistente tiene fermo lo zaino: colonna di mezzo, con un piccolo aiuto; sollevare lo zaino: non ancora"]
+    G -->|terzo passo| K["La regola: l’assistente dà solo l’aiuto della colonna di mezzo, cioè tiene fermo lo zaino; e il gesto della terza colonna, sollevare lo zaino, per adesso lo fa lui, senza farlo pesare"]
+    G -->|quarto passo| L["Scrivere le tre colonne nel diario di bordo"]
+    M["Dove cerchi il passo successivo, quello che fa crescere l’autonomia"] -->|risposta| N["Nella colonna di mezzo: lì c’è ciò che l’alunno quasi fa"]
+    N -->|conseguenza| O["Con un po’ meno aiuto, un gesto di quella colonna può passare nella prima"]
+    P["Quando compili le tre colonne"] -->|non fermarti a scrivere| Q["Rileggi la colonna di mezzo e chiediti che cosa potresti togliere"]
+    R["Frase del corso"] -->|un passo indietro appena puoi| S["Ogni aiuto si dà per poterlo togliere: l’autonomia è il risultato, e l’aiuto è il mezzo"]
+
+Blocco 18 — Il bivio: fare tu o guardare la colonna di mezzo
+graph TD
+    A["Situazione: l’alunno è davanti al banco, il quaderno è nello zaino, la campanella sta per suonare"] -->|prima strada| B["Fai tu: prendi il quaderno, lo metti sul banco, finisci prima"]
+    B -->|conseguenza| C["Funziona oggi; domani il quaderno è di nuovo nello zaino, e tocca di nuovo a te"]
+    A -->|seconda strada| D["Guardi la colonna di mezzo: tieni fermo lo zaino, e l’alunno tira fuori il quaderno"]
+    D -->|costo| E["Ci vuole più tempo: un minuto, forse due"]
+    E -->|ma guardando| F["Può darsi che tu scopra un aiuto che non serve più, e lo tolga"]
+    G["La tua bravura si misura così"] -->|da quanto l’alunno riesce a fare senza di te| H["Da quanto l’alunno riesce a fare senza di te"]
+    I["Qual è la strada più gentile"] -->|sembra la prima| J["In realtà è la seconda: la gentilezza vera è lasciare all’alunno le cose che sa fare"]
+    K["Nota"] -->|nessuno ha detto che bisogna togliere l’aiuto tutto insieme, e nemmeno in fretta| L["Togli solo ciò che hai visto che non serve più"]
+    M["Quello che hai visto"] -->|lo scrivi nel diario di bordo| N["Data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi; fatti, non giudizi"]
+
+Blocco 19 — Fatto male e fatto bene: ritagliare e incollare
+graph TD
+    A["Fatto male"] -->|situazione| B["La maestra chiede di ritagliare delle figure e di incollarle su un cartoncino; l’alunno ci mette un po’ a prendere le forbici e a tenere fermo il foglio"]
+    B -->|cosa fa l’assistente| C["Guarda il tempo che passa e i compagni che finiscono; per non farlo restare ultimo, prende le forbici e ritaglia lei; poi incolla"]
+    C -->|risultato| D["L’alunno guarda; alla fine il cartoncino è bellissimo, ed è dell’assistente"]
+    E["Cosa succede quando lo mostra al docente"] -->|cosa dice l’assistente| F["“L’ho fatto quasi tutto io: restava indietro, e non volevo che si sentisse l’ultimo”"]
+    F -->|domanda del docente| G["“Indietro rispetto a chi? E lui ti aveva chiesto di fare al suo posto?”"]
+    G -->|risposta| H["“No, guardava”"]
+    H -->|conseguenza| I["“Allora compiliamo insieme le tre colonne, per la prossima volta”"]
+    J["Perché è un errore"] -->|per non far restare l’alunno ultimo| K["Gli ha tolto l’occasione di fare"]
+    K -->|e c’è di più| L["Se il lavoro è dell’assistente, la maestra non sa che cosa l’alunno sa fare davvero, e nessuno può adattare la consegna"]
+    M["Principio"] -->|quando ti viene voglia di fare tu per non far sfigurare il bambino| N["Ricordati che il lavoro che consegni è un dato per i docenti: se è tuo, il dato è sbagliato"]
+
+Blocco 20 — La stessa mattina rifatta bene
+graph TD
+    A["Primo passo"] -->|prima del lavoro, l’assistente dice alla maestra che cosa l’alunno riesce a fare| B["Con le tre colonne in mano: da solo sceglie e indica; con un piccolo aiuto appoggia e preme, se il cartoncino è fermo; non ancora: ritagliare con le forbici"]
+    B -->|come dirlo| C["Non “non ce la fa”, ma “ecco che cosa vedo”"]
+    D["Secondo passo"] -->|la maestra, insieme al docente di sostegno, decide| E["Le figure per l’alunno saranno già ritagliate: è una scelta didattica, e la didattica è dei docenti"]
+    E -->|cosa non fa l’assistente| F["Non cambia la consegna da sola, e non toglie all’alunno un pezzo del lavoro di sua iniziativa"]
+    G["Terzo passo"] -->|l’alunno lavora| H["Sceglie quali figure, le appoggia dove vuole, le preme sul cartoncino; l’assistente tiene fermo il cartoncino, e basta"]
+    I["Differenza con la scena di prima"] -->|il lavoro è più semplice di quello dei compagni| J["Ma è suo: ogni figura è dove l’ha messa lui, scelta da lui"]
+    J -->|cosa vede la maestra| K["Vede il lavoro dell’alunno, e non quello dell’assistente; e vede un dato vero: che cosa l’alunno sa fare con le figure già pronte"]
+    L["Domanda: chi ha adattato la consegna"] -->|risposta| M["La maestra, con il docente di sostegno"]
+    L -->|e l’assistente che cosa ha fatto| N["Ha portato ciò che ha osservato: né più, né meno"]
+    N -->|principio| O["Senza quella frase nessuno avrebbe saputo come adattare il lavoro"]
+    P["Conseguenza"] -->|non decidi come cambia la consegna| Q["Porti ciò che hai visto, proponi, e poi aiuti dove ti viene indicato"]
+
+Blocco 21 — Quattro cose da osservare
+graph TD
+    A["Prima cosa"] -->|una capacità nuova, anche piccola| B["Per esempio, oggi l’alunno ha tenuto il pennarello con tre dita per tutto il disegno"]
+    B -->|nota| C["Sembra poco, ed è proprio quello che il gruppo di lavoro vuole sapere"]
+    D["Seconda cosa"] -->|una capacità che c’era e non c’è più| E["Questa è la più importante, e si riferisce subito"]
+    E -->|subito significa| F["Non aspetti la riunione del mese, né di capire il perché, né di vedere se si ripete"]
+    F -->|cosa fare| G["Dici al docente di sostegno che oggi una cosa che il bambino faceva non la fa; il perché non è affare tuo: è affare di chi ha le competenze per cercarlo"]
+    H["Terza cosa"] -->|una differenza nuova fra il lato destro e il lato sinistro del corpo| I["Se un bambino usava le due mani allo stesso modo e adesso ne usa una sola, o con una sola riesce a stringere, è una cosa nuova, e va detta"]
+    J["Quarta cosa"] -->|fatica o dolore che aumentano| K["Più spesso, più presto, più forte di prima"]
+    K -->|esempi| L["Se un bambino dice che gli fa male un braccio, o si stanca dopo pochi minuti di un lavoro che prima gli bastava, lo annoti e lo riferisci"]
+    M["Raccomandazione per tutte e quattro"] -->|non dire| N["Mai “secondo me ha una certa cosa”"]
+    N -->|e mai| O["Il nome di una malattia"]
+    O -->|cosa dire| P["Tu dici che cosa vedi: oggi, a quest’ora, in questa attività"]
+    P -->|chi sa leggere quei fatti| Q["E che cosa significhino, è un’altra persona"]
+    R["Principio"] -->|quattro cose, come quattro finestre| S["Quando una si apre, prendi nota"]
+
+Blocco 22 — Come si scrive una nota e a chi si dice
+graph TD
+    A["Prima voce"] -->|quando e dove| B["Data, ora, attività"]
+    B -->|perchè l’ora| C["Chi rilegge la nota dopo un mese deve capire in che momento della giornata è successo: una nota senza ora è una nota a cui manca un pezzo"]
+    D["Seconda voce"] -->|che cosa ha fatto, e con quale aiuto| E["Non basta scrivere “ha girato la pagina”: devi dire se l’ha fatto da solo, o con un piccolo aiuto, e quale"]
+    E -->|esempio| F["“Ha sollevato l’angolo da solo, la pagina l’ho finita io”"]
+    G["Terza voce"] -->|a chi lo dici| H["Al docente di sostegno, che lo porta al gruppo di lavoro operativo (GLO)"]
+    H -->|e se riguarda il movimento| I["Anche al fisioterapista"]
+    J["Confronto fra due note"] -->|prima| K["“Oggi era strano e stanco”"]
+    K -->|problema| L["“Strano” e “stanco” sono parole tue, e dicono più di te che dell’alunno"]
+    J -->|seconda| M["“Alle undici ha colorato per dieci minuti, poi ha chiesto di fermarsi”"]
+    M -->|perchè è migliore| N["Le undici, i dieci minuti, la richiesta di fermarsi sono fatti, e chiunque li può verificare"]
+    O["Cosa non scrivere mai"] -->|prima| P["“Secondo me ha…”"]
+    O -->|seconda| Q["Il nome di una malattia"]
+    R["A fine giornata, rileggi la tua nota con una domanda"] -->|domanda| S["La potrebbe capire uno che non c’era?"]
+    S -->|se sì| T["È una buona nota"]
+
+Blocco 23 — Il diario di bordo e la regolarità
+graph TD
+    A["Esempio: girare la pagina del libro di lettura"] -->|prima settimana| B["“Gira la pagina se gliela sollevo io dall’angolo”"]
+    B -->|cosa dice| C["Che l’alunno fa il gesto del girare, e che il pezzo che non fa ancora è sollevare l’angolo"]
+    A -->|terza settimana| D["“Solleva l’angolo da solo, la pagina la finisco io”"]
+    D -->|cosa è cambiato| E["L’aiuto è cambiato: l’assistente ha tolto il primo pezzo, perché lui lo fa; resta il secondo"]
+    A -->|quinta settimana| F["“Ha girato due pagine da solo, la terza con aiuto; era mattina”"]
+    F -->|cosa c’è in più| G["L’aiuto è sparito per due pagine su tre, e c’è un’informazione in più: era mattina"]
+    H["Il metodo"] -->|nessuna di queste note contiene| I["Un voto, un giudizio, una parola come “bravo”"]
+    I -->|contiene| J["Un fatto, un aiuto, un momento"]
+    J -->|letto in fila| K["Raccontano un cambiamento: tre fatti in fila mostrano la strada"]
+    K -->|nota| L["Niente di tutto questo lo vedresti con una nota sola: è la serie che parla"]
+    M["L’assistente non è andato a cercare il cambiamento"] -->|ha scritto ogni volta con la stessa cura| N["E la serie è venuta fuori da sola"]
+    O["Il segreto del diario di bordo"] -->|la regolarità| P["Se oggi l’alunno non fa nulla di nuovo, scrivi comunque che cosa ha fatto da solo e con quale aiuto"]
+    P -->|principio| Q["Le note noiose sono quelle che, un mese dopo, valgono di più"]
+
+Blocco 24 — La riunione di équipe e il percorso di una nota
+graph TD
+    A["Riunione di équipe della cooperativa"] -->|l’assistente legge tre note sulla pagina girata| B["Le legge una dopo l’altra, senza commenti"]
+    B -->|commento di un collega con esperienza| C["“La terza è la migliore”"]
+    C -->|reazione| D["“Mi sembrava la meno interessante, non c’è niente di particolare”"]
+    D -->|spiegazione| E["“C’è quello che serve: dice che cosa ha fatto, con quale aiuto, e dice anche l’ora. Se fra un mese qualcuno vede che nel pomeriggio le pagine girate sono meno, sarà il gruppo a capirne il motivo”"]
+    F["Indicazione della coordinatrice del servizio"] -->|cosa chiede| G["Portare queste note al docente di sostegno, che le porterà al gruppo di lavoro"]
+    H["La strada che ha fatto una nota"] -->|prima| I["Parte dalla penna dell’assistente"]
+    I -->|seconda| J["Passa dalla riunione di équipe, dove un collega con esperienza ne vede il valore"]
+    J -->|terza| K["Va al docente di sostegno"]
+    K -->|quarta| L["Arriva al gruppo di lavoro, che decide gli obiettivi"]
+    M["In nessun punto"] -->|qualcuno ha dovuto fare una diagnosi| N["Qualcuno ha dovuto fare una diagnosi"]
+    O["Questo è il contributo dell’assistente"] -->|osservi, annoti, riferisci| P["Osservi, annoti, riferisci"]
+    Q["Ogni volta che hai una nota"] -->|chiediti| R["Chi è la persona che la deve avere?"]
+
+Blocco 25 — Esercizio: la collana di pasta
+graph TD
+    A["Situazione"] -->|in classe si prepara una collana per contare| B["Si infila della pasta forata su un filo"]
+    B -->|la maestra ha messo i pezzi in una scodella, sul tavolino dell’alunno| C["L’alunno prende i pezzi grossi con tutta la mano, li stringe, li guarda, li gira"]
+    C -->|problema| D["Ma non riesce a infilarli sul filo: il filo si piega e il pezzo scivola via"]
+    E["Tre cose da tenere presenti"] -->|prima| F["La mano parte dal tronco, quindi guardi l’appoggio prima delle dita"]
+    E -->|seconda| G["Ciò che l’alunno fa già, lo lasci a lui: prendere i pezzi grossi con tutta la mano è un gesto vero, e si scrive nella prima colonna"]
+    E -->|terza| H["La consegna è della maestra: tu porti ciò che hai visto"]
+    I["Prima domanda"] -->|con le tre direzioni dello sviluppo in testa, che cosa guardi prima della mano| J["Il tronco, e l’appoggio dell’avambraccio sul tavolino"]
+    J -->|perchè| K["La direzione va dal centro alle estremità: se il tronco è stabile e l’avambraccio ha un punto d’appoggio, le dita sono libere di lavorare"]
+    L["Seconda domanda"] -->|le tre colonne| M["Da solo: sceglie e prende i pezzi, con tutta la mano"]
+    M -->|con un piccolo aiuto| N["Li infila, se l’assistente tiene teso il filo: il filo che si piega era il vero ostacolo, e un filo teso lo toglie"]
+    N -->|non ancora| O["Il nodo"]
+    P["Terza domanda"] -->|che cosa dici alla maestra, e che cosa decide lei| Q["Le dici ciò che hai osservato: che l’alunno prende i pezzi, che il filo si piega, che con il filo teso li infila; poi ti fermi"]
+    Q -->|cosa decide la maestra| R["Pezzi più grandi, o un filo più rigido: lo decide la maestra, con il docente di sostegno"]
+    S["Nota"] -->|in tutta la soluzione l’assistente tiene teso un filo| T["Nient’altro; e proprio perché fa solo questo, l’alunno ha fatto tutto il resto"]
+    U["Sequenza per un caso nuovo"] -->|prima| V["Il tronco"]
+    U -->|seconda| W["Le tre colonne"]
+    U -->|terza| X["La maestra"]
+
+Blocco 26 — Confine del ruolo: tre cose che non si fanno
+graph TD
+    A["Prima cosa"] -->|non usi tabelle di età| B["Non le consulti per decidere se un bambino va bene, non le citi a un collega, non le racconti a una mamma"]
+    B -->|perchè| C["Sono strumenti di chi valuta: il pediatra, il neuropsichiatra infantile e i terapisti"]
+    D["Seconda cosa"] -->|non dici che un bambino è in ritardo, che è indietro, che recupererà| E["Sono parole che sembrano gentili o tecniche e sono giudizi e previsioni"]
+    E -->|giudizio| F["Perché mette il bambino su una scala"]
+    E -->|previsione| G["Perché promette che cosa accadrà, e nessuno lo sa"]
+    G -->|al posto loro hai le parole giuste| H["Tempi diversi, un’altra strada"]
+    I["Terza cosa"] -->|non proponi esercizi per far arrivare una tappa| J["Se un bambino non si siede da solo, non gli fai fare esercizi per anticipare il momento"]
+    J -->|chi li indica| K["Gli esercizi li indica la terapista: il fisioterapista per il movimento, la terapista della neuro e psicomotricità"]
+    K -->|se ti hanno lasciato per iscritto un’indicazione| L["La riproponi come ti hanno mostrato, e solo quella; di tua iniziativa non aggiungi niente"]
+    M["Perché questa fermezza"] -->|prima ragione| N["Un esercizio sbagliato, fatto con buona volontà, può far male"]
+    M -->|seconda ragione| O["Una frase sbagliata può far male a una famiglia"]
+    P["Non pensare che questo ti renda meno utile"] -->|anzi| Q["Tu sei la persona che passa più ore accanto al bambino: vedi che cosa fa di mattina e che cosa fa nel pomeriggio, con la docente e con il compagno di banco"]
+    Q -->|il tuo contributo si chiama| R["Osservazione, e vale moltissimo, se la sai portare a chi ne ha bisogno"]
+
+Blocco 27 — Cinque figure e i loro ruoli
+graph TD
+    A["Prima figura: il pediatra e il neuropsichiatra infantile"] -->|cosa fanno| B["Valutano lo sviluppo del bambino"]
+    C["Seconda figura: il fisioterapista"] -->|cosa fa| D["Segue il movimento del bambino e indica gli esercizi"]
+    D -->|nota| E["Viene nel plesso il giovedì mattina"]
+    F["Terza figura: la terapista della neuro e psicomotricità"] -->|cosa fa| G["Segue quel lavoro con i bambini, ed è lei a indicarlo"]
+    H["Quarta figura: il gruppo di lavoro operativo (GLO)"] -->|cosa fa| I["Decide gli obiettivi, scrivendoli nel PEI"]
+    I -->|nota| J["E nessuno, in quel gruppo, li decide da solo"]
+    K["Quinta figura: l’assistente"] -->|cosa fa| L["Osserva, annota, riferisce"]
+    M["Il tuo posto"] -->|non sei l’ultima ruota del carro| N["Sei la persona che porta alle prime quattro righe il materiale con cui lavorare: che cosa fa il bambino ogni giorno, con quale aiuto, a che ora"]
+    N -->|senza di te| O["Il pediatra ha una visita, il fisioterapista una seduta, il gruppo una riunione"]
+    O -->|con te| P["Hanno anche tutti i giorni che stanno in mezzo"]
+    Q["Se una mamma ti chiede se il suo bambino ha un problema nel movimento"] -->|sai già a chi mandarla| R["Al pediatra, oppure alla docente che parla con la famiglia"]
+    R -->|perchè| S["La risposta non è tua, e dirlo con gentilezza è già un modo di aiutare"]
+
+Blocco 28 — Quattro gesti finali
+graph TD
+    A["Primo gesto"] -->|la prossima volta che senti dire, o pensi, “alla sua età dovrebbe già”| B["Cambia domanda: non “a che età?”, ma “qual è il passo dopo, e quale parte può fare lui?”"]
+    B -->|perchè| C["La seconda domanda ti dà qualcosa da fare lunedì mattina; la prima soltanto un’inquietudine"]
+    D["Secondo gesto"] -->|la prossima volta che stai per chiedere a un bambino un lavoro di mani| E["Guarda prima il tronco: è stabile? C’è un appoggio per l’avambraccio?"]
+    E -->|se qualcosa non torna| F["Non cambi la postura di testa tua: lo dici al fisioterapista o alla docente"]
+    G["Terzo gesto"] -->|la prossima volta che stai per fare tu| H["Ferma la mano a metà strada e guarda la colonna di mezzo: che cosa fa con un piccolo aiuto?"]
+    H -->|cosa fare| I["Dai quello, non di più; e se un giorno scopri che l’aiuto non serve più, toglilo e scrivilo"]
+    J["Quarto gesto"] -->|la prossima volta che chiudi la settimana| K["Scrivi una cosa nuova che hai visto: data, ora, attività, con quale aiuto"]
+    K -->|se non ne trovi di nuove| L["Non inventarla: scrivi che cosa ha fatto da solo e con quale aiuto"]
+    M["Quattro gesti, che stanno tutti in una tasca"] -->|primo| N["Cambia la domanda"]
+    M -->|secondo| O["Cambia lo sguardo"]
+    M -->|terzo| P["Cambia l’aiuto"]
+    M -->|quarto| Q["Cambia il modo di riferire"]
+    R["Se te ne ricordi uno solo"] -->|ricorda il primo| S["Perché gli altri vengono da lì"]
+
+Blocco 29 — Principio conclusivo
+graph TD
+    A["Il movimento ha un ordine, e non un calendario"] -->|prima| B["Prima viene il tronco e poi la mano"]
+    A -->|seconda| C["Un aiuto si dà per poterlo togliere: un passo indietro appena puoi"]
+    A -->|terza| D["Quello che vede ogni giorno, scritto con cura e riferito alla persona giusta, serve a chi decide"]
+    E["Domanda da portare in classe"] -->|non| F["A che età?"]
+    E -->|ma| G["Qual è il passo dopo? E quale parte può fare lui?"]
+    H["Principio"] -->|un bambino che si muove, a modo suo, impara| I["E l’assistente è lì, accanto, per lasciargli la sua parte"]

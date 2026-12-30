@@ -1,0 +1,271 @@
+Blocco 1 — Punto fermo: sordità, capacità, occasione
+graph TD
+    A["Punto fermo"] -->|prima frase| B["La sordità riguarda l'udito, non la voce"]
+    B -->|conseguenza| C["Le persone sorde parlano: con voce, segni o entrambi"]
+    C -->|parola corretta| D["Si dice persona sorda o alunno sordo, non sordomuto"]
+    A -->|seconda frase| E["La sordità non riguarda l'intelligenza"]
+    E -->|conseguenza| F["Stesse possibilità di pensare, imparare, voler bene"]
+    A -->|terza frase| G["Può mancare l'occasione, non la capacità"]
+    G -->|prova| H["Non ci arriva diventa quella cosa non gli è ancora arrivata"]
+    H -->|conseguenza| I["La barriera sta nell'ambiente e nella strada dell'informazione"]
+    I -->|domanda guida| J["Questa cosa, a lui, per quale strada è arrivata?"]
+    J -->|esempio temporale| K["Notizie del temporale passate solo dalla voce"]
+    K -->|con Davide in LIS| L["Samuele ha subito qualcosa da aggiungere"]
+    L -->|principio| M["Costruire l'occasione, non aggiustare il bambino"]
+
+Blocco 2 — Lingua accessibile e immersione
+graph TD
+    A["Lingua da piccoli"] -->|come si impara| B["Per immersione, stando dentro tutto il giorno"]
+    B -->|bambino che sente| C["Voci rivolte a lui e voci intorno a lui"]
+    A -->|bambino sordo| D["Le voci intorno non arrivano o arrivano a pezzi"]
+    D -->|compito| E["Costruire una lingua accessibile"]
+    E -->|definizione| F["Una lingua che arrivi intera, senza sforzo, su un canale che funziona"]
+    F -->|tre strade| G["Lingua dei segni"]
+    F -->|tre strade| H["Lingua parlata con ausili e logopedista"]
+    F -->|tre strade| I["Tutte e due insieme"]
+    G -->|domanda utile| J["Qual è la lingua in cui le cose gli arrivano intere?"]
+    J -->|non chiedere| K["Parla o segna?"]
+    K -->|principio| L["Si lavora dentro la scelta fatta dalla famiglia e dai clinici"]
+
+Blocco 3 — Samuele ed Elisa: due strade
+graph TD
+    A["Samuele"] -->|undici anni| B["Sordo profondo dalla nascita"]
+    B -->|prima lingua| C["LIS, lingua dei segni italiana"]
+    C -->|perché| D["Genitori sordi, in casa si segna da sempre"]
+    D -->|conseguenza| E["Prima lingua piena, italiano seconda lingua faticosa"]
+    F["Elisa"] -->|sei anni| G["Sorda dalla nascita, famiglia udente"]
+    G -->|ausilio| H["Impianto cocleare"]
+    H -->|percorso| I["Italiano parlato con logopedista e genitori"]
+    I -->|limite| J["Nel rumore fa fatica"]
+    K["Domanda sbagliata"] -->|è| L["Quale delle due strade è giusta?"]
+    L -->|risposta| M["Il corso descrive e non sceglie, la strada la scelgono famiglia e clinici"]
+    M -->|compito assistente| N["Con Samuele: far arrivare in LIS o per via visiva"]
+    M -->|compito assistente| O["Con Elisa: parole pulite, di fronte, con calma, lontano dal rumore"]
+    N -->|principio| P["Cambia il canale, lo scopo è lo stesso"]
+    O -->|principio| P
+
+Blocco 4 — Presto, tanto, sempre: diagnosi e ausili
+graph TD
+    A["Immersione"] -->|due parole| B["Presto e tanto"]
+    B -->|presto| C["Prima comincia l'esposizione a una lingua accessibile, più solide sono le basi"]
+    B -->|tanto| D["Lingua ricca, ogni giorno, in tante situazioni e con persone diverse"]
+    A -->|terza parola| E["Sempre"]
+    E -->|significato| F["Da stamattina, ogni ora in lingua accessibile è un'ora guadagnata"]
+    G["Diritto"] -->|norma| H["DPCM 12 gennaio 2017, art. 38: diagnosi precoce della sordità congenita"]
+    H -->|perché| I["La famiglia può muoversi subito e cominciare una lingua accessibile"]
+    J["Ausili"] -->|apparecchio acustico| K["Amplifica i suoni"]
+    J -->|impianto cocleare| L["Stimola direttamente il nervo acustico"]
+    K -->|limite| M["Nessuno restituisce un udito come quello degli altri, sono punto di partenza"]
+    L -->|limite| M
+    M -->|chi regola| N["Tecnici, l'assistente osserva e segnala"]
+
+Blocco 5 — Lingua arrivata tardi o a pezzi
+graph TD
+    A["Lingua accessibile tardiva o a pezzi"] -->|si possono vedere| B["Meno parole per cose che non si toccano: ieri, domani, perché, se allora, emozioni"]
+    A -->|si possono vedere| C["Racconti brevi e in disordine"]
+    A -->|si possono vedere| D["Poche domande"]
+    A -->|si possono vedere| E["Fraintendimenti"]
+    B -->|conclusione sbagliata| F["Non è molto sveglio"]
+    C -->|conclusione sbagliata| F
+    D -->|conclusione sbagliata| F
+    E -->|conclusione sbagliata| F
+    F -->|correzione| G["Non poca intelligenza, poche occasioni"]
+    G -->|attenzione| H["Non tutti i bambini sordi mostrano queste cose"]
+    H -->|esempio| I["Samuele racconta con ordine in LIS, fatica nell'italiano scritto"]
+    I -->|uso| J["Lente per guardare, non timbro per diagnosticare"]
+
+Blocco 6 — Descrivere, non concludere
+graph TD
+    A["Quattro modi di scrivere"] -->|etichetta| B["Ha un ritardo nel linguaggio"]
+    A -->|confronto| C["È indietro rispetto ai compagni"]
+    A -->|etichetta| D["Non capisce le consegne"]
+    A -->|interpretazione| E["È svogliato"]
+    F["Modo corretto"] -->|verbo| G["Descrivere"]
+    G -->|cosa scrivere| H["Che cosa l'alunno ha detto, segnato o fatto"]
+    G -->|e| I["La situazione: in cerchio, alla consegna lunga, davanti al libro"]
+    I -->|esempio Samuele| J["Martedì terza ora: legge tre righe, si ferma a nonostante, chiude il libro"]
+    J -->|poi| K["In LIS gli si dice di che cosa parla la pagina, riapre"]
+    K -->|regola| L["Non concludere e non confrontare, la conclusione spetta a chi ha il compito"]
+
+Blocco 7 — Imparare per caso e contorno
+graph TD
+    A["Imparare per caso"] -->|definizione| B["Raccogliere informazioni che nessuno ti sta dando"]
+    B -->|bambino che sente| C["Prende discorsi intorno: bolletta, trasloco, nonna, TV, compagni"]
+    A -->|bambino sordo| D["Arriva solo ciò che gli è rivolto e accessibile"]
+    D -->|rivolto| E["Detto a lui, guardandolo"]
+    D -->|accessibile| F["In una forma che può prendere"]
+    G["A scuola"] -->|quasi tutto passa dalla voce| H["Il rubinetto dell'imparare per caso si chiude"]
+    I["Contorno"] -->|definizione| J["Tutto quello che si dice intorno alla lezione"]
+    J -->|esempi| K["Avvisi, battute, regole cambiate a voce, commenti sottovoce, avvertimenti"]
+    K -->|contiene| L["Organizzazione della giornata"]
+    K -->|contiene| M["Appartenenza: ridere insieme"]
+    K -->|contiene| N["Sicurezza: sapere che una regola è cambiata"]
+    L -->|rischio| O["Seguire la lezione e sentirsi un ospite"]
+    M -->|rischio| O
+    N -->|rischio| O
+
+Blocco 8 — Rendere accessibile il contorno
+graph TD
+    A["Rendere accessibile il contorno"] -->|tre pezzi in ordine| B["Chi ha parlato"]
+    A -->|tre pezzi| C["Che cosa ha detto, in breve"]
+    A -->|tre pezzi| D["Che cosa cambia per lui"]
+    B -->|perché| E["Una frase della maestra è una regola, di un compagno può essere uno scherzo"]
+    C -->|regola| F["Una frase, non un riassunto"]
+    D -->|regola| G["Che cosa succede adesso, che cosa deve fare o sapere"]
+    H["Esempio Elisa"] -->|Chiara si mette di fronte| I["La maestra ha detto: oggi piove, non usciamo, giochiamo in classe"]
+    I -->|verifica| J["Non chiedere hai capito, chiedere dove giochiamo oggi"]
+    J -->|risposta| K["In classe: messaggio arrivato"]
+    K -->|effetto| L["Il lavoro fatto bene non si vede"]
+    M["Esempio Samuele"] -->|prima strada| N["Davide riporta la battuta in LIS con i tre pezzi"]
+    M -->|seconda strada| O["Davide chiede al compagno di ripeterla guardando Samuele"]
+    O -->|preferibile| P["La battuta passa fra due ragazzi"]
+    N -->|limite| Q["Passa per un adulto"]
+    P -->|effetto| R["Il compagno scopre che dirla a Samuele è possibile"]
+    Q -->|non fare| S["Non censurare e non spiegare per cinque minuti"]
+
+Blocco 9 — L'essenziale subito
+graph TD
+    A["Errore di Chiara"] -->|nasce da| B["Fretta e idea gentile che una spiegazione meriti un momento tranquillo"]
+    B -->|ma| C["Quel momento non arriva e la risata è passata"]
+    D["Regola"] -->|corta| E["L'essenziale subito, in una frase, il resto dopo se l'alunno lo chiede"]
+    F["Fatto male"] -->|prima riga| G["Rimandare: te lo spiego dopo, adesso no, poi ti dico"]
+    F -->|seconda riga| H["Riassumere tutto a fine giornata"]
+    F -->|terza riga| I["Decidere tu che cosa non è importante"]
+    F -->|quarta riga| J["Spiegare a lungo anche quando non chiede"]
+    K["Fatto bene"] -->|prima riga| L["L'essenziale subito, in una frase"]
+    K -->|seconda riga| M["Una cosa alla volta, nel momento in cui succede"]
+    K -->|terza riga| N["Fai sapere che c'è qualcosa, lui decide se vuole saperne di più"]
+    K -->|quarta riga| O["Il resto solo se lo chiede"]
+    P["Differenza"] -->|fatto bene| Q["Chi decide è l'alunno: tu apri la porta, lui sceglie se entrare"]
+    P -->|fatto male| R["L'adulto fa da filtro"]
+    S["Se ti accorgi di aver detto dopo"] -->|non colpa| T["Torna indietro di un passo e dillo adesso"]
+
+Blocco 10 — Emozioni: nominare, non interpretare
+graph TD
+    A["Nomi delle emozioni"] -->|come si imparano| B["Sentendoli usare tante volte su di sé e sugli altri"]
+    B -->|esempio| C["Deluso: la gita saltata e un adulto che dà il nome"]
+    D["Bambino senza parola per l'emozione"] -->|cosa fa| E["La mostra con il corpo: spinge, piange, butta il quaderno, va in un angolo"]
+    E -->|lettura sbagliata| F["Capricci o aggressività"]
+    F -->|domanda giusta| G["Quale parola manca, qui?"]
+    H["Capire gli altri"] -->|se mancano parole| I["Gli altri sembrano imprevedibili"]
+    J["Nominare"] -->|definizione| K["Prestare la parola che manca, attaccata a un fatto visibile"]
+    K -->|esempio Chiara| L["Lei è arrabbiata perché hai preso il pennarello senza chiedere"]
+    M["Interpretare"] -->|definizione| N["Andare oltre ciò che si vede: è gelosa, lo fa per attirare l'attenzione"]
+    N -->|confine| O["Ipotesi sul mondo interno: è mestiere di psicologa, neuropsichiatra, chi segue"]
+    O -->|prova| P["Un'altra persona presente lo avrebbe visto?"]
+    Q["Tre verbi"] -->|in ordine| R["Nomini, annoti, riferisci"]
+    R -->|se la scena si ripete| S["Scrivi giorno, situazione, prima e dopo, porti al docente di sostegno"]
+
+Blocco 11 — Compagni e giochi
+graph TD
+    A["A sei anni"] -->|si sta insieme| B["Giocando"]
+    B -->|regole| C["Dette a voce e cambiate di corsa"]
+    A["A undici anni"] -->|si sta insieme| D["Parlando"]
+    D -->|cosa gira| E["Battute, commenti, soprannomi, fatti del giorno prima"]
+    C -->|per entrare| F["Servono informazioni: la regola di adesso"]
+    E -->|per entrare| G["Servono informazioni: di che cosa si ride"]
+    F -->|chi perde i pezzi| H["Resta fuori senza essere cacciato"]
+    G -->|chi perde i pezzi| H
+    H -->|lettura sbagliata| I["È timido, preferisce stare da solo, non lega"]
+    I -->|verifica prima| J["Gli sono arrivate le informazioni per entrare?"]
+    K["Scena Elisa"] -->|regola cambiata a voce| L["Adesso vale anche il muretto, lei non sente e corre all'albero"]
+    L -->|esito| M["Eliminata, protesta, piange"]
+    N["Scena Samuele"] -->|ricreazione| O["Resta al banco, sfoglia il diario"]
+    O -->|causa| P["Manca il filo dei discorsi"]
+    M -->|più visibile| Q["Bambina che piange"]
+    P -->|meno visibile| R["Ragazzo tranquillo al banco"]
+    Q -->|compito| S["Guardare la ricreazione con la stessa attenzione della lezione"]
+    R -->|compito| S
+
+Blocco 12 — Non rispondere al posto suo
+graph TD
+    A["Invito a Elisa"] -->|bambino chiede: vuoi giocare con noi?| B["Elisa tarda a rispondere"]
+    B -->|fatto male| C["Chiara riempie il silenzio: sì che vuole, vero Elisa?"]
+    C -->|conseguenze| D["Risponde Chiara, non Elisa"]
+    C -->|conseguenze| E["Il compagno impara che si passa dall'adulta"]
+    C -->|conseguenze| F["Elisa impara che se aspetta qualcuno parla per lei"]
+    G["Stessa scena rifatta"] -->|Chiara non riempie| H["Mostra al bambino: mettiti davanti a lei e chiediglielo di nuovo"]
+    H -->|esito| I["Elisa risponde: sì, ma non a rincorrersi"]
+    I -->|compagno propone| J["Lo scivolo"]
+    J -->|Chiara| K["Fa un passo indietro e guarda da lontano"]
+    L["Principi"] -->|accanto non al posto| M["Chiara non risponde per Elisa"]
+    L -->|un passo indietro appena puoi| N["Sistemata la strada, se ne va"]
+    O["Adulti intorno"] -->|nonna al cancello, compagno gentile| P["Fanno e dicono ogni cosa per il bambino"]
+    P -->|rischio| Q["Toglie scelta e allenamento alla lingua"]
+    Q -->|mossa assistente| R["Guarda l'alunno e aspetta in silenzio, gli adulti seguono lo sguardo"]
+    R -->|se si ripete| S["Riferisci al docente"]
+
+Blocco 13 — Aspettative degli adulti
+graph TD
+    A["Primo errore: compassione"] -->|frase| B["Poverina, non può"]
+    B -->|fa| C["Abbassa le richieste"]
+    B -->|fa| D["Esonera"]
+    B -->|fa| E["Suggerisce la risposta sottovoce"]
+    C -->|risultato| F["L'alunno capisce che da lui ci si aspetta poco"]
+    D -->|risultato| F
+    E -->|risultato| F
+    G["Secondo errore: parità"] -->|frase| H["È come gli altri, non le serve niente"]
+    H -->|fa| I["Toglie gli appoggi: si parla verso la lavagna, filmato senza sottotitoli, posto in fondo"]
+    I -->|risultato| J["Quando non segue, conclusione: non si impegna"]
+    K["Via giusta"] -->|riga| L["Le mete della classe, raggiunte per vie accessibili"]
+    L -->|mete| M["Le fissano i docenti, adattamenti nel PEI"]
+    L -->|strada| N["Far arrivare consegna, domanda, risposta nella lingua dell'alunno"]
+    O["Domanda di controllo"] -->|prima di alleggerire| P["Sto rendendo accessibile la strada o spostando la meta?"]
+    P -->|prima| Q["Mestiere dell'assistente"]
+    P -->|seconda| R["Non è compito suo"]
+    S["Esempio racconto fine settimana"] -->|modo 1 non può| T["Il professore salta Samuele"]
+    S -->|modo 2 è come gli altri| U["Racconta a voce in italiano senza appoggio"]
+    S -->|modo 3| V["Con interprete: racconta in LIS e Monica dà voce"]
+    S -->|modo 3 senza interprete| W["Porta testo breve e immagini"]
+    V -->|meta| X["Raccontare un'esperienza in ordine a un pubblico"]
+    W -->|meta| X
+    X -->|chi decide| Y["Docente, insieme alla professoressa Conti, non Davide"]
+    Y -->|assistente| Z["Prima riferisce, dopo annota, durante resta in fondo"]
+
+Blocco 14 — Osservare, annotare, riferire
+graph TD
+    A["Quattro cose da guardare"] -->|uno| B["Parole o segni nuovi, con la situazione"]
+    A -->|due| C["Punto in cui la comprensione si interrompe e che cosa fa l'alunno"]
+    C -->|comportamenti| D["Chiede, guarda il compagno, fa finta e copia, si ferma e aspetta te"]
+    A -->|tre| E["Se racconta e se fa domande: a chi, su che cosa, con quante parole o segni"]
+    A -->|quattro| F["Con chi gioca e per quanto: compagni, minuti, chi comincia, come finisce"]
+    G["Perché l'assistente"] -->|vede| H["Cambio d'ora, fila mensa, angolo cortile"]
+    H -->|senza le sue righe| I["Quel pezzo di alunno non lo conosce nessuno"]
+    J["Diario di bordo"] -->|forma| K["Giorno, situazione, fatto"]
+    K -->|regola| L["Niente aggettivi, niente secondo me, tre righe al giorno, subito"]
+    M["Esempio Chiara"] -->|porta fatti a Paolo| N["Martedì cortile: regola cambiata a voce, eliminata, pianto"]
+    M -->|porta fatti a Paolo| O["Mercoledì disegno: prende pennarello senza chiedere, non sente compagna"]
+    M -->|porta fatti a Paolo| P["Oggi: racconta gita con prima e poi"]
+    Q["Due passi di troppo"] -->|primo| R["Chiedere esercizi sui suoni: gli esercizi li sceglie Francesca"]
+    Q -->|secondo| S["Alla mamma del cortile: parla la maestra al colloquio"]
+    T["Confini"] -->|linguaggio| U["Valuta la logopedista, a scuola si riprende solo indicazione scritta"]
+    T -->|obiettivi| V["Li decide il gruppo di lavoro"]
+    T -->|famiglia| W["Parlano i docenti, non dire avreste dovuto"]
+    X["Riferimento"] -->|Elisa| Y["Maestro Paolo"]
+    X -->|Samuele| Z["Professoressa Conti"]
+
+Blocco 15 — Situazione nuova e chiusura
+graph TD
+    A["Elisa rientra dal cortile"] -->|dice| B["I compagni sono cattivi"]
+    B -->|tentazione| C["Consolare e darle ragione subito"]
+    B -->|tentazione| D["Andare dai compagni a chiedere chi è stato"]
+    C -->|errore| E["Dare per buona una versione: qualcuno le ha fatto un dispetto"]
+    D -->|errore| E
+    F["Prima di pensare a un dispetto"] -->|spiegazione 1| G["Regola cambiata a voce"]
+    F -->|spiegazione 2| H["Richiamo non sentito"]
+    G -->|esito| I["Per lei gli altri hanno barato"]
+    H -->|esito| J["Compagni pensano che faccia finta, la lasciano fuori"]
+    K["Martedì: cosa guardare"] -->|guardare| L["Il gioco, non solo Elisa: chi dice le regole, come, se cambiano a metà"]
+    L -->|da dove| M["Da vicino, senza entrare nel gioco"]
+    N["Cosa scrivere"] -->|lunedì| O["È rientrata dicendo sono cattivi, non ho visto la scena"]
+    N -->|martedì| P["Un compagno cambia regola gridando, Elisa di spalle, eliminata, protesta"]
+    Q["A chi portare"] -->|a| R["Maestro Paolo e maestra di classe"]
+    S["A Elisa lunedì"] -->|dai un nome| T["Sei arrabbiata, in cortile è successo qualcosa"]
+    U["Chiusura"] -->|tre gesti| V["Fai arrivare subito in breve: chi, che cosa, che cosa cambia"]
+    U -->|tre gesti| W["Non rispondere al posto suo: aspetta con lui"]
+    U -->|tre gesti| X["Scrivi giorno e situazione e porta al docente di sostegno"]
+    Y["Battuta persa"] -->|una| Z["È un caso"]
+    Y -->|dieci| AA["È un'informazione per chi decide"]
+    AB["Davide"] -->|cenno al compagno| AC["Il compagno rifà la battuta con due gesti e una parola scritta"]
+    AC -->|esito| AD["Samuele ride con mezzo minuto di ritardo"]
+    AD -->|principio| AE["Il dopo è diventato adesso"]

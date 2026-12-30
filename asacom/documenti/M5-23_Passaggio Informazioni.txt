@@ -1,0 +1,213 @@
+Blocco 1 — La scena: la pagina del signor Marco
+graph TD
+    A["Davide apre il quaderno di collegamento e trova mezza pagina scritta fitta dal papà di Sara"] -->|tre domande: più ore? Braille o computer? perché la verifica a voce?| B["In fondo una riga sola: «Mi risponda lei, che la vede tutti i giorni»"]
+    B -->|Davide ha la penna in mano e il papà aspetta| C["Sono le domande di un padre attento, non fuori posto"]
+    C -->|quante di queste tre hanno una risposta che spetta a Davide?| D["Nessuna: il problema non è che cosa rispondere, ma come si porta la domanda a chi sa rispondere"]
+
+Blocco 2 — Cinque capacità
+graph TD
+    A["Che cosa sai fare"] -->|primo| B["Scegliere strumento e tempo giusti: una parola subito, una nota in giornata, la riunione"]
+    A -->|secondo| C["Usare il quaderno di collegamento: che cosa scriverci, che cosa passare ai docenti, che cosa non scriverci mai; e che tutto ciò che scrivi di una bambina lo legge anche lei"]
+    A -->|terzo| D["Preparare per iscritto il passaggio di informazioni nei suoi quattro punti, per i giorni in cui non ci sei"]
+    A -->|quarto| E["Applicare le indicazioni scritte dello specialista, annotare che cosa succede e riferirlo dopo il tempo concordato"]
+    A -->|quinto| F["Correggere una riga destinata a una famiglia, se dentro ci sono giudizio, valutazione, promessa o risposta che non spetta a te"]
+
+Blocco 3 — Il «a chi» già lo sai, ora il «come»
+graph TD
+    A["Libri, strumenti, materiali"] -->|al docente di sostegno| B["Percorsi: all’istruttrice, passando dai docenti"]
+    B -->|servizio: orari, assenze, difficoltà| C["Alla coordinatrice della cooperativa"]
+    C -->|domande della famiglia| D["Ai docenti"]
+    E["La stessa informazione cambia con lo strumento, il momento e il lettore"] -->|detta a voce alla maestra, la mattina va avanti| F["Scritta su un foglio che resta e porta una firma, letta la sera a casa, pesa di più: può rassicurare, preoccupare, diventare una promessa"]
+    F -->|quando hai qualcosa da far sapere, non chiederti solo a chi| G["Chiediti con quale strumento, con quale urgenza, con quali parole"]
+
+Blocco 4 — I cinque strumenti
+graph TD
+    A["Il diario di bordo"] -->|è tuo: data, attività, che cosa ha funzionato, che cosa no, che cosa riferire e a chi| B["La nota per il docente: quattro righe — per chi è, il fatto, la proposta, firma e data"]
+    C["La relazione di fine periodo"] -->|racconta a chi legge dopo di te che cosa è stato fatto e che cosa resta da fare| D["Il passaggio di informazioni: quattro punti — che cosa è successo, che cosa ho fatto io, che cosa resta da fare, a che cosa stare attenti"]
+    E["Il quaderno di collegamento"] -->|fa la spola fra scuola e famiglia| F["Di questi cinque, quanti finiscono ogni giorno in mano a un genitore? Uno solo"]
+    F -->|per questo è lo strumento più delicato: lo leggerà il papà, a casa, con calma, e ogni parola resterà lì| G["Il diario lo scrivi in fretta, con i fatti nudi e crudi; il quaderno no: prima di scrivere ci pensi"]
+
+Blocco 5 — Le tre urgenze
+graph TD
+    A["Subito, a voce, al docente presente"] -->|sicurezza e salute (un urto, un malessere): il docente avvisa gli addetti al primo soccorso| B["Uno strumento che smette di funzionare durante la lezione"]
+    B -->|un cambiamento che l’alunna sta per incontrare e non può vedere arrivare| C["In giornata, con una nota per il docente"]
+    C -->|un fatto che si ripete, un materiale che manca per domani, una richiesta della famiglia: non brucia, ma non può aspettare un mese| D["Alla prossima riunione"]
+    E["Un materiale che manca per domani è urgente? Sembra di sì, invece è «in giornata»"] -->|non serve fermare nessuno adesso: serve che entro oggi il docente lo sappia| F["Se lo scopre domani alle otto è troppo tardi; se lo scopre fra un mese ancora di più"]
+    G["Per ogni cosa che hai da dire, una domanda sola"] -->|se aspetto, che cosa succede?| H["Il test misura il costo di aspettare, non l’importanza dell’informazione"]
+
+Blocco 6 — Tre casi, uno per urgenza
+graph TD
+    A["Sara urta lo spigolo del banco con la fronte"] -->|a vederla non sembra niente, ma è un urto e riguarda la salute| B["Lo dici subito, a voce, alla maestra che è lì: non scrivi niente, non aspetti l’intervallo"]
+    C["Per giovedì serve il secondo volume di scienze e sul ripiano non c’è"] -->|nessuno si fa male, ma se lo scopri giovedì mattina la lezione parte senza| D["Scrivi una nota per il docente, oggi: per chi è, il fatto, la richiesta, firma e data"]
+    E["Giulia e il videoingranditore: come sta andando, in quali materie, quante volte"] -->|non c’è niente da risolvere oggi| F["Annoti giorno dopo giorno e porti i fatti alla prossima riunione"]
+    G["Che cosa hanno in comune i tre casi"] -->|più la cosa tocca la sicurezza o la lezione che sta succedendo, più l’informazione deve essere vicina e a voce| H["Più è un bilancio, più può aspettare; fra i due estremi c’è la nota"]
+
+Blocco 7 — I due errori opposti
+graph TD
+    A["Tenere per la riunione una cosa urgente"] -->|«Lo scrivo nel diario e ne parliamo alla riunione»: quella riunione è fra tre settimane| B["Nessuno sa che Sara ha battuto la fronte; se più tardi sta male, chi la segue non sa che cosa è successo"]
+    C["Fermare il docente in corridoio, davanti ai bambini, per una cosa che può aspettare"] -->|Giulia sente; e per una cosa che si poteva scrivere in due righe, tutta la classe ha visto che si parla di lei| D["Come si sceglie: se aspetto fino a domani, succede qualcosa a lei o alla lezione?"]
+    D -->|sì: a voce, adesso| E["No: una nota, oggi"]
+    E -->|è un bilancio sull’andamento: la riunione| F["Nel dubbio, non misurare quanto pesa l’informazione: misura che cosa costa aspettare"]
+
+Blocco 8 — Il quaderno di collegamento: chi lo gestisce, chi scrive
+graph TD
+    A["È un quaderno che viaggia nello zaino: arriva a scuola, torna a casa"] -->|nessuna legge dice che deve esserci e come deve essere fatto: lo istituiscono i docenti, che ne sono responsabili| B["Chi lo gestisce non sei tu: se i docenti stabiliscono una parte per autonomie e materiali, quella parte esiste; se non c’è, non la apri tu"]
+    C["Chi scrive: i docenti; tu scrivi solo nella parte concordata con loro e firmi con il tuo nome"] -->|non con «la scuola», non con una sigla| D["Che cosa si scrive: fatti brevi e utili a casa"]
+    D -->|una riga su che cosa ha fatto da sola; una riga su che cosa serve per domani| E["Non il racconto della giornata, non un bilancio: il papà legge la sera, in pochi minuti"]
+    F["Prima di scrivere, due domande"] -->|questa riga serve a casa?| G["È un fatto, o è già un’opinione?"]
+
+Blocco 9 — Quattro cose che non scrivi mai
+graph TD
+    A["I giudizi"] -->|«nervosa», «disordinata», ma anche «brava»: sono pareri, non fatti; valutare spetta ai docenti| B["Un aggettivo scritto sul quaderno resta lì tutta la sera, e a volte tutta la settimana"]
+    C["Le notizie sulla salute"] -->|se non si sente bene lo dici al docente, a voce, subito; se la famiglia va avvisata, è la scuola| D["I dati sulla salute sono una categoria protetta, e un quaderno che viaggia nello zaino lo può aprire chiunque"]
+    E["Le lamentele sui colleghi"] -->|se qualcosa non funziona fra adulti, lo si dice a chi coordina il servizio| F["Un quaderno che parla di un collega mette il papà in mezzo a una questione che non è sua"]
+    G["Le promesse e le risposte"] -->|«vedremo di fare di più», «ne parleremo»: sul quaderno è una promessa, e porta la tua firma| H["La risposta a una richiesta della famiglia spetta alla scuola, non a te"]
+
+Blocco 10 — Cambia il lettore, cambia che cosa si scrive
+graph TD
+    A["Il diario di bordo"] -->|lo leggi tu, lo leggono la cooperativa e l’équipe: ci vanno tutti i fatti della giornata, anche i fatti scomodi| B["Il quaderno di collegamento: lo leggono la famiglia, i docenti e Sara stessa: ci va una piccola parte, scelta con cura"]
+    C["Esempio: Sara ha preferito il computer al Braille, e due volte ha detto che la voce era troppo veloce"] -->|nel diario, da riferire al docente di sostegno| D["Nel quaderno no: toccherebbe proprio la domanda del papà, Braille o computer, che spetta ai docenti e alla famiglia"]
+    E["Pensa a un edificio con tante porte: tutto può entrare, ma da porte diverse"] -->|quando stai per copiare dal diario sul quaderno, fermati| F["Chiediti chi leggerà e che cosa può farne: se un fatto serve ai docenti ma non a casa, resta nel diario"]
+
+Blocco 11 — La regola in più: il quaderno lo ascolta anche Sara
+graph TD
+    A["Il quaderno parla di Sara, ma è scritto in nero: Sara non può leggerlo da sola"] -->|ogni sera i genitori leggono che cosa si è detto di lei; tutti sanno che cosa c’è scritto, tranne lei| B["Come ci si sente, a nove anni, con un quaderno che parla di te e che gli altri leggono sopra la tua testa?"]
+    C["Per questo, ciò che scrivi glielo leggi prima di chiudere il quaderno"] -->|a voce, con calma, parola per parola| D["Se Sara sente la riga e non si riconosce, lo dice, e la riga si può correggere"]
+    E["E una riga al giorno può scriverla lei, in Braille o al computer"] -->|ci mette quello che vuole che a casa si sappia della giornata; come arrivi leggibile al papà lo concordi con i docenti| F["Un quaderno che Sara ascolta e scrive è un passo indietro: lei è l’autrice della sua giornata, e tu le tieni il quaderno"]
+    G["Prima di chiuderlo, una domanda sola"] -->|Sara l’ha sentito?| H["Fine"]
+
+Blocco 12 — La stessa regola cambia forma con l’età
+graph TD
+    A["Giulia ha dodici anni e non vuole sembrare diversa dalle compagne"] -->|un quaderno di collegamento che nessun’altra compagna ha diventa un cartello: ecco quella che ha il quaderno| B["Per questo la famiglia parla con la docente attraverso i canali della scuola"]
+    C["Molte cose le porta Giulia stessa, con parole sue"] -->|è lei a dire a casa che cosa le serve, e a scuola che cosa non funziona| D["Se hai qualcosa da far arrivare alla famiglia, lo dici alla docente con una nota: non un biglietto nello zaino, non un messaggio ai genitori"]
+    E["La regola resta: niente che la riguardi passa sopra la sua testa"] -->|a nove anni significa leggere il quaderno a Sara| F["A dodici significa far sapere a Giulia che cosa si dice di lei, e lasciarlo dire, quando si può, a lei"]
+    G["Quando scegli lo strumento, chiediti sempre due cose"] -->|quanti anni ha| H["E come vuole essere vista dagli altri"]
+
+Blocco 13 — La pagina del signor Marco: fatto male
+graph TD
+    A["Davide vuole essere gentile e non lasciare il papà senza risposta"] -->|scrive tre cose: «vedrò che cosa posso fare», «secondo me è più comodo», «è andata benissimo»| B["Firma, chiude il quaderno, è contento"]
+    C["Quante cose ha fatto che non poteva fare? Tre"] -->|sulle ore ha promesso qualcosa che non dipende da lui| D["Sul computer ha dato un parere che spetta ai docenti e alla famiglia, con lo specialista"]
+    E["Sulla verifica ha anticipato una valutazione che è della maestra"] -->|e tutto è scritto, firmato e rileggibile: fra una settimana il papà potrà dire «lei mi aveva scritto»| F["Fine"]
+
+Blocco 14 — La pagina del signor Marco: fatto bene
+graph TD
+    A["Davide legge la pagina, la rilegge, e non scrive niente sotto"] -->|chiude il quaderno e lo porta al docente di sostegno prima delle lezioni: «c’è una pagina del papà di Sara, con tre domande»| B["Il docente la legge e passa la risposta alla scuola"]
+    C["Davide non ha tolto niente al papà: gli ha risparmiato tre risposte sbagliate e gli ha aperto la strada per ricevere quelle giuste"] -->|non scrivere niente, qui, è il gesto professionale: scrivere era la parte facile| D["A ogni domanda corrisponde una strada diversa"]
+    E["Le ore"] -->|le propone il gruppo di lavoro nel piano educativo; la dirigente trasmette la richiesta della scuola all’ente, che attribuisce le risorse| F["Vanno assicurate in via progressiva e nei limiti delle risorse: non si dice mai che le ore scritte nel piano siano già garantite"]
+    G["I docenti indirizzano la famiglia alla dirigente o all’assistente sociale del Comune"] -->|Braille o computer: scelgono i docenti e la famiglia con l’esperto di disabilità visiva; tu porti quello che hai visto, quando te lo chiedono| H["La verifica a voce: la spiegazione tocca alla maestra, perché la verifica è sua"]
+    I["Il papà ha ragione a chiedere: sono domande legittime, e hanno tutte una risposta; solo che la risposta sta da un’altra parte"] -->|il tuo lavoro è far arrivare la domanda lì, in fretta e senza strade sbagliate| J["Fine"]
+
+Blocco 15 — La riga che Davide scrive davvero
+graph TD
+    A["Nella parte concordata scrive due righe: oggi Sara ha fatto da sola il tragitto fino al bagno; per giovedì serve il secondo volume di scienze"] -->|le legge a Sara ad alta voce prima di chiudere il quaderno| B["Sara aggiunge una riga sua"]
+    C["Della richiesta di più ore informa anche la coordinatrice, perché riguarda il servizio: riferisce le parole del papà, senza commenti"] -->|perché le due righe vanno bene: sono fatti, servono a casa, non sono una valutazione| D["Non rispondono a domande che non gli spettano: sulle ore, sul computer e sulla verifica non c’è una parola"]
+    E["La seconda riga è una richiesta di materiale, e sta nel quaderno perché riguarda gli oggetti che la famiglia può aiutare a trovare"] -->|se il volume si può procurare a scuola, avrai già mandato la nota per il docente: i due strumenti si completano| F["Il quaderno racconta ciò che a casa serve sapere; la nota fa muovere la scuola; il diario conserva il resto"]
+
+Blocco 16 — La telefonata alla coordinatrice
+graph TD
+    A["Le ore riguardano il servizio, e lei deve saperlo: ma Davide non vuole scavalcare la scuola"] -->|«Il papà ha scritto che dodici ore sono poche e chiede se se ne possono avere di più»| B["«Tu che cosa gli hai risposto?» «Niente: ho portato la pagina al docente di sostegno, prima delle lezioni»"]
+    C["«Ricordati come funziona: il gruppo propone le ore nel piano, la dirigente trasmette la richiesta all’ente, l’ente le attribuisce»"] -->|«Vanno assicurate in via progressiva e nei limiti delle risorse: non promettere niente, nemmeno a voce»| D["«Che cosa annoto? La data, che la famiglia ha chiesto più ore, le parole del papà come sono scritte, e a chi hai passato la pagina. Niente commenti»"]
+    E["«Tu tieni informata me, i docenti portano avanti la richiesta: non fare l’uno al posto dell’altro»"] -->|Davide ha fatto due cose distinte: passato la pagina ai docenti, informato la coordinatrice| F["La coordinatrice non risponde al papà al posto della scuola; e la scuola non risolve da sola una cosa che riguarda il servizio"]
+
+Blocco 17 — Che cosa torna dalla famiglia
+graph TD
+    A["Il papà sa cose che la scuola non sa: come ha dormito Sara, che cosa ha imparato a fare da sola, che cosa la preoccupa"] -->|Davide legge il quaderno ogni mattina, in un minuto, prima che entrino i bambini| B["«Sara ha dormito poco»: lo dice al docente, a voce, e si prepara a osservare con più attenzione se verso fine mattinata chiede di fermarsi"]
+    C["«A casa apparecchia da sola»: lo fa presente al docente di sostegno, perché riguarda gli obiettivi di autonomia"] -->|ma gli obiettivi li fissa il gruppo di lavoro: tu porti quello che hai saputo| D["Una domanda, una critica, una richiesta: non risponde e non commenta, la fa leggere al docente di sostegno"]
+    E["Anche una critica. Soprattutto una critica: chi vuole bene a una figlia nota cose che a scuola nessuno vede"] -->|Il papà non è un controllore: è una fonte. Trattalo da fonte| F["La fonte funziona solo finché si fida: se ogni volta trova una risposta secca o una promessa, smette di scrivere, e la scuola perde l’altra metà di Sara"]
+
+Blocco 18 — I giorni in cui non ci sei: il passaggio scritto
+graph TD
+    A["Il rischio è che quello che sai tu resti nella tua testa"] -->|prima di andare via lasci al docente il passaggio di informazioni, scritto, nei suoi quattro punti| B["Che cosa è successo di importante: in scienze Sara ha aperto da sola la cartella dei suoi file"]
+    C["Che cosa ho fatto io: ho preparato il file di storia per giovedì, è sul suo computer, le cuffie sono nel primo cassetto"] -->|Che cosa resta da fare: il terzo volume di scienze non è sul ripiano| D["A che cosa stare attenti: da ieri c’è uno scaffale nuovo vicino alla porta; Sara lo sa"]
+    E["Quattro punti, ciascuno con un fatto che si può controllare: non un giudizio, non una promessa, non un «tutto bene»"] -->|chi lo legge sa che cosa fare e che cosa non toccare| F["Come sai che ha funzionato: se nessuno ha bisogno di telefonarti, è riuscito"]
+    G["Pensa a una staffetta: chi corre mette il testimone nella mano di chi parte, e lo lascia solo quando l’altro l’ha stretto"] -->|differenza: qui il testimone è scritto, perché un passaggio dura giorni| H["A voce, in corridoio, con il maestro che ha già la mano sulla maniglia, si dimentica metà delle cose"]
+    I["Prima di consegnare il foglio, mettiti nei panni di chi lo riceve: domani mattina, senza di te, saprebbe che cosa fare?"] -->|se la risposta è «dovrebbe chiedermelo», c’è un punto da riscrivere| J["Un passaggio scritto bene rispetta Sara: non deve rispiegare a ogni adulto dove sono le sue cose"]
+
+Blocco 19 — Le indicazioni dello specialista: quattro verbi
+graph TD
+    A["Ricevo"] -->|l’indicazione si chiama consegna: la ripeti con parole tue e chiedi chi fa che cosa, da quando, per quanto tempo| B["Applico: trasformi la consegna in gesti, e a ogni gesto dai un giorno e un’ora"]
+    B -->|una consegna senza giorno e senza ora non si applica: si ricorda, a giorni alterni| C["Osservo: per il tempo concordato fai quello che hai detto di fare e annoti nel diario che cosa succede, in fatti, senza commenti"]
+    D["Restituisco: alla scadenza passi quei fatti con una nota per il docente, e sono i docenti a riportarli allo specialista"] -->|il ciclo si chiude solo se arriva al quarto verbo| E["Molte indicazioni si fermano al secondo: applicate, e nessuno guarda che cosa è successo"]
+    E -->|altre al terzo: qualcuno osserva, ma non lo dice a chi poteva cambiare qualcosa| F["Davanti a ogni indicazione, una domanda: sono arrivato al quarto verbo?"]
+
+Blocco 20 — Il ciclo su Giulia
+graph TD
+    A["Tre indicazioni scritte: un leggio sempre montato sul banco; gli schemi della lavagna fotografati con il tablet; il posto cambiato alla quinta ora"] -->|sono le indicazioni per Giulia, in quell’aula, a quell’ora: non una ricetta per ogni alunno ipovedente| B["Ricevo: ripete con parole sue e chiede quello che manca — chi monta il leggio? da quando? dove vanno le fotografie? chi avvisa la classe del cambio di posto?"]
+    C["Applico: ogni indicazione diventa un gesto con un giorno e un’ora; «domani, a inizio mattina, monto il leggio»"] -->|una consegna senza giorno e senza ora è un’intenzione| D["Osservo: quattro settimane, ogni giorno; a metà strada succede una cosa: Giulia il leggio non lo usa quasi mai"]
+    E["Davide continua: le quattro settimane non sono state fissate per confermare la prima impressione, ma per guardare"] -->|una cosa che sembra non servire a metà strada può servire un po’ di più alla fine, o in alcune lezioni sì e in altre no"]
+    F["Che cosa annota: quante volte usa il leggio e in quali materie; se le fotografie servono; se dopo il cambio del posto copia più facilmente"] -->|non annota «le dà fastidio», non annota «non è motivata»: sono interpretazioni| G["Alla fine scrive la nota per il docente; sarà la docente a portarla allo specialista e a parlarne con Giulia: tre fatti, una nota, la persona giusta"]
+    H["Quanto costa: qualche riga al giorno per quattro settimane"] -->|è poco, e permette a uno specialista di correggere la rotta con dati veri invece che con una supposizione| I["Fine"]
+
+Blocco 21 — Il ciclo fatto male e fatto bene
+graph TD
+    A["Fatto male: a metà strada Giulia il leggio non lo usa quasi mai; Davide pensa «tanto non lo vuole» e smette di montarlo, senza dirlo a nessuno"] -->|passa un mese: lo specialista crede che l’indicazione sia stata applicata| B["Se la rivede, ne dà altre costruite sopra, oppure la conferma pensando che non abbia dato frutti: ragiona su dati che non esistono"]
+    C["L’indicazione è morta in silenzio: smettere di applicare un’indicazione è una decisione, e non spetta a chi la applica"] -->|Fatto bene: continua a montarlo per le quattro settimane, ogni giorno annota"]
+    D["Alla scadenza, tre fatti nella nota: le fotografie usate ogni giorno; il posto alla quinta ora cambiato, e Giulia copia senza alzarsi; il leggio montato sempre, usato tre volte su venti"] -->|l’ultima riga non dice che il leggio non serve, non dice che Giulia non lo vuole: dice quante volte l’ha usato| E["A interpretare ci pensano gli altri: chi ha dato l’indicazione stabilisce se cambiarla"]
+    F["Se l’indicazione non funziona, funziona comunque il metodo: ora lo specialista sa che cosa è successo, e può proporre altro"] -->|tu il tuo pezzo del ciclo l’hai fatto fino in fondo: ricevuta, applicata, osservata, restituita| G["Fine"]
+
+Blocco 22 — «Tu che cosa ne pensi?»
+graph TD
+    A["«Secondo te non lo vuole?»"] -->|«Non so che cosa pensa lei. So che cosa ho visto: quando le compagne guardano, Giulia lo abbassa»| B["«Questo non l’avevo notato. Lo riporto io allo specialista e ne parlo con Giulia: se cambiare qualcosa lo stabilisce lui»"]
+    C["«Nel frattempo continuo a montarlo, finché non mi dici altro» «Sì, finché non arriva una risposta»"] -->|non ha dato un parere sulla vista di Giulia né sulla sua volontà| D["Ha detto che cosa ha visto, e ha aggiunto un fatto che nessuno aveva chiesto"]
+    E["Quel fatto cambia la conversazione: non si tratta più di un leggio che non serve, ma di un’alunna di dodici anni che non vuole sembrare diversa"] -->|parlarne con lei, e con lo specialista, spetta alla docente| F["Una nota con i fatti vale più di mille impressioni"]
+
+Blocco 23 — La riunione
+graph TD
+    A["Nel gruppo di lavoro operativo l’assistente partecipa come figura professionale esterna; e chi partecipa si impegna alla riservatezza"] -->|essere presenti non vuol dire avere la parola sul piano: gli obiettivi li fissa il gruppo| B["Quattro regole"] 
+    B -->|prima: parli quando ti danno la parola; una riunione ha un ordine, e chi ti ha invitato sa quando serve il tuo pezzo| C["Seconda: porti fatti, presi dal diario, e li dici in due minuti; se hai bisogno di più tempo, hai portato troppo"]
+    D["Terza: se ti chiedono un parere, rispondi con quello che hai visto"] -->|«Secondo lei, a Sara il Braille piace?» «Questa settimana ha scelto il computer tre volte su cinque; e quando la storia le piace, legge in Braille senza che nessuno glielo chieda»| E["Quarta: alla fine chiedi che le indicazioni che ti riguardano siano scritte; una consegna data a voce, in una stanza piena di persone, ognuno la ricorda a modo suo"]
+    F["Se è presente il papà, valgono le stesse regole: parola data, fatti brevi, niente pareri"] -->|riferisci solo ciò che serve a quella riunione: il resto resta nel diario di bordo| G["Fine"]
+
+Blocco 24 — Parere o fatto
+graph TD
+    A["Ti chiedono: «Secondo lei, il Braille a Sara piace?»"] -->|se rispondi «secondo me no», quella frase entra nel verbale e diventa un’etichetta| B["Se rispondi con i fatti, entra quello che è successo, e chi sceglie può leggerlo come vuole"]
+    C["«Come si comporta a mensa?»"] -->|parere: «benissimo»; fatto: «porta il vassoio da sola»| D["«Secondo lei è pronta a fare da sola?»"]
+    E["Il parere è ancora più scivoloso: il fatto è che ha chiesto lei di portare i quaderni alla maestra"] -->|se sia pronta lo stabilisce il gruppo| F["«Secondo lei, Sara si stanca a leggere in Braille?» «Verso le undici, dopo un tempo lungo di lettura, ha chiesto di passare al computer; il giorno dopo ha letto in Braille per tutta la mattina»"]
+    G["Hai detto due fatti, in due giorni diversi; non hai detto che si stanca"] -->|un parere sembra una risposta, e invece è già una valutazione; un fatto è la materia con cui gli altri valutano| H["Fine"]
+
+Blocco 25 — Riservatezza pratica
+graph TD
+    A["Le tue osservazioni contengono dati sulla salute: categoria protetta, regolamento europeo art. 9: si usano solo i dati necessari"] -->|li tratti secondo le istruzioni della cooperativa e della scuola, non secondo il tuo buon senso né l’abitudine del gruppo"] 
+    B -->|prima abitudine| C["Niente fotografie del quaderno, nemmeno per chiedere un parere a una collega"]
+    B -->|seconda| D["Niente notizie di Sara nella chat, né della classe né dei colleghi: una frase scritta in una chat si copia, si inoltra e non si ritira"]
+    B -->|terza| E["Niente commenti con gli altri genitori all’uscita: la risposta giusta è una cortesia senza contenuto — «per le notizie, parli con la maestra»"]
+    B -->|quarta| F["Il diario di bordo non resta aperto sul banco: lo tieni chiuso, e quando non lo usi sta nella borsa"]
+    G["Le informazioni, quando escono, non tornano indietro"] -->|pensa a Sara fra dieci anni: che cosa vorrebbe che gli adulti avessero fatto girare di lei?| H["Chi mantiene queste quattro abitudini per mesi non deve mai spiegare di essere riservato: si vede"]
+
+Blocco 26 — La relazione di fine periodo
+graph TD
+    A["In giugno, o quando il servizio cambia, potrebbe arrivare qualcuno che non la conosce"] -->|se non c’è niente di scritto, quasi niente: e Sara dovrebbe rispiegare, a nove anni, adulto dopo adulto| B["È l’inverso dell’autonomia: un’alunna che deve insegnare ogni anno la propria storia agli adulti che la seguono"]
+    C["La relazione dice quattro cose"] -->|che cosa Sara fa da sola e con quale aiuto| D["Quali formati funzionano: Braille, file sul computer, che cosa si legge meglio in un modo e che cosa nell’altro"]
+    E["Quali percorsi conosce, e quali sta ancora imparando"] -->|quali indicazioni degli specialisti sono in corso: se un ciclo è a metà, a che punto è, chi l’ha data, quando scade| F["Nessun giudizio: non c’è scritto che è vivace, o che è difficile; ci sono fatti, ciascuno utile a chi la incontra"]
+    G["Così il nuovo anno non riparte da zero: riparte da dove Sara era arrivata"] -->|e la fiducia che la famiglia ha costruito in un anno non si perde con il cambio di una persona, perché dietro la persona c’è un passaggio scritto bene| H["Fine"]
+
+Blocco 27 — Quiz: la giornata lunga
+graph TD
+    A["A mensa Sara rovescia l’acqua; la signora Rosa le dice qualcosa e Sara risponde male; nel pomeriggio non vuole leggere"] -->|Davide, stanco, sta per scrivere sul quaderno: «Oggi Sara nervosa e disordinata, ha risposto male. Dovreste parlarle»| B["Leggi quella riga come la leggerebbe il papà la sera, con la figlia accanto; e come la ascolterebbe Sara"]
+    C["Tre specie di errori"] -->|«nervosa», «disordinata» sono giudizi: non dicono che cosa è successo, dicono che cosa Davide ne pensa| D["«Dovreste parlarle» è una richiesta alla famiglia, e non spetta a lui: con la famiglia parlano i docenti"]
+    E["La riga ha un difetto che non si vede subito: Sara dovrebbe sentirsela leggere"] -->|«Oggi sei stata nervosa e disordinata, hai risposto male»: non c’è bisogno di aggiungere altro| F["Allora che cosa scrive: dividiamo la giornata in due lettori"]
+    G["Il primo è il docente di sostegno: a voce, i fatti della mensa e del pomeriggio, con le parole esatte, senza aggettivi"] -->|Sarà lui a vedere se serva fare qualcosa, e con chi| H["Il secondo è la famiglia, insieme a Sara: una riga sola, vera — «Oggi a mensa si è versata l’acqua da sola; un bicchiere si è rovesciato e ha asciugato lei»"]
+    I["E in più il diario di bordo, con la data, i fatti e a chi li ha riferiti"] -->|stesso giorno, tre testi, tre lettori: in nessuno c’è una parola di cui qualcuno possa vergognarsi| J["Fine"]
+
+Blocco 28 — Il passo indietro anche sull’informazione
+graph TD
+    A["Sara è stata il soggetto di quasi tutte le pagine: se ne è scritto, se ne è parlato, per lei sono state portate domande a chi doveva rispondere"] -->|ma Sara ha nove anni, e un giorno saprà dire da sola molte di queste cose| B["Il passo indietro, per l’informazione, ha questa forma: sempre meno adulti che parlano di lei, sempre più lei che parla di sé"]
+    C["Comincia subito"] -->|una riga al giorno sul quaderno è sua| D["Le due righe di Davide le ascolta, e può dire: questa non è giusta, e la riga si corregge"]
+    E["Quando qualcuno chiede come sta andando il Braille, un giorno risponderà lei"] -->|anche in riunione: nel gruppo di lavoro lo studente partecipa attivamente| F["Che cosa prepari oggi, perché quel giorno arrivi: ogni volta che le leggi una riga prima di chiudere il quaderno"]
+    G["Non è un modo di scaricare il lavoro: è il lavoro"] -->|la tua bravura si misura da quanto Sara riesce a dire e a fare senza di te| H["Nessuno, a nessuna età, ama scoprire che gli altri sanno di lui più di quanto sa lui stesso: un passo indietro appena puoi, anche sulla pagina"]
+
+Blocco 29 — Il martedì di Davide, ora per ora
+graph TD
+    A["Otto e dieci: legge la pagina del papà, due volte; non scrive niente sotto, perché nessuna delle tre domande è sua"] -->|Otto e venti: porta il quaderno al docente di sostegno, prima delle lezioni| B["Strumento: la voce. Tempo: la prima mattina, perché il papà aspetta una risposta della scuola"]
+    C["Undici e mezza: scrive le sue due righe nella parte concordata e le legge a Sara; lei aggiunge una riga sua"] -->|Strumento: il quaderno. Lettori: la famiglia, i docenti e Sara stessa| D["Dodici e mezza: telefona alla coordinatrice, riferisce le parole del papà senza commenti, annota nel diario la data, la richiesta e a chi l’ha passata"]
+    E["Dodici e cinquanta: prima di andare via lascia al docente il passaggio di informazioni scritto, nei suoi quattro punti"] -->|cinque momenti, quattro strumenti, tre lettori| F["Nessuno ha ricevuto una promessa, nessuno ha ricevuto un giudizio, nessuno ha dovuto rispondere a una domanda che non era sua"]
+    G["La richiesta di ore è arrivata alle persone che possono rispondere: i docenti, la dirigente, la coordinatrice"] -->|il papà la sua risposta la riceve, ma da chi può dargliela| H["Resta da fare una cosa sola, e non è di Davide: la risposta"]
+
+Blocco 30 — Chiusura: tre domande
+graph TD
+    A["Prima domanda: quanto è urgente?"] -->|subito a voce, se tocca sicurezza, salute, uno strumento rotto o un cambiamento in arrivo| B["Oggi con una nota, se è un fatto che si ripete, un materiale che manca o una richiesta della famiglia"]
+    B -->|alla riunione, se è come sta andando e che cosa proporre| C["Seconda domanda: chi lo leggerà? Un docente, la famiglia, lei stessa"]
+    C -->|se è un quaderno, scrivi come se Sara fosse seduta accanto a te, perché lo sarà: glielo leggi prima di chiudere| D["Terza domanda: tocca a me rispondere, o lo passo a chi spetta?"]
+    D -->|giudizi, valutazioni, promesse e risposte alla famiglia non sono tuoi: li porti alla persona giusta, con i fatti| E["Torna alla pagina del signor Marco: sotto la mezza pagina c’è la risposta della maestra; più in basso le due righe di Davide, con i suoi fatti, firmate con il suo nome"]
+    F["E Sara le ha ascoltate, una per una, prima di rimettere il quaderno nello zaino"] -->|Davide non ha dovuto sapere tutto: ha dovuto sapere a chi andava ogni cosa, e come arrivarci| G["È questo il lavoro: accanto, non al posto"]
+    H["Urgenza, lettore, titolare della risposta"] -->|tre domande, ogni volta, prima di parlare o di scrivere| I["Fine"]

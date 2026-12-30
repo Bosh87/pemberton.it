@@ -1,0 +1,204 @@
+Blocco 1 — La promessa al cancello: tre promesse che non dipendono da Chiara
+graph TD
+    A["Il signor Marco ferma Chiara al cancello: chiede di chiamare il dottor Serra per dei sussidi di geometria"] -->|Chiara risponde: «Ci penso io, domani lo chiamo e glieli faccio avere»| B["Tre promesse: ci penso io, domani lo chiamo, glieli faccio avere"]
+    B -->|nessuna dipende da lei| C["Non sa chi sia il dottor Serra; non sa quali sussidi; non segue Sara; non tocca a lei"]
+    C -->|il danno| D["Passano giorni: Sara resta senza sussidi, la richiesta non arriva a chi può muoversi, il papà pensa che a scuola si dica e non si faccia"]
+    D -->|regola| E["Una promessa che non puoi mantenere non resta un problema tuo: toglie fiducia a tutti quelli che lavorano con te"]
+
+Blocco 2 — I tre tipi di persona davanti a uno sportello
+graph TD
+    A["Quello che allarga le braccia: «Non è qui»"] -->|primo tipo| B["Fastidio: nessuno sa chi fa che cosa"]
+    C["Quello che dice: «Non me ne occupo io, però so chi se ne occupa»"] -->|secondo tipo| D["Risolve la mattina in mezzo minuto: sa solo chi fa che cosa"]
+    E["Quello che dice: «Ci penso io»"] -->|terzo tipo, il più rischioso| F["Sembra il più disponibile, ed è quello che promette ciò che non dipende da lui"]
+    F -->|traguardo| G["Essere il secondo tipo: sapere a chi passare la cosa, senza fare al posto di nessuno"]
+
+Blocco 3 — Cinque traguardi
+graph TD
+    A["Che cosa saprai fare"] -->|primo| B["Distinguere i compiti: docenti, specialista della disabilità visiva, istruttrice di orientamento e mobilità, sanità, Comune, cooperativa"]
+    A -->|secondo| C["Scegliere la persona a cui dire che manca un sussidio, che uno strumento non funziona, che un percorso va rivisto"]
+    A -->|terzo| D["Riconoscere quattro enti nazionali e i centri di consulenza, e che cosa fornisce ciascuno"]
+    A -->|quarto| E["Preparare l’incontro con lo specialista: fatti, domande, un campione di materiale"]
+    A -->|quinto| F["Rispondere a un genitore che chiede ciò che non dipende da te: senza promettere e senza lasciar cadere la richiesta"]
+
+Blocco 4 — La mappa dei tre cerchi
+graph TD
+    A["Primo cerchio: ogni giorno"] -->|l’alunna, la famiglia, i docenti e il docente di sostegno, i collaboratori scolastici, l’assistente| B["Il tuo riferimento qui è il docente di sostegno"]
+    C["Secondo cerchio: a scadenze"] -->|lo specialista della disabilità visiva, l’istruttrice di orientamento e mobilità, i servizi sanitari, la coordinatrice della cooperativa, il Comune| D["Decidono cose importanti, ma l’alunna la vedono ogni tanto"]
+    E["Terzo cerchio: lontano"] -->|enti nazionali che producono libri e materiali| F["Ne senti parlare, di persona quasi non li incontri"]
+    G["Che cosa viaggia da un cerchio all’altro"] -->|verso fuori: i fatti| H["Che cosa succede in classe, in corridoio, in mensa"]
+    G -->|verso dentro: le indicazioni| I["Come presentare un testo, quale percorso usare, quale sussidio provare"]
+    I -->|passaggio obbligato| J["I docenti: i tuoi fatti vanno a loro, le indicazioni arrivano a te da loro"]
+    K["Regola dei cerchi"] -->|più una figura è lontana, meno ore passa con l’alunna| L["E più ha bisogno di quello che vedi tu"]
+    M["Attenzione"] -->|in questa rete non sei il regista e non sei il centralino| N["Sei la persona che sta più ore accanto all’alunna: quello che vedi vale, se arriva alla persona giusta"]
+
+Blocco 5 — Le tre parole delle riunioni
+graph TD
+    A["Tiflologia"] -->|studio delle condizioni di vita delle persone cieche e dei problemi educativi| B["A te non serve usarla: ti serve capirla"]
+    C["Tiflodidattica"] -->|la didattica pensata per alunni ciechi e ipovedenti| D["La decidono i docenti, con i consigli dello specialista"]
+    E["Materiale tiflodidattico"] -->|i sussidi fatti apposta: figure in rilievo, solidi da tenere in mano, libri tattili| F["Traduzione in parole comuni: «le figure in rilievo per la geometria»"]
+    F -->|avvertenza| G["Queste parole per capire; le parole semplici per parlare. Non andarne a caccia e non usarle per fare bella figura con una famiglia"]
+
+Blocco 6 — Il materiale che arriva in mano a te
+graph TD
+    A["Il docente di sostegno: «Sono arrivate le figure in rilievo, le trovi nella scatola verde»"] -->|primo| B["Trova alla scatola un posto fisso, d’accordo con la maestra: per Sara ogni oggetto sta al suo posto"]
+    B -->|secondo| C["Dice a Sara che cosa c’è dentro e dove sta, e lascia che sia lei ad aprire e toccare"]
+    C -->|terzo| D["Fa in modo che abbia sotto le mani la figura giusta nel momento giusto: quale e quando lo dice la maestra"]
+    D -->|quarto| E["Guarda: un dito o due mani? Riconosce subito? Dove si perde? Dopo quanto si stanca? E lo scrive nel diario"]
+    F["Regola"] -->|il materiale lo sceglie chi insegna, con lo specialista| G["Tu lo tieni in ordine, lo fai arrivare sotto le mani e racconti come viene usato"]
+
+Blocco 7 — Lo specialista e l’istruttrice: competenza e presenza
+graph TD
+    A["Lo specialista del centro di consulenza"] -->|aiuta alunni, famiglie e insegnanti a scegliere sussidi e strategie| B["Non fa lezione, non cura, non assegna ore: mette a disposizione una competenza che a scuola non c’è"]
+    B -->|quando viene a scuola| C["Osserva l’alunna al lavoro; ascolta i docenti e te; consiglia strategie; mostra sussidi"]
+    C -->|e poi se ne va| D["Quello che ha consigliato lo portano avanti i docenti"]
+    E["L’istruttrice di orientamento e mobilità"] -->|insegna i percorsi, i punti di riferimento, le tecniche| F["Fa lo stesso tratto dieci, venti volte, e ogni volta toglie un pezzo di aiuto"]
+    F -->|è «un passo indietro appena puoi», con un metodo| G["Le tecniche non si descrivono: si provano in presenza"]
+    H["Il rapporto fra te e l’istruttrice"] -->|stesso percorso, stesse parole| I["Nessun percorso nuovo e nessuna tecnica provati di tua iniziativa"]
+    I -->|i fatti che vedi negli altri giorni| J["Arrivano a lei attraverso i docenti, o a voce quando è a scuola"]
+    K["La previsione: tu accorci la strada due volte"] -->|Sara a metà corridoio si ferma: ha in testa due strade| L["L’istruttrice passa un’ora a rimettere a posto ciò che c’era: hai tolto a Sara un pezzo di autonomia guadagnata"]
+
+Blocco 8 — Chi sta dietro: sanità, Comune, cooperativa, servizi sociali
+graph TD
+    A["Sanità"] -->|visite, certificazioni, prescrizione degli ausili| B["Il percorso comincia da un medico, non da te e non dalla scuola"]
+    C["Comune"] -->|fornisce l’assistenza per l’autonomia e la comunicazione| D["Cioè il tuo lavoro; le ore le propone il gruppo di lavoro nel PEI"]
+    E["Cooperativa"] -->|coordina gli assistenti| F["Per il servizio il tuo riferimento è la coordinatrice"]
+    G["Servizi sociali del Comune"] -->|l’assistente sociale: trasporto, attività del pomeriggio| H["Non ci mandi tu la famiglia: sono i docenti che la indirizzano"]
+    I["Due binari da tenere separati"] -->|per il lavoro con l’alunna| J["Il docente di sostegno"]
+    I -->|per l’organizzazione del servizio| K["La coordinatrice della cooperativa"]
+    L["Esempio: la famiglia chiede un secondo videoingranditore per casa"] -->|dove sta la risposta| M["Nella sanità: serve una prescrizione. Tu non spieghi la pratica: riferisci la domanda alla docente di sostegno"]
+
+Blocco 9 — Il cambio di orario: le ore non sono tue
+graph TD
+    A["La scuola sposta l’ora di educazione motoria di Sara dal giovedì al venerdì"] -->|il venerdì sei in un altro plesso| B["Tentazione: «Vengo io, e a Giulia ci penso un altro giorno»"]
+    B -->|stai spostando ore assegnate a due alunne| C["La strada giusta ha un nome: la coordinatrice del servizio"]
+    C -->|a lei vanno tre tipi di cose| D["Gli orari: cambi, sovrapposizioni, ore scoperte"]
+    D -->|seconda| E["Le assenze"]
+    E -->|terza| F["Le difficoltà di servizio: un compito che non è tuo, un rapporto difficile"]
+    F -->|come si fa| G["La chiami il giorno stesso e le dici il fatto; sarà lei a sentire la scuola"]
+
+Blocco 10 — Il terzo cerchio: quattro enti nazionali
+graph TD
+    A["Unione Italiana dei Ciechi e degli Ipovedenti"] -->|per legge rappresenta e tutela le persone con disabilità visiva| B["Parla a nome loro e ne difende i diritti"]
+    C["Biblioteca Italiana per i Ciechi Regina Margherita"] -->|libri in Braille, a caratteri ingranditi, audiolibri e testi scolastici| D["Da qui arrivano i testi ingranditi di storia per Giulia"]
+    E["Federazione Nazionale delle Istituzioni Pro Ciechi"] -->|materiale tiflodidattico e libri tattili| F["I sussidi fatti apposta per chi non vede"]
+    G["Istituto dei Ciechi di Milano"] -->|formazione, ricerca, materiali| H["A questi quattro aggiungi i diciannove centri di consulenza tiflodidattica"]
+    I["Perché impararli se non devi chiamare"] -->|per capire di che cosa si parla quando un docente li nomina| J["Errore di chi non capisce: sente «Biblioteca» e pensa a quella comunale"]
+    J -->|errore opposto: vuole darsi da fare e scrive all’ente a nome della scuola| K["I rapporti con gli enti li tiene la scuola; e quei dati sono sulla salute di una minorenne"]
+
+Blocco 11 — La richiesta del papà fatta camminare lungo la rete
+graph TD
+    A["Primo passo: chi se ne accorge"] -->|il papà a casa; e tu in classe: Sara segue la spiegazione a voce, ma quando la maestra disegna alla lavagna resta senza niente sotto le mani| B["Secondo passo: a chi va detto"]
+    B -->|al docente di sostegno, e non come opinione: «martedì e giovedì, a geometria, quando la maestra disegna, Sara è rimasta senza niente da toccare per dieci minuti»| C["Terzo passo: chi si muove"]
+    C -->|i docenti sentono lo specialista, che mostra il materiale adatto| D["Quarto passo: chi decide"]
+    D -->|i docenti, con lo specialista e la famiglia| E["I tuoi sono i primi due passi: accorgerti e dirlo bene"]
+    F["Nel frattempo, a geometria c’è di nuovo la lavagna"] -->|prima strada: prepari tu delle sagome di cartone e racconti tu il triangolo| G["No: che cosa mettere sotto le mani è una scelta didattica; Sara sentirebbe due lezioni insieme"]
+    G -->|seconda strada| H["Chiedi al docente di sostegno: «Per giovedì che cosa volete che prepari?»"]
+    H -->|la differenza sta in chi sceglie che cosa preparare| I["Preparare materiali è un compito tuo; sceglierli no"]
+
+Blocco 12 — Lo strumento che non funziona
+graph TD
+    A["Il videoingranditore dà immagine sfocata"] -->|fai i tre controlli che ti sono stati mostrati| B["La spina, l’interruttore, la pulizia del vetro"]
+    B -->|ancora sfocata| C["Non sviti il coperchio e non cerchi rimedi in rete: quello strumento non è tuo, e un rimedio non verificato su di esso nessuno l’ha controllato"]
+    C -->|che cosa fai| D["Scrivi nel diario da quando succede e in quali ore, e lo dici alla docente di sostegno lo stesso giorno"]
+    E["Chi chiama l’assistenza"] -->|non lo sai, ed è giusto| F["Lo sa la scuola: ogni strada di fornitura ha il suo ufficio e il suo tecnico"]
+    G["E Giulia, intanto, con che cosa studia"] -->|la docente di sostegno decide: per oggi e domani legge sul tablet| H["Avviso io la professoressa. Nessuno improvvisa, e la scelta la fa chi doveva farla perché aveva un fatto preciso"]
+    I["Se avessi aspettato il venerdì per non disturbare"] -->|Giulia avrebbe passato quattro giorni a strizzare gli occhi| J["E siccome non vuole sembrare diversa, non lo avrebbe detto a nessuno"]
+    K["Regola del guasto"] -->|controlli solo ciò che ti è stato mostrato, poi scrivi e riferisci| L["Con uno strumento che non funziona il tempo conta: lo dici il giorno stesso"]
+
+Blocco 13 — Il bagno chiuso: avvisare e usare il modo concordato
+graph TD
+    A["Il bagno vicino all’aula è chiuso per lavori: si usa quello in fondo all’altro corridoio"] -->|per i compagni è una seccatura; per Sara è un tratto che non esiste| B["Primo gesto: lo dici a Sara prima che si alzi, con parole sue: «Il bagno vicino è chiuso; si va in quello in fondo»"]
+    B -->|trovare una porta chiusa dove ti aspetti una porta aperta, quando non vedi, non è una sorpresa: è uno spavento| C["Secondo gesto: per questi giorni la accompagni"]
+    C -->|non come ti viene: nel modo già concordato per i luoghi nuovi| D["«Lo so che ci andavi da sola, e ci tornerai: per questa strada nuova aspettiamo l’istruttrice»"]
+    E["I quattro giorni"] -->|lunedì: chiude| F["Martedì: avvisi, accompagni, annoti il tratto nuovo e dove Sara esita"]
+    F -->|porti tutto al docente di sostegno: è la scuola che avvisa l’istruttrice| G["Mercoledì: il docente la sente"]
+    G -->|giovedì: l’istruttrice prova il tratto con Sara, e ti dice le parole esatte da usare| H["Tu negli altri giorni usi quelle parole, e se esita ancora lo scrivi e lo fai sapere"]
+    I["Che cosa non hai fatto"] -->|non hai insegnato tu il tratto nuovo| J["E non hai deciso da solo come Sara sarebbe andata in bagno per una settimana"]
+
+Blocco 14 — Il cancello rifatto bene
+graph TD
+    A["«Signor Marco, mi faccia capire bene: Sara a casa fa fatica con le figure di geometria, e chiede dei sussidi di cui aveva parlato lo specialista. È così?»"] -->|prima: ripeti la richiesta| B["Così sei sicuro di aver capito, e lui si sente ascoltato"]
+    C["«Non seguo io Sara, e non sono io a sentire lo specialista. La persona giusta è il maestro Paolo»"] -->|secondo: dici che non decidi tu, e chi è la persona giusta| D["Senza scuse e senza giri di parole: è un’informazione, non un modo di scaricare"]
+    E["«Oggi stesso gli dico che lei ha chiesto dei sussidi di geometria. Io le prometto solo quello che dipende da me: entro stasera lui lo sa»"] -->|terzo: prometti solo ciò che dipende da te| F["Non la gentilezza è cambiata: è cambiato che ogni frase è vera"]
+    G["Poi la parte che non si vede"] -->|riferisci davvero, il giorno stesso, con le parole del papà| H["E avvisi anche chi segue Sara: «Il papà ha chiesto questo, l’ho detto al docente»"]
+    I["Il papà torna a casa senza una soluzione"] -->|ma con una cosa che vale di più| J["Sa a chi è arrivata la sua domanda"]
+
+Blocco 15 — Il collega che fa il regista
+graph TD
+    A["Cerca in rete, stampa un elenco, consiglia un leggio, scrive all’ente a nome della scuola"] -->|tre segnali che sei uscito dal tuo posto| B["Cerchi, consigli e scrivi tu"]
+    C["Perché è sbagliato"] -->|l’elenco: nessuno ha controllato che quelle voci siano adatte a quella ragazza| D["La famiglia ha due pagine e nessun criterio"]
+    D -->|il consiglio: quale strumento serve dipende da come vede| E["Se il leggio non va, la famiglia ha speso soldi su consiglio tuo"]
+    E -->|il messaggio all’ente: hai parlato a nome della scuola e dato notizie su un’alunna| F["Non per pigrizia: ha fatto il regista, convinto di aiutare"]
+    G["Rifatta bene"] -->|primo tempo: ripeti la domanda| H["«Mi state chiedendo se esiste un leggio per casa, giusto?»"]
+    G -->|secondo| I["«Quale strumento va bene lo consiglia lo specialista con i docenti: io un nome non ve lo do, rischierei di farvi comprare la cosa sbagliata»"]
+    G -->|terzo| J["«Oggi stesso lo riferisco alla docente di sostegno»: e lo fai, con le parole esatte"]
+    K["Perché non cambiare le parole"] -->|a ogni passaggio, se arrotondi, si perde un pezzo| L["«Ausili» fa pensare a una pratica sanitaria; «leggio» fa pensare a una domanda semplice per lo specialista"]
+    M["Il tuo valore"] -->|non sta nel trovare la soluzione| N["Sta nel far arrivare la domanda intera"]
+
+Blocco 16 — La tabella delle sette righe
+graph TD
+    A["Libri e materiali che mancano o non vanno bene"] -->|al docente di sostegno| B["È la geometria di Sara"]
+    C["Uno strumento che non funziona"] -->|al docente di sostegno, e nel diario| D["È il videoingranditore di Giulia"]
+    E["Dubbi su come presentare un testo, grandezza, contrasto"] -->|ai docenti, che sentono lo specialista| F["È la fotocopia grigia di matematica"]
+    G["Percorsi e spostamenti"] -->|all’istruttrice, attraverso i docenti| H["È il bagno chiuso"]
+    I["Orari, sostituzioni, difficoltà di servizio"] -->|alla coordinatrice| J["Sulle sostituzioni non ti metti d’accordo con una collega: avvisi lei"]
+    K["Domande della famiglia su ore, diritti, servizi"] -->|ai docenti| L["Sono loro a indirizzare la famiglia; un conto è sapere come funziona, un altro dire che cosa spetta"]
+    M["Qualcosa che ti preoccupa per la salute"] -->|subito al docente presente| N["Non aspetti la docente di sostegno e non fai ipotesi: racconti che cosa hai visto e che cosa ha detto lei"]
+    O["La colonna di destra passa sempre dai docenti"] -->|è quello che tiene insieme la rete| P["Se ognuno parlasse con ognuno, nessuno saprebbe più che cosa è stato deciso"]
+    Q["Le tre velocità"] -->|materiali, strumenti e percorsi: il giorno stesso| R["Il servizio: appena lo sai"]
+    R -->|la salute| S["Subito, a chi c’è"]
+
+Blocco 17 — Preparare l’incontro con lo specialista
+graph TD
+    A["Prima cosa: i fatti osservati"] -->|e un fatto, per uno specialista della vista, ha tre etichette| B["L’ora, il luogo, la luce"]
+    B -->|«Alla quinta ora, nell’aula al primo piano, con il sole sulla lavagna»| C["Perché la luce: nello stesso banco può leggere bene alle nove e male a mezzogiorno"]
+    D["Seconda cosa: una o due domande precise"] -->|non dieci: quelle a cui in classe non hai saputo rispondere| E["«Quando la lavagna riflette, che cosa conviene fare?»"]
+    F["Terza cosa: un campione"] -->|un oggetto vero da mettere sul tavolo| G["Il foglio che Giulia non è riuscita a leggere, così com’era: lo specialista capisce in un attimo grandezza, grigio, spazio fra le righe"]
+    H["Tutte e tre le cose le mostri prima alla docente di sostegno"] -->|è lei che stabilisce che cosa portare| I["Lista corta: fatti con ora, luogo e luce; una o due domande; un campione"]
+
+Blocco 18 — Quiz: quale nota portare
+graph TD
+    A["«Giulia è svogliata»"] -->|giudizio sul carattere| B["Non dice quando, dove, che cosa; e manda chi ascolta nella direzione sbagliata: pensa alla voglia di studiare"]
+    B -->|e c’è di peggio| C["Una ragazza che non vuole sembrare diversa non alza la mano per dirlo: abbassa la testa, e sembra svogliata"]
+    D["«Alla quinta ora, con il sole sulla lavagna, Giulia copia dal quaderno della compagna»"] -->|fatto: un’ora, una condizione di luce, un comportamento verificabile| E["Non spiega niente, e proprio per questo serve: la spiegazione la troverà chi ha la competenza"]
+    F["«Secondo me le servono occhiali nuovi»"] -->|opinione su una cosa che spetta al medico oculista| G["Se arriva alla famiglia, diventa un consiglio sanitario dato da te"]
+    H["Prima di portare una nota"] -->|se dentro c’è un aggettivo sul carattere o un «secondo me»| I["Riscrivila"]
+
+Blocco 19 — L’incontro: come i fatti diventano consiglio
+graph TD
+    A["Lo specialista: «Ho visto le prime ore. Che cosa succede alla lavagna nelle ultime?»"] -->|la docente di sostegno non c’è in quelle ore| B["«C’è Davide, che ha preso nota»"]
+    C["Davide legge due note, senza aggiungere niente"] -->|lunedì, quinta ora, sole sulla lavagna: copia dal quaderno della compagna| D["Mercoledì, quinta ora, cielo coperto: copia dalla lavagna senza difficoltà"]
+    D -->|e mette sul tavolo la scheda di matematica che Giulia non è riuscita a leggere| E["Lo specialista: «Con il sole no, con il cielo coperto sì: il problema è il riflesso. E su questa scheda il grigio è troppo chiaro»"]
+    F["Che cosa ha reso utile l’incontro"] -->|due righe con un giorno, un’ora e il tempo che faceva, più un foglio| G["Lo specialista ha fatto il suo mestiere: ha collegato i fatti e ha consigliato"]
+    G -->|Davide non ha detto «è il riflesso»| H["Lo ha detto lo specialista, guardando i fatti di Davide"]
+    I["Dopo l’incontro"] -->|la docente passa a Davide le indicazioni che lo riguardano| J["Lui le scrive nel diario con la data, e applica quelle"]
+    K["Allo specialista porti fatti e campioni"] -->|le opinioni le lasci fuori dalla porta| L["E le indicazioni che non ti sono state passate non le applichi di tua iniziativa: chiedi"]
+
+Blocco 20 — Collaborare: i due verbi e i quattro divieti
+graph TD
+    A["Far arrivare informazioni affidabili a chi decide"] -->|vere, precise, con la data| B["Dette alla persona giusta e nel giorno giusto"]
+    C["Applicare con fedeltà le indicazioni che ricevi"] -->|come ti sono state date, tutti i giorni, anche quando nessuno ti guarda| D["A scuola il riferimento è il docente di sostegno; per il servizio la coordinatrice"]
+    E["Le quattro cose che non fai"] -->|non contatti enti e specialisti a nome della scuola| F["Non consigli acquisti"]
+    F -->|non prometti ore, sussidi o tempi| G["E i percorsi li lasci all’istruttrice"]
+    H["«Allora sono un passacarte?»"] -->|togli l’assistente dai tre casi seguiti| I["Chi si accorge che Sara resta senza niente mentre la maestra disegna? Chi sa che lo schermo è sfocato da lunedì? Chi vede che si ferma davanti alla porta a vetri?"]
+    I -->|nessuno: la maestra ha una classe, lo specialista non c’è, l’istruttrice viene per la sua ora| J["Senza quello che vedi tu, la rete lavora al buio"]
+    K["Stare al proprio posto non rimpicciolisce il lavoro: gli dà una direzione"] -->|non misurarti su quante cose risolvi da solo| L["Misurati su quante cose, grazie a te, arrivano a chi può risolverle"]
+
+Blocco 21 — Osservi, annoti, riferisci dentro la rete
+graph TD
+    A["Osservi"] -->|non guardare e basta: sapere che cosa guardare| B["Con Sara, le mani: hanno qualcosa da toccare mentre la classe guarda la lavagna? Con Giulia, la distanza dal foglio, la luce, l’ora"]
+    C["Annoti"] -->|non domani, non a memoria: lo stesso giorno, con la data| D["E annoti fatti, non giudizi: quanto pesa la differenza fra «svogliata» e «copia dal quaderno della compagna»"]
+    E["Riferisci"] -->|alla persona giusta, quasi sempre il docente di sostegno| F["Nel giorno giusto, quasi sempre oggi; con le parole esatte, senza arrotondare"]
+    G["Confronto con la promessa di Chiara"] -->|«Ci penso io, domani lo chiamo, glieli faccio avere»| H["Un solo soggetto: io. Io penso, io chiamo, io faccio avere"]
+    G -->|la frase del corso| I["I verbi sono tuoi, ma il risultato è di altri: osservi perché qualcuno scelga meglio"]
+    J["Un modo diverso di essere utili"] -->|si vede meno| K["Ma è quello che a Sara porta davvero le figure sotto le mani"]
+    L["E vale anche per la rete ciò che vale per l’alunna"] -->|accanto, non al posto| M["Stai accanto a Sara, e non fai al posto suo; stai accanto ai docenti e agli specialisti, e le scelte restano a loro"]
+
+Blocco 22 — Chiusura: tre gesti e un non fare
+graph TD
+    A["Primo gesto"] -->|ascolti fino in fondo e ripeti la richiesta| B["«Mi sta chiedendo questo, ho capito bene?»: sei sicuro di aver capito, e il genitore si sente ascoltato"]
+    C["Secondo gesto"] -->|dici che non decidi tu, e chi è la persona giusta| D["Senza scuse e senza giri di parole: è un’informazione"]
+    E["Terzo gesto"] -->|riferisci il giorno stesso e lo annoti nel diario| F["Per le cose di scuola al docente di sostegno; per quelle del servizio alla coordinatrice"]
+    G["Il quarto gesto è un non fare"] -->|non aggiungi «vedrà che si risolve», «di solito ci vuole poco»| H["Sono piccole promesse travestite da gentilezza"]
+    I["La prova di domani"] -->|di ogni adulto che incontri chiediti| J["Che cosa fa lui che tu non fai?"]
+    J -->|e che cosa sai tu| K["Che a lui serve sapere?"]
