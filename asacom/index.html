@@ -6,7 +6,6 @@
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
     <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
     <title>Libreria Mermaid</title>
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
     <style>
         :root {
             color-scheme: light;
@@ -63,6 +62,29 @@
         .diagram-wrap { padding: 22px; overflow: auto; min-height: 130px; display: flex; justify-content: center; background: #fff; }
         .mermaid { min-width: 0; max-width: 100%; }
         .mermaid svg { max-width: 100%; height: auto; background: #fff; }
+
+        /* Stile unico per nodi, archi ed etichette */
+        .mermaid svg .node rect,
+        .mermaid svg .node polygon,
+        .zoom-stage svg .node rect,
+        .zoom-stage svg .node polygon {
+            rx: 8px; ry: 8px; stroke-width: 1.4px;
+        }
+        .mermaid svg .edgePath path,
+        .zoom-stage svg .edgePath path {
+            stroke: #687386 !important; stroke-width: 1.6px !important;
+        }
+        .mermaid svg marker path,
+        .zoom-stage svg marker path {
+            fill: #687386 !important; stroke: #687386 !important;
+        }
+        .mermaid svg .edgeLabel,
+        .mermaid svg .edgeLabel p,
+        .zoom-stage svg .edgeLabel,
+        .zoom-stage svg .edgeLabel p {
+            background: #ffffff !important; color: #374151; font-size: 14px; font-weight: 600;
+        }
+
         .zoom-backdrop { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 22px; background: rgba(12, 18, 32, .88); }
         .zoom-backdrop.open { display: flex; }
         .zoom-dialog { width: min(1500px, 98vw); height: min(94vh, 1100px); display: flex; flex-direction: column; overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
@@ -101,32 +123,6 @@
             .zoom-dialog { width: 100%; height: 96vh; border-radius: 12px; }
             .zoom-stage { padding: 12px; }
         }
-		
-		.zoom-stage svg .edgeLabel,
-		.zoom-stage svg .edgeLabel p,
-		.mermaid svg .edgeLabel {
-			background: #ffffff !important;
-			padding: 2px 6px;
-			border-radius: 4px;
-			font-size: 14px;
-			font-weight: 600;
-			color: #374151;
-		}
-		.zoom-stage svg .edgePath path,
-		.mermaid svg .edgePath path {
-			stroke: #687386 !important;
-			stroke-width: 1.6px !important;
-		}
-		.zoom-stage svg marker path,
-		.mermaid svg marker path {
-			fill: #687386 !important;
-		}
-		.zoom-stage svg .node rect,
-		.mermaid svg .node rect {
-			rx: 8px;
-			ry: 8px;
-			stroke-width: 1.4px;
-		}
     </style>
 </head>
 <body>
@@ -176,319 +172,318 @@
     </div>
 </div>
 
-<script>
-mermaid.initialize({
-    startOnLoad: false,
-    theme: 'base',
-    themeVariables: {
-        background: '#ffffff',
-        fontFamily: 'system-ui, -apple-system, "Segoe UI", sans-serif',
-        fontSize: '15px',
-        primaryColor: '#eef0ff',
-        primaryTextColor: '#202633',
-        primaryBorderColor: '#4559d8',
-        lineColor: '#687386',
-        edgeLabelBackground: '#ffffff',
-        tertiaryColor: '#f5f6f8'
-    },
-    securityLevel: 'strict',
-	flowchart: {
-		useMaxWidth: true,
-		htmlLabels: false,
-		curve: 'basis',
-		nodeSpacing: 50,
-		rankSpacing: 70,
-		padding: 10,
-		wrappingWidth: 170
-	}
-});
+<script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    import layouts from 'https://cdn.jsdelivr.net/npm/@mermaid-js/layout-elk@0/dist/mermaid-layout-elk.esm.min.mjs';
+    mermaid.registerLayoutLoaders(layouts);
 
-let files = [];
-let navigation = [];
-let currentNavigationIndex = 0;
-let currentFile = '';
-let zoomScale = 1;
-let zoomBaseWidth = 0;
-let dragState = null;
+    mermaid.initialize({
+        startOnLoad: false,
+        theme: 'neutral',
+        layout: 'elk',
+        securityLevel: 'strict',
+        flowchart: {
+            useMaxWidth: true,
+            htmlLabels: false,
+            curve: 'basis',
+            nodeSpacing: 50,
+            rankSpacing: 70,
+            padding: 12
+        }
+    });
 
-function parseMermaidBlocks(content) {
-    const lines = content.split(/\r?\n/);
-    const blocks = [];
-    let currentTitle = null;
-    let currentGraph = [];
-    let insideGraph = false;
+    window.mermaid = mermaid;
+    window.initLibrary = initLibrary;
 
-    const flush = () => {
-        if (currentGraph.length) {
-            const code = currentGraph.join('\n').trim();
-            if (code !== '') {
-                blocks.push({ title: currentTitle || ('Schema ' + (blocks.length + 1)), code });
+    let files = [];
+    let navigation = [];
+    let currentNavigationIndex = 0;
+    let currentFile = '';
+    let zoomScale = 1;
+    let zoomBaseWidth = 0;
+    let dragState = null;
+
+    function parseMermaidBlocks(content) {
+        const lines = content.split(/\r?\n/);
+        const blocks = [];
+        let currentTitle = null;
+        let currentGraph = [];
+        let insideGraph = false;
+
+        const flush = () => {
+            if (currentGraph.length) {
+                const code = currentGraph.join('\n').trim();
+                if (code !== '') {
+                    blocks.push({ title: currentTitle || ('Schema ' + (blocks.length + 1)), code });
+                }
+            }
+            currentGraph = [];
+            insideGraph = false;
+        };
+
+        for (const line of lines) {
+            const trimmed = line.trim();
+            const titleMatch = trimmed.match(/^Blocco\s+\d+\s*[—–-]\s*(.+)$/i);
+            if (titleMatch) {
+                flush();
+                currentTitle = titleMatch[1].trim();
+                continue;
+            }
+            if (/^(graph|flowchart|sequenceDiagram|classDiagram|stateDiagram(?:-v2)?|erDiagram|journey|gantt|pie|mindmap|timeline|gitGraph)\b/i.test(trimmed)) {
+                if (insideGraph) flush();
+                insideGraph = true;
+                currentGraph.push(trimmed);
+                continue;
+            }
+            if (insideGraph) currentGraph.push(line);
+        }
+        flush();
+        return blocks;
+    }
+
+    async function initLibrary() {
+        const fileListEl = document.getElementById('file-list');
+        const mainEl = document.getElementById('main-content');
+
+        try {
+            const res = await fetch('documenti/manifest.json', { cache: 'no-store' });
+            if (!res.ok) throw new Error('Manifest mancante');
+            files = (await res.json()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+        } catch (e) {
+            fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Crea documenti/manifest.json con l\'elenco dei file .txt.</div>';
+            mainEl.innerHTML = '<section class="panel empty"><strong>La libreria è pronta</strong>Aggiungi i file .txt nella cartella documenti e aggiornali in manifest.json.</section>';
+            return;
+        }
+
+        if (!files.length) {
+            fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Carica i file .txt nella cartella documenti.</div>';
+            return;
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        const requestedFile = params.get('file') || '';
+        currentFile = files.includes(requestedFile) ? requestedFile : files[0];
+
+        navigation = [];
+        const fileBlocksMap = {};
+
+        for (const f of files) {
+            try {
+                const txt = await (await fetch('documenti/' + encodeURIComponent(f))).text();
+                const blks = parseMermaidBlocks(txt);
+                fileBlocksMap[f] = blks;
+                blks.forEach((b, idx) => {
+                    if (f === currentFile && idx === Number(params.get('schema') ?? -1)) {
+                        currentNavigationIndex = navigation.length;
+                    }
+                    navigation.push({ file: f, index: idx, title: b.title });
+                });
+            } catch (e) {
+                fileBlocksMap[f] = [];
             }
         }
-        currentGraph = [];
-        insideGraph = false;
-    };
 
-    for (const line of lines) {
-        const trimmed = line.trim();
-        const titleMatch = trimmed.match(/^Blocco\s+\d+\s*[—–-]\s*(.+)$/i);
-        if (titleMatch) {
-            flush();
-            currentTitle = titleMatch[1].trim();
-            continue;
+        fileListEl.innerHTML = '';
+        for (const f of files) {
+            const a = document.createElement('a');
+            a.className = 'file-link' + (f === currentFile ? ' active' : '');
+            a.href = '?file=' + encodeURIComponent(f);
+            a.innerHTML = '<span class="file-icon">▤</span><span></span>';
+            a.querySelector('span:last-child').textContent = f;
+            fileListEl.appendChild(a);
         }
-        if (/^(graph|flowchart|sequenceDiagram|classDiagram|stateDiagram(?:-v2)?|erDiagram|journey|gantt|pie|mindmap|timeline|gitGraph)\b/i.test(trimmed)) {
-            if (insideGraph) flush();
-            insideGraph = true;
-            currentGraph.push(trimmed);
-            continue;
+
+        const blocks = fileBlocksMap[currentFile] || [];
+        mainEl.innerHTML = '';
+
+        const head = document.createElement('section');
+        head.className = 'panel main-head';
+        head.innerHTML = '<h2></h2><div class="count">' + blocks.length + ' schemi trovati</div>';
+        head.querySelector('h2').textContent = currentFile;
+        mainEl.appendChild(head);
+
+        if (!blocks.length) {
+            mainEl.innerHTML += '<section class="panel empty"><strong>Nessuno schema Mermaid riconosciuto</strong>Controlla che il file contenga righe come graph TD o flowchart TD.</section>';
+            return;
         }
-        if (insideGraph) currentGraph.push(line);
-    }
-    flush();
-    return blocks;
-}
 
-async function initLibrary() {
-    const fileListEl = document.getElementById('file-list');
-    const mainEl = document.getElementById('main-content');
-
-    try {
-        const res = await fetch('documenti/manifest.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error('Manifest mancante');
-        files = (await res.json()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
-    } catch (e) {
-        fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Crea documenti/manifest.json con l\'elenco dei file .txt.</div>';
-        mainEl.innerHTML = '<section class="panel empty"><strong>La libreria è pronta</strong>Aggiungi i file .txt nella cartella documenti e aggiornali in manifest.json.</section>';
-        return;
-    }
-
-    if (!files.length) {
-        fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Carica i file .txt nella cartella documenti.</div>';
-        return;
-    }
-
-    const params = new URLSearchParams(window.location.search);
-    const requestedFile = params.get('file') || '';
-    currentFile = files.includes(requestedFile) ? requestedFile : files[0];
-
-    navigation = [];
-    const fileBlocksMap = {};
-
-    for (const f of files) {
-        try {
-            const txt = await (await fetch('documenti/' + encodeURIComponent(f))).text();
-            const blks = parseMermaidBlocks(txt);
-            fileBlocksMap[f] = blks;
-            blks.forEach((b, idx) => {
-                if (f === currentFile && idx === Number(params.get('schema') ?? -1)) {
-                    currentNavigationIndex = navigation.length;
-                }
-                navigation.push({ file: f, index: idx, title: b.title });
-            });
-        } catch (e) {
-            fileBlocksMap[f] = [];
-        }
-    }
-
-    fileListEl.innerHTML = '';
-    for (const f of files) {
-        const a = document.createElement('a');
-        a.className = 'file-link' + (f === currentFile ? ' active' : '');
-        a.href = '?file=' + encodeURIComponent(f);
-        a.innerHTML = '<span class="file-icon">▤</span><span></span>';
-        a.querySelector('span:last-child').textContent = f;
-        fileListEl.appendChild(a);
-    }
-
-    const blocks = fileBlocksMap[currentFile] || [];
-    mainEl.innerHTML = '';
-
-    const head = document.createElement('section');
-    head.className = 'panel main-head';
-    head.innerHTML = '<h2></h2><div class="count">' + blocks.length + ' schemi trovati</div>';
-    head.querySelector('h2').textContent = currentFile;
-    mainEl.appendChild(head);
-
-    if (!blocks.length) {
-        mainEl.innerHTML += '<section class="panel empty"><strong>Nessuno schema Mermaid riconosciuto</strong>Controlla che il file contenga righe come graph TD o flowchart TD.</section>';
-        return;
-    }
-
-    blocks.forEach((block, index) => {
-        const sec = document.createElement('section');
-        sec.className = 'panel block';
-        const num = String(index + 1).padStart(2, '0');
-        sec.innerHTML = `
-            <div class="block-head">
-                <h3 class="block-title"><span class="block-number">${num}</span><span class="t-text"></span></h3>
-                <div class="actions">
-                    <button type="button" onclick="toggleCode(${index})">Mostra codice</button>
-                    <button type="button" onclick="openZoom(${index})">Ingrandisci</button>
-                    <button type="button" class="primary" onclick="copyCode(${index}, this)">Copia Mermaid</button>
+        blocks.forEach((block, index) => {
+            const sec = document.createElement('section');
+            sec.className = 'panel block';
+            const num = String(index + 1).padStart(2, '0');
+            sec.innerHTML = `
+                <div class="block-head">
+                    <h3 class="block-title"><span class="block-number">${num}</span><span class="t-text"></span></h3>
+                    <div class="actions">
+                        <button type="button" onclick="toggleCode(${index})">Mostra codice</button>
+                        <button type="button" onclick="openZoom(${index})">Ingrandisci</button>
+                        <button type="button" class="primary" onclick="copyCode(${index}, this)">Copia Mermaid</button>
+                    </div>
                 </div>
-            </div>
-            <div class="diagram-wrap"><pre class="mermaid" id="diagram-${index}"></pre></div>
-            <div class="code-wrap" id="code-wrap-${index}"><pre id="code-${index}"></pre></div>`;
-        sec.querySelector('.t-text').textContent = block.title;
-        sec.querySelector(`#diagram-${index}`).textContent = block.code;
-        sec.querySelector(`#code-${index}`).textContent = block.code;
-        mainEl.appendChild(sec);
-    });
+                <div class="diagram-wrap"><pre class="mermaid" id="diagram-${index}"></pre></div>
+                <div class="code-wrap" id="code-wrap-${index}"><pre id="code-${index}"></pre></div>`;
+            sec.querySelector('.t-text').textContent = block.title;
+            sec.querySelector(`#diagram-${index}`).textContent = block.code;
+            sec.querySelector(`#code-${index}`).textContent = block.code;
+            mainEl.appendChild(sec);
+        });
 
-    await mermaid.run({ querySelector: '.mermaid' });
+        await mermaid.run({ querySelector: '.mermaid' });
 
-    const requestedSchema = params.get('schema');
-    if (requestedSchema !== null && /^\d+$/.test(requestedSchema)) {
-        const idx = Number(requestedSchema);
-        if (document.getElementById('diagram-' + idx)) openZoom(idx);
+        const requestedSchema = params.get('schema');
+        if (requestedSchema !== null && /^\d+$/.test(requestedSchema)) {
+            const idx = Number(requestedSchema);
+            if (document.getElementById('diagram-' + idx)) openZoom(idx);
+        }
     }
-}
 
-function updateZoomNavigation() {
-    document.getElementById('zoom-prev').disabled = currentNavigationIndex <= 0;
-    document.getElementById('zoom-next').disabled = currentNavigationIndex >= navigation.length - 1;
-    document.getElementById('zoom-position').textContent = (currentNavigationIndex + 1) + ' / ' + navigation.length;
-}
+    function updateZoomNavigation() {
+        document.getElementById('zoom-prev').disabled = currentNavigationIndex <= 0;
+        document.getElementById('zoom-next').disabled = currentNavigationIndex >= navigation.length - 1;
+        document.getElementById('zoom-position').textContent = (currentNavigationIndex + 1) + ' / ' + navigation.length;
+    }
 
-function navigateZoom(direction) {
-    const nextIndex = currentNavigationIndex + direction;
-    if (nextIndex < 0 || nextIndex >= navigation.length) return;
-    const target = navigation[nextIndex];
-    const params = new URLSearchParams();
-    params.set('file', target.file);
-    params.set('schema', String(target.index));
-    window.location.href = window.location.pathname + '?' + params.toString();
-}
+    function navigateZoom(direction) {
+        const nextIndex = currentNavigationIndex + direction;
+        if (nextIndex < 0 || nextIndex >= navigation.length) return;
+        const target = navigation[nextIndex];
+        const params = new URLSearchParams();
+        params.set('file', target.file);
+        params.set('schema', String(target.index));
+        window.location.href = window.location.pathname + '?' + params.toString();
+    }
 
-function cloneSvgForZoom(svg) {
-    const oldId = svg.id;
-    const newId = (oldId || 'mermaid') + '-zoom';
-    let markup = svg.outerHTML;
-    if (oldId) markup = markup.split(oldId).join(newId);
-    const template = document.createElement('template');
-    template.innerHTML = markup.trim();
-    return template.content.firstElementChild;
-}
+    function cloneSvgForZoom(svg) {
+        const oldId = svg.id;
+        const newId = (oldId || 'mermaid') + '-zoom';
+        let markup = svg.outerHTML;
+        if (oldId) markup = markup.split(oldId).join(newId);
+        const template = document.createElement('template');
+        template.innerHTML = markup.trim();
+        return template.content.firstElementChild;
+    }
 
-function openZoom(index) {
-    const original = document.getElementById('diagram-' + index);
-    const svg = original ? original.querySelector('svg') : null;
-    if (!svg) return;
+    function openZoom(index) {
+        const original = document.getElementById('diagram-' + index);
+        const svg = original ? original.querySelector('svg') : null;
+        if (!svg) return;
 
-    const found = navigation.findIndex(item => item.file === currentFile && item.index === index);
-    if (found >= 0) currentNavigationIndex = found;
+        const found = navigation.findIndex(item => item.file === currentFile && item.index === index);
+        if (found >= 0) currentNavigationIndex = found;
 
-    const title = document.querySelectorAll('.block-title')[index];
-    document.getElementById('zoom-title').textContent = title ? title.textContent.trim() : 'Schema ingrandito';
+        const title = document.querySelectorAll('.block-title')[index];
+        document.getElementById('zoom-title').textContent = title ? title.textContent.trim() : 'Schema ingrandito';
 
-    const stage = document.getElementById('zoom-stage');
-    const enlarged = cloneSvgForZoom(svg);
-    enlarged.style.background = '#fff';
-    stage.replaceChildren(enlarged);
+        const stage = document.getElementById('zoom-stage');
+        const enlarged = cloneSvgForZoom(svg);
+        enlarged.style.background = '#fff';
+        stage.replaceChildren(enlarged);
 
-    zoomScale = 1;
-    zoomBaseWidth = 0;
-    document.getElementById('zoom-backdrop').classList.add('open');
-    document.body.classList.add('zoom-open');
-    updateZoomNavigation();
+        zoomScale = 1;
+        zoomBaseWidth = 0;
+        document.getElementById('zoom-backdrop').classList.add('open');
+        document.body.classList.add('zoom-open');
+        updateZoomNavigation();
 
-    requestAnimationFrame(() => {
-        const availableWidth = Math.max(220, stage.clientWidth - 48);
-        const naturalWidth = (enlarged.viewBox && enlarged.viewBox.baseVal && enlarged.viewBox.baseVal.width) || parseFloat(enlarged.getAttribute('width')) || availableWidth;
-        zoomBaseWidth = Math.max(220, Math.min(availableWidth, naturalWidth));
+        requestAnimationFrame(() => {
+            const availableWidth = Math.max(220, stage.clientWidth - 48);
+            const naturalWidth = (enlarged.viewBox && enlarged.viewBox.baseVal && enlarged.viewBox.baseVal.width) || parseFloat(enlarged.getAttribute('width')) || availableWidth;
+            zoomBaseWidth = Math.max(220, Math.min(availableWidth, naturalWidth));
+            applyZoom();
+            stage.scrollTo(0, 0);
+        });
+
+        document.querySelector('.zoom-close').focus();
+    }
+
+    function applyZoom() {
+        const svg = document.querySelector('#zoom-stage svg');
+        if (!svg || !zoomBaseWidth) return;
+        svg.style.setProperty('width', Math.max(180, zoomBaseWidth * zoomScale) + 'px', 'important');
+        svg.style.setProperty('height', 'auto', 'important');
+        svg.style.setProperty('max-width', 'none', 'important');
+        document.getElementById('zoom-level').textContent = Math.round(zoomScale * 100) + '%';
+    }
+
+    function changeZoom(delta) {
+        zoomScale = Math.min(5, Math.max(0.25, zoomScale + delta));
         applyZoom();
-        stage.scrollTo(0, 0);
+    }
+
+    function resetZoom() {
+        zoomScale = 1;
+        applyZoom();
+        document.getElementById('zoom-stage').scrollTo({ left: 0, top: 0, behavior: 'smooth' });
+    }
+
+    const zoomStage = document.getElementById('zoom-stage');
+
+    zoomStage.addEventListener('pointerdown', e => {
+        if (e.button !== 0 || e.target.closest('button')) return;
+        dragState = { x: e.clientX, y: e.clientY, left: zoomStage.scrollLeft, top: zoomStage.scrollTop, pointerId: e.pointerId };
+        zoomStage.classList.add('dragging');
+        zoomStage.setPointerCapture(e.pointerId);
+        e.preventDefault();
     });
 
-    document.querySelector('.zoom-close').focus();
-}
+    zoomStage.addEventListener('pointermove', e => {
+        if (!dragState || dragState.pointerId !== e.pointerId) return;
+        zoomStage.scrollLeft = dragState.left - (e.clientX - dragState.x);
+        zoomStage.scrollTop = dragState.top - (e.clientY - dragState.y);
+    });
 
-function applyZoom() {
-    const svg = document.querySelector('#zoom-stage svg');
-    if (!svg || !zoomBaseWidth) return;
-    svg.style.setProperty('width', Math.max(180, zoomBaseWidth * zoomScale) + 'px', 'important');
-    svg.style.setProperty('height', 'auto', 'important');
-    svg.style.setProperty('max-width', 'none', 'important');
-    document.getElementById('zoom-level').textContent = Math.round(zoomScale * 100) + '%';
-}
-
-function changeZoom(delta) {
-    zoomScale = Math.min(5, Math.max(0.25, zoomScale + delta));
-    applyZoom();
-}
-
-function resetZoom() {
-    zoomScale = 1;
-    applyZoom();
-    document.getElementById('zoom-stage').scrollTo({ left: 0, top: 0, behavior: 'smooth' });
-}
-
-const zoomStage = document.getElementById('zoom-stage');
-
-zoomStage.addEventListener('pointerdown', e => {
-    if (e.button !== 0 || e.target.closest('button')) return;
-    dragState = { x: e.clientX, y: e.clientY, left: zoomStage.scrollLeft, top: zoomStage.scrollTop, pointerId: e.pointerId };
-    zoomStage.classList.add('dragging');
-    zoomStage.setPointerCapture(e.pointerId);
-    e.preventDefault();
-});
-
-zoomStage.addEventListener('pointermove', e => {
-    if (!dragState || dragState.pointerId !== e.pointerId) return;
-    zoomStage.scrollLeft = dragState.left - (e.clientX - dragState.x);
-    zoomStage.scrollTop = dragState.top - (e.clientY - dragState.y);
-});
-
-function stopPan(e) {
-    if (dragState && (!e || dragState.pointerId === e.pointerId)) dragState = null;
-    zoomStage.classList.remove('dragging');
-}
-
-zoomStage.addEventListener('pointerup', stopPan);
-zoomStage.addEventListener('pointercancel', stopPan);
-zoomStage.addEventListener('lostpointercapture', stopPan);
-
-zoomStage.addEventListener('wheel', e => {
-    if (!document.getElementById('zoom-backdrop').classList.contains('open')) return;
-    e.preventDefault();
-    changeZoom(e.deltaY < 0 ? 0.15 : -0.15);
-}, { passive: false });
-
-function closeZoom() {
-    document.getElementById('zoom-backdrop').classList.remove('open');
-    document.getElementById('zoom-stage').replaceChildren();
-    document.body.classList.remove('zoom-open');
-}
-
-document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeZoom();
-    if (document.getElementById('zoom-backdrop').classList.contains('open')) {
-        if (e.key === 'ArrowLeft') navigateZoom(-1);
-        if (e.key === 'ArrowRight') navigateZoom(1);
+    function stopPan(e) {
+        if (dragState && (!e || dragState.pointerId === e.pointerId)) dragState = null;
+        zoomStage.classList.remove('dragging');
     }
-});
 
-function toggleCode(index) {
-    const panel = document.getElementById('code-wrap-' + index);
-    const button = panel.previousElementSibling.querySelector('button');
-    const open = panel.classList.toggle('open');
-    button.textContent = open ? 'Nascondi codice' : 'Mostra codice';
-}
+    zoomStage.addEventListener('pointerup', stopPan);
+    zoomStage.addEventListener('pointercancel', stopPan);
+    zoomStage.addEventListener('lostpointercapture', stopPan);
 
-async function copyCode(index, button) {
-    const code = document.getElementById('code-' + index).textContent;
-    const original = button.textContent;
-    try {
-        await navigator.clipboard.writeText(code);
-        button.textContent = 'Copiato!';
-    } catch {
-        button.textContent = 'Copia non riuscita';
+    zoomStage.addEventListener('wheel', e => {
+        if (!document.getElementById('zoom-backdrop').classList.contains('open')) return;
+        e.preventDefault();
+        changeZoom(e.deltaY < 0 ? 0.15 : -0.15);
+    }, { passive: false });
+
+    function closeZoom() {
+        document.getElementById('zoom-backdrop').classList.remove('open');
+        document.getElementById('zoom-stage').replaceChildren();
+        document.body.classList.remove('zoom-open');
     }
-    setTimeout(() => button.textContent = original, 1600);
-}
 
-initLibrary();
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeZoom();
+        if (document.getElementById('zoom-backdrop').classList.contains('open')) {
+            if (e.key === 'ArrowLeft') navigateZoom(-1);
+            if (e.key === 'ArrowRight') navigateZoom(1);
+        }
+    });
+
+    function toggleCode(index) {
+        const panel = document.getElementById('code-wrap-' + index);
+        const button = panel.previousElementSibling.querySelector('button');
+        const open = panel.classList.toggle('open');
+        button.textContent = open ? 'Nascondi codice' : 'Mostra codice';
+    }
+
+    async function copyCode(index, button) {
+        const code = document.getElementById('code-' + index).textContent;
+        const original = button.textContent;
+        try {
+            await navigator.clipboard.writeText(code);
+            button.textContent = 'Copiato!';
+        } catch {
+            button.textContent = 'Copia non riuscita';
+        }
+        setTimeout(() => button.textContent = original, 1600);
+    }
+
+    // Le funzioni chiamate dai onclick nell'HTML devono essere globali
+    Object.assign(window, { toggleCode, openZoom, copyCode, closeZoom, navigateZoom, changeZoom, resetZoom });
+
+    initLibrary();
 </script>
 </body>
 </html>
