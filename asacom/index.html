@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+    <title>Libreria Mermaid</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f5f6f8;
+            --panel: #ffffff;
+            --ink: #202633;
+            --muted: #687386;
+            --line: #e4e8ee;
+            --accent: #4559d8;
+            --accent-soft: #eef0ff;
+            --shadow: 0 8px 28px rgba(27, 39, 67, .06);
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0; background: var(--bg); color: var(--ink);
+            font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .shell { max-width: 1440px; margin: 0 auto; padding: 28px 22px 48px; }
+        header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+        .brand { display: flex; align-items: center; gap: 13px; }
+        .logo {
+            width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center;
+            background: var(--accent-soft); color: var(--accent); font-size: 22px; font-weight: 800;
+        }
+        h1 { font-size: 23px; margin: 0; letter-spacing: -.5px; }
+        .subtitle { color: var(--muted); font-size: 13px; margin-top: 2px; }
+        .layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 22px; align-items: start; }
+        .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 17px; box-shadow: var(--shadow); }
+        .sidebar { padding: 18px; position: sticky; top: 18px; }
+        .section-label { color: var(--muted); font-size: 11px; font-weight: 750; text-transform: uppercase; letter-spacing: .09em; margin: 0 0 11px; }
+        .file-list { display: flex; flex-direction: column; gap: 6px; }
+        .file-link {
+            display: flex; align-items: center; gap: 10px; padding: 10px 11px; border-radius: 10px;
+            color: var(--ink); text-decoration: none; overflow-wrap: anywhere; font-size: 13px; cursor: pointer;
+        }
+        .file-link:hover { background: #f5f6fa; }
+        .file-link.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+        .file-icon { flex: 0 0 auto; opacity: .7; }
+        .main { min-width: 0; }
+        .main-head { padding: 20px 22px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+        .main-head h2 { margin: 0; font-size: 18px; overflow-wrap: anywhere; }
+        .count { color: var(--muted); font-size: 12px; white-space: nowrap; }
+        .block { margin-bottom: 14px; overflow: hidden; }
+        .block-head { padding: 15px 18px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+        .block-title { margin: 0; font-size: 15px; font-weight: 700; }
+        .block-number { color: var(--muted); font-size: 11px; font-weight: 700; margin-right: 8px; }
+        .actions { display: flex; flex-wrap: wrap; gap: 7px; }
+        button {
+            border: 1px solid var(--line); background: white; color: #374151; border-radius: 8px;
+            padding: 7px 10px; font: 600 12px system-ui; cursor: pointer;
+        }
+        button:hover { border-color: #c4cbea; background: #f8f9ff; }
+        button.primary { background: var(--accent); border-color: var(--accent); color: white; }
+        .diagram-wrap { padding: 22px; overflow: auto; min-height: 130px; display: flex; justify-content: center; background: #fff; }
+        .mermaid { min-width: 0; max-width: 100%; }
+        .mermaid svg { max-width: 100%; height: auto; background: #fff; }
+        .zoom-backdrop { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 22px; background: rgba(12, 18, 32, .88); }
+        .zoom-backdrop.open { display: flex; }
+        .zoom-dialog { width: min(1500px, 98vw); height: min(94vh, 1100px); display: flex; flex-direction: column; overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
+        .zoom-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 18px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+        .zoom-title { margin: 0; font-size: 15px; font-weight: 700; }
+        .zoom-close { font-size: 20px; line-height: 1; padding: 7px 12px; }
+        .zoom-nav { display: flex; gap: 7px; align-items: center; }
+        .zoom-position { color: var(--muted); font-size: 12px; min-width: 90px; text-align: center; }
+        .zoom-stage { flex: 1; min-height: 0; overflow: auto; display: block; padding: 24px; background: #fff; cursor: default; overscroll-behavior: contain; }
+        .zoom-stage.dragging { cursor: grabbing; user-select: none; }
+        .zoom-stage svg { display: block; width: auto; height: auto; max-width: none; max-height: none; background: #fff; margin: 0 auto 24px; }
+        .zoom-tools { display: flex; align-items: center; gap: 6px; }
+        .zoom-tools button { min-width: 38px; padding: 7px 10px; }
+        .zoom-level { min-width: 48px; color: var(--ink); font-size: 12px; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+        .zoom-help { color: var(--muted); font-size: 11px; white-space: nowrap; }
+        body.zoom-open { overflow: hidden; }
+        .code-wrap { display: none; border-top: 1px solid var(--line); padding: 14px; background: #fafbfc; }
+        .code-wrap.open { display: block; }
+        pre {
+            margin: 0; padding: 14px; border-radius: 10px; background: #202633; color: #e7ecf5;
+            white-space: pre; overflow: auto; font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+        .empty { padding: 38px 24px; text-align: center; color: var(--muted); }
+        .empty strong { display: block; color: var(--ink); margin-bottom: 5px; }
+        .notice { margin-top: 18px; color: var(--muted); font-size: 12px; text-align: center; }
+        @media (max-width: 800px) {
+            .shell { padding: 18px 12px 32px; }
+            header { align-items: flex-start; }
+            .layout { grid-template-columns: 1fr; }
+            .sidebar { position: static; }
+            .file-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+            .main-head { padding: 16px; }
+            .block-head { align-items: flex-start; flex-direction: column; }
+            .diagram-wrap { justify-content: flex-start; padding: 14px; }
+            .zoom-backdrop { padding: 7px; }
+            .zoom-dialog { width: 100%; height: 96vh; border-radius: 12px; }
+            .zoom-stage { padding: 12px; }
+        }
+    </style>
+</head>
+<body>
+<div class="shell">
+    <header>
+        <div class="brand">
+            <div class="logo">M</div>
+            <div>
+                <h1>Libreria Mermaid</h1>
+                <div class="subtitle">I tuoi documenti, i tuoi schemi, in un unico posto</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="panel sidebar">
+            <p class="section-label">Documenti</p>
+            <nav class="file-list" id="file-list" aria-label="Elenco documenti"></nav>
+        </aside>
+
+        <main class="main" id="main-content">
+            <section class="panel empty"><strong>Caricamento libreria...</strong></section>
+        </main>
+    </div>
+    <div class="notice">Libreria personale · Pagina configurata per non essere indicizzata dai motori di ricerca</div>
+</div>
+
+<div class="zoom-backdrop" id="zoom-backdrop" role="dialog" aria-modal="true" aria-labelledby="zoom-title" onclick="if (event.target === this) closeZoom()">
+    <div class="zoom-dialog">
+        <div class="zoom-head">
+            <h2 class="zoom-title" id="zoom-title">Schema ingrandito</h2>
+            <div class="zoom-nav">
+                <button type="button" id="zoom-prev" onclick="navigateZoom(-1)">← Precedente</button>
+                <span class="zoom-position" id="zoom-position"></span>
+                <button type="button" id="zoom-next" onclick="navigateZoom(1)">Successivo →</button>
+            </div>
+            <div class="zoom-tools">
+                <button type="button" onclick="changeZoom(-0.2)" aria-label="Riduci">−</button>
+                <button type="button" onclick="changeZoom(0.2)" aria-label="Ingrandisci">+</button>
+                <button type="button" onclick="resetZoom()">Adatta</button>
+                <span class="zoom-level" id="zoom-level">100%</span>
+                <span class="zoom-help">Trascina per spostare · rotellina per zoom</span>
+            </div>
+            <button type="button" class="zoom-close" onclick="closeZoom()" aria-label="Chiudi visualizzazione">✕ Chiudi</button>
+        </div>
+        <div class="zoom-stage" id="zoom-stage"></div>
+    </div>
+</div>
+
+<script>
+mermaid.initialize({
+    startOnLoad: false,
+    theme: 'base',
+    themeVariables: {
+        background: '#ffffff', mainBkg: '#ffffff', primaryColor: '#ffffff',
+        primaryTextColor: '#202633', primaryBorderColor: '#64748b',
+        secondaryColor: '#f1f5f9', secondaryTextColor: '#202633', secondaryBorderColor: '#94a3b8',
+        tertiaryColor: '#eef2ff', tertiaryTextColor: '#202633', tertiaryBorderColor: '#94a3b8',
+        textColor: '#202633', nodeTextColor: '#202633', lineColor: '#64748b',
+        defaultLinkColor: '#64748b', nodeBorder: '#64748b', clusterBkg: '#f8fafc',
+        clusterBorder: '#cbd5e1', edgeLabelBackground: '#ffffff', titleColor: '#202633',
+        fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
+    },
+    securityLevel: 'strict',
+    flowchart: { useMaxWidth: true, htmlLabels: false, curve: 'basis' }
+});
+
+let files = [];
+let navigation = [];
+let currentNavigationIndex = 0;
+let currentFile = '';
+let zoomScale = 1;
+let zoomBaseWidth = 0;
+let dragState = null;
+
+function parseMermaidBlocks(content) {
+    const lines = content.split(/\r?\n/);
+    const blocks = [];
+    let currentTitle = null;
+    let currentGraph = [];
+    let insideGraph = false;
+
+    const flush = () => {
+        if (currentGraph.length) {
+            const code = currentGraph.join('\n').trim();
+            if (code !== '') {
+                blocks.push({ title: currentTitle || ('Schema ' + (blocks.length + 1)), code });
+            }
+        }
+        currentGraph = [];
+        insideGraph = false;
+    };
+
+    for (const line of lines) {
+        const trimmed = line.trim();
+        const titleMatch = trimmed.match(/^Blocco\s+\d+\s*[—–-]\s*(.+)$/i);
+        if (titleMatch) {
+            flush();
+            currentTitle = titleMatch[1].trim();
+            continue;
+        }
+        if (/^(graph|flowchart|sequenceDiagram|classDiagram|stateDiagram(?:-v2)?|erDiagram|journey|gantt|pie|mindmap|timeline|gitGraph)\b/i.test(trimmed)) {
+            if (insideGraph) flush();
+            insideGraph = true;
+            currentGraph.push(trimmed);
+            continue;
+        }
+        if (insideGraph) currentGraph.push(line);
+    }
+    flush();
+    return blocks;
+}
+
+async function initLibrary() {
+    const fileListEl = document.getElementById('file-list');
+    const mainEl = document.getElementById('main-content');
+
+    try {
+        const res = await fetch('documenti/manifest.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('Manifest mancante');
+        files = (await res.json()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    } catch (e) {
+        fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Crea documenti/manifest.json con l\'elenco dei file .txt.</div>';
+        mainEl.innerHTML = '<section class="panel empty"><strong>La libreria è pronta</strong>Aggiungi i file .txt nella cartella documenti e aggiornali in manifest.json.</section>';
+        return;
+    }
+
+    if (!files.length) {
+        fileListEl.innerHTML = '<div class="empty"><strong>Nessun file trovato</strong>Carica i file .txt nella cartella documenti.</div>';
+        return;
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const requestedFile = params.get('file') || '';
+    currentFile = files.includes(requestedFile) ? requestedFile : files[0];
+
+    navigation = [];
+    const fileBlocksMap = {};
+
+    for (const f of files) {
+        try {
+            const txt = await (await fetch('documenti/' + encodeURIComponent(f))).text();
+            const blks = parseMermaidBlocks(txt);
+            fileBlocksMap[f] = blks;
+            blks.forEach((b, idx) => {
+                if (f === currentFile && idx === Number(params.get('schema') ?? -1)) {
+                    currentNavigationIndex = navigation.length;
+                }
+                navigation.push({ file: f, index: idx, title: b.title });
+            });
+        } catch (e) {
+            fileBlocksMap[f] = [];
+        }
+    }
+
+    fileListEl.innerHTML = '';
+    for (const f of files) {
+        const a = document.createElement('a');
+        a.className = 'file-link' + (f === currentFile ? ' active' : '');
+        a.href = '?file=' + encodeURIComponent(f);
+        a.innerHTML = '<span class="file-icon">▤</span><span></span>';
+        a.querySelector('span:last-child').textContent = f;
+        fileListEl.appendChild(a);
+    }
+
+    const blocks = fileBlocksMap[currentFile] || [];
+    mainEl.innerHTML = '';
+
+    const head = document.createElement('section');
+    head.className = 'panel main-head';
+    head.innerHTML = '<h2></h2><div class="count">' + blocks.length + ' schemi trovati</div>';
+    head.querySelector('h2').textContent = currentFile;
+    mainEl.appendChild(head);
+
+    if (!blocks.length) {
+        mainEl.innerHTML += '<section class="panel empty"><strong>Nessuno schema Mermaid riconosciuto</strong>Controlla che il file contenga righe come graph TD o flowchart TD.</section>';
+        return;
+    }
+
+    blocks.forEach((block, index) => {
+        const sec = document.createElement('section');
+        sec.className = 'panel block';
+        const num = String(index + 1).padStart(2, '0');
+        sec.innerHTML = `
+            <div class="block-head">
+                <h3 class="block-title"><span class="block-number">${num}</span><span class="t-text"></span></h3>
+                <div class="actions">
+                    <button type="button" onclick="toggleCode(${index})">Mostra codice</button>
+                    <button type="button" onclick="openZoom(${index})">Ingrandisci</button>
+                    <button type="button" class="primary" onclick="copyCode(${index}, this)">Copia Mermaid</button>
+                </div>
+            </div>
+            <div class="diagram-wrap"><pre class="mermaid" id="diagram-${index}"></pre></div>
+            <div class="code-wrap" id="code-wrap-${index}"><pre id="code-${index}"></pre></div>`;
+        sec.querySelector('.t-text').textContent = block.title;
+        sec.querySelector(`#diagram-${index}`).textContent = block.code;
+        sec.querySelector(`#code-${index}`).textContent = block.code;
+        mainEl.appendChild(sec);
+    });
+
+    await mermaid.run({ querySelector: '.mermaid' });
+
+    const requestedSchema = params.get('schema');
+    if (requestedSchema !== null && /^\d+$/.test(requestedSchema)) {
+        const idx = Number(requestedSchema);
+        if (document.getElementById('diagram-' + idx)) openZoom(idx);
+    }
+}
+
+function updateZoomNavigation() {
+    document.getElementById('zoom-prev').disabled = currentNavigationIndex <= 0;
+    document.getElementById('zoom-next').disabled = currentNavigationIndex >= navigation.length - 1;
+    document.getElementById('zoom-position').textContent = (currentNavigationIndex + 1) + ' / ' + navigation.length;
+}
+
+function navigateZoom(direction) {
+    const nextIndex = currentNavigationIndex + direction;
+    if (nextIndex < 0 || nextIndex >= navigation.length) return;
+    const target = navigation[nextIndex];
+    const params = new URLSearchParams();
+    params.set('file', target.file);
+    params.set('schema', String(target.index));
+    window.location.href = window.location.pathname + '?' + params.toString();
+}
+
+function cloneSvgForZoom(svg) {
+    const oldId = svg.id;
+    const newId = (oldId || 'mermaid') + '-zoom';
+    let markup = svg.outerHTML;
+    if (oldId) markup = markup.split(oldId).join(newId);
+    const template = document.createElement('template');
+    template.innerHTML = markup.trim();
+    return template.content.firstElementChild;
+}
+
+function openZoom(index) {
+    const original = document.getElementById('diagram-' + index);
+    const svg = original ? original.querySelector('svg') : null;
+    if (!svg) return;
+
+    const found = navigation.findIndex(item => item.file === currentFile && item.index === index);
+    if (found >= 0) currentNavigationIndex = found;
+
+    const title = document.querySelectorAll('.block-title')[index];
+    document.getElementById('zoom-title').textContent = title ? title.textContent.trim() : 'Schema ingrandito';
+
+    const stage = document.getElementById('zoom-stage');
+    const enlarged = cloneSvgForZoom(svg);
+    enlarged.style.background = '#fff';
+    stage.replaceChildren(enlarged);
+
+    zoomScale = 1;
+    zoomBaseWidth = 0;
+    document.getElementById('zoom-backdrop').classList.add('open');
+    document.body.classList.add('zoom-open');
+    updateZoomNavigation();
+
+    requestAnimationFrame(() => {
+        const availableWidth = Math.max(220, stage.clientWidth - 48);
+        const naturalWidth = (enlarged.viewBox && enlarged.viewBox.baseVal && enlarged.viewBox.baseVal.width) || parseFloat(enlarged.getAttribute('width')) || availableWidth;
+        zoomBaseWidth = Math.max(220, Math.min(availableWidth, naturalWidth));
+        applyZoom();
+        stage.scrollTo(0, 0);
+    });
+
+    document.querySelector('.zoom-close').focus();
+}
+
+function applyZoom() {
+    const svg = document.querySelector('#zoom-stage svg');
+    if (!svg || !zoomBaseWidth) return;
+    svg.style.setProperty('width', Math.max(180, zoomBaseWidth * zoomScale) + 'px', 'important');
+    svg.style.setProperty('height', 'auto', 'important');
+    svg.style.setProperty('max-width', 'none', 'important');
+    document.getElementById('zoom-level').textContent = Math.round(zoomScale * 100) + '%';
+}
+
+function changeZoom(delta) {
+    zoomScale = Math.min(5, Math.max(0.25, zoomScale + delta));
+    applyZoom();
+}
+
+function resetZoom() {
+    zoomScale = 1;
+    applyZoom();
+    document.getElementById('zoom-stage').scrollTo({ left: 0, top: 0, behavior: 'smooth' });
+}
+
+const zoomStage = document.getElementById('zoom-stage');
+
+zoomStage.addEventListener('pointerdown', e => {
+    if (e.button !== 0 || e.target.closest('button')) return;
+    dragState = { x: e.clientX, y: e.clientY, left: zoomStage.scrollLeft, top: zoomStage.scrollTop, pointerId: e.pointerId };
+    zoomStage.classList.add('dragging');
+    zoomStage.setPointerCapture(e.pointerId);
+    e.preventDefault();
+});
+
+zoomStage.addEventListener('pointermove', e => {
+    if (!dragState || dragState.pointerId !== e.pointerId) return;
+    zoomStage.scrollLeft = dragState.left - (e.clientX - dragState.x);
+    zoomStage.scrollTop = dragState.top - (e.clientY - dragState.y);
+});
+
+function stopPan(e) {
+    if (dragState && (!e || dragState.pointerId === e.pointerId)) dragState = null;
+    zoomStage.classList.remove('dragging');
+}
+
+zoomStage.addEventListener('pointerup', stopPan);
+zoomStage.addEventListener('pointercancel', stopPan);
+zoomStage.addEventListener('lostpointercapture', stopPan);
+
+zoomStage.addEventListener('wheel', e => {
+    if (!document.getElementById('zoom-backdrop').classList.contains('open')) return;
+    e.preventDefault();
+    changeZoom(e.deltaY < 0 ? 0.15 : -0.15);
+}, { passive: false });
+
+function closeZoom() {
+    document.getElementById('zoom-backdrop').classList.remove('open');
+    document.getElementById('zoom-stage').replaceChildren();
+    document.body.classList.remove('zoom-open');
+}
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeZoom();
+    if (document.getElementById('zoom-backdrop').classList.contains('open')) {
+        if (e.key === 'ArrowLeft') navigateZoom(-1);
+        if (e.key === 'ArrowRight') navigateZoom(1);
+    }
+});
+
+function toggleCode(index) {
+    const panel = document.getElementById('code-wrap-' + index);
+    const button = panel.previousElementSibling.querySelector('button');
+    const open = panel.classList.toggle('open');
+    button.textContent = open ? 'Nascondi codice' : 'Mostra codice';
+}
+
+async function copyCode(index, button) {
+    const code = document.getElementById('code-' + index).textContent;
+    const original = button.textContent;
+    try {
+        await navigator.clipboard.writeText(code);
+        button.textContent = 'Copiato!';
+    } catch {
+        button.textContent = 'Copia non riuscita';
+    }
+    setTimeout(() => button.textContent = original, 1600);
+}
+
+initLibrary();
+</script>
+</body>
+</html>

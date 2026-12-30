@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Etsy Authorization Callback</title>
+</head>
+<body>
+  <div id="output"></div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    const state = params.get("state");
+    const output = document.getElementById("output");
+
+    function createField(labelText, id, value) {
+      const wrapper = document.createElement("div");
+      wrapper.style.marginBottom = "15px";
+
+      const label = document.createElement("label");
+      label.textContent = labelText;
+
+      const input = document.createElement("input");
+      input.type = "password";
+      input.id = id;
+      input.value = value;
+      input.readOnly = true;
+
+      const showBtn = document.createElement("button");
+      showBtn.type = "button";
+      showBtn.textContent = "Show";
+      showBtn.onclick = () => {
+        if (input.type === "password") {
+          input.type = "text";
+          showBtn.textContent = "Hide";
+        } else {
+          input.type = "password";
+          showBtn.textContent = "Show";
+        }
+      };
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.textContent = "Copy";
+      copyBtn.onclick = () => {
+        navigator.clipboard.writeText(input.value)
+          .then(() => alert("Copied to clipboard!"))
+          .catch(() => alert("Unable to copy. Please copy manually."));
+      };
+
+      wrapper.append(label, document.createElement("br"), input, " ", showBtn, " ", copyBtn);
+      return wrapper;
+    }
+
+    if (code) {
+      output.appendChild(createField("Authorization Code:", "authCode", code));
+    } else {
+      const msg = document.createElement("p");
+      msg.textContent = "No authorization code found.";
+      output.appendChild(msg);
+    }
+
+    if (state) {
+      output.appendChild(createField("State:", "stateValue", state));
+    }
+  </script>
+</body>
+</html>
