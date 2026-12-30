@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CD Rhinestone SVG Patcher</title>
+    <style>
+        body { font-family: sans-serif; padding: 40px; background-color: #f4f4f9; color: #333; }
+        .container { max-width: 500px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { font-size: 20px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 20px; }
+        input[type="file"] { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 16px; width: 100%; }
+        button:hover { background-color: #0056b3; }
+        button:disabled { background-color: #9bbcе4; cursor: not-allowed; }
+        .error { color: red; margin-bottom: 15px; }
+        .status { margin-top: 15px; color: #555; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>CD Rhinestone SVG Patcher</h1>
+
+    <div id="error" class="error"></div>
+
+    <form id="patchForm">
+        <div class="form-group">
+            <input type="file" id="svgFile" accept=".svg,image/svg+xml" required>
+        </div>
+        <button type="submit" id="submitBtn">Upload and Patch SVG</button>
+    </form>
+
+    <div id="status" class="status"></div>
+</div>
+
+<script>
+// W3C Standard CSS Pixel DPI (cambia a 72 se il software CAM usa la vecchia scala di Illustrator)
+const SVG_DPI = 96;
+
+function convertToPx(val) {
+    val = (val || '').trim();
+    const m = val.match(/^([-+]?[0-9]*\.?[0-9]+)\s*(mm|cm|in|pt|pc|px)?$/i);
+    if (!m) return 0;
+    const num = parseFloat(m[1]);
+    const unit = (m[2] || 'px').toLowerCase();
+    switch (unit) {
+        case 'in': return num * SVG_DPI;
+        case 'mm': return num * (SVG_DPI / 25.4);
+        case 'cm': return num * (SVG_DPI / 2.54);
+        case 'pt': return num * (SVG_DPI / 72);
+        case 'pc': return num * (SVG_DPI / 6);
+        default:   return num;
+    }
+}
+
+// Estrae i numeri da una stringa di comandi path
+function parseNumbers(str) {
+    return (str.match(/[-+]?[0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?/g) || []).map(Number);
+}
+
+// Calcola centro e raggio del path dai suoi punti (come nella versione PHP)
+function pathCenterAndRadius(d) {
+    const commands = d.match(/[a-zA-Z][^a-zA-Z]*/g) || [];
+    let x = 0, y = 0;
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    let hasPoints = false;
+
+    const addPoint = (px, py) => {
+        minX = Math.min(minX, px); maxX = Math.max(maxX, px);
+        minY = Math.min(minY, py); maxY = Math.max(maxY, py);
+        hasPoints = true;
+    };
+
+    for (const seg of commands) {
+        const cmd = seg[0];
+        const args = parseNumbers(seg.slice(1));
+        if (!args.length && cmd.toLowerCase() !== 'z') continue;
+
+        if (cmd === 'M' || cmd === 'L') {
+            for (let j = 0; j + 1 < args.length; j += 2) { x = args[j]; y = args[j + 1]; addPoint(x, y); }
+        } else if (cmd === 'm' || cmd === 'l') {
+            for (let j = 0; j + 1 < args.length; j += 2) { x += args[j]; y += args[j + 1]; addPoint(x, y); }
+        } else if (cmd === 'C') {
+            for (let j = 0; j + 5 < args.length; j += 6) { x = args[j + 4]; y = args[j + 5]; addPoint(x, y); }
+        } else if (cmd === 'c') {
+            for (let j = 0; j + 5 < args.length; j += 6) { x += args[j + 4]; y += args[j + 5]; addPoint(x, y); }
+        }
+    }
+
+    if (!hasPoints) return null;
+    return {
+        cx: (minX + maxX) / 2,
+        cy: (minY + maxY) / 2,
+        r: Math.max(maxX - minX, maxY - minY) / 2 || 0.5
+    };
+}
+
+// Moltiplica due matrici 2D [a,b,c,d,e,f]
+function multiplyMatrix(m1, m2) {
+    return [
+        m1[0] * m2[0] + m1[2] * m2[1],
+        m1[1] * m2[0] + m1[3] * m2[1],
+        m1[0] * m2[2] + m1[2] * m2[3],
+        m1[1] * m2[2] + m1[3] * m2[3],
+        m1[0] * m2[4] + m1[2] * m2[5] + m1[4],
+        m1[1] * m2[4] + m1[3] * m2[5] + m1[5]
+    ];
+}
+
+function parseTransform(str) {
+    let m = str.match(/matrix\s*\(([^)]+)\)/);
+    if (m) {
+        const p = m[1].trim().split(/[\s,]+/).map(parseFloat);
+        if (p.length >= 6) return p;
+    }
+    m = str.match(/scale\s*\(([^)]+)\)/);
+    if (m) {
+        const p = m[1].trim().split(/[\s,]+/).map(parseFloat);
+        const sx = p[0];
+        const sy = p.length > 1 ? p[1] : sx;
+        return [sx, 0, 0, sy, 0, 0];
+    }
+    return [1, 0, 0, 1, 0, 0];
+}
+
+function patchSvg(svgText) {
+    const parser = new DOMParser();
+    const dom = parser.parseFromString(svgText, 'image/svg+xml');
+    const err = dom.querySelector('parsererror');
+    if (err) throw new Error('File SVG non valido.');
+
+    const svgRoot = dom.documentElement;
+
+    // 1. Rimuove <defs> e <metadata>
+    ['defs', 'metadata'].forEach(tag => {
+        Array.from(dom.getElementsByTagName(tag)).forEach(el => el.remove());
+    });
+
+    // 2. Rimuove gli attributi class
+    dom.querySelectorAll('[class]').forEach(el => el.removeAttribute('class'));
+
+    // --- A: scala globale in pixel ---
+    const wStr = svgRoot.getAttribute('width') || '';
+    const hStr = svgRoot.getAttribute('height') || '';
+    const vbStr = svgRoot.getAttribute('viewBox') || '';
+
+    let vb = [0, 0, 100, 100];
+    if (vbStr) {
+        const parts = vbStr.trim().split(/[\s,]+/).map(parseFloat);
+        if (parts.length >= 4) vb = parts;
+    }
+
+    let targetW = convertToPx(wStr);
+    let targetH = convertToPx(hStr);
+    if (!targetW && vb[2]) targetW = vb[2];
+    if (!targetH && vb[3]) targetH = vb[3];
+
+    const gsx = vb[2] ? targetW / vb[2] : 1;
+    const gsy = vb[3] ? targetH / vb[3] : 1;
+
+    const rootCtm = [gsx, 0, 0, gsy, -vb[0] * gsx, -vb[1] * gsy];
+
+    // 3. Converte <path> in <circle>, applicando tutte le trasformazioni
+    const paths = Array.from(dom.getElementsByTagName('path'));
+
+    for (const path of paths) {
+        const d = path.getAttribute('d');
+        if (!d) continue;
+
+        const geo = pathCenterAndRadius(d);
+        if (!geo) continue;
+
+        // Raccoglie le trasformazioni dagli antenati fino a <svg>
+        const transforms = [];
+        let node = path;
+        while (node && node.nodeType === 1 && node.tagName !== 'svg') {
+            if (node.hasAttribute('transform')) transforms.unshift(node.getAttribute('transform'));
+            node = node.parentNode;
+        }
+
+        let ctm = rootCtm;
+        for (const t of transforms) ctm = multiplyMatrix(ctm, parseTransform(t));
+
+        const worldCx = ctm[0] * geo.cx + ctm[2] * geo.cy + ctm[4];
+        const worldCy = ctm[1] * geo.cx + ctm[3] * geo.cy + ctm[5];
+        const scaleX = Math.hypot(ctm[0], ctm[1]);
+        const scaleY = Math.hypot(ctm[2], ctm[3]);
+        const worldR = geo.r * ((scaleX + scaleY) / 2);
+
+        const circle = dom.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        circle.setAttribute('cx', round4(worldCx));
+        circle.setAttribute('cy', round4(worldCy));
+        circle.setAttribute('r', round4(worldR));
+
+        if (path.hasAttribute('style')) {
+            circle.setAttribute('style', path.getAttribute('style'));
+        } else if (path.hasAttribute('fill')) {
+            circle.setAttribute('fill', path.getAttribute('fill'));
+        } else {
+            circle.setAttribute('fill', '#000000');
+        }
+
+        path.parentNode.replaceChild(circle, path);
+    }
+
+    // 4. Rimuove tutti gli attributi transform
+    dom.querySelectorAll('[transform]').forEach(el => el.removeAttribute('transform'));
+
+    // Dimensioni root in pixel 1:1
+    svgRoot.setAttribute('width', round4(targetW) + 'px');
+    svgRoot.setAttribute('height', round4(targetH) + 'px');
+    svgRoot.setAttribute('viewBox', `0 0 ${round4(targetW)} ${round4(targetH)}`);
+
+    return new XMLSerializer().serializeToString(dom);
+}
+
+function round4(n) {
+    return Math.round(n * 10000) / 10000;
+}
+
+// Gestione form
+const form = document.getElementById('patchForm');
+const fileInput = document.getElementById('svgFile');
+const errorEl = document.getElementById('error');
+const statusEl = document.getElementById('status');
+const submitBtn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', async e => {
+    e.preventDefault();
+    errorEl.textContent = '';
+    statusEl.textContent = '';
+
+    const file = fileInput.files[0];
+    if (!file) {
+        errorEl.textContent = 'Seleziona un file SVG.';
+        return;
+    }
+
+    submitBtn.disabled = true;
+    try {
+        const text = await file.text();
+        const patched = patchSvg(text);
+
+        const blob = new Blob([patched], { type: 'image/svg+xml' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'patch_' + file.name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        statusEl.textContent = 'File patchato e scaricato.';
+    } catch (err) {
+        errorEl.textContent = err.message || 'Errore durante l\'elaborazione.';
+    } finally {
+        submitBtn.disabled = false;
+    }
+});
+</script>
+</body>
+</html>
