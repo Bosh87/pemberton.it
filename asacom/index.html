@@ -78,12 +78,30 @@
         .zoom-stage svg marker path {
             fill: #687386 !important; stroke: #687386 !important;
         }
-        .mermaid svg .edgeLabel,
-        .mermaid svg .edgeLabel p,
-        .zoom-stage svg .edgeLabel,
-        .zoom-stage svg .edgeLabel p {
-            background: #ffffff !important; color: #374151; font-size: 14px; font-weight: 600;
-        }
+		.mermaid svg .edgeLabels,
+		.zoom-stage svg .edgeLabels {
+			background: transparent;
+		}
+		.mermaid svg .edgeLabel,
+		.zoom-stage svg .edgeLabel {
+			background-color: #ffffff !important;
+			padding: 2px 6px;
+			border-radius: 4px;
+		}
+		.mermaid svg .edgeLabel rect,
+		.zoom-stage svg .edgeLabel rect {
+			fill: #ffffff !important;
+			opacity: 1 !important;
+		}
+		.mermaid svg .edgeLabel span,
+		.mermaid svg .edgeLabel p,
+		.zoom-stage svg .edgeLabel span,
+		.zoom-stage svg .edgeLabel p {
+			background-color: #ffffff !important;
+			color: #374151;
+			font-size: 14px;
+			font-weight: 600;
+		}
 
         .zoom-backdrop { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 22px; background: rgba(12, 18, 32, .88); }
         .zoom-backdrop.open { display: flex; }
